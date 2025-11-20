@@ -1,0 +1,78 @@
+<div>POST to https://taliphus.vercel.app/api/reviews</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;id&quot;: 1,
+    &quot;customerId&quot;: 1,
+    &quot;productId&quot;: 12,
+    &quot;orderId&quot;: 32,
+    &quot;title&quot;: &quot;Great product! Highly recommended&quot;,
+    &quot;body&quot;: &quot;Works as expected. Good value for money. Five stars!&quot;,
+    &quot;recommend&quot;: true,
+    &quot;rating&quot;: 3,
+    &quot;createdAt&quot;: &quot;2022-08-23T06:38:04.750Z&quot;,
+    &quot;customer&quot;: {
+        &quot;username&quot;: &quot;alexnes33&quot;,
+        &quot;avatar&quot;: &quot;avatars.com/thumbnails/23&quot;
+    },
+    &quot;product&quot;: {
+        &quot;id&quot;: 1,
+        &quot;name&quot;: &quot;Rechargebale batteries&quot;,
+        &quot;numOfTimesOrdered&quot;: 0,
+        &quot;totalUnitsOrdered&quot;: null,
+        &quot;totalRatings&quot;: null,
+        &quot;averageRating&quot;: null,
+        &quot;description&quot;: &quot;Product description&quot;,
+        &quot;price&quot;: &quot;20.33&quot;,
+        &quot;stock&quot;: 55,
+        &quot;categoryName&quot;: &quot;Electronics&quot;,
+        &quot;supplierName&quot;: &quot;Lectronics LTD&quot;,
+        &quot;thumbnail&quot;: &quot;www.thumbnails.com/1&quot;
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/reviews&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;id&quot;: 1,
+    &quot;customerId&quot;: 1,
+    &quot;productId&quot;: 12,
+    &quot;orderId&quot;: 32,
+    &quot;title&quot;: &quot;Great product! Highly recommended&quot;,
+    &quot;body&quot;: &quot;Works as expected. Good value for money. Five stars!&quot;,
+    &quot;recommend&quot;: true,
+    &quot;rating&quot;: 3,
+    &quot;createdAt&quot;: &quot;2022-08-23T06:38:04.750Z&quot;,
+    &quot;customer&quot;: {
+        &quot;username&quot;: &quot;alexnes33&quot;,
+        &quot;avatar&quot;: &quot;avatars.com/thumbnails/23&quot;
+    },
+    &quot;product&quot;: {
+        &quot;id&quot;: 1,
+        &quot;name&quot;: &quot;Rechargebale batteries&quot;,
+        &quot;numOfTimesOrdered&quot;: 0,
+        &quot;totalUnitsOrdered&quot;: null,
+        &quot;totalRatings&quot;: null,
+        &quot;averageRating&quot;: null,
+        &quot;description&quot;: &quot;Product description&quot;,
+        &quot;price&quot;: &quot;20.33&quot;,
+        &quot;stock&quot;: 55,
+        &quot;categoryName&quot;: &quot;Electronics&quot;,
+        &quot;supplierName&quot;: &quot;Lectronics LTD&quot;,
+        &quot;thumbnail&quot;: &quot;www.thumbnails.com/1&quot;
+    }
+}&#39;
+    </div>
+
