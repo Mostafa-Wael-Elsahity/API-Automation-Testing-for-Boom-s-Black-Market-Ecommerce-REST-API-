@@ -28,15 +28,14 @@ public class OrderTest extends BaseTest {
     Faker faker = new Faker();
 
     public Response getLoggedInCustomer(String username, String password) {
-        LoginUserRequest loginUserRequest = new LoginUserRequest()
-                .setUsername(username)
-                .setPassword(password);
-        Response loginUserResponse = authUser.loginUser(loginUserRequest);
+        Response loginUserResponse = new AuthTests().successfullyLogin(username, password);
         loginUserResponse.then().statusCode(HttpStatus.SC_OK);
         return loginUserResponse;
     }
 
     public CreateOrderRequest createDummyOrderRequest(int customerId) {
+        // get in stock Product id
+        int productId = new ProductTest().getInStockProductId();
         Address shippingAddress = new Address()
                 .setAddressLine1(faker.address().streetAddress())
                 .setAddressLine2(faker.address().secondaryAddress())
@@ -52,9 +51,9 @@ public class OrderTest extends BaseTest {
                 .setPostCode(faker.address().zipCode());
 
         OrderItem orderItem = new OrderItem()
-                .setProductId(1) // Assuming product with ID 1 exists
+                .setProductId(productId) // Assuming product with ID 1 exists
                 .setPrice(10.00)
-                .setQuantity(2);
+                .setQuantity(1);
 
         return new CreateOrderRequest()
                 .setShippingAddress(shippingAddress)

@@ -8,7 +8,6 @@ import io.restassured.response.Response;
 import org.apache.http.HttpStatus;
 import org.example.POJOs.login.LoginUserRequest;
 import org.example.POJOs.wishlist.UpdateWishlistRequest;
-import org.example.POJOs.wishlist.Wishlist;
 import org.example.clients.WishlistClient;
 import org.example.base.BaseTest;
 import org.example.data_providers.AuthDataProvider;
@@ -17,7 +16,6 @@ import org.testng.annotations.Test;
 import java.util.ArrayList;
 import java.util.List;
 
-import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.*;
 
 public class WishlistTest extends BaseTest {

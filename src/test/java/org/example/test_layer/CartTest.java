@@ -31,10 +31,8 @@ public class CartTest extends BaseTest {
     @Test(dataProvider = "loginDataWithValidCredentials", dataProviderClass = AuthDataProvider.class)
     public void getCustomerCartItemsSuccessfullyByCustomerId(String username, String password){
         // step1 : login successfully
-        LoginUserRequest loginUserRequest = new LoginUserRequest()
-                .setUsername(username)
-                .setPassword(password);
-        Response loginUserResponse = new AuthUser().loginUser(loginUserRequest);
+
+        Response loginUserResponse = new AuthTests().successfullyLogin(username, password);
         loginUserResponse.then()
                         .log()
                         .all()
@@ -59,10 +57,7 @@ public class CartTest extends BaseTest {
     @Test(dataProvider = "loginDataWithValidCredentials", dataProviderClass = AuthDataProvider.class)
     public void updateCustomerCartItemsSuccessfullyByCustomerId(String username, String password){
         // step1 : login successfully
-        LoginUserRequest loginUserRequest = new LoginUserRequest()
-                .setUsername(username)
-                .setPassword(password);
-        Response loginUserResponse = new AuthUser().loginUser(loginUserRequest);
+        Response loginUserResponse = new AuthTests().successfullyLogin(username, password);
         loginUserResponse.then()
                 .log()
                 .all()
@@ -117,10 +112,7 @@ public class CartTest extends BaseTest {
     @Test(dataProvider = "loginDataWithValidCredentials", dataProviderClass = AuthDataProvider.class)
     public void updateunautherizedcustomercartitems(String username, String password){
         // step1 : get customer id from login
-        LoginUserRequest loginUserRequest = new LoginUserRequest()
-                .setUsername(username)
-                .setPassword(password);
-        Response loginUserResponse = new AuthUser().loginUser(loginUserRequest);
+        Response loginUserResponse = new AuthTests().successfullyLogin(username, password);
         loginUserResponse.then()
                 .log()
                 .all()

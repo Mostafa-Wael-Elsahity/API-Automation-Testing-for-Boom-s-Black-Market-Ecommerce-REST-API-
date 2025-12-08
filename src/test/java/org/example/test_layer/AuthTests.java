@@ -82,6 +82,16 @@ public class AuthTests extends BaseTest {
     @Description("Should be able to signup successfully")
     @Test(dataProvider = "loginDataWithValidCredentials", dataProviderClass = AuthDataProvider.class)
     public void shouldBeAbleToSignupSuccessfully(String username, String password) {
+        // delete this user first if it exists
+        LoginUserRequest loginUserRequest = new LoginUserRequest()
+                .setUsername(username)
+                .setPassword(password);
+        Response loginUserResponse = authUser().loginUser(loginUserRequest);
+        if(loginUserResponse.getStatusCode() == HttpStatus.SC_OK){
+            int customerId = loginUserResponse.jsonPath().getInt("customer.id");
+            Cookies sessionCookies = loginUserResponse.getDetailedCookies();
+            customerClient.deleteCustomer(customerId, sessionCookies);
+        }
         SignupUserRequest signupUserRequest = GetCustomerData(username, password);
         Response response = new AuthUser().signupUser(signupUserRequest);
 
@@ -92,8 +102,8 @@ public class AuthTests extends BaseTest {
                 .all()
                 .statusCode(HttpStatus.SC_CREATED)
                 .body(matchesJsonSchema(schema));
-        LoginUserResponse loginUserResponse = response.as(LoginUserResponse.class);
-        assertThat(loginUserResponse.getCustomer().getUsername(), equalTo(signupUserRequest.getUsername()));
+        LoginUserResponse loginUserResponse2 = response.as(LoginUserResponse.class);
+        assertThat(loginUserResponse2.getCustomer().getUsername(), equalTo(signupUserRequest.getUsername()));
         Map<String, String> cookies = response.getCookies();
         assertThat(
                 cookies.containsKey("connect.sid"),
@@ -105,11 +115,21 @@ public class AuthTests extends BaseTest {
     @Description("Signup then login successfully")
     @Test(dataProvider = "loginDataWithValidCredentials", dataProviderClass = AuthDataProvider.class)
     public void signupThenLoginSuccessfully(String username, String password){
+        // delete this user first if it exists
+        LoginUserRequest loginUserRequest = new LoginUserRequest()
+                .setUsername(username)
+                .setPassword(password);
+        Response loginUserResponse = authUser().loginUser(loginUserRequest);
+        if(loginUserResponse.getStatusCode() == HttpStatus.SC_OK){
+            int customerId = loginUserResponse.jsonPath().getInt("customer.id");
+            Cookies sessionCookies = loginUserResponse.getDetailedCookies();
+            customerClient.deleteCustomer(customerId, sessionCookies);
+        }
         SignupUserRequest signupUserRequest = GetCustomerData(username, password);
         Response response = new AuthUser().signupUser(signupUserRequest);
         response.then().statusCode(HttpStatus.SC_CREATED);
-        LoginUserResponse loginUserResponse = response.as(LoginUserResponse.class);
-        assertThat(loginUserResponse.getCustomer().getUsername(), equalTo(signupUserRequest.getUsername()));
+        LoginUserResponse loginUserResponse2 = response.as(LoginUserResponse.class);
+        assertThat(loginUserResponse2.getCustomer().getUsername(), equalTo(signupUserRequest.getUsername()));
         Map<String, String> cookies = response.getCookies();
         assertThat(
                 cookies.containsKey("connect.sid"),

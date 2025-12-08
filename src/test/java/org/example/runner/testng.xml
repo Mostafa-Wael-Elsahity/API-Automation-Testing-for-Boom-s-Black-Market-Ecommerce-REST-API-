@@ -5,9 +5,20 @@
         <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
     </listeners>
 
-    <test name="Login and Logout Tests">
+    <test name="Test Suite">
         <classes>
+            <class name="org.example.test_layer.AuthTests"/>
+            <class name="org.example.test_layer.CustomerTest"/>
+            <class name="org.example.test_layer.ProductTest"/>
+            <class name="org.example.test_layer.OrderTest"/>
+            <class name="org.example.test_layer.ReviewTest"/>
+            <class name="org.example.test_layer.WishlistTest"/>
+            <class name="org.example.test_layer.CategoryTest"/>
+            <class name="org.example.test_layer.AddressTest"/>
+            <class name="org.example.test_layer.CartTest"/>
         </classes>
     </test>
+
+
 
 </suite>

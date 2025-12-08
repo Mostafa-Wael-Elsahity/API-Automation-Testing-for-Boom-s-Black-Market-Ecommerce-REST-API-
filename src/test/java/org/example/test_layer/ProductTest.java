@@ -2,7 +2,6 @@ package org.example.test_layer;
 
 import io.qameta.allure.Description;
 import io.qameta.allure.Story;
-import io.restassured.module.jsv.JsonSchemaValidator;
 import io.restassured.response.Response;
 import org.apache.http.HttpStatus;
 import org.example.POJOs.error.ErrorResponse;
@@ -13,7 +12,6 @@ import org.example.data_providers.ProductDataProvider;
 import org.example.util.FilterUtil;
 import org.testng.annotations.Test;
 
-import java.io.InputStream;
 import java.util.List;
 import java.util.Map;
 
@@ -22,6 +20,25 @@ import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.*;
 
 public class ProductTest {
+
+    public int getInStockProductId(){
+        Response response = new ProductClient().getProducts();
+        response
+                .then()
+                .log()
+                .all()
+                .statusCode(HttpStatus.SC_OK)
+                .body(matchesJsonSchemaInClasspath("schemas/products-schema.json"));
+
+        GetAllProductsResponse getAllProductsResponse = response.as(GetAllProductsResponse.class);
+        List<Product> products = getAllProductsResponse.getProducts();
+        for (Product product : products) {
+            if (product.getStock() > 0) {
+                return product.getId();
+            }
+        }
+        throw new RuntimeException("No in-stock product found.");
+    }
 
     // happy path
     @Story("Get All Products")
@@ -58,13 +75,11 @@ public class ProductTest {
                 .build();
 
         Response response = productClient.getProducts(filters);
-        InputStream schema = getClass().getClassLoader().getResourceAsStream("schemas/product-schema.json");
-        assertThat(schema, notNullValue());
         response.then()
                 .log()
                 .all()
                 .statusCode(HttpStatus.SC_OK)
-                .body(JsonSchemaValidator.matchesJsonSchema(schema));
+                .body(matchesJsonSchemaInClasspath("schemas/products-schema.json"));
 
         GetAllProductsResponse getAllProductsResponse = response.as(GetAllProductsResponse.class);
         List<Product> products = getAllProductsResponse.getProducts();
@@ -84,13 +99,11 @@ public class ProductTest {
     @Test(dataProvider = "existProductIds", dataProviderClass = ProductDataProvider.class)
     public void shouldBeAbleToGetProductById(int productId){
         Response response = new ProductClient().getProductById(productId);
-        InputStream schema = getClass().getClassLoader().getResourceAsStream("schemas/product-schema.json");
-        assertThat(schema, notNullValue());
         response.then()
                 .log()
                 .all()
                 .statusCode(HttpStatus.SC_OK)
-                .body(JsonSchemaValidator.matchesJsonSchema(schema));
+                .body(matchesJsonSchemaInClasspath("schemas/product-schema.json"));
 
         Product product = response.as(Product.class);
         assertThat("Product ID should match the requested ID.", product.getId(), equalTo(productId));

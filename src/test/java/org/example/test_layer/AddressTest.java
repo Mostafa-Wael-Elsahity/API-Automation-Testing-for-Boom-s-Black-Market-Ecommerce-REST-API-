@@ -11,6 +11,7 @@ import org.example.POJOs.address.ShippingAddressRequest;
 import org.example.POJOs.customer.Customer;
 import org.example.POJOs.login.LoginUserRequest;
 import org.example.base.BaseTest;
+import org.example.clients.AuthUser;
 import org.example.data_providers.AddressDataProvider;
 import org.example.data_providers.AuthDataProvider;
 import org.testng.annotations.Test;
@@ -19,15 +20,6 @@ import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.*;
 
 public class AddressTest extends BaseTest {
-
-    private Response getLoggedInCustomer(String username, String password) {
-        LoginUserRequest loginUserRequest = new LoginUserRequest()
-                .setUsername(username)
-                .setPassword(password);
-        Response loginUserResponse = authUser.loginUser(loginUserRequest);
-        loginUserResponse.then().statusCode(HttpStatus.SC_OK);
-        return loginUserResponse;
-    }
 
     public Address createAddress() {
         Address address = new Address();
@@ -56,7 +48,7 @@ public class AddressTest extends BaseTest {
     @Description("Should be able to create billing and shipping addresses successfully")
     @Test(dataProvider = "loginDataWithValidCredentials", dataProviderClass = AuthDataProvider.class)
     public void shouldBeAbleToCreateAddressSuccessfully(String username, String password) {
-        Response loggedInUser = getLoggedInCustomer(username, password);
+        Response loggedInUser = new AuthTests().successfullyLogin(username, password);
         int customerId = loggedInUser.jsonPath().getInt("customer.id");
         Cookies sessionCookies = loggedInUser.getDetailedCookies();
 
@@ -85,7 +77,7 @@ public class AddressTest extends BaseTest {
     @Description("Authorized user should be able to modify the billing address only")
     @Test(dataProvider = "loginDataWithValidCredentials", dataProviderClass = AuthDataProvider.class)
     public void shouldBeAbleToModifyBillingAddressOnly(String username, String password) {
-        Response loggedInUser = getLoggedInCustomer(username, password);
+        Response loggedInUser = new AuthTests().successfullyLogin(username, password);
         int customerId = loggedInUser.jsonPath().getInt("customer.id");
         Cookies sessionCookies = loggedInUser.getDetailedCookies();
 
@@ -110,7 +102,7 @@ public class AddressTest extends BaseTest {
     @Description("Authorized user should be able to modify the shipping address only")
     @Test(dataProvider = "loginDataWithValidCredentials", dataProviderClass = AuthDataProvider.class)
     public void shouldBeAbleToModifyShippingAddressOnly(String username, String password) {
-        Response loggedInUser = getLoggedInCustomer(username, password);
+        Response loggedInUser = new AuthTests().successfullyLogin(username, password);
         int customerId = loggedInUser.jsonPath().getInt("customer.id");
         Cookies sessionCookies = loggedInUser.getDetailedCookies();
 
@@ -135,7 +127,7 @@ public class AddressTest extends BaseTest {
     @Description("Authorized user should be able to delete an billing address successfully")
     @Test(dataProvider = "loginDataWithValidCredentials", dataProviderClass = AuthDataProvider.class)
     public void shouldBeAbleToDeleteBillingAddressSuccessfully(String username, String password) {
-        Response loggedInUser = getLoggedInCustomer(username, password);
+        Response loggedInUser = new AuthTests().successfullyLogin(username, password);
         int customerId = loggedInUser.jsonPath().getInt("customer.id");
         Cookies sessionCookies = loggedInUser.getDetailedCookies();
 
@@ -149,7 +141,7 @@ public class AddressTest extends BaseTest {
     @Description("Authorized user should be able to delete an shipping address successfully")
     @Test(dataProvider = "loginDataWithValidCredentials", dataProviderClass = AuthDataProvider.class)
     public void shouldBeAbleToDeleteShippingAddressSuccessfully(String username, String password) {
-        Response loggedInUser = getLoggedInCustomer(username, password);
+        Response loggedInUser = new AuthTests().successfullyLogin(username, password);
         int customerId = loggedInUser.jsonPath().getInt("customer.id");
         Cookies sessionCookies = loggedInUser.getDetailedCookies();
         Response createAddressResponse = postShippingAddress(customerId, createAddress(), sessionCookies);
@@ -163,7 +155,7 @@ public class AddressTest extends BaseTest {
     @Description("Should not be able to create an address with invalid data")
     @Test(dataProvider = "loginAndAddressData", dataProviderClass = AddressDataProvider.class)
     public void shouldNotBeAbleToCreateAddressWithInvalidData(String username, String password, Address billingAddress, String errorMessage) {
-        Response loggedInUser = getLoggedInCustomer(username, password);
+        Response loggedInUser = new AuthTests().successfullyLogin(username, password);
         int customerId = loggedInUser.jsonPath().getInt("customer.id");
         Cookies sessionCookies = loggedInUser.getDetailedCookies();
 
@@ -177,7 +169,7 @@ public class AddressTest extends BaseTest {
     @Description("Should not be able to delete an address that does not exist")
     @Test(dataProvider = "loginDataWithValidCredentials", dataProviderClass = AuthDataProvider.class)
     public void shouldNotAbleToDeleteAnAddressThatDoesNotExist(String username, String password) {
-        Response loggedInUser = getLoggedInCustomer(username, password);
+        Response loggedInUser = new AuthTests().successfullyLogin(username, password);
         int customerId = loggedInUser.jsonPath().getInt("customer.id");
         Cookies sessionCookies = loggedInUser.getDetailedCookies();
         Response deleteAddressResponse = addressClient.deleteAddress(customerId, 1, sessionCookies, "billingAddressId");
@@ -189,7 +181,7 @@ public class AddressTest extends BaseTest {
     @Description("Unauthorized user should not be able to delete an billing address")
     @Test(dataProvider = "loginDataWithValidCredentials", dataProviderClass = AuthDataProvider.class)
     public  void shouldNotBeAbleToDeleteAddressAsUnauthorizedUser(String username, String password) {
-        Response loggedInUser = getLoggedInCustomer(username, password);
+        Response loggedInUser = new AuthTests().successfullyLogin(username, password);
         Cookies sessionCookies = loggedInUser.getDetailedCookies();
         Address billingAddress = createAddress();
         Response createAddressResponse = postBillingAddress(loggedInUser.jsonPath().getInt("customer.id"), billingAddress, sessionCookies);
@@ -205,7 +197,7 @@ public class AddressTest extends BaseTest {
     @Description("Unauthorized user should not be able to delete an shipping address")
     @Test(dataProvider = "loginDataWithValidCredentials", dataProviderClass = AuthDataProvider.class)
     public void shouldNotBeAbleToDeleteShippingAddressAsUnauthorizedUser(String username, String password) {
-        Response loggedInUser = getLoggedInCustomer(username, password);
+        Response loggedInUser = new AuthTests().successfullyLogin(username, password);
         Cookies sessionCookies = loggedInUser.getDetailedCookies();
 
         Address shippingAddress = createAddress();
