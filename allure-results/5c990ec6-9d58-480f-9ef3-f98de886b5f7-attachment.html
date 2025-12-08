@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/244/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;90547 Blaine Crossing&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 009&quot;,
+        &quot;city&quot;: &quot;New Willodeanstad&quot;,
+        &quot;county&quot;: &quot;Arkansas&quot;,
+        &quot;postcode&quot;: &quot;58566-0733&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;837 Feest Road&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 640&quot;,
+        &quot;city&quot;: &quot;Botsfordbury&quot;,
+        &quot;county&quot;: &quot;Indiana&quot;,
+        &quot;postcode&quot;: &quot;99276-2710&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 3,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3An5BkAzkBle6Gf7g25b-KqLD8TbvkneMf.Bf7mslDj3ORtQZNTqRSZH5mXoGUHFGtjpYVnyvJkv9M</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/244/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3An5BkAzkBle6Gf7g25b-KqLD8TbvkneMf.Bf7mslDj3ORtQZNTqRSZH5mXoGUHFGtjpYVnyvJkv9M&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;90547 Blaine Crossing&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 009&quot;,
+        &quot;city&quot;: &quot;New Willodeanstad&quot;,
+        &quot;county&quot;: &quot;Arkansas&quot;,
+        &quot;postcode&quot;: &quot;58566-0733&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;837 Feest Road&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 640&quot;,
+        &quot;city&quot;: &quot;Botsfordbury&quot;,
+        &quot;county&quot;: &quot;Indiana&quot;,
+        &quot;postcode&quot;: &quot;99276-2710&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 3,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

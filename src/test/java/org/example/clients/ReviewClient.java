@@ -1,26 +1,35 @@
 package org.example.clients;
 
-import io.qameta.allure.Severity;
 import io.qameta.allure.Step;
-import io.restassured.http.Cookie;
 import io.restassured.http.Cookies;
 import io.restassured.response.Response;
 import org.example.POJOs.review.CreateReviewRequest;
-import org.example.base.BaseClient;
 import org.example.core.Routes;
 import org.example.core.SpecBuilder;
-import org.example.util.PropertiesReader;
 
 import static io.restassured.RestAssured.given;
 
-public class ReviewClient extends BaseClient {
+public class ReviewClient{
+
+    @Step("Get all reviews")
+    public Response getAllReviews(Cookies sessionCookies) { // Added sessionCookies
+        return given(SpecBuilder.getRequestSpec())
+                .cookies(sessionCookies) // Added
+                .when()
+                .get(Routes.Reviews.GET_ALL)
+                .then()
+                .spec(SpecBuilder.getResponseSpec())
+                .extract()
+                .response();
+    }
 
     @Step("Get all reviews for a specific product")
-    public Response getAllReviewsForASpecificProduct(int productId) {
+    public Response getAllReviewsForASpecificProduct(int productId, Cookies sessionCookies) { // Added sessionCookies
         return given(SpecBuilder.getRequestSpec())
                 .pathParam("productId", productId)
+                .cookies(sessionCookies) // Added cookies
                 .when()
-                .get(Routes.Get_ALL_REVIEWS_FOR_A_SPECIFIC_PRODUCT)
+                .get(Routes.Reviews.GET_ALL_FOR_PRODUCT)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
                 .extract()
@@ -32,30 +41,21 @@ public class ReviewClient extends BaseClient {
         return given(SpecBuilder.getRequestSpec())
                 .pathParam("customerId", customerId)
                 .when()
-                .get(Routes.GET_ALL_REVIEWS_POSTED_BY_A_CUSTOMER)
+                .get(Routes.Reviews.GET_ALL_BY_CUSTOMER)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
                 .extract()
                 .response();
     }
 
-    @Step("Get all reviews")
-    public Response getAllReviews() {
-        return given(SpecBuilder.getRequestSpec())
-                .when()
-                .get(Routes.GET_ALL_REVIEWS)
-                .then()
-                .spec(SpecBuilder.getResponseSpec())
-                .extract()
-                .response();
-    }
 
     @Step("Get a specific review")
-    public Response getReviewById(int reviewId){
+    public Response getReviewById(int reviewId, Cookies sessionCookies){ // Added sessionCookies
         return given(SpecBuilder.getRequestSpec())
                 .pathParam("reviewId", reviewId)
+                .cookies(sessionCookies) // Added cookies
                 .when()
-                .get(Routes.GET_REVIEW_BY_ID)
+                .get(Routes.Reviews.GET_BY_ID)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
                 .extract()
@@ -64,35 +64,38 @@ public class ReviewClient extends BaseClient {
 
 
     @Step("Create a new review")
-    public Response createReview(CreateReviewRequest reviewRequest) {
-        return given(SpecBuilder.getRequestSpecWithCookie())
+    public Response createReview(CreateReviewRequest reviewRequest, Cookies cookie) {
+        return given(SpecBuilder.getRequestSpecWithCookie(cookie))
                 .body(reviewRequest)
                 .when()
-                .post(Routes.POST_A_NEW_REVIEW)
+                .post(Routes.Reviews.POST_NEW)
                 .then()
+                .spec(SpecBuilder.getResponseSpec())
                 .extract()
                 .response();
     }
 
     @Step("Update a review")
-    public Response updateReview(int reviewId, CreateReviewRequest reviewRequest) {
-        return given(SpecBuilder.getRequestSpecWithCookie())
+    public Response updateReview(int reviewId, CreateReviewRequest reviewRequest, Cookies cookie) {
+        return given(SpecBuilder.getRequestSpecWithCookie(cookie))
                 .pathParam("reviewId", reviewId)
                 .body(reviewRequest)
                 .when()
-                .put(Routes.UPDATE_A_REVIEW)
+                .put(Routes.Reviews.UPDATE)
                 .then()
+                .spec(SpecBuilder.getResponseSpec())
                 .extract()
                 .response();
     }
 
     @Step("Delete a review")
-    public Response deleteReview(int reviewId) {
-        return given(SpecBuilder.getRequestSpecWithCookie())
+    public Response deleteReview(int reviewId, Cookies cookie) {
+        return given(SpecBuilder.getRequestSpecWithCookie(cookie))
                 .pathParam("reviewId", reviewId)
                 .when()
-                .delete(Routes.DELETE_A_REVIEW)
+                .delete(Routes.Reviews.DELETE)
                 .then()
+                .spec(SpecBuilder.getResponseSpec())
                 .extract()
                 .response();
     }

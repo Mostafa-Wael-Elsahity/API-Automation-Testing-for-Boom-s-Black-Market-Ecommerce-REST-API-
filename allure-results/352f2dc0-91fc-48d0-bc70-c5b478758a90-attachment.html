@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/244/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;21691 Ritchie Viaduct&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 022&quot;,
+        &quot;city&quot;: &quot;North Joneberg&quot;,
+        &quot;county&quot;: &quot;Florida&quot;,
+        &quot;postcode&quot;: &quot;55338&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;778 Alyce Extension&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 563&quot;,
+        &quot;city&quot;: &quot;Port Krishnaland&quot;,
+        &quot;county&quot;: &quot;North Carolina&quot;,
+        &quot;postcode&quot;: &quot;59356-2398&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 20.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 1,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 2
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A0LhpQqe1mTmTPyfpTmE3pCQgX-n1wcz9.nvXgZXoUEXwC29bIGbicksiozWRMKebA%2FpRwo5T3BCc</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/244/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A0LhpQqe1mTmTPyfpTmE3pCQgX-n1wcz9.nvXgZXoUEXwC29bIGbicksiozWRMKebA%2FpRwo5T3BCc&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;21691 Ritchie Viaduct&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 022&quot;,
+        &quot;city&quot;: &quot;North Joneberg&quot;,
+        &quot;county&quot;: &quot;Florida&quot;,
+        &quot;postcode&quot;: &quot;55338&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;778 Alyce Extension&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 563&quot;,
+        &quot;city&quot;: &quot;Port Krishnaland&quot;,
+        &quot;county&quot;: &quot;North Carolina&quot;,
+        &quot;postcode&quot;: &quot;59356-2398&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 20.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 1,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 2
+    }
+}&#39;
+    </div>
+

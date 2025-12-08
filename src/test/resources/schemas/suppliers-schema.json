@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Suppliers Response",
+  "type": "object",
+  "properties": {
+    "suppliers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "location": { "type": "string" },
+          "establishYear": { "type": "integer" },
+          "thumbnail": { "type": "string" },
+          "products": { "type": "integer" }
+        },
+        "required": ["id", "name", "description", "location", "establishYear", "thumbnail", "products"]
+      }
+    }
+  },
+  "required": ["suppliers"]
+}

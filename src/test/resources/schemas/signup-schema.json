@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Signup User Request",
+  "description": "Schema for a new user signup request",
+  "type": "object",
+  "properties": {
+    "customer": {
+      "type": "object",
+      "properties": {
+        "username": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 20
+        },
+        "password": {
+          "type": "string",
+          "minLength": 6
+        },
+        "name": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string",
+          "format": "email"
+        },
+        "phone": {
+          "type": ["string", "null"]
+        },
+        "avatar": {
+          "type": ["string", "null"]
+        },
+        "id": {
+            "type": "integer"
+        },
+        "joinDate": {
+            "type": "string",
+            "format": "date-time"
+        },
+        "billingAddressId": {
+            "type": ["integer", "null"]
+        },
+        "shippingAddressId": {
+            "type": ["integer", "null"]
+        }
+      },
+      "required": [
+        "username",
+        "password",
+        "name",
+        "email",
+        "id",
+        "joinDate"
+      ]
+    }
+  },
+  "required": [
+    "customer"
+  ]
+}

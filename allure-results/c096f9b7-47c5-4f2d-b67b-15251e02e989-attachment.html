@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/244/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;81666 Bahringer Stravenue&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 412&quot;,
+        &quot;city&quot;: &quot;Eunahaven&quot;,
+        &quot;county&quot;: &quot;Georgia&quot;,
+        &quot;postcode&quot;: &quot;13450-5511&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5324 Jess Rue&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 459&quot;,
+        &quot;city&quot;: &quot;East Emory&quot;,
+        &quot;county&quot;: &quot;New Hampshire&quot;,
+        &quot;postcode&quot;: &quot;44900&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 20.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 1,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 2
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AqVGiqntB1jpXHCe9zldojb77V8QgOu0-.LR2v781cuFcV45QVL75JofeMnKfNsMi49zxqSpvtkd4</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/244/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AqVGiqntB1jpXHCe9zldojb77V8QgOu0-.LR2v781cuFcV45QVL75JofeMnKfNsMi49zxqSpvtkd4&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;81666 Bahringer Stravenue&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 412&quot;,
+        &quot;city&quot;: &quot;Eunahaven&quot;,
+        &quot;county&quot;: &quot;Georgia&quot;,
+        &quot;postcode&quot;: &quot;13450-5511&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5324 Jess Rue&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 459&quot;,
+        &quot;city&quot;: &quot;East Emory&quot;,
+        &quot;county&quot;: &quot;New Hampshire&quot;,
+        &quot;postcode&quot;: &quot;44900&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 20.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 1,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 2
+    }
+}&#39;
+    </div>
+

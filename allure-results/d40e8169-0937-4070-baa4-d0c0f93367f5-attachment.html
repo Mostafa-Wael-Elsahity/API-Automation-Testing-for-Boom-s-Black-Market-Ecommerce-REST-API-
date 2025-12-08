@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/244/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;992 Ryan Overpass&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 399&quot;,
+        &quot;city&quot;: &quot;Leonilaborough&quot;,
+        &quot;county&quot;: &quot;Indiana&quot;,
+        &quot;postcode&quot;: &quot;60853-7441&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;017 Boyle Tunnel&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 451&quot;,
+        &quot;city&quot;: &quot;Ouidahaven&quot;,
+        &quot;county&quot;: &quot;Arizona&quot;,
+        &quot;postcode&quot;: &quot;94622-0197&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 1,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A_jx6BJQg6cGFG2kKXoAwMNsrsG99ild5.%2BIye6xKdxz1syZYb6oV9oZyV%2BemmHdozKK6%2B0Dxb7Rk</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/244/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A_jx6BJQg6cGFG2kKXoAwMNsrsG99ild5.%2BIye6xKdxz1syZYb6oV9oZyV%2BemmHdozKK6%2B0Dxb7Rk&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;992 Ryan Overpass&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 399&quot;,
+        &quot;city&quot;: &quot;Leonilaborough&quot;,
+        &quot;county&quot;: &quot;Indiana&quot;,
+        &quot;postcode&quot;: &quot;60853-7441&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;017 Boyle Tunnel&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 451&quot;,
+        &quot;city&quot;: &quot;Ouidahaven&quot;,
+        &quot;county&quot;: &quot;Arizona&quot;,
+        &quot;postcode&quot;: &quot;94622-0197&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 1,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

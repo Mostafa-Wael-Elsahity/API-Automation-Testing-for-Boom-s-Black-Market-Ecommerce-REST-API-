@@ -4,6 +4,7 @@ import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.Data;
 import lombok.experimental.Accessors;
+import org.example.POJOs.address.Address;
 
 @Data
 @JsonIgnoreProperties(ignoreUnknown = true)
@@ -46,6 +47,4 @@ public class Customer {
     @JsonProperty("shippingAddress")
     private Address shippingAddress;
 
-    @JsonProperty("oAuth")
-    private Object oAuth;
 }

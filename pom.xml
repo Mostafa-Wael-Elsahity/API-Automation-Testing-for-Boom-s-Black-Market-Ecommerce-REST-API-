@@ -26,6 +26,14 @@
           <scope>test</scope>
       </dependency>
 
+      <!-- https://mvnrepository.com/artifact/io.rest-assured/json-schema-validator -->
+      <dependency>
+          <groupId>io.rest-assured</groupId>
+          <artifactId>json-schema-validator</artifactId>
+          <version>5.5.6</version>
+          <scope>test</scope>
+      </dependency>
+
       <!-- https://mvnrepository.com/artifact/io.qameta.allure/allure-testng -->
       <dependency>
           <groupId>io.qameta.allure</groupId>

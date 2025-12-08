@@ -34,7 +34,7 @@ public class Product {
     private String description;
 
     @JsonProperty("price")
-    private String price;
+    private Double price;
 
     @JsonProperty("stock")
     private int stock;

@@ -1,7 +1,9 @@
 package org.example.clients;
 
 import io.qameta.allure.Story;
+import io.restassured.http.Cookies;
 import io.restassured.response.Response;
+import org.example.POJOs.customer.Customer;
 import org.example.core.Routes;
 import org.example.core.SpecBuilder;
 
@@ -9,11 +11,12 @@ import static io.restassured.RestAssured.given;
 
 public class CustomerClient {
     @Story("Get a customer data")
-    public Response getCustomer(int customerId) {
+    public Response getCustomer(int customerId, Cookies sessionCookies) {
         return given(SpecBuilder.getRequestSpec())
                 .pathParam("customerId", customerId)
+                .cookies(sessionCookies)
                 .when()
-                .get(Routes.GET_CUSTOMER_BY_ID)
+                .get(Routes.Customers.GET_BY_ID)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
                 .extract()
@@ -21,11 +24,13 @@ public class CustomerClient {
     }
 
     @Story("Update a customer details")
-    public Response updateCustomerDetails(int customerId){
+    public Response updateCustomerDetails(int customerId, Customer customer, Cookies sessionCookies){
         return given(SpecBuilder.getRequestSpec())
                 .pathParam("customerId", customerId)
+                .cookies(sessionCookies)
+                .body(customer)
                 .when()
-                .put(Routes.UPDATE_CUSTOMER_DETAILS)
+                .put(Routes.Customers.UPDATE_DETAILS)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
                 .extract()
@@ -33,11 +38,12 @@ public class CustomerClient {
     }
 
     @Story("Delete a customer")
-    public Response deleteCustomer(int customerId){
+    public Response deleteCustomer(int customerId, Cookies sessionCookies){
         return given(SpecBuilder.getRequestSpec())
                 .pathParam("customerId", customerId)
+                .cookies(sessionCookies)
                 .when()
-                .delete(Routes.DELETE_CUSTOMER)
+                .delete(Routes.Customers.DELETE)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
                 .extract()
@@ -45,11 +51,12 @@ public class CustomerClient {
     }
 
     @Story("Get a customer favorites")
-    public Response getCustomerFavorites(int customerId){
+    public Response getCustomerFavorites(int customerId, Cookies sessionCookies){
         return given(SpecBuilder.getRequestSpec())
                 .pathParam("customerId", customerId)
+                .cookies(sessionCookies)
                 .when()
-                .get(Routes.GET_CUSTOMER_Favorites)
+                .get(Routes.Customers.GET_FAVORITES)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
                 .extract()

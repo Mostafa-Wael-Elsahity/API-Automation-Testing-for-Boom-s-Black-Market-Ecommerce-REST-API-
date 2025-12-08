@@ -1,0 +1,111 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Customer",
+  "description": "Schema for a customer's data",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "name": {
+      "type": "string"
+    },
+    "username": {
+      "type": "string"
+    },
+    "password": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "joinDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "phone": {
+      "type": ["string", "null"]
+    },
+    "billingAddressId": {
+      "type": ["integer", "null"]
+    },
+    "shippingAddressId": {
+      "type": ["integer", "null"]
+    },
+    "avatar": {
+      "type": ["string", "null"]
+    },
+    "billingAddress": {
+      "type": ["object", "null"],
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "addressLine1": {
+          "type": "string"
+        },
+        "addressLine2": {
+          "type": ["string", "null"]
+        },
+        "city": {
+          "type": "string"
+        },
+        "county": {
+          "type": "string"
+        },
+        "postcode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "addressLine1",
+        "city",
+        "county",
+        "postcode"
+      ]
+    },
+    "shippingAddress": {
+      "type": ["object", "null"],
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "addressLine1": {
+          "type": "string"
+        },
+        "addressLine2": {
+          "type": ["string", "null"]
+        },
+        "city": {
+          "type": "string"
+        },
+        "county": {
+          "type": "string"
+        },
+        "postcode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "addressLine1",
+        "city",
+        "county",
+        "postcode"
+      ]
+    },
+    "oAuth": {
+      "type": "null"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "username",
+    "password",
+    "email",
+    "joinDate"
+  ]
+}

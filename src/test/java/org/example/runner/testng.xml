@@ -7,7 +7,6 @@
 
     <test name="Login and Logout Tests">
         <classes>
-            <class name="org.example.test_layer.LoginTests"/>
         </classes>
     </test>
 

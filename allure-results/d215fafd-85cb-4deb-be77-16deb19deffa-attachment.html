@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/244/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5960 Mayer Locks&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 396&quot;,
+        &quot;city&quot;: &quot;Kassulkeland&quot;,
+        &quot;county&quot;: &quot;Wyoming&quot;,
+        &quot;postcode&quot;: &quot;02074-4992&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;87599 Lynch Mews&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 307&quot;,
+        &quot;city&quot;: &quot;Jenkinsmouth&quot;,
+        &quot;county&quot;: &quot;Vermont&quot;,
+        &quot;postcode&quot;: &quot;18003&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 3,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A0I1OsL87oJEYocBvO5y55BgDp90eALGH.YZcbJShPZQGeG1FQi3KmYaHq8G5sJhyOPwrlw4p9Kpw</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/244/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A0I1OsL87oJEYocBvO5y55BgDp90eALGH.YZcbJShPZQGeG1FQi3KmYaHq8G5sJhyOPwrlw4p9Kpw&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5960 Mayer Locks&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 396&quot;,
+        &quot;city&quot;: &quot;Kassulkeland&quot;,
+        &quot;county&quot;: &quot;Wyoming&quot;,
+        &quot;postcode&quot;: &quot;02074-4992&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;87599 Lynch Mews&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 307&quot;,
+        &quot;city&quot;: &quot;Jenkinsmouth&quot;,
+        &quot;county&quot;: &quot;Vermont&quot;,
+        &quot;postcode&quot;: &quot;18003&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 3,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

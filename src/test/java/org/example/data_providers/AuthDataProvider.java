@@ -1,6 +1,9 @@
 package org.example.data_providers;
 
+import io.restassured.http.Cookies;
 import org.testng.annotations.DataProvider;
+
+import java.util.List;
 
 public class AuthDataProvider {
     @DataProvider(name = "loginDataWithValidCredentials")
@@ -21,17 +24,4 @@ public class AuthDataProvider {
         };
     }
 
-    @DataProvider(name = "signupDataWithValidCredentials")
-    public Object[][] signupDataWithValidCredentials() {
-        // String username,
-        //            String password,
-        //            String name,
-        //            String email,
-        //            String phone
-        return new Object[][]{
-                // username - password - name - email - phone
-                {"phoenix", "phoenix", "phoenix@gmail.com", "+20111111111"},
-                {"dragon", "dragon", "dragon@gmail.com", "+20111111111"}
-        };
-    }
 }

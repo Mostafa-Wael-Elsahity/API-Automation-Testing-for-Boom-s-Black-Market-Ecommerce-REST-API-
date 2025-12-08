@@ -1,6 +1,7 @@
 package org.example.clients;
 
 import io.qameta.allure.Step;
+import io.restassured.http.Cookies;
 import io.restassured.response.Response;
 import org.example.POJOs.login.LoginUserRequest;
 import org.example.core.Routes;
@@ -17,7 +18,7 @@ public class AuthUser {
         return given(SpecBuilder.getRequestSpec())
                 .body(loginUserRequest)
                 .when()
-                .post(Routes.LOGIN_USER)
+                .post(Routes.Auth.LOGIN)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
                 .extract()
@@ -29,7 +30,7 @@ public class AuthUser {
         return given(SpecBuilder.getRequestSpec())
                 .body(signupUserRequest)
                 .when()
-                .post(Routes.SIGNUP_USER)
+                .post(Routes.Auth.SIGNUP)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
                 .extract()
@@ -37,11 +38,11 @@ public class AuthUser {
     }
 
     @Step("Logout user")
-    public Response logoutUser(String cookie) {
+    public Response logoutUser(Cookies cookies) {
         return given(SpecBuilder.getRequestSpec())
-                .cookie(cookie)
+                .cookies(cookies)
                 .when()
-                .post(Routes.LOGOUT_USER)
+                .post(Routes.Auth.LOGOUT)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
                 .extract()

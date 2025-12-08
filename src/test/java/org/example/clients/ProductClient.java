@@ -11,11 +11,11 @@ import static io.restassured.RestAssured.given;
 
 public class ProductClient {
 
-    @Step("Get all products")
+    @Step("Get all products for specific product")
     public Response getProducts() {
         return given(SpecBuilder.getRequestSpec())
                 .when()
-                .get(Routes.GET_ALL_PRODUCTS)
+                .get(Routes.Products.GET_ALL)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
                 .extract()
@@ -27,7 +27,7 @@ public class ProductClient {
         return given(SpecBuilder.getRequestSpec())
                 .queryParams(queryParams)
                 .when()
-                .get(Routes.GET_ALL_PRODUCTS)
+                .get(Routes.Products.GET_ALL)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
                 .extract()
@@ -39,7 +39,7 @@ public class ProductClient {
         return given(SpecBuilder.getRequestSpec())
                 .pathParam("productId", productId)
                 .when()
-                .get(Routes.GET_PRODUCT_BY_ID)
+                .get(Routes.Products.GET_BY_ID)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
                 .extract()

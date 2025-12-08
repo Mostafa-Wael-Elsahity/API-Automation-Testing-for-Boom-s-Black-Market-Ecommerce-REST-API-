@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Categories Response",
+  "type": "object",
+  "properties": {
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "thumbnail": { "type": "string" },
+          "products": { "type": "integer" }
+        },
+        "required": ["id", "name", "description", "thumbnail", "products"]
+      }
+    }
+  },
+  "required": ["categories"]
+}
