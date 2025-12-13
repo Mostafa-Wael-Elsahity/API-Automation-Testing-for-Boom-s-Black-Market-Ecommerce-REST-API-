@@ -1,0 +1,22 @@
+# Ignore Maven build output
+target/
+
+# Ignore IDE-specific files
+.idea/
+*.iml
+
+# Ignore Git files
+.git/
+.gitignore
+
+# Ignore logs
+logs/
+
+# Ignore Allure results and reports
+allure-results/
+.allure/
+
+# Ignore other local files
+*.log
+*.dump
+*.dumpstream
