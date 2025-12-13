@@ -1,0 +1,1 @@
+{"uuid":"7529f1f9-94e3-4049-8401-b10302c8a8f2","name":"Smoke Test Suite","children":["2b4c9480-2592-4026-810b-e847d6137f19"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1765661141314,"stop":1765661144734}],"afters":[],"start":1765661141187,"stop":1765661171120}

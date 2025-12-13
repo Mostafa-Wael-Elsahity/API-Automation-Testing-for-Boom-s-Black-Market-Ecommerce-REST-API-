@@ -3,7 +3,6 @@ package org.example.core;
 import io.qameta.allure.restassured.AllureRestAssured;
 import io.restassured.builder.RequestSpecBuilder;
 import io.restassured.builder.ResponseSpecBuilder;
-import io.restassured.filter.log.LogDetail;
 import io.restassured.http.ContentType;
 import io.restassured.http.Cookies;
 import io.restassured.specification.RequestSpecification;
@@ -24,7 +23,6 @@ public class SpecBuilder {
         if (cookies != null) {
             builder.addCookies(cookies);
         }
-        builder.log(LogDetail.ALL);
 
         return builder.build();
     }
@@ -40,7 +38,6 @@ public class SpecBuilder {
     public static ResponseSpecification getResponseSpec() {
         return new ResponseSpecBuilder()
                 .expectContentType(ContentType.JSON)
-                .log(LogDetail.ALL)
                 .build();
     }
 }

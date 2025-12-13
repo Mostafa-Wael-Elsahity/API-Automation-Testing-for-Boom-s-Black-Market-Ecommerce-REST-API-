@@ -1,0 +1,93 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/312/addresses/891?identity=billingAddressId
+Proxy:			<none>
+Request params:	<none>
+Query params:	identity=billingAddressId
+Form params:	<none>
+Path params:	customerId=312
+				addressId=891
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AMPyak3bNEUzMhXrETZKo_PkeCsYyccYm.qbc7%2FcaZRDCqNC%2Fg1XRiu7LwGdlgYPWlH7MyeH%2BMQRg;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/312/addresses/891?identity=billingAddressId
+Proxy:			<none>
+Request params:	<none>
+Query params:	identity=billingAddressId
+Form params:	<none>
+Path params:	customerId=312
+				addressId=891
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AMPyak3bNEUzMhXrETZKo_PkeCsYyccYm.qbc7%2FcaZRDCqNC%2Fg1XRiu7LwGdlgYPWlH7MyeH%2BMQRg;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/312/addresses/891?identity=billingAddressId
+Proxy:			<none>
+Request params:	<none>
+Query params:	identity=billingAddressId
+Form params:	<none>
+Path params:	customerId=312
+				addressId=891
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AMPyak3bNEUzMhXrETZKo_PkeCsYyccYm.qbc7%2FcaZRDCqNC%2Fg1XRiu7LwGdlgYPWlH7MyeH%2BMQRg;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

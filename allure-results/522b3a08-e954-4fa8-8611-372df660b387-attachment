@@ -1,0 +1,540 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:04 GMT
+Etag: W/"f5-SUVPO0Q4I+N5pLlY+7sdFRQqxW4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AsRucI0k-IU2Yzo6zpWJRtOVRdpVbQSi_.7M2XWDJcJtGQDdWT%2Bbm%2BBzySNCP1bSR068jUqclKASY; Path=/; Expires=Mon, 12 Jan 2026 20:58:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r9qws-1765659483357-9012fa70165d
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:04 GMT
+Etag: W/"f5-SUVPO0Q4I+N5pLlY+7sdFRQqxW4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AsRucI0k-IU2Yzo6zpWJRtOVRdpVbQSi_.7M2XWDJcJtGQDdWT%2Bbm%2BBzySNCP1bSR068jUqclKASY; Path=/; Expires=Mon, 12 Jan 2026 20:58:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r9qws-1765659483357-9012fa70165d
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:04 GMT
+Etag: W/"f5-SUVPO0Q4I+N5pLlY+7sdFRQqxW4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AsRucI0k-IU2Yzo6zpWJRtOVRdpVbQSi_.7M2XWDJcJtGQDdWT%2Bbm%2BBzySNCP1bSR068jUqclKASY; Path=/; Expires=Mon, 12 Jan 2026 20:58:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r9qws-1765659483357-9012fa70165d
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:04 GMT
+Etag: W/"f5-SUVPO0Q4I+N5pLlY+7sdFRQqxW4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A-ZixdyZ5VrxfrFi4caUeQQZNDvQ2RzCR.uG1uHEwLznB3BCUhjYZTHj%2FdKZoVyvU64KenskkzgsQ; Path=/; Expires=Mon, 12 Jan 2026 20:58:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xp7tj-1765659483359-0aa77915aa6a
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:04 GMT
+Etag: W/"f5-SUVPO0Q4I+N5pLlY+7sdFRQqxW4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A-ZixdyZ5VrxfrFi4caUeQQZNDvQ2RzCR.uG1uHEwLznB3BCUhjYZTHj%2FdKZoVyvU64KenskkzgsQ; Path=/; Expires=Mon, 12 Jan 2026 20:58:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xp7tj-1765659483359-0aa77915aa6a
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:04 GMT
+Etag: W/"f5-SUVPO0Q4I+N5pLlY+7sdFRQqxW4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A-ZixdyZ5VrxfrFi4caUeQQZNDvQ2RzCR.uG1uHEwLznB3BCUhjYZTHj%2FdKZoVyvU64KenskkzgsQ; Path=/; Expires=Mon, 12 Jan 2026 20:58:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xp7tj-1765659483359-0aa77915aa6a
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:04 GMT
+Etag: W/"f5-SUVPO0Q4I+N5pLlY+7sdFRQqxW4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AxnMPX_jh3cUQ9b5iDrlcFRATX_HQH7g7.IGx30QyL%2Foj5e4ZaUTIyDY4LMcEyyozgBaYEQ4lVKGw; Path=/; Expires=Mon, 12 Jan 2026 20:58:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nm4pv-1765659483357-eac94e172373
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:04 GMT
+Etag: W/"f5-SUVPO0Q4I+N5pLlY+7sdFRQqxW4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AxnMPX_jh3cUQ9b5iDrlcFRATX_HQH7g7.IGx30QyL%2Foj5e4ZaUTIyDY4LMcEyyozgBaYEQ4lVKGw; Path=/; Expires=Mon, 12 Jan 2026 20:58:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nm4pv-1765659483357-eac94e172373
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:04 GMT
+Etag: W/"f5-SUVPO0Q4I+N5pLlY+7sdFRQqxW4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AxnMPX_jh3cUQ9b5iDrlcFRATX_HQH7g7.IGx30QyL%2Foj5e4ZaUTIyDY4LMcEyyozgBaYEQ4lVKGw; Path=/; Expires=Mon, 12 Jan 2026 20:58:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nm4pv-1765659483357-eac94e172373
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"f5-SUVPO0Q4I+N5pLlY+7sdFRQqxW4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AP7ZnJBCJgpWnqpofUYOF7P2LmQeI_Uip.mkiZbQ%2BK2D4A3rz2mpVTcCtdD%2FjTRLvk2tBmpCUDriQ; Path=/; Expires=Mon, 12 Jan 2026 20:58:05 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tqgx9-1765659483933-e791c743d58b
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"f5-SUVPO0Q4I+N5pLlY+7sdFRQqxW4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AP7ZnJBCJgpWnqpofUYOF7P2LmQeI_Uip.mkiZbQ%2BK2D4A3rz2mpVTcCtdD%2FjTRLvk2tBmpCUDriQ; Path=/; Expires=Mon, 12 Jan 2026 20:58:05 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tqgx9-1765659483933-e791c743d58b
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"f5-SUVPO0Q4I+N5pLlY+7sdFRQqxW4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AP7ZnJBCJgpWnqpofUYOF7P2LmQeI_Uip.mkiZbQ%2BK2D4A3rz2mpVTcCtdD%2FjTRLvk2tBmpCUDriQ; Path=/; Expires=Mon, 12 Jan 2026 20:58:05 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tqgx9-1765659483933-e791c743d58b
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 637
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"27d-j4euz9CMvZeJdLDt5cxYXqDs5Jg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k2b72-1765659484602-d5d003a0f3e9
+
+{
+    "newAddress": {
+        "id": 873,
+        "addressLine1": "3584 Dibbert Mountain",
+        "addressLine2": "Apt. 401",
+        "city": "Terryland",
+        "county": "North Carolina",
+        "postcode": "18154-4735"
+    },
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "password": "$2b$10$42yBNggikgZ/5HDQI21EueSVFTjVNa.bvYyY5rrRSs/A/Azhd4ITe",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": 873,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 873,
+            "addressLine1": "3584 Dibbert Mountain",
+            "addressLine2": "Apt. 401",
+            "city": "Terryland",
+            "county": "North Carolina",
+            "postcode": "18154-4735"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 637
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"27d-j4euz9CMvZeJdLDt5cxYXqDs5Jg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k2b72-1765659484602-d5d003a0f3e9
+
+{
+    "newAddress": {
+        "id": 873,
+        "addressLine1": "3584 Dibbert Mountain",
+        "addressLine2": "Apt. 401",
+        "city": "Terryland",
+        "county": "North Carolina",
+        "postcode": "18154-4735"
+    },
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "password": "$2b$10$42yBNggikgZ/5HDQI21EueSVFTjVNa.bvYyY5rrRSs/A/Azhd4ITe",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": 873,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 873,
+            "addressLine1": "3584 Dibbert Mountain",
+            "addressLine2": "Apt. 401",
+            "city": "Terryland",
+            "county": "North Carolina",
+            "postcode": "18154-4735"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 637
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"27d-j4euz9CMvZeJdLDt5cxYXqDs5Jg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k2b72-1765659484602-d5d003a0f3e9
+
+{
+    "newAddress": {
+        "id": 873,
+        "addressLine1": "3584 Dibbert Mountain",
+        "addressLine2": "Apt. 401",
+        "city": "Terryland",
+        "county": "North Carolina",
+        "postcode": "18154-4735"
+    },
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "password": "$2b$10$42yBNggikgZ/5HDQI21EueSVFTjVNa.bvYyY5rrRSs/A/Azhd4ITe",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": 873,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 873,
+            "addressLine1": "3584 Dibbert Mountain",
+            "addressLine2": "Apt. 401",
+            "city": "Terryland",
+            "county": "North Carolina",
+            "postcode": "18154-4735"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 11
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"b-JhGfHnhuObE/jm2a3naJgm/D404"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5xczm-1765659485147-767f4c9b6572
+
+{
+    "cart": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 11
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"b-JhGfHnhuObE/jm2a3naJgm/D404"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5xczm-1765659485147-767f4c9b6572
+
+{
+    "cart": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 11
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"b-JhGfHnhuObE/jm2a3naJgm/D404"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5xczm-1765659485147-767f4c9b6572
+
+{
+    "cart": [
+        
+    ]
+}

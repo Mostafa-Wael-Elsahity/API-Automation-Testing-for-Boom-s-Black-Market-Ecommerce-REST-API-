@@ -1,0 +1,207 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products?supplier=Ferrous%20Corp&limit=10&orderBy=id&page=1&maxPrice=10000.0&category=Consumables&order=asc
+Proxy:			<none>
+Request params:	<none>
+Query params:	supplier=Ferrous Corp
+				limit=10
+				orderBy=id
+				page=1
+				maxPrice=10000.0
+				category=Consumables
+				order=asc
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products?supplier=Ferrous%20Corp&limit=10&orderBy=id&page=1&maxPrice=10000.0&category=Consumables&order=asc
+Proxy:			<none>
+Request params:	<none>
+Query params:	supplier=Ferrous Corp
+				limit=10
+				orderBy=id
+				page=1
+				maxPrice=10000.0
+				category=Consumables
+				order=asc
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products?supplier=Ferrous%20Corp&limit=10&orderBy=id&page=1&maxPrice=10000.0&category=Consumables&order=asc
+Proxy:			<none>
+Request params:	<none>
+Query params:	supplier=Ferrous Corp
+				limit=10
+				orderBy=id
+				page=1
+				maxPrice=10000.0
+				category=Consumables
+				order=asc
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/374
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AE9wGTH5YD0vGcoJVVt-2UhJpjuKFmS2U.mBRnqUe2yRlVLU5t1KyCvAXxsi2QeRLeQwGjpka9dEM;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Priscila Cormier",
+    "username": "nadene.maggio",
+    "email": "antonia.breitenberg@gmail.com",
+    "joinDate": null,
+    "phone": "452.701.7799",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/374
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AE9wGTH5YD0vGcoJVVt-2UhJpjuKFmS2U.mBRnqUe2yRlVLU5t1KyCvAXxsi2QeRLeQwGjpka9dEM;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Priscila Cormier",
+    "username": "nadene.maggio",
+    "email": "antonia.breitenberg@gmail.com",
+    "joinDate": null,
+    "phone": "452.701.7799",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/374
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AE9wGTH5YD0vGcoJVVt-2UhJpjuKFmS2U.mBRnqUe2yRlVLU5t1KyCvAXxsi2QeRLeQwGjpka9dEM;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Priscila Cormier",
+    "username": "nadene.maggio",
+    "email": "antonia.breitenberg@gmail.com",
+    "joinDate": null,
+    "phone": "452.701.7799",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/374/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Afff4cKIr2o2BbJjemUI3DQ27fFdjDoYD.%2B8sbgUZgADdz5V%2B1ww%2FFbEMvN0%2FT%2FvbVQPT8xtgB0TQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "64796 Garry Skyway",
+        "addressLine2": "Suite 250",
+        "city": "Karabury",
+        "county": "Maryland",
+        "postcode": "26291-6450"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/374/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Afff4cKIr2o2BbJjemUI3DQ27fFdjDoYD.%2B8sbgUZgADdz5V%2B1ww%2FFbEMvN0%2FT%2FvbVQPT8xtgB0TQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "64796 Garry Skyway",
+        "addressLine2": "Suite 250",
+        "city": "Karabury",
+        "county": "Maryland",
+        "postcode": "26291-6450"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/374/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Afff4cKIr2o2BbJjemUI3DQ27fFdjDoYD.%2B8sbgUZgADdz5V%2B1ww%2FFbEMvN0%2FT%2FvbVQPT8xtgB0TQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "64796 Garry Skyway",
+        "addressLine2": "Suite 250",
+        "city": "Karabury",
+        "county": "Maryland",
+        "postcode": "26291-6450"
+    }
+}

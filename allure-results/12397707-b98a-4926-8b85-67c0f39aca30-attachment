@@ -1,0 +1,105 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 378
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:38 GMT
+Etag: W/"17a-s7njW14BN0vgAnk6AHp2+GHtON0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wp2t6-1765661078254-bd8d5303ee46
+
+{
+    "wishlist": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 378
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:38 GMT
+Etag: W/"17a-s7njW14BN0vgAnk6AHp2+GHtON0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wp2t6-1765661078254-bd8d5303ee46
+
+{
+    "wishlist": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 378
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:38 GMT
+Etag: W/"17a-s7njW14BN0vgAnk6AHp2+GHtON0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wp2t6-1765661078254-bd8d5303ee46
+
+{
+    "wishlist": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}

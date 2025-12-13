@@ -1,0 +1,44 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/351/addresses/1190?identity=shippingAddressId
+Proxy:			<none>
+Request params:	<none>
+Query params:	identity=shippingAddressId
+Form params:	<none>
+Path params:	customerId=351
+				addressId=1190
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>

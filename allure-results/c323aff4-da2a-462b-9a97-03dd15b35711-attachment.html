@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/292/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;2757 Quitzon Well&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 960&quot;,
+        &quot;city&quot;: &quot;Braunburgh&quot;,
+        &quot;county&quot;: &quot;Kentucky&quot;,
+        &quot;postcode&quot;: &quot;14213-3052&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;14749 Wesley Square&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 070&quot;,
+        &quot;city&quot;: &quot;Cummeratafort&quot;,
+        &quot;county&quot;: &quot;Alabama&quot;,
+        &quot;postcode&quot;: &quot;01239&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3APrq-oNw7samGcayD2VotlRF1fMANDVuC.x0VkbIGOaBasMJGvYYtdsj10zN5kDeXwzxA0KHCi3TA</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/292/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3APrq-oNw7samGcayD2VotlRF1fMANDVuC.x0VkbIGOaBasMJGvYYtdsj10zN5kDeXwzxA0KHCi3TA&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;2757 Quitzon Well&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 960&quot;,
+        &quot;city&quot;: &quot;Braunburgh&quot;,
+        &quot;county&quot;: &quot;Kentucky&quot;,
+        &quot;postcode&quot;: &quot;14213-3052&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;14749 Wesley Square&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 070&quot;,
+        &quot;city&quot;: &quot;Cummeratafort&quot;,
+        &quot;county&quot;: &quot;Alabama&quot;,
+        &quot;postcode&quot;: &quot;01239&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

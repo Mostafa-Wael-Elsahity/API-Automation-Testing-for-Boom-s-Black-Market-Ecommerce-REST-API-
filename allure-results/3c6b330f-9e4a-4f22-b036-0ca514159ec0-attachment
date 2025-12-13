@@ -1,0 +1,388 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 246
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:02 GMT
+Etag: W/"f6-lM4JyoekJTlVwvxfa1LGSi/9or4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A-oHWNJfqnVXNsp-2SNH63dKvOcBpKkeb.cv8L648gug61k9B%2Bh%2F9fM7EtpbAMj1B%2FP%2B5xj58hSIU; Path=/; Expires=Mon, 12 Jan 2026 21:24:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::h6b48-1765661041857-d986191be036
+
+{
+    "customer": {
+        "id": 371,
+        "name": "Miss Yaeko Kautzer",
+        "username": "alexnes",
+        "email": "berenice.bailey@yahoo.com",
+        "joinDate": "2025-12-13T21:24:02.056Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 246
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:02 GMT
+Etag: W/"f6-lM4JyoekJTlVwvxfa1LGSi/9or4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A-oHWNJfqnVXNsp-2SNH63dKvOcBpKkeb.cv8L648gug61k9B%2Bh%2F9fM7EtpbAMj1B%2FP%2B5xj58hSIU; Path=/; Expires=Mon, 12 Jan 2026 21:24:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::h6b48-1765661041857-d986191be036
+
+{
+    "customer": {
+        "id": 371,
+        "name": "Miss Yaeko Kautzer",
+        "username": "alexnes",
+        "email": "berenice.bailey@yahoo.com",
+        "joinDate": "2025-12-13T21:24:02.056Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 246
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:02 GMT
+Etag: W/"f6-lM4JyoekJTlVwvxfa1LGSi/9or4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AG7RWbLpKNzP8cQ4V4Ok11H1JiCoMkygf.U5K5pcAmJw%2B9hC0F8uihLwCFQ6%2FLfzGSIcyEmFZzqj0; Path=/; Expires=Mon, 12 Jan 2026 21:24:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gzrkx-1765661042395-46a580dd6435
+
+{
+    "customer": {
+        "id": 371,
+        "name": "Miss Yaeko Kautzer",
+        "username": "alexnes",
+        "email": "berenice.bailey@yahoo.com",
+        "joinDate": "2025-12-13T21:24:02.056Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 246
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:02 GMT
+Etag: W/"f6-lM4JyoekJTlVwvxfa1LGSi/9or4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AG7RWbLpKNzP8cQ4V4Ok11H1JiCoMkygf.U5K5pcAmJw%2B9hC0F8uihLwCFQ6%2FLfzGSIcyEmFZzqj0; Path=/; Expires=Mon, 12 Jan 2026 21:24:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gzrkx-1765661042395-46a580dd6435
+
+{
+    "customer": {
+        "id": 371,
+        "name": "Miss Yaeko Kautzer",
+        "username": "alexnes",
+        "email": "berenice.bailey@yahoo.com",
+        "joinDate": "2025-12-13T21:24:02.056Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 894
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:03 GMT
+Etag: W/"37e-ZGAsuV5IaciAqeFTyI5SRqbdlH0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9c8d2-1765661041964-e0bf6966bae1
+
+{
+    "id": 863,
+    "customerId": 370,
+    "billingAddressId": 1334,
+    "shippingAddressId": 1335,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:24:02.536Z",
+    "billingAddress": {
+        "id": 1334,
+        "addressLine1": "7871 Leffler Summit",
+        "addressLine2": "Suite 811",
+        "city": "Liamouth",
+        "county": "Connecticut",
+        "postcode": "12880-1908"
+    },
+    "shippingAddress": {
+        "id": 1335,
+        "addressLine1": "31485 Skiles Square",
+        "addressLine2": "Suite 128",
+        "city": "Harrisfort",
+        "county": "Mississippi",
+        "postcode": "98220-1674"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 162,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 894
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:03 GMT
+Etag: W/"37e-ZGAsuV5IaciAqeFTyI5SRqbdlH0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9c8d2-1765661041964-e0bf6966bae1
+
+{
+    "id": 863,
+    "customerId": 370,
+    "billingAddressId": 1334,
+    "shippingAddressId": 1335,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:24:02.536Z",
+    "billingAddress": {
+        "id": 1334,
+        "addressLine1": "7871 Leffler Summit",
+        "addressLine2": "Suite 811",
+        "city": "Liamouth",
+        "county": "Connecticut",
+        "postcode": "12880-1908"
+    },
+    "shippingAddress": {
+        "id": 1335,
+        "addressLine1": "31485 Skiles Square",
+        "addressLine2": "Suite 128",
+        "city": "Harrisfort",
+        "county": "Mississippi",
+        "postcode": "98220-1674"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 162,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 246
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:03 GMT
+Etag: W/"f6-lM4JyoekJTlVwvxfa1LGSi/9or4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A9uWL-RAZAO_S_o2YhZBEvvEgIXgwgqHq.qU%2Bi98x3qpacG%2FGKbXlKpMq%2FcBIWC42GC7WziUiw95w; Path=/; Expires=Mon, 12 Jan 2026 21:24:03 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661042717-f58c9c95e312
+
+{
+    "customer": {
+        "id": 371,
+        "name": "Miss Yaeko Kautzer",
+        "username": "alexnes",
+        "email": "berenice.bailey@yahoo.com",
+        "joinDate": "2025-12-13T21:24:02.056Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 780
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:03 GMT
+Etag: W/"30c-8CN9uSaoPvt6Iy6P+r2L6I7Tba0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hrt2f-1765661042272-c28502344a12
+
+{
+    "newAddress": {
+        "id": 1336,
+        "addressLine1": "92116 Carletta Centers",
+        "addressLine2": "Apt. 464",
+        "city": "Townemouth",
+        "county": "New Jersey",
+        "postcode": "38807"
+    },
+    "customer": {
+        "id": 370,
+        "name": "Marilee Padberg",
+        "username": "angie.vandervort",
+        "password": "$2b$10$aMrn5/mvrslT8wy4WfyZXOy2lPH73xTcDZLgJfdPCdtibZudcvTSG",
+        "email": "kasha.murphy@gmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": "751-589-3740 x21482",
+        "billingAddressId": 1336,
+        "shippingAddressId": 1333,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1336,
+            "addressLine1": "92116 Carletta Centers",
+            "addressLine2": "Apt. 464",
+            "city": "Townemouth",
+            "county": "New Jersey",
+            "postcode": "38807"
+        },
+        "shippingAddress": {
+            "id": 1333,
+            "addressLine1": "2931 Lakin Port",
+            "addressLine2": "Suite 477",
+            "city": "West Vidaview",
+            "county": "Georgia",
+            "postcode": "03960-0331"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 246
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:03 GMT
+Etag: W/"f6-lM4JyoekJTlVwvxfa1LGSi/9or4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A9uWL-RAZAO_S_o2YhZBEvvEgIXgwgqHq.qU%2Bi98x3qpacG%2FGKbXlKpMq%2FcBIWC42GC7WziUiw95w; Path=/; Expires=Mon, 12 Jan 2026 21:24:03 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661042717-f58c9c95e312
+
+{
+    "customer": {
+        "id": 371,
+        "name": "Miss Yaeko Kautzer",
+        "username": "alexnes",
+        "email": "berenice.bailey@yahoo.com",
+        "joinDate": "2025-12-13T21:24:02.056Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 780
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:03 GMT
+Etag: W/"30c-8CN9uSaoPvt6Iy6P+r2L6I7Tba0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hrt2f-1765661042272-c28502344a12
+
+{
+    "newAddress": {
+        "id": 1336,
+        "addressLine1": "92116 Carletta Centers",
+        "addressLine2": "Apt. 464",
+        "city": "Townemouth",
+        "county": "New Jersey",
+        "postcode": "38807"
+    },
+    "customer": {
+        "id": 370,
+        "name": "Marilee Padberg",
+        "username": "angie.vandervort",
+        "password": "$2b$10$aMrn5/mvrslT8wy4WfyZXOy2lPH73xTcDZLgJfdPCdtibZudcvTSG",
+        "email": "kasha.murphy@gmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": "751-589-3740 x21482",
+        "billingAddressId": 1336,
+        "shippingAddressId": 1333,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1336,
+            "addressLine1": "92116 Carletta Centers",
+            "addressLine2": "Apt. 464",
+            "city": "Townemouth",
+            "county": "New Jersey",
+            "postcode": "38807"
+        },
+        "shippingAddress": {
+            "id": 1333,
+            "addressLine1": "2931 Lakin Port",
+            "addressLine2": "Suite 477",
+            "city": "West Vidaview",
+            "county": "Georgia",
+            "postcode": "03960-0331"
+        }
+    }
+}

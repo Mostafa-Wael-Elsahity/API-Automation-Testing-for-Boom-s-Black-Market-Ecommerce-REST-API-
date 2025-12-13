@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/287/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;52106 Gleichner Highway&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 348&quot;,
+        &quot;city&quot;: &quot;Port Mervinshire&quot;,
+        &quot;county&quot;: &quot;California&quot;,
+        &quot;postcode&quot;: &quot;05381&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;9752 O&#39;Connell Harbor&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 003&quot;,
+        &quot;city&quot;: &quot;East Ernest&quot;,
+        &quot;county&quot;: &quot;Hawaii&quot;,
+        &quot;postcode&quot;: &quot;17931-4427&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AEXodmLkmIDuYXNGB18_z9d01Km6sL_g9.tkcO7bw6UZWyfHEh%2BTPHN5d1%2B31NupmMmYoD6dxVM5k</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/287/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AEXodmLkmIDuYXNGB18_z9d01Km6sL_g9.tkcO7bw6UZWyfHEh%2BTPHN5d1%2B31NupmMmYoD6dxVM5k&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;52106 Gleichner Highway&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 348&quot;,
+        &quot;city&quot;: &quot;Port Mervinshire&quot;,
+        &quot;county&quot;: &quot;California&quot;,
+        &quot;postcode&quot;: &quot;05381&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;9752 O&#39;Connell Harbor&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 003&quot;,
+        &quot;city&quot;: &quot;East Ernest&quot;,
+        &quot;county&quot;: &quot;Hawaii&quot;,
+        &quot;postcode&quot;: &quot;17931-4427&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

@@ -1,0 +1,3639 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 813
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:29 GMT
+Etag: W/"32d-6W8A4pC2eaHNDO+R2Ik7zyNPmNU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xxdkp-1765659509002-86abff07c3b6
+
+{
+    "id": 720,
+    "customerId": 312,
+    "billingAddressId": 942,
+    "shippingAddressId": 943,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:29.524Z",
+    "billingAddress": {
+        "id": 942,
+        "addressLine1": "5300 Miquel Place",
+        "addressLine2": "Apt. 235",
+        "city": "Zacheryton",
+        "county": "Indiana",
+        "postcode": "87012-6409"
+    },
+    "shippingAddress": {
+        "id": 943,
+        "addressLine1": "30875 Ninfa Mill",
+        "addressLine2": "Apt. 388",
+        "city": "New John",
+        "county": "Delaware",
+        "postcode": "48234-0451"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 8,
+                "name": "Cryo rounds",
+                "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "24.87",
+                "stock": 6,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 813
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:29 GMT
+Etag: W/"32d-6W8A4pC2eaHNDO+R2Ik7zyNPmNU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xxdkp-1765659509002-86abff07c3b6
+
+{
+    "id": 720,
+    "customerId": 312,
+    "billingAddressId": 942,
+    "shippingAddressId": 943,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:29.524Z",
+    "billingAddress": {
+        "id": 942,
+        "addressLine1": "5300 Miquel Place",
+        "addressLine2": "Apt. 235",
+        "city": "Zacheryton",
+        "county": "Indiana",
+        "postcode": "87012-6409"
+    },
+    "shippingAddress": {
+        "id": 943,
+        "addressLine1": "30875 Ninfa Mill",
+        "addressLine2": "Apt. 388",
+        "city": "New John",
+        "county": "Delaware",
+        "postcode": "48234-0451"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 8,
+                "name": "Cryo rounds",
+                "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "24.87",
+                "stock": 6,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 813
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:29 GMT
+Etag: W/"32d-6W8A4pC2eaHNDO+R2Ik7zyNPmNU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xxdkp-1765659509002-86abff07c3b6
+
+{
+    "id": 720,
+    "customerId": 312,
+    "billingAddressId": 942,
+    "shippingAddressId": 943,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:29.524Z",
+    "billingAddress": {
+        "id": 942,
+        "addressLine1": "5300 Miquel Place",
+        "addressLine2": "Apt. 235",
+        "city": "Zacheryton",
+        "county": "Indiana",
+        "postcode": "87012-6409"
+    },
+    "shippingAddress": {
+        "id": 943,
+        "addressLine1": "30875 Ninfa Mill",
+        "addressLine2": "Apt. 388",
+        "city": "New John",
+        "county": "Delaware",
+        "postcode": "48234-0451"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 8,
+                "name": "Cryo rounds",
+                "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "24.87",
+                "stock": 6,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"f0-h/B8ZBinbDP/7cIWEN2hPaMlks4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AlT5vgrO2w8Slr6yeI7nqXNn1Nx4YNnUU.SlNh1J8TFYc4WxNPiY%2FuNvgib1uo7FV171ME0Vg3gWA; Path=/; Expires=Mon, 12 Jan 2026 20:58:30 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765659509600-8b19c925ce73
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"f0-h/B8ZBinbDP/7cIWEN2hPaMlks4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AlT5vgrO2w8Slr6yeI7nqXNn1Nx4YNnUU.SlNh1J8TFYc4WxNPiY%2FuNvgib1uo7FV171ME0Vg3gWA; Path=/; Expires=Mon, 12 Jan 2026 20:58:30 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765659509600-8b19c925ce73
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"f0-h/B8ZBinbDP/7cIWEN2hPaMlks4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AlT5vgrO2w8Slr6yeI7nqXNn1Nx4YNnUU.SlNh1J8TFYc4WxNPiY%2FuNvgib1uo7FV171ME0Vg3gWA; Path=/; Expires=Mon, 12 Jan 2026 20:58:30 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765659509600-8b19c925ce73
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 825
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"339-8YfoEnTHemybqmntmlEliqozSAY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lq5g5-1765659509247-e3f316f5a742
+
+{
+    "id": 721,
+    "customerId": 312,
+    "billingAddressId": 944,
+    "shippingAddressId": 945,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:29.769Z",
+    "billingAddress": {
+        "id": 944,
+        "addressLine1": "3966 Kling Plains",
+        "addressLine2": "Suite 111",
+        "city": "Adolphburgh",
+        "county": "Pennsylvania",
+        "postcode": "01824-1469"
+    },
+    "shippingAddress": {
+        "id": 945,
+        "addressLine1": "454 Weissnat Hollow",
+        "addressLine2": "Suite 045",
+        "city": "Latonyachester",
+        "county": "Illinois",
+        "postcode": "41881"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 8,
+                "name": "Cryo rounds",
+                "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "24.87",
+                "stock": 5,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 825
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"339-8YfoEnTHemybqmntmlEliqozSAY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lq5g5-1765659509247-e3f316f5a742
+
+{
+    "id": 721,
+    "customerId": 312,
+    "billingAddressId": 944,
+    "shippingAddressId": 945,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:29.769Z",
+    "billingAddress": {
+        "id": 944,
+        "addressLine1": "3966 Kling Plains",
+        "addressLine2": "Suite 111",
+        "city": "Adolphburgh",
+        "county": "Pennsylvania",
+        "postcode": "01824-1469"
+    },
+    "shippingAddress": {
+        "id": 945,
+        "addressLine1": "454 Weissnat Hollow",
+        "addressLine2": "Suite 045",
+        "city": "Latonyachester",
+        "county": "Illinois",
+        "postcode": "41881"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 8,
+                "name": "Cryo rounds",
+                "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "24.87",
+                "stock": 5,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 825
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"339-8YfoEnTHemybqmntmlEliqozSAY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lq5g5-1765659509247-e3f316f5a742
+
+{
+    "id": 721,
+    "customerId": 312,
+    "billingAddressId": 944,
+    "shippingAddressId": 945,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:29.769Z",
+    "billingAddress": {
+        "id": 944,
+        "addressLine1": "3966 Kling Plains",
+        "addressLine2": "Suite 111",
+        "city": "Adolphburgh",
+        "county": "Pennsylvania",
+        "postcode": "01824-1469"
+    },
+    "shippingAddress": {
+        "id": 945,
+        "addressLine1": "454 Weissnat Hollow",
+        "addressLine2": "Suite 045",
+        "city": "Latonyachester",
+        "county": "Illinois",
+        "postcode": "41881"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 8,
+                "name": "Cryo rounds",
+                "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "24.87",
+                "stock": 5,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 826
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"33a-jFPfbnmsF9E0MAFDgf5ucEFw04A"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lrprl-1765659509469-64e362ea0491
+
+{
+    "id": 722,
+    "customerId": 312,
+    "billingAddressId": 946,
+    "shippingAddressId": 947,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:29.982Z",
+    "billingAddress": {
+        "id": 946,
+        "addressLine1": "219 Heathcote Place",
+        "addressLine2": "Suite 422",
+        "city": "Ligiaview",
+        "county": "Rhode Island",
+        "postcode": "80959-8641"
+    },
+    "shippingAddress": {
+        "id": 947,
+        "addressLine1": "0051 Yost Islands",
+        "addressLine2": "Suite 578",
+        "city": "Chassidystad",
+        "county": "Delaware",
+        "postcode": "80008-1171"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 8,
+                "name": "Cryo rounds",
+                "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "24.87",
+                "stock": 4,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 826
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"33a-jFPfbnmsF9E0MAFDgf5ucEFw04A"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lrprl-1765659509469-64e362ea0491
+
+{
+    "id": 722,
+    "customerId": 312,
+    "billingAddressId": 946,
+    "shippingAddressId": 947,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:29.982Z",
+    "billingAddress": {
+        "id": 946,
+        "addressLine1": "219 Heathcote Place",
+        "addressLine2": "Suite 422",
+        "city": "Ligiaview",
+        "county": "Rhode Island",
+        "postcode": "80959-8641"
+    },
+    "shippingAddress": {
+        "id": 947,
+        "addressLine1": "0051 Yost Islands",
+        "addressLine2": "Suite 578",
+        "city": "Chassidystad",
+        "county": "Delaware",
+        "postcode": "80008-1171"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 8,
+                "name": "Cryo rounds",
+                "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "24.87",
+                "stock": 4,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 826
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"33a-jFPfbnmsF9E0MAFDgf5ucEFw04A"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lrprl-1765659509469-64e362ea0491
+
+{
+    "id": 722,
+    "customerId": 312,
+    "billingAddressId": 946,
+    "shippingAddressId": 947,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:29.982Z",
+    "billingAddress": {
+        "id": 946,
+        "addressLine1": "219 Heathcote Place",
+        "addressLine2": "Suite 422",
+        "city": "Ligiaview",
+        "county": "Rhode Island",
+        "postcode": "80959-8641"
+    },
+    "shippingAddress": {
+        "id": 947,
+        "addressLine1": "0051 Yost Islands",
+        "addressLine2": "Suite 578",
+        "city": "Chassidystad",
+        "county": "Delaware",
+        "postcode": "80008-1171"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 8,
+                "name": "Cryo rounds",
+                "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "24.87",
+                "stock": 4,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"2a57-RR2rtNYhRqdIesC/9nXpIpgY4LM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::ppxx4-1765659510466-b56aa45a1502
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 25,
+    "totalResults": 208,
+    "products": [
+        {
+            "id": 1,
+            "name": "20 kilovolt powercell (pack of 2)",
+            "numOfTimesOrdered": 20,
+            "totalUnitsOrdered": 54,
+            "numOfReviews": 9,
+            "averageRating": "3.22",
+            "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "20.png"
+        },
+        {
+            "id": 2,
+            "name": "Short-range thermal sensors",
+            "numOfTimesOrdered": 24,
+            "totalUnitsOrdered": 41,
+            "numOfReviews": 6,
+            "averageRating": "3.5",
+            "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "28.png"
+        },
+        {
+            "id": 3,
+            "name": "CX-28 peripheral connector (mark IV)",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 6,
+            "averageRating": "3.67",
+            "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "29.png"
+        },
+        {
+            "id": 4,
+            "name": "G & B overcharged capacitor",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "With integrated 6-pole fused circuitry, this capacitor module boosts recharge speed of various types of cybernetic implants while keeping power usage within safe limits. Designed to integrate with mainframe components.",
+            "price": "46.56",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "30.png"
+        },
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 7,
+            "name": "Perception enhancer module",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 46,
+            "numOfReviews": 8,
+            "averageRating": "1.88",
+            "description": "Intended to be used with an existing circuit that supports sensory upgrades. Boosts noradrenaline levels and enhances fight-or-flight reflexes for a short duration.",
+            "price": "24.87",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "39.png"
+        },
+        {
+            "id": 8,
+            "name": "Cryo rounds",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 16,
+            "numOfReviews": 4,
+            "averageRating": "1.75",
+            "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "24.87",
+            "stock": 4,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40.png"
+        },
+        {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "numOfTimesOrdered": 4,
+            "totalUnitsOrdered": 8,
+            "numOfReviews": 4,
+            "averageRating": "2",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 11,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        },
+        {
+            "id": 10,
+            "name": "SFT5 nanite injector",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 32,
+            "numOfReviews": 7,
+            "averageRating": "2.86",
+            "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+            "price": "14.87",
+            "stock": 12,
+            "categoryName": "Consumables",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "43.png"
+        },
+        {
+            "id": 11,
+            "name": "Nailgun rounds",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 5,
+            "averageRating": "4.6",
+            "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+            "price": "14.87",
+            "stock": 12,
+            "categoryName": "Consumables",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "45.png"
+        },
+        {
+            "id": 12,
+            "name": "Replica type-3 VRG incendiary payload",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2",
+            "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+            "price": "44.13",
+            "stock": 11,
+            "categoryName": "Replicas",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "57.png"
+        },
+        {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 11,
+            "numOfReviews": 3,
+            "averageRating": "3.67",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 232,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        },
+        {
+            "id": 14,
+            "name": "Replica ballista missile",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 2,
+            "averageRating": "4",
+            "description": "A replica model of the supersonic ballista ordnance created by Vladof for wide area of effect impact.",
+            "price": "43.19",
+            "stock": 89,
+            "categoryName": "Replicas",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "91.png"
+        },
+        {
+            "id": 15,
+            "name": "X-62 hydraulic assembly connector",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 15,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Can be added to different types of hydraulic assemblies for cybernetic limbs, modified powertools and even some small vehicles.",
+            "price": "43.19",
+            "stock": 107,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "92.png"
+        },
+        {
+            "id": 16,
+            "name": "Tachyon emitter",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 5,
+            "numOfReviews": 1,
+            "averageRating": "3",
+            "description": "Part of a quantum entanglement communication assembly used for trasmitting pulsed tachyon signals across temporal boundaries. Pre-calibrated for backwards compatibility with quantum interfacers that do not rely on polarised photon streams.",
+            "price": "72.77",
+            "stock": 287,
+            "categoryName": "Components",
+            "supplierName": "Novina",
+            "thumbnail": "93.png"
+        },
+        {
+            "id": 17,
+            "name": "Kinetic round",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 17,
+            "numOfReviews": 6,
+            "averageRating": "1.67",
+            "description": "Low-tech, fast imapct projectile inspired by early 22nd century vacuum ballistics reserach. No longer in production but highly sought after by collectors and enthusiasts.",
+            "price": "122.06",
+            "stock": 259,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "99.png"
+        },
+        {
+            "id": 18,
+            "name": "Replica nanobot corruptor missile",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 6,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "A replica of the nanobot corruptor orignally designed by Victor Forsa in 2115 to target nanobot-powered devices. The original missile worked by emitting a long-range, variable-wavelength signal that completely disabled affected annobots, including their ability to self-repair.",
+            "price": "65.78",
+            "stock": 64,
+            "categoryName": "Replicas",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "100.png"
+        },
+        {
+            "id": 19,
+            "name": "Viridium-infused chest plate",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 39,
+            "numOfReviews": 8,
+            "averageRating": "1.63",
+            "description": "Exoskeleton chest armour forged from superheated viridum alloy, completed with a frictionless lining and embedded nanocircuitry for monitoring the wearer's vitals. Suitable for extreme applications.",
+            "price": "420",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "24.png"
+        },
+        {
+            "id": 20,
+            "name": "Mark II Charrid bone exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 9,
+            "numOfReviews": 3,
+            "averageRating": "2.67",
+            "description": "Second generation exoskeleton made of synthetic materials resembling Charrad bone in appearance and density. Not the most reliable choice for combat, but handy for most basic and non-critical applications.",
+            "price": "29",
+            "stock": 241,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "46.png"
+        },
+        {
+            "id": 21,
+            "name": "XTRU combat exoskeleton",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 34,
+            "numOfReviews": 8,
+            "averageRating": "1.75",
+            "description": "Modelled after the Spartan programme's armour, the XTRU exoskeleton is lightweight, tough and able to be connected to a secondary power source to provide increased movement speed and power generation. Also comes equipped with hidden internal pouches for tactical equipment.",
+            "price": "162",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "47.png"
+        },
+        {
+            "id": 22,
+            "name": "Salarian STG recon exoskeleton",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.6",
+            "description": "Used by the Salarian STG during the Rachni encounters, this design contains high-tech parts built with a patented specification. Integrates effectively with electronic assistive technology and other STG gear.",
+            "price": "142",
+            "stock": 212,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "48.png"
+        },
+        {
+            "id": 23,
+            "name": "Workman's exoshell",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 7,
+            "numOfReviews": 1,
+            "averageRating": "2",
+            "description": "Low tech universal work gear for professional labour applications. Single size fits all. It's not upgradeable, but it can take a hell of a beating.",
+            "price": "67",
+            "stock": 413,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "49.png"
+        },
+        {
+            "id": 24,
+            "name": "Ceryllium alloy exosuit (VTG-12 Enhanced Edition)",
+            "numOfTimesOrdered": 4,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Ultra rare prototype built by Cerberus to integrate with specific ship modules, allowing pilots to interface directly with ship systems via neural link. Equipped with an advanced onboard computer specialised in monitoring ship systems and providing diagnostics to the user via a holographic display.",
+            "price": "220",
+            "stock": 56,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "62.png"
+        },
+        {
+            "id": 25,
+            "name": "Mark IV vanadium demolishionist armour",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.4",
+            "description": "Hardened against medium-impact blasts, providing good protection in high-risk environments. Popular in construction applications but has also been known to be used by Cerberus infantry in the past.",
+            "price": "127",
+            "stock": 247,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "64.png"
+        },
+        {
+            "id": 26,
+            "name": "Electronull exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 13,
+            "numOfReviews": 3,
+            "averageRating": "4.33",
+            "description": "Low density insulator exoskeleton, excelling in protecting against electrical hazrads. This is the exoskeleton of choice for many engineers working on ship electircal systems or performing EVA in the midst of an electrical storm.",
+            "price": "89",
+            "stock": 387,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "66.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"2a57-RR2rtNYhRqdIesC/9nXpIpgY4LM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::ppxx4-1765659510466-b56aa45a1502
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 25,
+    "totalResults": 208,
+    "products": [
+        {
+            "id": 1,
+            "name": "20 kilovolt powercell (pack of 2)",
+            "numOfTimesOrdered": 20,
+            "totalUnitsOrdered": 54,
+            "numOfReviews": 9,
+            "averageRating": "3.22",
+            "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "20.png"
+        },
+        {
+            "id": 2,
+            "name": "Short-range thermal sensors",
+            "numOfTimesOrdered": 24,
+            "totalUnitsOrdered": 41,
+            "numOfReviews": 6,
+            "averageRating": "3.5",
+            "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "28.png"
+        },
+        {
+            "id": 3,
+            "name": "CX-28 peripheral connector (mark IV)",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 6,
+            "averageRating": "3.67",
+            "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "29.png"
+        },
+        {
+            "id": 4,
+            "name": "G & B overcharged capacitor",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "With integrated 6-pole fused circuitry, this capacitor module boosts recharge speed of various types of cybernetic implants while keeping power usage within safe limits. Designed to integrate with mainframe components.",
+            "price": "46.56",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "30.png"
+        },
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 7,
+            "name": "Perception enhancer module",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 46,
+            "numOfReviews": 8,
+            "averageRating": "1.88",
+            "description": "Intended to be used with an existing circuit that supports sensory upgrades. Boosts noradrenaline levels and enhances fight-or-flight reflexes for a short duration.",
+            "price": "24.87",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "39.png"
+        },
+        {
+            "id": 8,
+            "name": "Cryo rounds",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 16,
+            "numOfReviews": 4,
+            "averageRating": "1.75",
+            "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "24.87",
+            "stock": 4,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40.png"
+        },
+        {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "numOfTimesOrdered": 4,
+            "totalUnitsOrdered": 8,
+            "numOfReviews": 4,
+            "averageRating": "2",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 11,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        },
+        {
+            "id": 10,
+            "name": "SFT5 nanite injector",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 32,
+            "numOfReviews": 7,
+            "averageRating": "2.86",
+            "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+            "price": "14.87",
+            "stock": 12,
+            "categoryName": "Consumables",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "43.png"
+        },
+        {
+            "id": 11,
+            "name": "Nailgun rounds",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 5,
+            "averageRating": "4.6",
+            "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+            "price": "14.87",
+            "stock": 12,
+            "categoryName": "Consumables",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "45.png"
+        },
+        {
+            "id": 12,
+            "name": "Replica type-3 VRG incendiary payload",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2",
+            "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+            "price": "44.13",
+            "stock": 11,
+            "categoryName": "Replicas",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "57.png"
+        },
+        {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 11,
+            "numOfReviews": 3,
+            "averageRating": "3.67",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 232,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        },
+        {
+            "id": 14,
+            "name": "Replica ballista missile",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 2,
+            "averageRating": "4",
+            "description": "A replica model of the supersonic ballista ordnance created by Vladof for wide area of effect impact.",
+            "price": "43.19",
+            "stock": 89,
+            "categoryName": "Replicas",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "91.png"
+        },
+        {
+            "id": 15,
+            "name": "X-62 hydraulic assembly connector",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 15,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Can be added to different types of hydraulic assemblies for cybernetic limbs, modified powertools and even some small vehicles.",
+            "price": "43.19",
+            "stock": 107,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "92.png"
+        },
+        {
+            "id": 16,
+            "name": "Tachyon emitter",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 5,
+            "numOfReviews": 1,
+            "averageRating": "3",
+            "description": "Part of a quantum entanglement communication assembly used for trasmitting pulsed tachyon signals across temporal boundaries. Pre-calibrated for backwards compatibility with quantum interfacers that do not rely on polarised photon streams.",
+            "price": "72.77",
+            "stock": 287,
+            "categoryName": "Components",
+            "supplierName": "Novina",
+            "thumbnail": "93.png"
+        },
+        {
+            "id": 17,
+            "name": "Kinetic round",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 17,
+            "numOfReviews": 6,
+            "averageRating": "1.67",
+            "description": "Low-tech, fast imapct projectile inspired by early 22nd century vacuum ballistics reserach. No longer in production but highly sought after by collectors and enthusiasts.",
+            "price": "122.06",
+            "stock": 259,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "99.png"
+        },
+        {
+            "id": 18,
+            "name": "Replica nanobot corruptor missile",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 6,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "A replica of the nanobot corruptor orignally designed by Victor Forsa in 2115 to target nanobot-powered devices. The original missile worked by emitting a long-range, variable-wavelength signal that completely disabled affected annobots, including their ability to self-repair.",
+            "price": "65.78",
+            "stock": 64,
+            "categoryName": "Replicas",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "100.png"
+        },
+        {
+            "id": 19,
+            "name": "Viridium-infused chest plate",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 39,
+            "numOfReviews": 8,
+            "averageRating": "1.63",
+            "description": "Exoskeleton chest armour forged from superheated viridum alloy, completed with a frictionless lining and embedded nanocircuitry for monitoring the wearer's vitals. Suitable for extreme applications.",
+            "price": "420",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "24.png"
+        },
+        {
+            "id": 20,
+            "name": "Mark II Charrid bone exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 9,
+            "numOfReviews": 3,
+            "averageRating": "2.67",
+            "description": "Second generation exoskeleton made of synthetic materials resembling Charrad bone in appearance and density. Not the most reliable choice for combat, but handy for most basic and non-critical applications.",
+            "price": "29",
+            "stock": 241,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "46.png"
+        },
+        {
+            "id": 21,
+            "name": "XTRU combat exoskeleton",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 34,
+            "numOfReviews": 8,
+            "averageRating": "1.75",
+            "description": "Modelled after the Spartan programme's armour, the XTRU exoskeleton is lightweight, tough and able to be connected to a secondary power source to provide increased movement speed and power generation. Also comes equipped with hidden internal pouches for tactical equipment.",
+            "price": "162",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "47.png"
+        },
+        {
+            "id": 22,
+            "name": "Salarian STG recon exoskeleton",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.6",
+            "description": "Used by the Salarian STG during the Rachni encounters, this design contains high-tech parts built with a patented specification. Integrates effectively with electronic assistive technology and other STG gear.",
+            "price": "142",
+            "stock": 212,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "48.png"
+        },
+        {
+            "id": 23,
+            "name": "Workman's exoshell",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 7,
+            "numOfReviews": 1,
+            "averageRating": "2",
+            "description": "Low tech universal work gear for professional labour applications. Single size fits all. It's not upgradeable, but it can take a hell of a beating.",
+            "price": "67",
+            "stock": 413,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "49.png"
+        },
+        {
+            "id": 24,
+            "name": "Ceryllium alloy exosuit (VTG-12 Enhanced Edition)",
+            "numOfTimesOrdered": 4,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Ultra rare prototype built by Cerberus to integrate with specific ship modules, allowing pilots to interface directly with ship systems via neural link. Equipped with an advanced onboard computer specialised in monitoring ship systems and providing diagnostics to the user via a holographic display.",
+            "price": "220",
+            "stock": 56,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "62.png"
+        },
+        {
+            "id": 25,
+            "name": "Mark IV vanadium demolishionist armour",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.4",
+            "description": "Hardened against medium-impact blasts, providing good protection in high-risk environments. Popular in construction applications but has also been known to be used by Cerberus infantry in the past.",
+            "price": "127",
+            "stock": 247,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "64.png"
+        },
+        {
+            "id": 26,
+            "name": "Electronull exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 13,
+            "numOfReviews": 3,
+            "averageRating": "4.33",
+            "description": "Low density insulator exoskeleton, excelling in protecting against electrical hazrads. This is the exoskeleton of choice for many engineers working on ship electircal systems or performing EVA in the midst of an electrical storm.",
+            "price": "89",
+            "stock": 387,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "66.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"2a57-RR2rtNYhRqdIesC/9nXpIpgY4LM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::ppxx4-1765659510466-b56aa45a1502
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 25,
+    "totalResults": 208,
+    "products": [
+        {
+            "id": 1,
+            "name": "20 kilovolt powercell (pack of 2)",
+            "numOfTimesOrdered": 20,
+            "totalUnitsOrdered": 54,
+            "numOfReviews": 9,
+            "averageRating": "3.22",
+            "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "20.png"
+        },
+        {
+            "id": 2,
+            "name": "Short-range thermal sensors",
+            "numOfTimesOrdered": 24,
+            "totalUnitsOrdered": 41,
+            "numOfReviews": 6,
+            "averageRating": "3.5",
+            "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "28.png"
+        },
+        {
+            "id": 3,
+            "name": "CX-28 peripheral connector (mark IV)",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 6,
+            "averageRating": "3.67",
+            "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "29.png"
+        },
+        {
+            "id": 4,
+            "name": "G & B overcharged capacitor",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "With integrated 6-pole fused circuitry, this capacitor module boosts recharge speed of various types of cybernetic implants while keeping power usage within safe limits. Designed to integrate with mainframe components.",
+            "price": "46.56",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "30.png"
+        },
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 7,
+            "name": "Perception enhancer module",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 46,
+            "numOfReviews": 8,
+            "averageRating": "1.88",
+            "description": "Intended to be used with an existing circuit that supports sensory upgrades. Boosts noradrenaline levels and enhances fight-or-flight reflexes for a short duration.",
+            "price": "24.87",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "39.png"
+        },
+        {
+            "id": 8,
+            "name": "Cryo rounds",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 16,
+            "numOfReviews": 4,
+            "averageRating": "1.75",
+            "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "24.87",
+            "stock": 4,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40.png"
+        },
+        {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "numOfTimesOrdered": 4,
+            "totalUnitsOrdered": 8,
+            "numOfReviews": 4,
+            "averageRating": "2",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 11,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        },
+        {
+            "id": 10,
+            "name": "SFT5 nanite injector",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 32,
+            "numOfReviews": 7,
+            "averageRating": "2.86",
+            "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+            "price": "14.87",
+            "stock": 12,
+            "categoryName": "Consumables",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "43.png"
+        },
+        {
+            "id": 11,
+            "name": "Nailgun rounds",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 5,
+            "averageRating": "4.6",
+            "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+            "price": "14.87",
+            "stock": 12,
+            "categoryName": "Consumables",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "45.png"
+        },
+        {
+            "id": 12,
+            "name": "Replica type-3 VRG incendiary payload",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2",
+            "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+            "price": "44.13",
+            "stock": 11,
+            "categoryName": "Replicas",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "57.png"
+        },
+        {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 11,
+            "numOfReviews": 3,
+            "averageRating": "3.67",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 232,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        },
+        {
+            "id": 14,
+            "name": "Replica ballista missile",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 2,
+            "averageRating": "4",
+            "description": "A replica model of the supersonic ballista ordnance created by Vladof for wide area of effect impact.",
+            "price": "43.19",
+            "stock": 89,
+            "categoryName": "Replicas",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "91.png"
+        },
+        {
+            "id": 15,
+            "name": "X-62 hydraulic assembly connector",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 15,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Can be added to different types of hydraulic assemblies for cybernetic limbs, modified powertools and even some small vehicles.",
+            "price": "43.19",
+            "stock": 107,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "92.png"
+        },
+        {
+            "id": 16,
+            "name": "Tachyon emitter",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 5,
+            "numOfReviews": 1,
+            "averageRating": "3",
+            "description": "Part of a quantum entanglement communication assembly used for trasmitting pulsed tachyon signals across temporal boundaries. Pre-calibrated for backwards compatibility with quantum interfacers that do not rely on polarised photon streams.",
+            "price": "72.77",
+            "stock": 287,
+            "categoryName": "Components",
+            "supplierName": "Novina",
+            "thumbnail": "93.png"
+        },
+        {
+            "id": 17,
+            "name": "Kinetic round",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 17,
+            "numOfReviews": 6,
+            "averageRating": "1.67",
+            "description": "Low-tech, fast imapct projectile inspired by early 22nd century vacuum ballistics reserach. No longer in production but highly sought after by collectors and enthusiasts.",
+            "price": "122.06",
+            "stock": 259,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "99.png"
+        },
+        {
+            "id": 18,
+            "name": "Replica nanobot corruptor missile",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 6,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "A replica of the nanobot corruptor orignally designed by Victor Forsa in 2115 to target nanobot-powered devices. The original missile worked by emitting a long-range, variable-wavelength signal that completely disabled affected annobots, including their ability to self-repair.",
+            "price": "65.78",
+            "stock": 64,
+            "categoryName": "Replicas",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "100.png"
+        },
+        {
+            "id": 19,
+            "name": "Viridium-infused chest plate",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 39,
+            "numOfReviews": 8,
+            "averageRating": "1.63",
+            "description": "Exoskeleton chest armour forged from superheated viridum alloy, completed with a frictionless lining and embedded nanocircuitry for monitoring the wearer's vitals. Suitable for extreme applications.",
+            "price": "420",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "24.png"
+        },
+        {
+            "id": 20,
+            "name": "Mark II Charrid bone exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 9,
+            "numOfReviews": 3,
+            "averageRating": "2.67",
+            "description": "Second generation exoskeleton made of synthetic materials resembling Charrad bone in appearance and density. Not the most reliable choice for combat, but handy for most basic and non-critical applications.",
+            "price": "29",
+            "stock": 241,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "46.png"
+        },
+        {
+            "id": 21,
+            "name": "XTRU combat exoskeleton",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 34,
+            "numOfReviews": 8,
+            "averageRating": "1.75",
+            "description": "Modelled after the Spartan programme's armour, the XTRU exoskeleton is lightweight, tough and able to be connected to a secondary power source to provide increased movement speed and power generation. Also comes equipped with hidden internal pouches for tactical equipment.",
+            "price": "162",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "47.png"
+        },
+        {
+            "id": 22,
+            "name": "Salarian STG recon exoskeleton",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.6",
+            "description": "Used by the Salarian STG during the Rachni encounters, this design contains high-tech parts built with a patented specification. Integrates effectively with electronic assistive technology and other STG gear.",
+            "price": "142",
+            "stock": 212,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "48.png"
+        },
+        {
+            "id": 23,
+            "name": "Workman's exoshell",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 7,
+            "numOfReviews": 1,
+            "averageRating": "2",
+            "description": "Low tech universal work gear for professional labour applications. Single size fits all. It's not upgradeable, but it can take a hell of a beating.",
+            "price": "67",
+            "stock": 413,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "49.png"
+        },
+        {
+            "id": 24,
+            "name": "Ceryllium alloy exosuit (VTG-12 Enhanced Edition)",
+            "numOfTimesOrdered": 4,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Ultra rare prototype built by Cerberus to integrate with specific ship modules, allowing pilots to interface directly with ship systems via neural link. Equipped with an advanced onboard computer specialised in monitoring ship systems and providing diagnostics to the user via a holographic display.",
+            "price": "220",
+            "stock": 56,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "62.png"
+        },
+        {
+            "id": 25,
+            "name": "Mark IV vanadium demolishionist armour",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.4",
+            "description": "Hardened against medium-impact blasts, providing good protection in high-risk environments. Popular in construction applications but has also been known to be used by Cerberus infantry in the past.",
+            "price": "127",
+            "stock": 247,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "64.png"
+        },
+        {
+            "id": 26,
+            "name": "Electronull exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 13,
+            "numOfReviews": 3,
+            "averageRating": "4.33",
+            "description": "Low density insulator exoskeleton, excelling in protecting against electrical hazrads. This is the exoskeleton of choice for many engineers working on ship electircal systems or performing EVA in the midst of an electrical storm.",
+            "price": "89",
+            "stock": 387,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "66.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"4d6b-Lk5U8QDaRl7IAEJYkzJqiPvgzb0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::tvr9m-1765659510616-38acd7211a35
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 25,
+    "totalResults": 992,
+    "reviews": [
+        {
+            "id": 1160,
+            "customerId": 312,
+            "productId": 6,
+            "orderId": 698,
+            "title": "Omnis omnis veritatis.",
+            "body": "Aspernatur laboriosam eaque est rem non. Perferendis deleniti rem eos et. Cupiditate magnam veniam maiores.",
+            "recommend": null,
+            "rating": 1,
+            "createdAt": "2025-12-13T20:58:17.473Z",
+            "customer": {
+                "username": "alexnes",
+                "avatar": null
+            },
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": -1,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        },
+        {
+            "id": 1157,
+            "customerId": 304,
+            "productId": 6,
+            "orderId": 685,
+            "title": "Quia in quaerat.",
+            "body": "Dignissimos dicta consectetur eius beatae et consectetur soluta. Ab iure harum reprehenderit. Et doloribus est enim corporis hic. Saepe aperiam modi omnis deserunt sed aliquam. Ut culpa minima voluptatem.",
+            "recommend": null,
+            "rating": 3,
+            "createdAt": "2025-12-13T20:57:42.854Z",
+            "customer": {
+                "username": "arnulfo.price",
+                "avatar": null
+            },
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": -1,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        },
+        {
+            "id": 1067,
+            "customerId": 236,
+            "productId": 1,
+            "orderId": 455,
+            "title": "recommended",
+            "body": "good",
+            "recommend": true,
+            "rating": 5,
+            "createdAt": "2025-12-07T23:26:53.193Z",
+            "customer": {
+                "username": "user-Jed_Altenwerth-270866",
+                "avatar": null
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 1065,
+            "customerId": 234,
+            "productId": 1,
+            "orderId": 441,
+            "title": "recommended",
+            "body": "good",
+            "recommend": true,
+            "rating": 5,
+            "createdAt": "2025-12-04T16:44:01.039Z",
+            "customer": {
+                "username": "user-Fae92-455413",
+                "avatar": null
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 605,
+            "customerId": 21,
+            "productId": 122,
+            "orderId": 174,
+            "title": "Secured background frame",
+            "body": "Quaerat sint autem. Porro inventore dolor maxime voluptates exercitationem reprehenderit dolore.",
+            "recommend": false,
+            "rating": 5,
+            "createdAt": "2023-08-30T11:32:12.590Z",
+            "customer": {
+                "username": "Dale82",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/491.jpg"
+            },
+            "product": {
+                "id": 122,
+                "name": "Block of butter",
+                "description": "Preserved unsalted butter churned from grolak milk. Loved by grolaks, but is probably unsafe for human consumption.",
+                "price": "1.65",
+                "stock": 620,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "box_03.png"
+            }
+        },
+        {
+            "id": 580,
+            "customerId": 19,
+            "productId": 48,
+            "orderId": 167,
+            "title": "Business-focused scalable core",
+            "body": "Asperiores non ipsum porro omnis minima cupiditate architecto. Dolorem pariatur facilis.",
+            "recommend": false,
+            "rating": 4,
+            "createdAt": "2023-08-26T02:01:34.351Z",
+            "customer": {
+                "username": "Dangelo35",
+                "avatar": "https://avatars.githubusercontent.com/u/3661467"
+            },
+            "product": {
+                "id": 48,
+                "name": "Replica Twinson corrosive railgun",
+                "description": "A toy replica of Twinson Industries' signature railgun and currently the most widely sold railgun in the Taliphus system. The weapon fires 1 metre-long streams of corrosive gel at speeds upwards of 800 metres per second, causing massive damage at the point of impact. This replica even includes some blinking lights and programmable noises that mimick the distinctive sound of the original weapon.",
+                "price": "213",
+                "stock": 162,
+                "categoryName": "Replicas",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "65.png"
+            }
+        },
+        {
+            "id": 73,
+            "customerId": 10,
+            "productId": 116,
+            "orderId": 20,
+            "title": "Sharable mobile secured line",
+            "body": "Voluptatum soluta itaque voluptatibus. Sapiente ad reprehenderit aliquam pariatur culpa quas ab molestias. Adipisci similique suscipit error ipsum.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-08-22T14:51:11.327Z",
+            "customer": {
+                "username": "Ophelia_McGlynn58",
+                "avatar": "https://avatars.githubusercontent.com/u/55441213"
+            },
+            "product": {
+                "id": 116,
+                "name": "Bootleg Ryncol (190 proof)",
+                "description": "Extremely potent Krogan liquor originally manufactured using engine coolant and industrial cleaner. Its exact composition is unknown and krogans say it \"hits aliens like ground glass\". Acidic and highly flammable, it's capable of melting through machinery, making its consumption extremely hazardous to non-krogans.",
+                "price": "26",
+                "stock": 421,
+                "categoryName": "Consumables",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "beer_01.png"
+            }
+        },
+        {
+            "id": 793,
+            "customerId": 10,
+            "productId": 146,
+            "orderId": 234,
+            "title": "Implemented tangible Graphic Interface",
+            "body": "Ducimus repellendus aspernatur odio animi dolore ratione officia reprehenderit autem.",
+            "recommend": true,
+            "rating": 0,
+            "createdAt": "2023-08-21T15:51:08.752Z",
+            "customer": {
+                "username": "Ophelia_McGlynn58",
+                "avatar": "https://avatars.githubusercontent.com/u/55441213"
+            },
+            "product": {
+                "id": 146,
+                "name": "Replica Jacob's \"Two Fer\" Maggie",
+                "description": "A toy replica of the infamous Jacob's Maggie revolver, chambered in 0.38 ammunition. The original kicks like an angry mule but packs a wallop and is known (and feared) for its reliability and effectiveness.",
+                "price": "74",
+                "stock": 215,
+                "categoryName": "Replicas",
+                "supplierName": "Novina",
+                "thumbnail": "gun_01.png"
+            }
+        },
+        {
+            "id": 986,
+            "customerId": 22,
+            "productId": 78,
+            "orderId": 298,
+            "title": "Optional system-worthy toolset",
+            "body": "Adipisci dolor officiis pariatur quasi libero. Error commodi commodi.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-08-13T22:30:43.143Z",
+            "customer": {
+                "username": "Cleve_Stokes",
+                "avatar": "https://avatars.githubusercontent.com/u/80030203"
+            },
+            "product": {
+                "id": 78,
+                "name": "Centurion Mk XIV Android Headpiece",
+                "description": "Replacement headpiece for compatible android units. This particular head is reinforced with a vanadium outer shell that sits atop a layer of integrated circuitry providing visual feedback and a heads-up display for the android. The unit houses a dual-CPU system with multiple redundancies in case of power failure of system corruption, making this an ideal unit for those who do not wish to engage in regular maintenance.",
+                "price": "2012",
+                "stock": 351,
+                "categoryName": "Cybernetics",
+                "supplierName": "Sirta Foundation",
+                "thumbnail": "12.png"
+            }
+        },
+        {
+            "id": 969,
+            "customerId": 36,
+            "productId": 135,
+            "orderId": 288,
+            "title": "Multi-channelled demand-driven infrastructure",
+            "body": "Eveniet ex quos.",
+            "recommend": false,
+            "rating": 4,
+            "createdAt": "2023-08-10T13:14:35.997Z",
+            "customer": {
+                "username": "Rosario19",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/1072.jpg"
+            },
+            "product": {
+                "id": 135,
+                "name": "Nobels Extradynamit",
+                "description": "Construction dynamite made with powdered clay and a copper percussion cap. Especially designed for construction applications.",
+                "price": "51.34",
+                "stock": 155,
+                "categoryName": "Consumables",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "dynamite_01.png"
+            }
+        },
+        {
+            "id": 478,
+            "customerId": 33,
+            "productId": 111,
+            "orderId": 136,
+            "title": "Horizontal dynamic core",
+            "body": "Architecto dolor temporibus autem fugit. Nulla sunt ratione impedit. Officiis repudiandae necessitatibus quidem consectetur.",
+            "recommend": false,
+            "rating": 4,
+            "createdAt": "2023-08-08T23:10:10.837Z",
+            "customer": {
+                "username": "Griffin.Ziemann",
+                "avatar": "https://avatars.githubusercontent.com/u/86206865"
+            },
+            "product": {
+                "id": 111,
+                "name": "Adaptive antidote",
+                "description": "Effective against various poisons, venoms, parastiic infections, synthetic pathogens and drug-resistant strains.",
+                "price": "25.82",
+                "stock": 142,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "antidote_01.png"
+            }
+        },
+        {
+            "id": 927,
+            "customerId": 3,
+            "productId": 63,
+            "orderId": 274,
+            "title": "Synergized holistic toolset",
+            "body": "Odit aspernatur iste quisquam accusamus iste consequatur esse ipsa. Accusamus architecto nulla.",
+            "recommend": false,
+            "rating": 2,
+            "createdAt": "2023-08-05T08:25:07.987Z",
+            "customer": {
+                "username": "Darron_Lubowitz",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/467.jpg"
+            },
+            "product": {
+                "id": 63,
+                "name": "Replica M-22 Eviscerator",
+                "description": "A toy replica of the Lieberschaft 2180 shotgun, or \"Eviscerator\", known for its unique ammunition generator. Where most modern firearms shave off chips or pellets from an ammunition block, the M-22 shaves off serrated metal wedges designed to fly aerodynamically. This dramatically improves its armor-piercing capabilities, and its tight grouping helps wound ballistics at longer ranges than standard shotguns. This design also violates several intergalactic weapons treaties, so the M-22 is not distributed to militaries.",
+                "price": "210",
+                "stock": 193,
+                "categoryName": "Replicas",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "88.png"
+            }
+        },
+        {
+            "id": 294,
+            "customerId": 36,
+            "productId": 131,
+            "orderId": 84,
+            "title": "Business-focused eco-centric array",
+            "body": "Esse quo cum expedita ex praesentium optio.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-07-29T13:01:49.315Z",
+            "customer": {
+                "username": "Rosario19",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/1072.jpg"
+            },
+            "product": {
+                "id": 131,
+                "name": "Whac-A-Mole club",
+                "description": "Basic wooden club constructed from cheap syntehtic materials. Prone to breakage and not suitable for real ball games.",
+                "price": "9",
+                "stock": 270,
+                "categoryName": "Junk",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "club_01.png"
+            }
+        },
+        {
+            "id": 563,
+            "customerId": 37,
+            "productId": 188,
+            "orderId": 160,
+            "title": "Stand-alone next generation task-force",
+            "body": "Impedit repellendus dicta velit eveniet esse maxime aliquam hic illum. Occaecati alias fuga.",
+            "recommend": false,
+            "rating": 0,
+            "createdAt": "2023-07-28T14:37:14.106Z",
+            "customer": {
+                "username": "Clemmie11",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/835.jpg"
+            },
+            "product": {
+                "id": 188,
+                "name": "Garden rake",
+                "description": "Raking tool with 6-tooth design, composite handle and adjustable spacing.",
+                "price": "4",
+                "stock": 64,
+                "categoryName": "Junk",
+                "supplierName": "Novina",
+                "thumbnail": "rake_01.png"
+            }
+        },
+        {
+            "id": 889,
+            "customerId": 13,
+            "productId": 112,
+            "orderId": 262,
+            "title": "Extended non-volatile policy",
+            "body": "Cum saepe deleniti qui. Culpa sint veritatis fuga sed aspernatur laudantium. Vel architecto facilis quasi.",
+            "recommend": true,
+            "rating": 1,
+            "createdAt": "2023-07-27T10:09:18.808Z",
+            "customer": {
+                "username": "Roxanne35",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/400.jpg"
+            },
+            "product": {
+                "id": 112,
+                "name": "Compact stainless steel awl",
+                "description": "Handy and versatile awl for piercing through tough leather hides, thick fabrics, thin metal sheets, and other types of material.",
+                "price": "6.62",
+                "stock": 322,
+                "categoryName": "Junk",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "awl_01.png"
+            }
+        },
+        {
+            "id": 878,
+            "customerId": 32,
+            "productId": 75,
+            "orderId": 259,
+            "title": "Mandatory cohesive encoding",
+            "body": "Dolore facere blanditiis voluptas velit nesciunt repudiandae quis eveniet.",
+            "recommend": false,
+            "rating": 1,
+            "createdAt": "2023-07-23T08:20:15.770Z",
+            "customer": {
+                "username": "Liliana30",
+                "avatar": "https://avatars.githubusercontent.com/u/71876584"
+            },
+            "product": {
+                "id": 75,
+                "name": "Compact VI Drone",
+                "description": "Designed by Cerberus, this self-learning drone serves many roles, including personal helper, communications manager, data processor, and general assistant. Powered by Cerberus's powerful AGI, it's particularly strong at pattern recognition and decision making, which allows it to excel in domestic applications as well as industrial, commercial and outdoor settings.",
+                "price": "428.26",
+                "stock": 265,
+                "categoryName": "Upgrades",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "09.png"
+            }
+        },
+        {
+            "id": 254,
+            "customerId": 15,
+            "productId": 123,
+            "orderId": 74,
+            "title": "Proactive directional hardware",
+            "body": "Consectetur sed accusamus voluptas nemo. Excepturi ipsam facilis. Sed veniam sapiente sed cumque eum facilis.",
+            "recommend": true,
+            "rating": 5,
+            "createdAt": "2023-07-22T11:03:41.614Z",
+            "customer": {
+                "username": "Amie_Harris72",
+                "avatar": "https://avatars.githubusercontent.com/u/15867914"
+            },
+            "product": {
+                "id": 123,
+                "name": "Cleaning brush",
+                "description": "Basic cleaning brush. Can be used on teeth, clothes, floors, machine parts, eyebrows, hair, and almost anything you can think of.",
+                "price": "0.82",
+                "stock": 160,
+                "categoryName": "Junk",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "brush_01.png"
+            }
+        },
+        {
+            "id": 971,
+            "customerId": 36,
+            "productId": 140,
+            "orderId": 288,
+            "title": "Adaptive actuating help-desk",
+            "body": "Eius facilis nulla. Quaerat incidunt impedit modi hic amet amet expedita.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-07-19T23:20:48.838Z",
+            "customer": {
+                "username": "Rosario19",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/1072.jpg"
+            },
+            "product": {
+                "id": 140,
+                "name": "Stainless steel hip flask",
+                "description": "Take your favourite tipple with you on chilly winter walks with this screw-top stainless steel hip flask, whether it's bourbon, single-malt, raslak or ryncol.",
+                "price": "36.67",
+                "stock": 485,
+                "categoryName": "Junk",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "flask_01.png"
+            }
+        },
+        {
+            "id": 710,
+            "customerId": 38,
+            "productId": 80,
+            "orderId": 209,
+            "title": "Upgradable 24 hour solution",
+            "body": "Sunt reiciendis ex quaerat quaerat est.",
+            "recommend": false,
+            "rating": 0,
+            "createdAt": "2023-07-15T15:22:19.600Z",
+            "customer": {
+                "username": "Carmen17",
+                "avatar": "https://avatars.githubusercontent.com/u/45833251"
+            },
+            "product": {
+                "id": 80,
+                "name": "Krogan biotic exosuit",
+                "description": "Krogan power armour fortified with a biotic barrier which can be purged to boost speed and damage output for a short duration. As a biotic-focused piece of kit, this exosuit enhances the effectiveness of various biotic abilities by interfacing directly with the user's peripheral nervous system, boosting power regeneration and biotic potency while retaining its protective benefits.",
+                "price": "382.29",
+                "stock": 233,
+                "categoryName": "Exoskeletons",
+                "supplierName": "Novina",
+                "thumbnail": "14.png"
+            }
+        },
+        {
+            "id": 515,
+            "customerId": 16,
+            "productId": 80,
+            "orderId": 147,
+            "title": "Right-sized 5th generation forecast",
+            "body": "Voluptate dolore sint illo. Sapiente laboriosam nulla sequi alias ducimus. Necessitatibus ad doloribus aspernatur.",
+            "recommend": false,
+            "rating": 5,
+            "createdAt": "2023-07-12T17:09:25.046Z",
+            "customer": {
+                "username": "Bill8",
+                "avatar": "https://avatars.githubusercontent.com/u/48611166"
+            },
+            "product": {
+                "id": 80,
+                "name": "Krogan biotic exosuit",
+                "description": "Krogan power armour fortified with a biotic barrier which can be purged to boost speed and damage output for a short duration. As a biotic-focused piece of kit, this exosuit enhances the effectiveness of various biotic abilities by interfacing directly with the user's peripheral nervous system, boosting power regeneration and biotic potency while retaining its protective benefits.",
+                "price": "382.29",
+                "stock": 233,
+                "categoryName": "Exoskeletons",
+                "supplierName": "Novina",
+                "thumbnail": "14.png"
+            }
+        },
+        {
+            "id": 67,
+            "customerId": 16,
+            "productId": 63,
+            "orderId": 19,
+            "title": "Right-sized content-based strategy",
+            "body": "Unde laboriosam laudantium suscipit ut neque animi odio.",
+            "recommend": false,
+            "rating": 5,
+            "createdAt": "2023-07-11T15:56:49.907Z",
+            "customer": {
+                "username": "Bill8",
+                "avatar": "https://avatars.githubusercontent.com/u/48611166"
+            },
+            "product": {
+                "id": 63,
+                "name": "Replica M-22 Eviscerator",
+                "description": "A toy replica of the Lieberschaft 2180 shotgun, or \"Eviscerator\", known for its unique ammunition generator. Where most modern firearms shave off chips or pellets from an ammunition block, the M-22 shaves off serrated metal wedges designed to fly aerodynamically. This dramatically improves its armor-piercing capabilities, and its tight grouping helps wound ballistics at longer ranges than standard shotguns. This design also violates several intergalactic weapons treaties, so the M-22 is not distributed to militaries.",
+                "price": "210",
+                "stock": 193,
+                "categoryName": "Replicas",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "88.png"
+            }
+        },
+        {
+            "id": 166,
+            "customerId": 16,
+            "productId": 209,
+            "orderId": 50,
+            "title": "Visionary bandwidth-monitored info-mediaries",
+            "body": "Suscipit similique eveniet. Quaerat veniam harum omnis consectetur illum.",
+            "recommend": false,
+            "rating": 1,
+            "createdAt": "2023-07-09T15:40:32.728Z",
+            "customer": {
+                "username": "Bill8",
+                "avatar": "https://avatars.githubusercontent.com/u/48611166"
+            },
+            "product": {
+                "id": 209,
+                "name": "Vanadium steel spanner",
+                "description": "Everyday tool for tightening and loosening nuts and bolts. Made with vanadium steel and measuring 13 x 15 mm.",
+                "price": "5.27",
+                "stock": 361,
+                "categoryName": "Junk",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "wrench_01.png"
+            }
+        },
+        {
+            "id": 990,
+            "customerId": 19,
+            "productId": 57,
+            "orderId": 300,
+            "title": "Team-oriented mobile local area network",
+            "body": "Atque blanditiis consequuntur modi dolore aspernatur. Explicabo dolorum recusandae magnam possimus architecto suscipit accusamus ullam. Natus hic consequatur.",
+            "recommend": false,
+            "rating": 2,
+            "createdAt": "2023-07-08T08:25:07.770Z",
+            "customer": {
+                "username": "Dangelo35",
+                "avatar": "https://avatars.githubusercontent.com/u/3661467"
+            },
+            "product": {
+                "id": 57,
+                "name": "Replica Weyland-Yutani P.649 HEL",
+                "description": "A toy replica of the UACM's second most-advanced heavy weapon after only the Hyperdyne Microburst. Only recently released by Weyland-Yutani's experimental branch, the Project 649 High-Energy-Laser (HEL) is a fully weaponised variable-charge energy weapon. Highly accurate at long range, it brings a new form of combat to the standard Heavy Weapons Platform of the UACM.",
+                "price": "142",
+                "stock": 371,
+                "categoryName": "Replicas",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "82.png"
+            }
+        },
+        {
+            "id": 366,
+            "customerId": 33,
+            "productId": 94,
+            "orderId": 102,
+            "title": "Quality-focused transitional interface",
+            "body": "Nostrum architecto iure laborum et quis corporis magnam deserunt. Eveniet nemo voluptates alias.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-07-06T17:35:05.229Z",
+            "customer": {
+                "username": "Griffin.Ziemann",
+                "avatar": "https://avatars.githubusercontent.com/u/86206865"
+            },
+            "product": {
+                "id": 94,
+                "name": "Sentinel Rune",
+                "description": "Thought to originate in Exultia, this ancient rune is imbued with Argent Energy and had initially been kept in Nekravol Museum until its acquisition by and delivery to the Taliphus black markets in 2377, where it is now sold as part of the ultra rare collection of runes and artefacts representing important points in history. The exact story behind this particular sentinel rune is unknown, but it is thought to be related to the intense battle at Urdak between the loyalist sentinels and the depraved forces of Hell.",
+                "price": "4000",
+                "stock": 13,
+                "categoryName": "Prototypes",
+                "supplierName": "Novina",
+                "thumbnail": "56.png"
+            }
+        },
+        {
+            "id": 372,
+            "customerId": 38,
+            "productId": 136,
+            "orderId": 104,
+            "title": "Monitored mobile frame",
+            "body": "Delectus numquam enim ex cum tempora quos occaecati.",
+            "recommend": true,
+            "rating": 3,
+            "createdAt": "2023-07-04T02:11:52.687Z",
+            "customer": {
+                "username": "Carmen17",
+                "avatar": "https://avatars.githubusercontent.com/u/45833251"
+            },
+            "product": {
+                "id": 136,
+                "name": "Extinguisher",
+                "description": "Dry powwder fire extinguisher especially suited for mixed fire risk environments, making it a good all-rounder for different types of fires. Also effective agaisnt methane, propane, hydrogen and natural gas.",
+                "price": "32",
+                "stock": 281,
+                "categoryName": "Prototypes",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "extinguisher_01.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"4d6b-Lk5U8QDaRl7IAEJYkzJqiPvgzb0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::tvr9m-1765659510616-38acd7211a35
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 25,
+    "totalResults": 992,
+    "reviews": [
+        {
+            "id": 1160,
+            "customerId": 312,
+            "productId": 6,
+            "orderId": 698,
+            "title": "Omnis omnis veritatis.",
+            "body": "Aspernatur laboriosam eaque est rem non. Perferendis deleniti rem eos et. Cupiditate magnam veniam maiores.",
+            "recommend": null,
+            "rating": 1,
+            "createdAt": "2025-12-13T20:58:17.473Z",
+            "customer": {
+                "username": "alexnes",
+                "avatar": null
+            },
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": -1,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        },
+        {
+            "id": 1157,
+            "customerId": 304,
+            "productId": 6,
+            "orderId": 685,
+            "title": "Quia in quaerat.",
+            "body": "Dignissimos dicta consectetur eius beatae et consectetur soluta. Ab iure harum reprehenderit. Et doloribus est enim corporis hic. Saepe aperiam modi omnis deserunt sed aliquam. Ut culpa minima voluptatem.",
+            "recommend": null,
+            "rating": 3,
+            "createdAt": "2025-12-13T20:57:42.854Z",
+            "customer": {
+                "username": "arnulfo.price",
+                "avatar": null
+            },
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": -1,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        },
+        {
+            "id": 1067,
+            "customerId": 236,
+            "productId": 1,
+            "orderId": 455,
+            "title": "recommended",
+            "body": "good",
+            "recommend": true,
+            "rating": 5,
+            "createdAt": "2025-12-07T23:26:53.193Z",
+            "customer": {
+                "username": "user-Jed_Altenwerth-270866",
+                "avatar": null
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 1065,
+            "customerId": 234,
+            "productId": 1,
+            "orderId": 441,
+            "title": "recommended",
+            "body": "good",
+            "recommend": true,
+            "rating": 5,
+            "createdAt": "2025-12-04T16:44:01.039Z",
+            "customer": {
+                "username": "user-Fae92-455413",
+                "avatar": null
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 605,
+            "customerId": 21,
+            "productId": 122,
+            "orderId": 174,
+            "title": "Secured background frame",
+            "body": "Quaerat sint autem. Porro inventore dolor maxime voluptates exercitationem reprehenderit dolore.",
+            "recommend": false,
+            "rating": 5,
+            "createdAt": "2023-08-30T11:32:12.590Z",
+            "customer": {
+                "username": "Dale82",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/491.jpg"
+            },
+            "product": {
+                "id": 122,
+                "name": "Block of butter",
+                "description": "Preserved unsalted butter churned from grolak milk. Loved by grolaks, but is probably unsafe for human consumption.",
+                "price": "1.65",
+                "stock": 620,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "box_03.png"
+            }
+        },
+        {
+            "id": 580,
+            "customerId": 19,
+            "productId": 48,
+            "orderId": 167,
+            "title": "Business-focused scalable core",
+            "body": "Asperiores non ipsum porro omnis minima cupiditate architecto. Dolorem pariatur facilis.",
+            "recommend": false,
+            "rating": 4,
+            "createdAt": "2023-08-26T02:01:34.351Z",
+            "customer": {
+                "username": "Dangelo35",
+                "avatar": "https://avatars.githubusercontent.com/u/3661467"
+            },
+            "product": {
+                "id": 48,
+                "name": "Replica Twinson corrosive railgun",
+                "description": "A toy replica of Twinson Industries' signature railgun and currently the most widely sold railgun in the Taliphus system. The weapon fires 1 metre-long streams of corrosive gel at speeds upwards of 800 metres per second, causing massive damage at the point of impact. This replica even includes some blinking lights and programmable noises that mimick the distinctive sound of the original weapon.",
+                "price": "213",
+                "stock": 162,
+                "categoryName": "Replicas",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "65.png"
+            }
+        },
+        {
+            "id": 73,
+            "customerId": 10,
+            "productId": 116,
+            "orderId": 20,
+            "title": "Sharable mobile secured line",
+            "body": "Voluptatum soluta itaque voluptatibus. Sapiente ad reprehenderit aliquam pariatur culpa quas ab molestias. Adipisci similique suscipit error ipsum.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-08-22T14:51:11.327Z",
+            "customer": {
+                "username": "Ophelia_McGlynn58",
+                "avatar": "https://avatars.githubusercontent.com/u/55441213"
+            },
+            "product": {
+                "id": 116,
+                "name": "Bootleg Ryncol (190 proof)",
+                "description": "Extremely potent Krogan liquor originally manufactured using engine coolant and industrial cleaner. Its exact composition is unknown and krogans say it \"hits aliens like ground glass\". Acidic and highly flammable, it's capable of melting through machinery, making its consumption extremely hazardous to non-krogans.",
+                "price": "26",
+                "stock": 421,
+                "categoryName": "Consumables",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "beer_01.png"
+            }
+        },
+        {
+            "id": 793,
+            "customerId": 10,
+            "productId": 146,
+            "orderId": 234,
+            "title": "Implemented tangible Graphic Interface",
+            "body": "Ducimus repellendus aspernatur odio animi dolore ratione officia reprehenderit autem.",
+            "recommend": true,
+            "rating": 0,
+            "createdAt": "2023-08-21T15:51:08.752Z",
+            "customer": {
+                "username": "Ophelia_McGlynn58",
+                "avatar": "https://avatars.githubusercontent.com/u/55441213"
+            },
+            "product": {
+                "id": 146,
+                "name": "Replica Jacob's \"Two Fer\" Maggie",
+                "description": "A toy replica of the infamous Jacob's Maggie revolver, chambered in 0.38 ammunition. The original kicks like an angry mule but packs a wallop and is known (and feared) for its reliability and effectiveness.",
+                "price": "74",
+                "stock": 215,
+                "categoryName": "Replicas",
+                "supplierName": "Novina",
+                "thumbnail": "gun_01.png"
+            }
+        },
+        {
+            "id": 986,
+            "customerId": 22,
+            "productId": 78,
+            "orderId": 298,
+            "title": "Optional system-worthy toolset",
+            "body": "Adipisci dolor officiis pariatur quasi libero. Error commodi commodi.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-08-13T22:30:43.143Z",
+            "customer": {
+                "username": "Cleve_Stokes",
+                "avatar": "https://avatars.githubusercontent.com/u/80030203"
+            },
+            "product": {
+                "id": 78,
+                "name": "Centurion Mk XIV Android Headpiece",
+                "description": "Replacement headpiece for compatible android units. This particular head is reinforced with a vanadium outer shell that sits atop a layer of integrated circuitry providing visual feedback and a heads-up display for the android. The unit houses a dual-CPU system with multiple redundancies in case of power failure of system corruption, making this an ideal unit for those who do not wish to engage in regular maintenance.",
+                "price": "2012",
+                "stock": 351,
+                "categoryName": "Cybernetics",
+                "supplierName": "Sirta Foundation",
+                "thumbnail": "12.png"
+            }
+        },
+        {
+            "id": 969,
+            "customerId": 36,
+            "productId": 135,
+            "orderId": 288,
+            "title": "Multi-channelled demand-driven infrastructure",
+            "body": "Eveniet ex quos.",
+            "recommend": false,
+            "rating": 4,
+            "createdAt": "2023-08-10T13:14:35.997Z",
+            "customer": {
+                "username": "Rosario19",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/1072.jpg"
+            },
+            "product": {
+                "id": 135,
+                "name": "Nobels Extradynamit",
+                "description": "Construction dynamite made with powdered clay and a copper percussion cap. Especially designed for construction applications.",
+                "price": "51.34",
+                "stock": 155,
+                "categoryName": "Consumables",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "dynamite_01.png"
+            }
+        },
+        {
+            "id": 478,
+            "customerId": 33,
+            "productId": 111,
+            "orderId": 136,
+            "title": "Horizontal dynamic core",
+            "body": "Architecto dolor temporibus autem fugit. Nulla sunt ratione impedit. Officiis repudiandae necessitatibus quidem consectetur.",
+            "recommend": false,
+            "rating": 4,
+            "createdAt": "2023-08-08T23:10:10.837Z",
+            "customer": {
+                "username": "Griffin.Ziemann",
+                "avatar": "https://avatars.githubusercontent.com/u/86206865"
+            },
+            "product": {
+                "id": 111,
+                "name": "Adaptive antidote",
+                "description": "Effective against various poisons, venoms, parastiic infections, synthetic pathogens and drug-resistant strains.",
+                "price": "25.82",
+                "stock": 142,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "antidote_01.png"
+            }
+        },
+        {
+            "id": 927,
+            "customerId": 3,
+            "productId": 63,
+            "orderId": 274,
+            "title": "Synergized holistic toolset",
+            "body": "Odit aspernatur iste quisquam accusamus iste consequatur esse ipsa. Accusamus architecto nulla.",
+            "recommend": false,
+            "rating": 2,
+            "createdAt": "2023-08-05T08:25:07.987Z",
+            "customer": {
+                "username": "Darron_Lubowitz",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/467.jpg"
+            },
+            "product": {
+                "id": 63,
+                "name": "Replica M-22 Eviscerator",
+                "description": "A toy replica of the Lieberschaft 2180 shotgun, or \"Eviscerator\", known for its unique ammunition generator. Where most modern firearms shave off chips or pellets from an ammunition block, the M-22 shaves off serrated metal wedges designed to fly aerodynamically. This dramatically improves its armor-piercing capabilities, and its tight grouping helps wound ballistics at longer ranges than standard shotguns. This design also violates several intergalactic weapons treaties, so the M-22 is not distributed to militaries.",
+                "price": "210",
+                "stock": 193,
+                "categoryName": "Replicas",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "88.png"
+            }
+        },
+        {
+            "id": 294,
+            "customerId": 36,
+            "productId": 131,
+            "orderId": 84,
+            "title": "Business-focused eco-centric array",
+            "body": "Esse quo cum expedita ex praesentium optio.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-07-29T13:01:49.315Z",
+            "customer": {
+                "username": "Rosario19",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/1072.jpg"
+            },
+            "product": {
+                "id": 131,
+                "name": "Whac-A-Mole club",
+                "description": "Basic wooden club constructed from cheap syntehtic materials. Prone to breakage and not suitable for real ball games.",
+                "price": "9",
+                "stock": 270,
+                "categoryName": "Junk",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "club_01.png"
+            }
+        },
+        {
+            "id": 563,
+            "customerId": 37,
+            "productId": 188,
+            "orderId": 160,
+            "title": "Stand-alone next generation task-force",
+            "body": "Impedit repellendus dicta velit eveniet esse maxime aliquam hic illum. Occaecati alias fuga.",
+            "recommend": false,
+            "rating": 0,
+            "createdAt": "2023-07-28T14:37:14.106Z",
+            "customer": {
+                "username": "Clemmie11",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/835.jpg"
+            },
+            "product": {
+                "id": 188,
+                "name": "Garden rake",
+                "description": "Raking tool with 6-tooth design, composite handle and adjustable spacing.",
+                "price": "4",
+                "stock": 64,
+                "categoryName": "Junk",
+                "supplierName": "Novina",
+                "thumbnail": "rake_01.png"
+            }
+        },
+        {
+            "id": 889,
+            "customerId": 13,
+            "productId": 112,
+            "orderId": 262,
+            "title": "Extended non-volatile policy",
+            "body": "Cum saepe deleniti qui. Culpa sint veritatis fuga sed aspernatur laudantium. Vel architecto facilis quasi.",
+            "recommend": true,
+            "rating": 1,
+            "createdAt": "2023-07-27T10:09:18.808Z",
+            "customer": {
+                "username": "Roxanne35",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/400.jpg"
+            },
+            "product": {
+                "id": 112,
+                "name": "Compact stainless steel awl",
+                "description": "Handy and versatile awl for piercing through tough leather hides, thick fabrics, thin metal sheets, and other types of material.",
+                "price": "6.62",
+                "stock": 322,
+                "categoryName": "Junk",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "awl_01.png"
+            }
+        },
+        {
+            "id": 878,
+            "customerId": 32,
+            "productId": 75,
+            "orderId": 259,
+            "title": "Mandatory cohesive encoding",
+            "body": "Dolore facere blanditiis voluptas velit nesciunt repudiandae quis eveniet.",
+            "recommend": false,
+            "rating": 1,
+            "createdAt": "2023-07-23T08:20:15.770Z",
+            "customer": {
+                "username": "Liliana30",
+                "avatar": "https://avatars.githubusercontent.com/u/71876584"
+            },
+            "product": {
+                "id": 75,
+                "name": "Compact VI Drone",
+                "description": "Designed by Cerberus, this self-learning drone serves many roles, including personal helper, communications manager, data processor, and general assistant. Powered by Cerberus's powerful AGI, it's particularly strong at pattern recognition and decision making, which allows it to excel in domestic applications as well as industrial, commercial and outdoor settings.",
+                "price": "428.26",
+                "stock": 265,
+                "categoryName": "Upgrades",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "09.png"
+            }
+        },
+        {
+            "id": 254,
+            "customerId": 15,
+            "productId": 123,
+            "orderId": 74,
+            "title": "Proactive directional hardware",
+            "body": "Consectetur sed accusamus voluptas nemo. Excepturi ipsam facilis. Sed veniam sapiente sed cumque eum facilis.",
+            "recommend": true,
+            "rating": 5,
+            "createdAt": "2023-07-22T11:03:41.614Z",
+            "customer": {
+                "username": "Amie_Harris72",
+                "avatar": "https://avatars.githubusercontent.com/u/15867914"
+            },
+            "product": {
+                "id": 123,
+                "name": "Cleaning brush",
+                "description": "Basic cleaning brush. Can be used on teeth, clothes, floors, machine parts, eyebrows, hair, and almost anything you can think of.",
+                "price": "0.82",
+                "stock": 160,
+                "categoryName": "Junk",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "brush_01.png"
+            }
+        },
+        {
+            "id": 971,
+            "customerId": 36,
+            "productId": 140,
+            "orderId": 288,
+            "title": "Adaptive actuating help-desk",
+            "body": "Eius facilis nulla. Quaerat incidunt impedit modi hic amet amet expedita.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-07-19T23:20:48.838Z",
+            "customer": {
+                "username": "Rosario19",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/1072.jpg"
+            },
+            "product": {
+                "id": 140,
+                "name": "Stainless steel hip flask",
+                "description": "Take your favourite tipple with you on chilly winter walks with this screw-top stainless steel hip flask, whether it's bourbon, single-malt, raslak or ryncol.",
+                "price": "36.67",
+                "stock": 485,
+                "categoryName": "Junk",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "flask_01.png"
+            }
+        },
+        {
+            "id": 710,
+            "customerId": 38,
+            "productId": 80,
+            "orderId": 209,
+            "title": "Upgradable 24 hour solution",
+            "body": "Sunt reiciendis ex quaerat quaerat est.",
+            "recommend": false,
+            "rating": 0,
+            "createdAt": "2023-07-15T15:22:19.600Z",
+            "customer": {
+                "username": "Carmen17",
+                "avatar": "https://avatars.githubusercontent.com/u/45833251"
+            },
+            "product": {
+                "id": 80,
+                "name": "Krogan biotic exosuit",
+                "description": "Krogan power armour fortified with a biotic barrier which can be purged to boost speed and damage output for a short duration. As a biotic-focused piece of kit, this exosuit enhances the effectiveness of various biotic abilities by interfacing directly with the user's peripheral nervous system, boosting power regeneration and biotic potency while retaining its protective benefits.",
+                "price": "382.29",
+                "stock": 233,
+                "categoryName": "Exoskeletons",
+                "supplierName": "Novina",
+                "thumbnail": "14.png"
+            }
+        },
+        {
+            "id": 515,
+            "customerId": 16,
+            "productId": 80,
+            "orderId": 147,
+            "title": "Right-sized 5th generation forecast",
+            "body": "Voluptate dolore sint illo. Sapiente laboriosam nulla sequi alias ducimus. Necessitatibus ad doloribus aspernatur.",
+            "recommend": false,
+            "rating": 5,
+            "createdAt": "2023-07-12T17:09:25.046Z",
+            "customer": {
+                "username": "Bill8",
+                "avatar": "https://avatars.githubusercontent.com/u/48611166"
+            },
+            "product": {
+                "id": 80,
+                "name": "Krogan biotic exosuit",
+                "description": "Krogan power armour fortified with a biotic barrier which can be purged to boost speed and damage output for a short duration. As a biotic-focused piece of kit, this exosuit enhances the effectiveness of various biotic abilities by interfacing directly with the user's peripheral nervous system, boosting power regeneration and biotic potency while retaining its protective benefits.",
+                "price": "382.29",
+                "stock": 233,
+                "categoryName": "Exoskeletons",
+                "supplierName": "Novina",
+                "thumbnail": "14.png"
+            }
+        },
+        {
+            "id": 67,
+            "customerId": 16,
+            "productId": 63,
+            "orderId": 19,
+            "title": "Right-sized content-based strategy",
+            "body": "Unde laboriosam laudantium suscipit ut neque animi odio.",
+            "recommend": false,
+            "rating": 5,
+            "createdAt": "2023-07-11T15:56:49.907Z",
+            "customer": {
+                "username": "Bill8",
+                "avatar": "https://avatars.githubusercontent.com/u/48611166"
+            },
+            "product": {
+                "id": 63,
+                "name": "Replica M-22 Eviscerator",
+                "description": "A toy replica of the Lieberschaft 2180 shotgun, or \"Eviscerator\", known for its unique ammunition generator. Where most modern firearms shave off chips or pellets from an ammunition block, the M-22 shaves off serrated metal wedges designed to fly aerodynamically. This dramatically improves its armor-piercing capabilities, and its tight grouping helps wound ballistics at longer ranges than standard shotguns. This design also violates several intergalactic weapons treaties, so the M-22 is not distributed to militaries.",
+                "price": "210",
+                "stock": 193,
+                "categoryName": "Replicas",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "88.png"
+            }
+        },
+        {
+            "id": 166,
+            "customerId": 16,
+            "productId": 209,
+            "orderId": 50,
+            "title": "Visionary bandwidth-monitored info-mediaries",
+            "body": "Suscipit similique eveniet. Quaerat veniam harum omnis consectetur illum.",
+            "recommend": false,
+            "rating": 1,
+            "createdAt": "2023-07-09T15:40:32.728Z",
+            "customer": {
+                "username": "Bill8",
+                "avatar": "https://avatars.githubusercontent.com/u/48611166"
+            },
+            "product": {
+                "id": 209,
+                "name": "Vanadium steel spanner",
+                "description": "Everyday tool for tightening and loosening nuts and bolts. Made with vanadium steel and measuring 13 x 15 mm.",
+                "price": "5.27",
+                "stock": 361,
+                "categoryName": "Junk",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "wrench_01.png"
+            }
+        },
+        {
+            "id": 990,
+            "customerId": 19,
+            "productId": 57,
+            "orderId": 300,
+            "title": "Team-oriented mobile local area network",
+            "body": "Atque blanditiis consequuntur modi dolore aspernatur. Explicabo dolorum recusandae magnam possimus architecto suscipit accusamus ullam. Natus hic consequatur.",
+            "recommend": false,
+            "rating": 2,
+            "createdAt": "2023-07-08T08:25:07.770Z",
+            "customer": {
+                "username": "Dangelo35",
+                "avatar": "https://avatars.githubusercontent.com/u/3661467"
+            },
+            "product": {
+                "id": 57,
+                "name": "Replica Weyland-Yutani P.649 HEL",
+                "description": "A toy replica of the UACM's second most-advanced heavy weapon after only the Hyperdyne Microburst. Only recently released by Weyland-Yutani's experimental branch, the Project 649 High-Energy-Laser (HEL) is a fully weaponised variable-charge energy weapon. Highly accurate at long range, it brings a new form of combat to the standard Heavy Weapons Platform of the UACM.",
+                "price": "142",
+                "stock": 371,
+                "categoryName": "Replicas",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "82.png"
+            }
+        },
+        {
+            "id": 366,
+            "customerId": 33,
+            "productId": 94,
+            "orderId": 102,
+            "title": "Quality-focused transitional interface",
+            "body": "Nostrum architecto iure laborum et quis corporis magnam deserunt. Eveniet nemo voluptates alias.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-07-06T17:35:05.229Z",
+            "customer": {
+                "username": "Griffin.Ziemann",
+                "avatar": "https://avatars.githubusercontent.com/u/86206865"
+            },
+            "product": {
+                "id": 94,
+                "name": "Sentinel Rune",
+                "description": "Thought to originate in Exultia, this ancient rune is imbued with Argent Energy and had initially been kept in Nekravol Museum until its acquisition by and delivery to the Taliphus black markets in 2377, where it is now sold as part of the ultra rare collection of runes and artefacts representing important points in history. The exact story behind this particular sentinel rune is unknown, but it is thought to be related to the intense battle at Urdak between the loyalist sentinels and the depraved forces of Hell.",
+                "price": "4000",
+                "stock": 13,
+                "categoryName": "Prototypes",
+                "supplierName": "Novina",
+                "thumbnail": "56.png"
+            }
+        },
+        {
+            "id": 372,
+            "customerId": 38,
+            "productId": 136,
+            "orderId": 104,
+            "title": "Monitored mobile frame",
+            "body": "Delectus numquam enim ex cum tempora quos occaecati.",
+            "recommend": true,
+            "rating": 3,
+            "createdAt": "2023-07-04T02:11:52.687Z",
+            "customer": {
+                "username": "Carmen17",
+                "avatar": "https://avatars.githubusercontent.com/u/45833251"
+            },
+            "product": {
+                "id": 136,
+                "name": "Extinguisher",
+                "description": "Dry powwder fire extinguisher especially suited for mixed fire risk environments, making it a good all-rounder for different types of fires. Also effective agaisnt methane, propane, hydrogen and natural gas.",
+                "price": "32",
+                "stock": 281,
+                "categoryName": "Prototypes",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "extinguisher_01.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"4d6b-Lk5U8QDaRl7IAEJYkzJqiPvgzb0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::tvr9m-1765659510616-38acd7211a35
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 25,
+    "totalResults": 992,
+    "reviews": [
+        {
+            "id": 1160,
+            "customerId": 312,
+            "productId": 6,
+            "orderId": 698,
+            "title": "Omnis omnis veritatis.",
+            "body": "Aspernatur laboriosam eaque est rem non. Perferendis deleniti rem eos et. Cupiditate magnam veniam maiores.",
+            "recommend": null,
+            "rating": 1,
+            "createdAt": "2025-12-13T20:58:17.473Z",
+            "customer": {
+                "username": "alexnes",
+                "avatar": null
+            },
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": -1,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        },
+        {
+            "id": 1157,
+            "customerId": 304,
+            "productId": 6,
+            "orderId": 685,
+            "title": "Quia in quaerat.",
+            "body": "Dignissimos dicta consectetur eius beatae et consectetur soluta. Ab iure harum reprehenderit. Et doloribus est enim corporis hic. Saepe aperiam modi omnis deserunt sed aliquam. Ut culpa minima voluptatem.",
+            "recommend": null,
+            "rating": 3,
+            "createdAt": "2025-12-13T20:57:42.854Z",
+            "customer": {
+                "username": "arnulfo.price",
+                "avatar": null
+            },
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": -1,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        },
+        {
+            "id": 1067,
+            "customerId": 236,
+            "productId": 1,
+            "orderId": 455,
+            "title": "recommended",
+            "body": "good",
+            "recommend": true,
+            "rating": 5,
+            "createdAt": "2025-12-07T23:26:53.193Z",
+            "customer": {
+                "username": "user-Jed_Altenwerth-270866",
+                "avatar": null
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 1065,
+            "customerId": 234,
+            "productId": 1,
+            "orderId": 441,
+            "title": "recommended",
+            "body": "good",
+            "recommend": true,
+            "rating": 5,
+            "createdAt": "2025-12-04T16:44:01.039Z",
+            "customer": {
+                "username": "user-Fae92-455413",
+                "avatar": null
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 605,
+            "customerId": 21,
+            "productId": 122,
+            "orderId": 174,
+            "title": "Secured background frame",
+            "body": "Quaerat sint autem. Porro inventore dolor maxime voluptates exercitationem reprehenderit dolore.",
+            "recommend": false,
+            "rating": 5,
+            "createdAt": "2023-08-30T11:32:12.590Z",
+            "customer": {
+                "username": "Dale82",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/491.jpg"
+            },
+            "product": {
+                "id": 122,
+                "name": "Block of butter",
+                "description": "Preserved unsalted butter churned from grolak milk. Loved by grolaks, but is probably unsafe for human consumption.",
+                "price": "1.65",
+                "stock": 620,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "box_03.png"
+            }
+        },
+        {
+            "id": 580,
+            "customerId": 19,
+            "productId": 48,
+            "orderId": 167,
+            "title": "Business-focused scalable core",
+            "body": "Asperiores non ipsum porro omnis minima cupiditate architecto. Dolorem pariatur facilis.",
+            "recommend": false,
+            "rating": 4,
+            "createdAt": "2023-08-26T02:01:34.351Z",
+            "customer": {
+                "username": "Dangelo35",
+                "avatar": "https://avatars.githubusercontent.com/u/3661467"
+            },
+            "product": {
+                "id": 48,
+                "name": "Replica Twinson corrosive railgun",
+                "description": "A toy replica of Twinson Industries' signature railgun and currently the most widely sold railgun in the Taliphus system. The weapon fires 1 metre-long streams of corrosive gel at speeds upwards of 800 metres per second, causing massive damage at the point of impact. This replica even includes some blinking lights and programmable noises that mimick the distinctive sound of the original weapon.",
+                "price": "213",
+                "stock": 162,
+                "categoryName": "Replicas",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "65.png"
+            }
+        },
+        {
+            "id": 73,
+            "customerId": 10,
+            "productId": 116,
+            "orderId": 20,
+            "title": "Sharable mobile secured line",
+            "body": "Voluptatum soluta itaque voluptatibus. Sapiente ad reprehenderit aliquam pariatur culpa quas ab molestias. Adipisci similique suscipit error ipsum.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-08-22T14:51:11.327Z",
+            "customer": {
+                "username": "Ophelia_McGlynn58",
+                "avatar": "https://avatars.githubusercontent.com/u/55441213"
+            },
+            "product": {
+                "id": 116,
+                "name": "Bootleg Ryncol (190 proof)",
+                "description": "Extremely potent Krogan liquor originally manufactured using engine coolant and industrial cleaner. Its exact composition is unknown and krogans say it \"hits aliens like ground glass\". Acidic and highly flammable, it's capable of melting through machinery, making its consumption extremely hazardous to non-krogans.",
+                "price": "26",
+                "stock": 421,
+                "categoryName": "Consumables",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "beer_01.png"
+            }
+        },
+        {
+            "id": 793,
+            "customerId": 10,
+            "productId": 146,
+            "orderId": 234,
+            "title": "Implemented tangible Graphic Interface",
+            "body": "Ducimus repellendus aspernatur odio animi dolore ratione officia reprehenderit autem.",
+            "recommend": true,
+            "rating": 0,
+            "createdAt": "2023-08-21T15:51:08.752Z",
+            "customer": {
+                "username": "Ophelia_McGlynn58",
+                "avatar": "https://avatars.githubusercontent.com/u/55441213"
+            },
+            "product": {
+                "id": 146,
+                "name": "Replica Jacob's \"Two Fer\" Maggie",
+                "description": "A toy replica of the infamous Jacob's Maggie revolver, chambered in 0.38 ammunition. The original kicks like an angry mule but packs a wallop and is known (and feared) for its reliability and effectiveness.",
+                "price": "74",
+                "stock": 215,
+                "categoryName": "Replicas",
+                "supplierName": "Novina",
+                "thumbnail": "gun_01.png"
+            }
+        },
+        {
+            "id": 986,
+            "customerId": 22,
+            "productId": 78,
+            "orderId": 298,
+            "title": "Optional system-worthy toolset",
+            "body": "Adipisci dolor officiis pariatur quasi libero. Error commodi commodi.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-08-13T22:30:43.143Z",
+            "customer": {
+                "username": "Cleve_Stokes",
+                "avatar": "https://avatars.githubusercontent.com/u/80030203"
+            },
+            "product": {
+                "id": 78,
+                "name": "Centurion Mk XIV Android Headpiece",
+                "description": "Replacement headpiece for compatible android units. This particular head is reinforced with a vanadium outer shell that sits atop a layer of integrated circuitry providing visual feedback and a heads-up display for the android. The unit houses a dual-CPU system with multiple redundancies in case of power failure of system corruption, making this an ideal unit for those who do not wish to engage in regular maintenance.",
+                "price": "2012",
+                "stock": 351,
+                "categoryName": "Cybernetics",
+                "supplierName": "Sirta Foundation",
+                "thumbnail": "12.png"
+            }
+        },
+        {
+            "id": 969,
+            "customerId": 36,
+            "productId": 135,
+            "orderId": 288,
+            "title": "Multi-channelled demand-driven infrastructure",
+            "body": "Eveniet ex quos.",
+            "recommend": false,
+            "rating": 4,
+            "createdAt": "2023-08-10T13:14:35.997Z",
+            "customer": {
+                "username": "Rosario19",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/1072.jpg"
+            },
+            "product": {
+                "id": 135,
+                "name": "Nobels Extradynamit",
+                "description": "Construction dynamite made with powdered clay and a copper percussion cap. Especially designed for construction applications.",
+                "price": "51.34",
+                "stock": 155,
+                "categoryName": "Consumables",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "dynamite_01.png"
+            }
+        },
+        {
+            "id": 478,
+            "customerId": 33,
+            "productId": 111,
+            "orderId": 136,
+            "title": "Horizontal dynamic core",
+            "body": "Architecto dolor temporibus autem fugit. Nulla sunt ratione impedit. Officiis repudiandae necessitatibus quidem consectetur.",
+            "recommend": false,
+            "rating": 4,
+            "createdAt": "2023-08-08T23:10:10.837Z",
+            "customer": {
+                "username": "Griffin.Ziemann",
+                "avatar": "https://avatars.githubusercontent.com/u/86206865"
+            },
+            "product": {
+                "id": 111,
+                "name": "Adaptive antidote",
+                "description": "Effective against various poisons, venoms, parastiic infections, synthetic pathogens and drug-resistant strains.",
+                "price": "25.82",
+                "stock": 142,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "antidote_01.png"
+            }
+        },
+        {
+            "id": 927,
+            "customerId": 3,
+            "productId": 63,
+            "orderId": 274,
+            "title": "Synergized holistic toolset",
+            "body": "Odit aspernatur iste quisquam accusamus iste consequatur esse ipsa. Accusamus architecto nulla.",
+            "recommend": false,
+            "rating": 2,
+            "createdAt": "2023-08-05T08:25:07.987Z",
+            "customer": {
+                "username": "Darron_Lubowitz",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/467.jpg"
+            },
+            "product": {
+                "id": 63,
+                "name": "Replica M-22 Eviscerator",
+                "description": "A toy replica of the Lieberschaft 2180 shotgun, or \"Eviscerator\", known for its unique ammunition generator. Where most modern firearms shave off chips or pellets from an ammunition block, the M-22 shaves off serrated metal wedges designed to fly aerodynamically. This dramatically improves its armor-piercing capabilities, and its tight grouping helps wound ballistics at longer ranges than standard shotguns. This design also violates several intergalactic weapons treaties, so the M-22 is not distributed to militaries.",
+                "price": "210",
+                "stock": 193,
+                "categoryName": "Replicas",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "88.png"
+            }
+        },
+        {
+            "id": 294,
+            "customerId": 36,
+            "productId": 131,
+            "orderId": 84,
+            "title": "Business-focused eco-centric array",
+            "body": "Esse quo cum expedita ex praesentium optio.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-07-29T13:01:49.315Z",
+            "customer": {
+                "username": "Rosario19",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/1072.jpg"
+            },
+            "product": {
+                "id": 131,
+                "name": "Whac-A-Mole club",
+                "description": "Basic wooden club constructed from cheap syntehtic materials. Prone to breakage and not suitable for real ball games.",
+                "price": "9",
+                "stock": 270,
+                "categoryName": "Junk",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "club_01.png"
+            }
+        },
+        {
+            "id": 563,
+            "customerId": 37,
+            "productId": 188,
+            "orderId": 160,
+            "title": "Stand-alone next generation task-force",
+            "body": "Impedit repellendus dicta velit eveniet esse maxime aliquam hic illum. Occaecati alias fuga.",
+            "recommend": false,
+            "rating": 0,
+            "createdAt": "2023-07-28T14:37:14.106Z",
+            "customer": {
+                "username": "Clemmie11",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/835.jpg"
+            },
+            "product": {
+                "id": 188,
+                "name": "Garden rake",
+                "description": "Raking tool with 6-tooth design, composite handle and adjustable spacing.",
+                "price": "4",
+                "stock": 64,
+                "categoryName": "Junk",
+                "supplierName": "Novina",
+                "thumbnail": "rake_01.png"
+            }
+        },
+        {
+            "id": 889,
+            "customerId": 13,
+            "productId": 112,
+            "orderId": 262,
+            "title": "Extended non-volatile policy",
+            "body": "Cum saepe deleniti qui. Culpa sint veritatis fuga sed aspernatur laudantium. Vel architecto facilis quasi.",
+            "recommend": true,
+            "rating": 1,
+            "createdAt": "2023-07-27T10:09:18.808Z",
+            "customer": {
+                "username": "Roxanne35",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/400.jpg"
+            },
+            "product": {
+                "id": 112,
+                "name": "Compact stainless steel awl",
+                "description": "Handy and versatile awl for piercing through tough leather hides, thick fabrics, thin metal sheets, and other types of material.",
+                "price": "6.62",
+                "stock": 322,
+                "categoryName": "Junk",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "awl_01.png"
+            }
+        },
+        {
+            "id": 878,
+            "customerId": 32,
+            "productId": 75,
+            "orderId": 259,
+            "title": "Mandatory cohesive encoding",
+            "body": "Dolore facere blanditiis voluptas velit nesciunt repudiandae quis eveniet.",
+            "recommend": false,
+            "rating": 1,
+            "createdAt": "2023-07-23T08:20:15.770Z",
+            "customer": {
+                "username": "Liliana30",
+                "avatar": "https://avatars.githubusercontent.com/u/71876584"
+            },
+            "product": {
+                "id": 75,
+                "name": "Compact VI Drone",
+                "description": "Designed by Cerberus, this self-learning drone serves many roles, including personal helper, communications manager, data processor, and general assistant. Powered by Cerberus's powerful AGI, it's particularly strong at pattern recognition and decision making, which allows it to excel in domestic applications as well as industrial, commercial and outdoor settings.",
+                "price": "428.26",
+                "stock": 265,
+                "categoryName": "Upgrades",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "09.png"
+            }
+        },
+        {
+            "id": 254,
+            "customerId": 15,
+            "productId": 123,
+            "orderId": 74,
+            "title": "Proactive directional hardware",
+            "body": "Consectetur sed accusamus voluptas nemo. Excepturi ipsam facilis. Sed veniam sapiente sed cumque eum facilis.",
+            "recommend": true,
+            "rating": 5,
+            "createdAt": "2023-07-22T11:03:41.614Z",
+            "customer": {
+                "username": "Amie_Harris72",
+                "avatar": "https://avatars.githubusercontent.com/u/15867914"
+            },
+            "product": {
+                "id": 123,
+                "name": "Cleaning brush",
+                "description": "Basic cleaning brush. Can be used on teeth, clothes, floors, machine parts, eyebrows, hair, and almost anything you can think of.",
+                "price": "0.82",
+                "stock": 160,
+                "categoryName": "Junk",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "brush_01.png"
+            }
+        },
+        {
+            "id": 971,
+            "customerId": 36,
+            "productId": 140,
+            "orderId": 288,
+            "title": "Adaptive actuating help-desk",
+            "body": "Eius facilis nulla. Quaerat incidunt impedit modi hic amet amet expedita.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-07-19T23:20:48.838Z",
+            "customer": {
+                "username": "Rosario19",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/1072.jpg"
+            },
+            "product": {
+                "id": 140,
+                "name": "Stainless steel hip flask",
+                "description": "Take your favourite tipple with you on chilly winter walks with this screw-top stainless steel hip flask, whether it's bourbon, single-malt, raslak or ryncol.",
+                "price": "36.67",
+                "stock": 485,
+                "categoryName": "Junk",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "flask_01.png"
+            }
+        },
+        {
+            "id": 710,
+            "customerId": 38,
+            "productId": 80,
+            "orderId": 209,
+            "title": "Upgradable 24 hour solution",
+            "body": "Sunt reiciendis ex quaerat quaerat est.",
+            "recommend": false,
+            "rating": 0,
+            "createdAt": "2023-07-15T15:22:19.600Z",
+            "customer": {
+                "username": "Carmen17",
+                "avatar": "https://avatars.githubusercontent.com/u/45833251"
+            },
+            "product": {
+                "id": 80,
+                "name": "Krogan biotic exosuit",
+                "description": "Krogan power armour fortified with a biotic barrier which can be purged to boost speed and damage output for a short duration. As a biotic-focused piece of kit, this exosuit enhances the effectiveness of various biotic abilities by interfacing directly with the user's peripheral nervous system, boosting power regeneration and biotic potency while retaining its protective benefits.",
+                "price": "382.29",
+                "stock": 233,
+                "categoryName": "Exoskeletons",
+                "supplierName": "Novina",
+                "thumbnail": "14.png"
+            }
+        },
+        {
+            "id": 515,
+            "customerId": 16,
+            "productId": 80,
+            "orderId": 147,
+            "title": "Right-sized 5th generation forecast",
+            "body": "Voluptate dolore sint illo. Sapiente laboriosam nulla sequi alias ducimus. Necessitatibus ad doloribus aspernatur.",
+            "recommend": false,
+            "rating": 5,
+            "createdAt": "2023-07-12T17:09:25.046Z",
+            "customer": {
+                "username": "Bill8",
+                "avatar": "https://avatars.githubusercontent.com/u/48611166"
+            },
+            "product": {
+                "id": 80,
+                "name": "Krogan biotic exosuit",
+                "description": "Krogan power armour fortified with a biotic barrier which can be purged to boost speed and damage output for a short duration. As a biotic-focused piece of kit, this exosuit enhances the effectiveness of various biotic abilities by interfacing directly with the user's peripheral nervous system, boosting power regeneration and biotic potency while retaining its protective benefits.",
+                "price": "382.29",
+                "stock": 233,
+                "categoryName": "Exoskeletons",
+                "supplierName": "Novina",
+                "thumbnail": "14.png"
+            }
+        },
+        {
+            "id": 67,
+            "customerId": 16,
+            "productId": 63,
+            "orderId": 19,
+            "title": "Right-sized content-based strategy",
+            "body": "Unde laboriosam laudantium suscipit ut neque animi odio.",
+            "recommend": false,
+            "rating": 5,
+            "createdAt": "2023-07-11T15:56:49.907Z",
+            "customer": {
+                "username": "Bill8",
+                "avatar": "https://avatars.githubusercontent.com/u/48611166"
+            },
+            "product": {
+                "id": 63,
+                "name": "Replica M-22 Eviscerator",
+                "description": "A toy replica of the Lieberschaft 2180 shotgun, or \"Eviscerator\", known for its unique ammunition generator. Where most modern firearms shave off chips or pellets from an ammunition block, the M-22 shaves off serrated metal wedges designed to fly aerodynamically. This dramatically improves its armor-piercing capabilities, and its tight grouping helps wound ballistics at longer ranges than standard shotguns. This design also violates several intergalactic weapons treaties, so the M-22 is not distributed to militaries.",
+                "price": "210",
+                "stock": 193,
+                "categoryName": "Replicas",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "88.png"
+            }
+        },
+        {
+            "id": 166,
+            "customerId": 16,
+            "productId": 209,
+            "orderId": 50,
+            "title": "Visionary bandwidth-monitored info-mediaries",
+            "body": "Suscipit similique eveniet. Quaerat veniam harum omnis consectetur illum.",
+            "recommend": false,
+            "rating": 1,
+            "createdAt": "2023-07-09T15:40:32.728Z",
+            "customer": {
+                "username": "Bill8",
+                "avatar": "https://avatars.githubusercontent.com/u/48611166"
+            },
+            "product": {
+                "id": 209,
+                "name": "Vanadium steel spanner",
+                "description": "Everyday tool for tightening and loosening nuts and bolts. Made with vanadium steel and measuring 13 x 15 mm.",
+                "price": "5.27",
+                "stock": 361,
+                "categoryName": "Junk",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "wrench_01.png"
+            }
+        },
+        {
+            "id": 990,
+            "customerId": 19,
+            "productId": 57,
+            "orderId": 300,
+            "title": "Team-oriented mobile local area network",
+            "body": "Atque blanditiis consequuntur modi dolore aspernatur. Explicabo dolorum recusandae magnam possimus architecto suscipit accusamus ullam. Natus hic consequatur.",
+            "recommend": false,
+            "rating": 2,
+            "createdAt": "2023-07-08T08:25:07.770Z",
+            "customer": {
+                "username": "Dangelo35",
+                "avatar": "https://avatars.githubusercontent.com/u/3661467"
+            },
+            "product": {
+                "id": 57,
+                "name": "Replica Weyland-Yutani P.649 HEL",
+                "description": "A toy replica of the UACM's second most-advanced heavy weapon after only the Hyperdyne Microburst. Only recently released by Weyland-Yutani's experimental branch, the Project 649 High-Energy-Laser (HEL) is a fully weaponised variable-charge energy weapon. Highly accurate at long range, it brings a new form of combat to the standard Heavy Weapons Platform of the UACM.",
+                "price": "142",
+                "stock": 371,
+                "categoryName": "Replicas",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "82.png"
+            }
+        },
+        {
+            "id": 366,
+            "customerId": 33,
+            "productId": 94,
+            "orderId": 102,
+            "title": "Quality-focused transitional interface",
+            "body": "Nostrum architecto iure laborum et quis corporis magnam deserunt. Eveniet nemo voluptates alias.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2023-07-06T17:35:05.229Z",
+            "customer": {
+                "username": "Griffin.Ziemann",
+                "avatar": "https://avatars.githubusercontent.com/u/86206865"
+            },
+            "product": {
+                "id": 94,
+                "name": "Sentinel Rune",
+                "description": "Thought to originate in Exultia, this ancient rune is imbued with Argent Energy and had initially been kept in Nekravol Museum until its acquisition by and delivery to the Taliphus black markets in 2377, where it is now sold as part of the ultra rare collection of runes and artefacts representing important points in history. The exact story behind this particular sentinel rune is unknown, but it is thought to be related to the intense battle at Urdak between the loyalist sentinels and the depraved forces of Hell.",
+                "price": "4000",
+                "stock": 13,
+                "categoryName": "Prototypes",
+                "supplierName": "Novina",
+                "thumbnail": "56.png"
+            }
+        },
+        {
+            "id": 372,
+            "customerId": 38,
+            "productId": 136,
+            "orderId": 104,
+            "title": "Monitored mobile frame",
+            "body": "Delectus numquam enim ex cum tempora quos occaecati.",
+            "recommend": true,
+            "rating": 3,
+            "createdAt": "2023-07-04T02:11:52.687Z",
+            "customer": {
+                "username": "Carmen17",
+                "avatar": "https://avatars.githubusercontent.com/u/45833251"
+            },
+            "product": {
+                "id": 136,
+                "name": "Extinguisher",
+                "description": "Dry powwder fire extinguisher especially suited for mixed fire risk environments, making it a good all-rounder for different types of fires. Also effective agaisnt methane, propane, hydrogen and natural gas.",
+                "price": "32",
+                "stock": 281,
+                "categoryName": "Prototypes",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "extinguisher_01.png"
+            }
+        }
+    ]
+}

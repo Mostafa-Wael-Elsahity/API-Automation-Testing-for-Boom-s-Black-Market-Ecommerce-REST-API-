@@ -1,0 +1,279 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:52 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AEl0l_wnAiCKbJL4cZrHQfqdxWobPlgEt.ACfdo6rQ3VSo91nxPLx16VAcJD3nwkoJx%2F1eBzuRYGo; Path=/; Expires=Mon, 12 Jan 2026 21:28:52 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4hvrb-1765661332403-d178ee108155
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:52 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AEl0l_wnAiCKbJL4cZrHQfqdxWobPlgEt.ACfdo6rQ3VSo91nxPLx16VAcJD3nwkoJx%2F1eBzuRYGo; Path=/; Expires=Mon, 12 Jan 2026 21:28:52 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4hvrb-1765661332403-d178ee108155
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:52 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AEl0l_wnAiCKbJL4cZrHQfqdxWobPlgEt.ACfdo6rQ3VSo91nxPLx16VAcJD3nwkoJx%2F1eBzuRYGo; Path=/; Expires=Mon, 12 Jan 2026 21:28:52 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4hvrb-1765661332403-d178ee108155
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 643
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:53 GMT
+Etag: W/"283-w46x5PrsoQqDBooB+SVJJ5Yh9tk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765661332536-fdc7baea0480
+
+{
+    "newAddress": {
+        "id": 1555,
+        "addressLine1": "58158 Daugherty Junction",
+        "addressLine2": "Suite 287",
+        "city": "West Elsyville",
+        "county": "South Dakota",
+        "postcode": "00381-4768"
+    },
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "password": "$2b$10$OgmFeXgZo6zbRZnOvjXA5utW6SAF5CIfUfHsVEaFeleR3XneyUIge",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": 1555,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1555,
+            "addressLine1": "58158 Daugherty Junction",
+            "addressLine2": "Suite 287",
+            "city": "West Elsyville",
+            "county": "South Dakota",
+            "postcode": "00381-4768"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 643
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:53 GMT
+Etag: W/"283-w46x5PrsoQqDBooB+SVJJ5Yh9tk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765661332536-fdc7baea0480
+
+{
+    "newAddress": {
+        "id": 1555,
+        "addressLine1": "58158 Daugherty Junction",
+        "addressLine2": "Suite 287",
+        "city": "West Elsyville",
+        "county": "South Dakota",
+        "postcode": "00381-4768"
+    },
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "password": "$2b$10$OgmFeXgZo6zbRZnOvjXA5utW6SAF5CIfUfHsVEaFeleR3XneyUIge",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": 1555,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1555,
+            "addressLine1": "58158 Daugherty Junction",
+            "addressLine2": "Suite 287",
+            "city": "West Elsyville",
+            "county": "South Dakota",
+            "postcode": "00381-4768"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 643
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:53 GMT
+Etag: W/"283-w46x5PrsoQqDBooB+SVJJ5Yh9tk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765661332536-fdc7baea0480
+
+{
+    "newAddress": {
+        "id": 1555,
+        "addressLine1": "58158 Daugherty Junction",
+        "addressLine2": "Suite 287",
+        "city": "West Elsyville",
+        "county": "South Dakota",
+        "postcode": "00381-4768"
+    },
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "password": "$2b$10$OgmFeXgZo6zbRZnOvjXA5utW6SAF5CIfUfHsVEaFeleR3XneyUIge",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": 1555,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1555,
+            "addressLine1": "58158 Daugherty Junction",
+            "addressLine2": "Suite 287",
+            "city": "West Elsyville",
+            "county": "South Dakota",
+            "postcode": "00381-4768"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 11
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:53 GMT
+Etag: W/"b-JhGfHnhuObE/jm2a3naJgm/D404"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xvbwb-1765661332783-ada9d4b98f1c
+
+{
+    "cart": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 11
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:53 GMT
+Etag: W/"b-JhGfHnhuObE/jm2a3naJgm/D404"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xvbwb-1765661332783-ada9d4b98f1c
+
+{
+    "cart": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 11
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:53 GMT
+Etag: W/"b-JhGfHnhuObE/jm2a3naJgm/D404"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xvbwb-1765661332783-ada9d4b98f1c
+
+{
+    "cart": [
+        
+    ]
+}

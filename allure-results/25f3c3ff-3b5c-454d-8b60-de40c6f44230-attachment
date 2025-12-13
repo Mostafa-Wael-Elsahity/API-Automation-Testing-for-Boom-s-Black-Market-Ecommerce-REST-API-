@@ -1,0 +1,237 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/312/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=312
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A_ONGWbZl8iwKikuUUXth11YE4Vr9bctb.P%2FPz%2Fz2br%2Bxx4U7dLtk3DkyXJ4a%2F0uP7yEItlg%2BUYIA;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "6635 Carter Ramp",
+        "addressLine2": "Apt. 927",
+        "city": "Metzburgh",
+        "county": "Oregon",
+        "postcode": "67344-5946"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/312/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=312
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A_ONGWbZl8iwKikuUUXth11YE4Vr9bctb.P%2FPz%2Fz2br%2Bxx4U7dLtk3DkyXJ4a%2F0uP7yEItlg%2BUYIA;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "6635 Carter Ramp",
+        "addressLine2": "Apt. 927",
+        "city": "Metzburgh",
+        "county": "Oregon",
+        "postcode": "67344-5946"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/312/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=312
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A_ONGWbZl8iwKikuUUXth11YE4Vr9bctb.P%2FPz%2Fz2br%2Bxx4U7dLtk3DkyXJ4a%2F0uP7yEItlg%2BUYIA;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "6635 Carter Ramp",
+        "addressLine2": "Apt. 927",
+        "city": "Metzburgh",
+        "county": "Oregon",
+        "postcode": "67344-5946"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/312/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=312
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AXD7B23hPo52LW9mp2lHUOvo4gE1qCVuI.Xz9IaE%2BebNXqoRiBHwJ3tOiW6aun1NaloEZv%2BwJGwBk;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "19253 Eleanore Fork",
+        "addressLine2": "Apt. 641",
+        "city": "New Kendrickchester",
+        "county": "South Dakota",
+        "postcode": "05729"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "7873 Margit Union",
+        "addressLine2": "Apt. 902",
+        "city": "Lake Stacyhaven",
+        "county": "Oregon",
+        "postcode": "59168-4635"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/312/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=312
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AXD7B23hPo52LW9mp2lHUOvo4gE1qCVuI.Xz9IaE%2BebNXqoRiBHwJ3tOiW6aun1NaloEZv%2BwJGwBk;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "19253 Eleanore Fork",
+        "addressLine2": "Apt. 641",
+        "city": "New Kendrickchester",
+        "county": "South Dakota",
+        "postcode": "05729"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "7873 Margit Union",
+        "addressLine2": "Apt. 902",
+        "city": "Lake Stacyhaven",
+        "county": "Oregon",
+        "postcode": "59168-4635"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/312/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=312
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AXD7B23hPo52LW9mp2lHUOvo4gE1qCVuI.Xz9IaE%2BebNXqoRiBHwJ3tOiW6aun1NaloEZv%2BwJGwBk;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "19253 Eleanore Fork",
+        "addressLine2": "Apt. 641",
+        "city": "New Kendrickchester",
+        "county": "South Dakota",
+        "postcode": "05729"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "7873 Margit Union",
+        "addressLine2": "Apt. 902",
+        "city": "Lake Stacyhaven",
+        "county": "Oregon",
+        "postcode": "59168-4635"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

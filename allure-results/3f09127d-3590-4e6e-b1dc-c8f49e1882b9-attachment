@@ -1,0 +1,78 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/332/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AtW5WlBjss-OlKnhj9gFIWJ5Ya8OjFXCr.0cpwma7UZ9xf4dV62gF8ARFfpd3PTVkzQdO14BQvR1E;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "9337 Labadie Throughway",
+        "addressLine2": "Suite 825",
+        "city": "Darleneborough",
+        "county": "Maryland",
+        "postcode": "77189"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "783 Kertzmann Oval",
+        "addressLine2": "Apt. 701",
+        "city": "South Shannanhaven",
+        "county": "South Dakota",
+        "postcode": "37666-4976"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/332/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AtW5WlBjss-OlKnhj9gFIWJ5Ya8OjFXCr.0cpwma7UZ9xf4dV62gF8ARFfpd3PTVkzQdO14BQvR1E;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "9337 Labadie Throughway",
+        "addressLine2": "Suite 825",
+        "city": "Darleneborough",
+        "county": "Maryland",
+        "postcode": "77189"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "783 Kertzmann Oval",
+        "addressLine2": "Apt. 701",
+        "city": "South Shannanhaven",
+        "county": "South Dakota",
+        "postcode": "37666-4976"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

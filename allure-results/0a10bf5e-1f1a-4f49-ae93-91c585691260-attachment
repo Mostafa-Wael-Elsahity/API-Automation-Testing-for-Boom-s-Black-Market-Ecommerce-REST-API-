@@ -1,0 +1,81 @@
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/700
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/700
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/700
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders/740
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+				orderId=740
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ap0h6zX6BnChJ6r9RpZc8l-bTDAHyFGAm.3GcCmZbLbxeqDh%2FlJ5T27fdOPk2%2Fj4b9bcphUPD%2BeGY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders/740
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+				orderId=740
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ap0h6zX6BnChJ6r9RpZc8l-bTDAHyFGAm.3GcCmZbLbxeqDh%2FlJ5T27fdOPk2%2Fj4b9bcphUPD%2BeGY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders/740
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+				orderId=740
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ap0h6zX6BnChJ6r9RpZc8l-bTDAHyFGAm.3GcCmZbLbxeqDh%2FlJ5T27fdOPk2%2Fj4b9bcphUPD%2BeGY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

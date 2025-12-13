@@ -1,0 +1,69 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:39 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AtZ4q5cOz8-NRSwv551kyXh3CSeQdEgJQ.TsLhJ2nAPhlmdYnnhs3vsanbvIEXVl9%2BRWimudERLMU; Path=/; Expires=Mon, 12 Jan 2026 21:20:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6kj46-1765660839502-3e0b58d37120
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 67
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:40 GMT
+Etag: W/"43-mWD3Katkq8OHNSUExDCdJBNxr5M"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::n9mjk-1765660839940-b448804766e3
+
+{
+    "error": {
+        "status": 400,
+        "info": "Argument `city` must not be null."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:40 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::pq455-1765660839971-f23ae6c7add4
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

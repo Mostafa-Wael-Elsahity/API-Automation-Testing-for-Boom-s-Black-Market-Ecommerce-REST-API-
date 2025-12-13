@@ -1,0 +1,1 @@
+{"uuid":"d944a8c0-273d-48f1-bd4c-66d504f1f708","name":"Sanity Test Suite","children":["affb7351-41d7-42fe-bbfe-2c2532388067"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1765661308897,"stop":1765661308897}],"afters":[],"start":1765661308897,"stop":1765661331051}

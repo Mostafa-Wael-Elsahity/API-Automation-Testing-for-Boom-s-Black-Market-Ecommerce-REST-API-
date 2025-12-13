@@ -1,0 +1,110 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 746
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:53 GMT
+Etag: W/"2ea-lUFdB98Bo2aR3MnYOrBPLnvOCww"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nm4pv-1765660492334-0e1d9ac5384e
+
+{
+    "id": 764,
+    "customerId": 328,
+    "billingAddressId": 1072,
+    "shippingAddressId": 1074,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:14:52.858Z",
+    "billingAddress": {
+        "id": 1072,
+        "addressLine1": "793 Cassi Radial",
+        "addressLine2": "Suite 102",
+        "city": "Lake Dionnetown",
+        "county": "Utah",
+        "postcode": "96145"
+    },
+    "shippingAddress": {
+        "id": 1074,
+        "addressLine1": "75176 Carlos Squares",
+        "addressLine2": "Apt. 932",
+        "city": "Eddaborough",
+        "county": "Utah",
+        "postcode": "28151-7380"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 11,
+                "name": "Nailgun rounds",
+                "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                "price": "14.87",
+                "stock": 5,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "45.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 754
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:53 GMT
+Etag: W/"2f2-gXlVZiuF9v2kBXpt91n6RPtqz/w"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::76wx5-1765660492407-fe962985381e
+
+{
+    "id": 765,
+    "customerId": 328,
+    "billingAddressId": 1073,
+    "shippingAddressId": 1075,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:14:52.922Z",
+    "billingAddress": {
+        "id": 1073,
+        "addressLine1": "905 Lindsey Islands",
+        "addressLine2": "Suite 578",
+        "city": "South Lavona",
+        "county": "Rhode Island",
+        "postcode": "10665"
+    },
+    "shippingAddress": {
+        "id": 1075,
+        "addressLine1": "04952 Mendy Flat",
+        "addressLine2": "Apt. 659",
+        "city": "Osinskifurt",
+        "county": "Delaware",
+        "postcode": "02942-5255"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 11,
+                "name": "Nailgun rounds",
+                "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                "price": "14.87",
+                "stock": 5,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "45.png"
+            }
+        }
+    ]
+}

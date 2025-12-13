@@ -1,0 +1,104 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/316/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=316
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AWKZoLmAVW0wviG-0cyIaahJXaPdcTr1s.ZStbuSP8TraYjD6GjKSE3JyV2n3I14uEwJ4Bep5uNRg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6593 Tillman Island",
+        "addressLine2": "Apt. 452",
+        "city": "Joshuaton",
+        "county": "Tennessee",
+        "postcode": "77305-5875"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "96314 Padberg Field",
+        "addressLine2": "Suite 344",
+        "city": "Lake Dawn",
+        "county": "Maryland",
+        "postcode": "56793"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 8,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/316/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=316
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AVJr0x-ZA4ZAnDmBCZO1JbGrv-5cGDxLn.Zc%2BDc2VgbT5clJrEoJCdTiQrOC3YsM3%2FK600DTQ5ZIk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "68594 Lockman Gateway",
+        "addressLine2": "Apt. 637",
+        "city": "East Fredmouth",
+        "county": "Wisconsin",
+        "postcode": "65492"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "147 Shirley Viaduct",
+        "addressLine2": "Suite 765",
+        "city": "Janaymouth",
+        "county": "New Mexico",
+        "postcode": "00276"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 8,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AVJr0x-ZA4ZAnDmBCZO1JbGrv-5cGDxLn.Zc%2BDc2VgbT5clJrEoJCdTiQrOC3YsM3%2FK600DTQ5ZIk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 316,
+    "productId": 8,
+    "orderId": 727,
+    "title": "Repellat dolore nulla temporibus et occaecati quia.",
+    "body": "Rerum magni corrupti. Earum voluptas dicta quasi aut voluptatem consectetur. Occaecati itaque quaerat nisi.",
+    "recommend": false,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

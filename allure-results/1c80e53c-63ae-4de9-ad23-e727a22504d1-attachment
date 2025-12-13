@@ -1,0 +1,435 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 764
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:06 GMT
+Etag: W/"2fc-hFUvttelmMm5BaNRdQMPgiid7ZE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q788z-1765660325863-1ac966931231
+
+{
+    "newAddress": {
+        "id": 1011,
+        "addressLine1": "6228 Marcelle Cliff",
+        "addressLine2": "Suite 750",
+        "city": "New Andersonborough",
+        "county": "Indiana",
+        "postcode": "09715"
+    },
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "password": "$2b$10$rw6xJ0mwtoSlDrpyOHnaheOKJOU4.PNaihpCoMbH/0JtWh4aXTOUW",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": 1011,
+        "shippingAddressId": 1010,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1011,
+            "addressLine1": "6228 Marcelle Cliff",
+            "addressLine2": "Suite 750",
+            "city": "New Andersonborough",
+            "county": "Indiana",
+            "postcode": "09715"
+        },
+        "shippingAddress": {
+            "id": 1010,
+            "addressLine1": "2249 Luigi Orchard",
+            "addressLine2": "Apt. 925",
+            "city": "Loviestad",
+            "county": "Delaware",
+            "postcode": "04388"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 764
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:06 GMT
+Etag: W/"2fc-hFUvttelmMm5BaNRdQMPgiid7ZE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q788z-1765660325863-1ac966931231
+
+{
+    "newAddress": {
+        "id": 1011,
+        "addressLine1": "6228 Marcelle Cliff",
+        "addressLine2": "Suite 750",
+        "city": "New Andersonborough",
+        "county": "Indiana",
+        "postcode": "09715"
+    },
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "password": "$2b$10$rw6xJ0mwtoSlDrpyOHnaheOKJOU4.PNaihpCoMbH/0JtWh4aXTOUW",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": 1011,
+        "shippingAddressId": 1010,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1011,
+            "addressLine1": "6228 Marcelle Cliff",
+            "addressLine2": "Suite 750",
+            "city": "New Andersonborough",
+            "county": "Indiana",
+            "postcode": "09715"
+        },
+        "shippingAddress": {
+            "id": 1010,
+            "addressLine1": "2249 Luigi Orchard",
+            "addressLine2": "Apt. 925",
+            "city": "Loviestad",
+            "county": "Delaware",
+            "postcode": "04388"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 764
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:06 GMT
+Etag: W/"2fc-hFUvttelmMm5BaNRdQMPgiid7ZE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q788z-1765660325863-1ac966931231
+
+{
+    "newAddress": {
+        "id": 1011,
+        "addressLine1": "6228 Marcelle Cliff",
+        "addressLine2": "Suite 750",
+        "city": "New Andersonborough",
+        "county": "Indiana",
+        "postcode": "09715"
+    },
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "password": "$2b$10$rw6xJ0mwtoSlDrpyOHnaheOKJOU4.PNaihpCoMbH/0JtWh4aXTOUW",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": 1011,
+        "shippingAddressId": 1010,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1011,
+            "addressLine1": "6228 Marcelle Cliff",
+            "addressLine2": "Suite 750",
+            "city": "New Andersonborough",
+            "county": "Indiana",
+            "postcode": "09715"
+        },
+        "shippingAddress": {
+            "id": 1010,
+            "addressLine1": "2249 Luigi Orchard",
+            "addressLine2": "Apt. 925",
+            "city": "Loviestad",
+            "county": "Delaware",
+            "postcode": "04388"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:06 GMT
+Etag: W/"f8-ESdkGbzE235j2AkvpiF+KW36g1k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AsrI_RPVLrr2nII2DtbqhKO5mdqScUrzu.01Bkzb4kzdPhAvZAwJWZMQjJeRkpSsDEH4%2FFwdH5tUs; Path=/; Expires=Mon, 12 Jan 2026 21:12:06 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r6f8x-1765660326100-f343cdde6fe1
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1010,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:06 GMT
+Etag: W/"f8-ESdkGbzE235j2AkvpiF+KW36g1k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AsrI_RPVLrr2nII2DtbqhKO5mdqScUrzu.01Bkzb4kzdPhAvZAwJWZMQjJeRkpSsDEH4%2FFwdH5tUs; Path=/; Expires=Mon, 12 Jan 2026 21:12:06 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r6f8x-1765660326100-f343cdde6fe1
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1010,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:06 GMT
+Etag: W/"f8-ESdkGbzE235j2AkvpiF+KW36g1k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AsrI_RPVLrr2nII2DtbqhKO5mdqScUrzu.01Bkzb4kzdPhAvZAwJWZMQjJeRkpSsDEH4%2FFwdH5tUs; Path=/; Expires=Mon, 12 Jan 2026 21:12:06 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r6f8x-1765660326100-f343cdde6fe1
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1010,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:06 GMT
+Etag: W/"f8-ESdkGbzE235j2AkvpiF+KW36g1k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AUZ-RDiYGrl7ydXRoOTMhSiFxyd3XR7jv.Bappvvp1rC7vceHMQLTGeflFaKgtIEUIsbd44sebVQE; Path=/; Expires=Mon, 12 Jan 2026 21:12:06 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5trh2-1765660326100-e03abac0832b
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1010,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:06 GMT
+Etag: W/"f8-ESdkGbzE235j2AkvpiF+KW36g1k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AUZ-RDiYGrl7ydXRoOTMhSiFxyd3XR7jv.Bappvvp1rC7vceHMQLTGeflFaKgtIEUIsbd44sebVQE; Path=/; Expires=Mon, 12 Jan 2026 21:12:06 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5trh2-1765660326100-e03abac0832b
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1010,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:06 GMT
+Etag: W/"f8-ESdkGbzE235j2AkvpiF+KW36g1k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AUZ-RDiYGrl7ydXRoOTMhSiFxyd3XR7jv.Bappvvp1rC7vceHMQLTGeflFaKgtIEUIsbd44sebVQE; Path=/; Expires=Mon, 12 Jan 2026 21:12:06 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5trh2-1765660326100-e03abac0832b
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1010,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 382
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:07 GMT
+Etag: W/"17e-rilHrm5N6BRRr6G5xVUO25iuCAI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::96kvh-1765660326719-8d690a6785bc
+
+{
+    "wishlist": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 382
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:07 GMT
+Etag: W/"17e-rilHrm5N6BRRr6G5xVUO25iuCAI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::96kvh-1765660326719-8d690a6785bc
+
+{
+    "wishlist": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 382
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:07 GMT
+Etag: W/"17e-rilHrm5N6BRRr6G5xVUO25iuCAI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::96kvh-1765660326719-8d690a6785bc
+
+{
+    "wishlist": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}

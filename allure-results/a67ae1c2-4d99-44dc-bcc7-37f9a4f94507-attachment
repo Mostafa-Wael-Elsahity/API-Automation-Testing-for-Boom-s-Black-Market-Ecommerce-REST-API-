@@ -1,0 +1,126 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products?supplier=Ferrous%20Corp&limit=10&orderBy=id&page=1&maxPrice=10000.0&category=Consumables&order=asc
+Proxy:			<none>
+Request params:	<none>
+Query params:	supplier=Ferrous Corp
+				limit=10
+				orderBy=id
+				page=1
+				maxPrice=10000.0
+				category=Consumables
+				order=asc
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products?supplier=Ferrous%20Corp&limit=10&orderBy=id&page=1&maxPrice=10000.0&category=Consumables&order=asc
+Proxy:			<none>
+Request params:	<none>
+Query params:	supplier=Ferrous Corp
+				limit=10
+				orderBy=id
+				page=1
+				maxPrice=10000.0
+				category=Consumables
+				order=asc
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products?supplier=Ferrous%20Corp&limit=10&orderBy=id&page=1&maxPrice=10000.0&category=Consumables&order=asc
+Proxy:			<none>
+Request params:	<none>
+Query params:	supplier=Ferrous Corp
+				limit=10
+				orderBy=id
+				page=1
+				maxPrice=10000.0
+				category=Consumables
+				order=asc
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AEstYE7cRvdonjS1tljHe5F8dUm1XBq9L.TgzcZDmvVOi3SOWrToZuB9vw89WfbGbHRnAbZzVigU8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "65619 Edgar Estate",
+        "addressLine2": "Apt. 814",
+        "city": "West Mervinmouth",
+        "county": "Arizona",
+        "postcode": "47596"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AEstYE7cRvdonjS1tljHe5F8dUm1XBq9L.TgzcZDmvVOi3SOWrToZuB9vw89WfbGbHRnAbZzVigU8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "65619 Edgar Estate",
+        "addressLine2": "Apt. 814",
+        "city": "West Mervinmouth",
+        "county": "Arizona",
+        "postcode": "47596"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AEstYE7cRvdonjS1tljHe5F8dUm1XBq9L.TgzcZDmvVOi3SOWrToZuB9vw89WfbGbHRnAbZzVigU8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "65619 Edgar Estate",
+        "addressLine2": "Apt. 814",
+        "city": "West Mervinmouth",
+        "county": "Arizona",
+        "postcode": "47596"
+    }
+}

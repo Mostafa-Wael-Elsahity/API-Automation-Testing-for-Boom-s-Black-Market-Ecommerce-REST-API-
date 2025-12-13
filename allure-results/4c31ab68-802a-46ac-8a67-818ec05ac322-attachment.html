@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/342/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;89432 Abshire Squares&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 701&quot;,
+        &quot;city&quot;: &quot;East Shirlymouth&quot;,
+        &quot;county&quot;: &quot;Oklahoma&quot;,
+        &quot;postcode&quot;: &quot;73001&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;392 Wehner Extension&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 039&quot;,
+        &quot;city&quot;: &quot;Kozeybury&quot;,
+        &quot;county&quot;: &quot;Kansas&quot;,
+        &quot;postcode&quot;: &quot;04058&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 12,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A84r0kaxOVwWxkxl9KBBL6XVfajbOz4GI.WNK4HB6LH0i%2Fnq90StYHIdN3rY%2B9aoT%2F%2BysurfP%2FKSA</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/342/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A84r0kaxOVwWxkxl9KBBL6XVfajbOz4GI.WNK4HB6LH0i%2Fnq90StYHIdN3rY%2B9aoT%2F%2BysurfP%2FKSA&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;89432 Abshire Squares&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 701&quot;,
+        &quot;city&quot;: &quot;East Shirlymouth&quot;,
+        &quot;county&quot;: &quot;Oklahoma&quot;,
+        &quot;postcode&quot;: &quot;73001&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;392 Wehner Extension&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 039&quot;,
+        &quot;city&quot;: &quot;Kozeybury&quot;,
+        &quot;county&quot;: &quot;Kansas&quot;,
+        &quot;postcode&quot;: &quot;04058&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 12,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

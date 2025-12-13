@@ -1,0 +1,60 @@
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:17 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::94t9k-1765659497588-9eb0f3dd0117
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:17 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::94t9k-1765659497588-9eb0f3dd0117
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:17 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::94t9k-1765659497588-9eb0f3dd0117
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

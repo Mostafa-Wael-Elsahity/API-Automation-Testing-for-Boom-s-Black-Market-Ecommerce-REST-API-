@@ -1,0 +1,65 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 146
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:47 GMT
+Etag: W/"92-jzABct4ZEDgPPyUJUtLCgM9NNjw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Aze6bPua3cjkH-VM8h7zFMYnVHRaAwFBB.IYXYKqvumQg%2FjESnjatrp5bvMIb0SRWh1aRsC2H%2BZsY; Path=/; Expires=Mon, 12 Jan 2026 21:17:47 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::djl89-1765660667277-402dd7c7a42d
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 349,
+        "name": "Wade Huel DVM",
+        "username": "alexnes",
+        "email": "wilma.schaefer@hotmail.com"
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:47 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AVxYhl_jKsGmwp8UmE5aQSoAK9rzSa4iL.2KZUyYs3%2FfTrPBwVcXyEOtqoGVtsDSEJb%2FnhxDlA2lE; Path=/; Expires=Mon, 12 Jan 2026 21:17:47 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9wm22-1765660667854-f9f656cfaa39
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:47 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ldl5x-1765660667817-658e877a22b9
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

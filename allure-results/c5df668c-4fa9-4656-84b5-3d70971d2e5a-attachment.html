@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/364/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;458 Bruna Square&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 572&quot;,
+        &quot;city&quot;: &quot;Schoenbury&quot;,
+        &quot;county&quot;: &quot;New Jersey&quot;,
+        &quot;postcode&quot;: &quot;70212&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;4738 Irina Turnpike&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 499&quot;,
+        &quot;city&quot;: &quot;New Valorie&quot;,
+        &quot;county&quot;: &quot;Alabama&quot;,
+        &quot;postcode&quot;: &quot;85250&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AiyYhupiRVgswwyWRvmLVhTlFZLNLf7r2.1c8FN2nkFZGWQ74HU%2F7NmWJBtnCQYDOkBCbzOOtdj%2FE</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/364/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AiyYhupiRVgswwyWRvmLVhTlFZLNLf7r2.1c8FN2nkFZGWQ74HU%2F7NmWJBtnCQYDOkBCbzOOtdj%2FE&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;458 Bruna Square&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 572&quot;,
+        &quot;city&quot;: &quot;Schoenbury&quot;,
+        &quot;county&quot;: &quot;New Jersey&quot;,
+        &quot;postcode&quot;: &quot;70212&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;4738 Irina Turnpike&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 499&quot;,
+        &quot;city&quot;: &quot;New Valorie&quot;,
+        &quot;county&quot;: &quot;Alabama&quot;,
+        &quot;postcode&quot;: &quot;85250&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

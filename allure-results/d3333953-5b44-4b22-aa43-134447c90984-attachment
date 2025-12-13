@@ -1,0 +1,95 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/344/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=344
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AUzfD9mqsUhVTkP1wIzSZdVJ-UCH1bKvX.WwNKieWtVTpfLZj213LQtCCo4F0QOS6o4w1OJoJqSa4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "93814 Marco Pines",
+        "addressLine2": "Suite 158",
+        "city": "West Mafalda",
+        "county": "Arizona",
+        "postcode": "68596"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "1580 Bruen Dam",
+        "addressLine2": "Suite 959",
+        "city": "Miraton",
+        "county": "South Dakota",
+        "postcode": "73334"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/344/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=344
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AlNc2tMqWA88S_SWB_KzsAyXzWr23KnxD.k3PxqyY7blmu3uBYnZTtbfvZEHTLqfdcke6ZRaoEXXo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "20869 Roberts Knoll",
+        "addressLine2": "Suite 038",
+        "city": "Melisafort",
+        "county": "New Mexico",
+        "postcode": "13888-3912"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "66148 Duncan Club",
+        "addressLine2": "Apt. 692",
+        "city": "Gerholdborough",
+        "county": "Oklahoma",
+        "postcode": "11636"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

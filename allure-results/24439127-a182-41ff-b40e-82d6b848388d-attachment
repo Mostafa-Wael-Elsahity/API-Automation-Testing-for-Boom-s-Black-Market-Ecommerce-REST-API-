@@ -1,0 +1,168 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/342/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=342
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AortfWyXZP3HnsSSf3j_DyofeXziAuO5X.Dj6TFtbNcY7m059Y0HdzUtW%2F694q1s0WVMGJs%2BRh1x8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "21106 Reilly Mill",
+        "addressLine2": "Apt. 797",
+        "city": "West Austin",
+        "county": "Nebraska",
+        "postcode": "95767"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "119 Vandervort Mall",
+        "addressLine2": "Suite 982",
+        "city": "North Patiencefurt",
+        "county": "Texas",
+        "postcode": "84380-7728"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 12,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/342/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=342
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AortfWyXZP3HnsSSf3j_DyofeXziAuO5X.Dj6TFtbNcY7m059Y0HdzUtW%2F694q1s0WVMGJs%2BRh1x8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "21106 Reilly Mill",
+        "addressLine2": "Apt. 797",
+        "city": "West Austin",
+        "county": "Nebraska",
+        "postcode": "95767"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "119 Vandervort Mall",
+        "addressLine2": "Suite 982",
+        "city": "North Patiencefurt",
+        "county": "Texas",
+        "postcode": "84380-7728"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 12,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/342/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=342
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AortfWyXZP3HnsSSf3j_DyofeXziAuO5X.Dj6TFtbNcY7m059Y0HdzUtW%2F694q1s0WVMGJs%2BRh1x8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "21106 Reilly Mill",
+        "addressLine2": "Apt. 797",
+        "city": "West Austin",
+        "county": "Nebraska",
+        "postcode": "95767"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "119 Vandervort Mall",
+        "addressLine2": "Suite 982",
+        "city": "North Patiencefurt",
+        "county": "Texas",
+        "postcode": "84380-7728"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 12,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

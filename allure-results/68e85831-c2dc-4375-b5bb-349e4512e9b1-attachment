@@ -1,0 +1,246 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/374/addresses/1339?identity=shippingAddressId
+Proxy:			<none>
+Request params:	<none>
+Query params:	identity=shippingAddressId
+Form params:	<none>
+Path params:	customerId=374
+				addressId=1339
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AX_D5Z1hZDMNivg5f5MQLlgLjjK1u7dbH.Xj9cYgpbsPUazIgvKThh6wznrvx%2BJi1%2FGSR%2F%2Bh%2BbhGE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/374/addresses/1340?identity=billingAddressId
+Proxy:			<none>
+Request params:	<none>
+Query params:	identity=billingAddressId
+Form params:	<none>
+Path params:	customerId=374
+				addressId=1340
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AnOKSnTnW3KuUTjEkQHKzjNGeZ5WtjKPl.SUbmG49f3TMfAH2%2FbBE%2F86SDHMPUBWBDlDC89AvTtw4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/374/addresses/1339?identity=shippingAddressId
+Proxy:			<none>
+Request params:	<none>
+Query params:	identity=shippingAddressId
+Form params:	<none>
+Path params:	customerId=374
+				addressId=1339
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AX_D5Z1hZDMNivg5f5MQLlgLjjK1u7dbH.Xj9cYgpbsPUazIgvKThh6wznrvx%2BJi1%2FGSR%2F%2Bh%2BbhGE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/374/addresses/1340?identity=billingAddressId
+Proxy:			<none>
+Request params:	<none>
+Query params:	identity=billingAddressId
+Form params:	<none>
+Path params:	customerId=374
+				addressId=1340
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AnOKSnTnW3KuUTjEkQHKzjNGeZ5WtjKPl.SUbmG49f3TMfAH2%2FbBE%2F86SDHMPUBWBDlDC89AvTtw4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AAX1eJ0cmN4bFqgcOh5BLps1IYtj95cPe.HPUKHM6mKdBCaqjwbKoCJH%2BKFL%2BZHfLcV1bem%2F275ME;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "3554 Kristian Ramp",
+        "addressLine2": "Suite 490",
+        "city": "North Darrickchester",
+        "county": "Vermont",
+        "postcode": "68765-7051"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "388 Malik Drives",
+        "addressLine2": "Suite 001",
+        "city": "Port Tama",
+        "county": "South Carolina",
+        "postcode": "06940-2738"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Au27OPNtCCxUz2dM6AIy-qDhNNx16FGjz.V2bssEl9NSg0vwF7DCYexagxkq57OfTbHBlKYKQgXJ8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "9686 Rowe Summit",
+        "addressLine2": "Apt. 872",
+        "city": "Port Markusstad",
+        "county": "South Carolina",
+        "postcode": "10801"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "6940 Predovic Green",
+        "addressLine2": "Apt. 461",
+        "city": "Marquardtstad",
+        "county": "Ohio",
+        "postcode": "33176"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AAX1eJ0cmN4bFqgcOh5BLps1IYtj95cPe.HPUKHM6mKdBCaqjwbKoCJH%2BKFL%2BZHfLcV1bem%2F275ME;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "3554 Kristian Ramp",
+        "addressLine2": "Suite 490",
+        "city": "North Darrickchester",
+        "county": "Vermont",
+        "postcode": "68765-7051"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "388 Malik Drives",
+        "addressLine2": "Suite 001",
+        "city": "Port Tama",
+        "county": "South Carolina",
+        "postcode": "06940-2738"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Au27OPNtCCxUz2dM6AIy-qDhNNx16FGjz.V2bssEl9NSg0vwF7DCYexagxkq57OfTbHBlKYKQgXJ8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "9686 Rowe Summit",
+        "addressLine2": "Apt. 872",
+        "city": "Port Markusstad",
+        "county": "South Carolina",
+        "postcode": "10801"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "6940 Predovic Green",
+        "addressLine2": "Apt. 461",
+        "city": "Marquardtstad",
+        "county": "Ohio",
+        "postcode": "33176"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

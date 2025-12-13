@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/384/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;204 Rickie Ramp&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 341&quot;,
+        &quot;city&quot;: &quot;Alenastad&quot;,
+        &quot;county&quot;: &quot;Arkansas&quot;,
+        &quot;postcode&quot;: &quot;87408-9056&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;05869 Shelia Keys&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 268&quot;,
+        &quot;city&quot;: &quot;Greenholtton&quot;,
+        &quot;county&quot;: &quot;Ohio&quot;,
+        &quot;postcode&quot;: &quot;66942-5174&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AINEeVC-kAohkZ99diHfJ2lP8QrB3jRlk.19kAhevwmc6IbW8WmuwEvC5vy9SobslZUqibZ8d2aH4</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/384/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AINEeVC-kAohkZ99diHfJ2lP8QrB3jRlk.19kAhevwmc6IbW8WmuwEvC5vy9SobslZUqibZ8d2aH4&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;204 Rickie Ramp&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 341&quot;,
+        &quot;city&quot;: &quot;Alenastad&quot;,
+        &quot;county&quot;: &quot;Arkansas&quot;,
+        &quot;postcode&quot;: &quot;87408-9056&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;05869 Shelia Keys&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 268&quot;,
+        &quot;city&quot;: &quot;Greenholtton&quot;,
+        &quot;county&quot;: &quot;Ohio&quot;,
+        &quot;postcode&quot;: &quot;66942-5174&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

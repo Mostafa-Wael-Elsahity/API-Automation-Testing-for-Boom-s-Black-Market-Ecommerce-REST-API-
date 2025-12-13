@@ -1,0 +1,79 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 880
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:18:02 GMT
+Etag: W/"370-2nL3ZcyDPUbOY7xulJMbcPAdUIc"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::h865s-1765660681711-40a7e759db8c
+
+{
+    "id": 816,
+    "customerId": 351,
+    "billingAddressId": 1213,
+    "shippingAddressId": 1214,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:18:02.306Z",
+    "billingAddress": {
+        "id": 1213,
+        "addressLine1": "08782 Hoppe Ford",
+        "addressLine2": "Apt. 257",
+        "city": "East Malcolm",
+        "county": "Missouri",
+        "postcode": "58314"
+    },
+    "shippingAddress": {
+        "id": 1214,
+        "addressLine1": "528 Jay Fields",
+        "addressLine2": "Suite 208",
+        "city": "Wuckertmouth",
+        "county": "Arkansas",
+        "postcode": "47909-7680"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 204,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 155
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:18:03 GMT
+Etag: W/"9b-VDatXtU1TdCF9DQYwR/ki5wEzVY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::djl89-1765660682658-73e08a0630ac
+
+{
+    "deletedAddress": {
+        "id": 1212,
+        "addressLine1": "45047 Schoen Rapids",
+        "addressLine2": "Suite 608",
+        "city": "Halvorsonville",
+        "county": "Alaska",
+        "postcode": "39655"
+    }
+}

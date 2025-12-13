@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/364/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;42456 My Inlet&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 601&quot;,
+        &quot;city&quot;: &quot;Wildermanhaven&quot;,
+        &quot;county&quot;: &quot;Virginia&quot;,
+        &quot;postcode&quot;: &quot;48923&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;130 Karima Motorway&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 488&quot;,
+        &quot;city&quot;: &quot;North Johniechester&quot;,
+        &quot;county&quot;: &quot;Utah&quot;,
+        &quot;postcode&quot;: &quot;16875&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A9AkEiq6Mu4pLQCIL3tLClW2vcrVGX_pW.%2FUI%2B%2FLtuE7B9xNweCKtDASBkEMeNHmhA5dhFJlxrw6g</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/364/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A9AkEiq6Mu4pLQCIL3tLClW2vcrVGX_pW.%2FUI%2B%2FLtuE7B9xNweCKtDASBkEMeNHmhA5dhFJlxrw6g&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;42456 My Inlet&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 601&quot;,
+        &quot;city&quot;: &quot;Wildermanhaven&quot;,
+        &quot;county&quot;: &quot;Virginia&quot;,
+        &quot;postcode&quot;: &quot;48923&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;130 Karima Motorway&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 488&quot;,
+        &quot;city&quot;: &quot;North Johniechester&quot;,
+        &quot;county&quot;: &quot;Utah&quot;,
+        &quot;postcode&quot;: &quot;16875&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

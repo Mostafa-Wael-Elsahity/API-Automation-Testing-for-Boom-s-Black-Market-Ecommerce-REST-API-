@@ -1,0 +1,150 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 881
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:14 GMT
+Etag: W/"371-fD0wb0qLKp6ZIqMg+KYp7r4xfyM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765661053638-cdf7fe2da157
+
+{
+    "id": 866,
+    "customerId": 374,
+    "billingAddressId": 1345,
+    "shippingAddressId": 1346,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:24:14.177Z",
+    "billingAddress": {
+        "id": 1345,
+        "addressLine1": "78716 Herschel Circles",
+        "addressLine2": "Apt. 166",
+        "city": "New Elbertmouth",
+        "county": "Alaska",
+        "postcode": "70563-0468"
+    },
+    "shippingAddress": {
+        "id": 1346,
+        "addressLine1": "5173 Swift Inlet",
+        "addressLine2": "Apt. 562",
+        "city": "Derekfort",
+        "county": "Ohio",
+        "postcode": "85264"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 159,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 881
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:14 GMT
+Etag: W/"371-fD0wb0qLKp6ZIqMg+KYp7r4xfyM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765661053638-cdf7fe2da157
+
+{
+    "id": 866,
+    "customerId": 374,
+    "billingAddressId": 1345,
+    "shippingAddressId": 1346,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:24:14.177Z",
+    "billingAddress": {
+        "id": 1345,
+        "addressLine1": "78716 Herschel Circles",
+        "addressLine2": "Apt. 166",
+        "city": "New Elbertmouth",
+        "county": "Alaska",
+        "postcode": "70563-0468"
+    },
+    "shippingAddress": {
+        "id": 1346,
+        "addressLine1": "5173 Swift Inlet",
+        "addressLine2": "Apt. 562",
+        "city": "Derekfort",
+        "county": "Ohio",
+        "postcode": "85264"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 159,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:14 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::vhhjz-1765661054699-60ac4558272f
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:14 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::vhhjz-1765661054699-60ac4558272f
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

@@ -1,0 +1,95 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/364/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=364
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ay1K6Iem3DL70v5-fCyLzsVNZ9CjLG98-.aygDgGx7TiLDz5z7qeMz%2FlnFwVYlaqai5iHmywYz%2Bdk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "8139 Parker Dale",
+        "addressLine2": "Apt. 179",
+        "city": "Maisieport",
+        "county": "Washington",
+        "postcode": "93490"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "75856 Barton Grove",
+        "addressLine2": "Apt. 262",
+        "city": "New Bradfordfort",
+        "county": "Florida",
+        "postcode": "93322"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/364/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=364
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AEaI43hFYenTh0E_fZuH1BEZMUKZbnFPC.16rhB58PPQ30zVjodvUEvEBQ0RFo9FNSRkTzKa9Y9ko;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6937 Leandro Summit",
+        "addressLine2": "Suite 406",
+        "city": "Yostton",
+        "county": "New Hampshire",
+        "postcode": "41264-8402"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "843 Anthony Forks",
+        "addressLine2": "Suite 117",
+        "city": "Yanirastad",
+        "county": "Utah",
+        "postcode": "85151-4582"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

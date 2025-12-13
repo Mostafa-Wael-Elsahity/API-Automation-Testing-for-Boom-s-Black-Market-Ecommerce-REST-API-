@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/324/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;52594 Gregory Landing&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 022&quot;,
+        &quot;city&quot;: &quot;Smithstad&quot;,
+        &quot;county&quot;: &quot;Oregon&quot;,
+        &quot;postcode&quot;: &quot;96795&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;526 Dibbert Port&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 196&quot;,
+        &quot;city&quot;: &quot;South Feltonmouth&quot;,
+        &quot;county&quot;: &quot;Florida&quot;,
+        &quot;postcode&quot;: &quot;25522-1352&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 9,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A00eSWk8B2YLh0prkkZKFF1bPOvaB8Gbj.fZJ9HyDh0jI5hjx0xytbUKxhm22cslWjQ9bMnAWAwg8</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/324/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A00eSWk8B2YLh0prkkZKFF1bPOvaB8Gbj.fZJ9HyDh0jI5hjx0xytbUKxhm22cslWjQ9bMnAWAwg8&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;52594 Gregory Landing&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 022&quot;,
+        &quot;city&quot;: &quot;Smithstad&quot;,
+        &quot;county&quot;: &quot;Oregon&quot;,
+        &quot;postcode&quot;: &quot;96795&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;526 Dibbert Port&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 196&quot;,
+        &quot;city&quot;: &quot;South Feltonmouth&quot;,
+        &quot;county&quot;: &quot;Florida&quot;,
+        &quot;postcode&quot;: &quot;25522-1352&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 9,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

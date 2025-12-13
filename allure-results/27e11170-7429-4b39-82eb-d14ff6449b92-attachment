@@ -1,0 +1,129 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AzI0yLTzP4C87tHP7hRJupbuemQ1FH0hW.fcHXnWdsMmdU6fJ9U7jBvNg1hrZdgfU3Htv5jQy5%2FOU;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 307,
+    "productId": 6,
+    "orderId": 694,
+    "title": "Sint tempora eaque fuga possimus esse quis est.",
+    "body": "Id deserunt ea dolor omnis. Eligendi est nostrum voluptatem nemo qui est itaque. Quae suscipit hic. Exercitationem expedita eos sed sint consequatur sint fugiat.",
+    "recommend": true,
+    "rating": 1,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AzI0yLTzP4C87tHP7hRJupbuemQ1FH0hW.fcHXnWdsMmdU6fJ9U7jBvNg1hrZdgfU3Htv5jQy5%2FOU;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 307,
+    "productId": 6,
+    "orderId": 694,
+    "title": "Sint tempora eaque fuga possimus esse quis est.",
+    "body": "Id deserunt ea dolor omnis. Eligendi est nostrum voluptatem nemo qui est itaque. Quae suscipit hic. Exercitationem expedita eos sed sint consequatur sint fugiat.",
+    "recommend": true,
+    "rating": 1,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AzI0yLTzP4C87tHP7hRJupbuemQ1FH0hW.fcHXnWdsMmdU6fJ9U7jBvNg1hrZdgfU3Htv5jQy5%2FOU;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 307,
+    "productId": 6,
+    "orderId": 694,
+    "title": "Sint tempora eaque fuga possimus esse quis est.",
+    "body": "Id deserunt ea dolor omnis. Eligendi est nostrum voluptatem nemo qui est itaque. Quae suscipit hic. Exercitationem expedita eos sed sint consequatur sint fugiat.",
+    "recommend": true,
+    "rating": 1,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

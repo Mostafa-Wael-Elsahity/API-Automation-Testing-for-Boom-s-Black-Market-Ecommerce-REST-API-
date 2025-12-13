@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/324/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5470 Chu Freeway&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 592&quot;,
+        &quot;city&quot;: &quot;Ryanborough&quot;,
+        &quot;county&quot;: &quot;Kentucky&quot;,
+        &quot;postcode&quot;: &quot;63577&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;11952 Bruno Creek&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 454&quot;,
+        &quot;city&quot;: &quot;North Nicolleside&quot;,
+        &quot;county&quot;: &quot;Alabama&quot;,
+        &quot;postcode&quot;: &quot;53818-7850&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 10,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3Ak_HccCbErnZQBQI_8MSilZxX-zkLDIFd.aQuXRdfRoCrLRqEPBerOUlyvnluG0TGPRWm6Lhmmbao</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/324/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3Ak_HccCbErnZQBQI_8MSilZxX-zkLDIFd.aQuXRdfRoCrLRqEPBerOUlyvnluG0TGPRWm6Lhmmbao&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5470 Chu Freeway&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 592&quot;,
+        &quot;city&quot;: &quot;Ryanborough&quot;,
+        &quot;county&quot;: &quot;Kentucky&quot;,
+        &quot;postcode&quot;: &quot;63577&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;11952 Bruno Creek&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 454&quot;,
+        &quot;city&quot;: &quot;North Nicolleside&quot;,
+        &quot;county&quot;: &quot;Alabama&quot;,
+        &quot;postcode&quot;: &quot;53818-7850&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 10,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

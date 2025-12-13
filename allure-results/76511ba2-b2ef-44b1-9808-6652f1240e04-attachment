@@ -1,0 +1,48 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 162
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:47 GMT
+Etag: W/"a2-ZJnfLnPa2UaPSKfQZ7N4EEXy6A4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5trh2-1765660306656-9f25248f2cd8
+
+{
+    "deletedAddress": {
+        "id": 985,
+        "addressLine1": "9687 Josefina Villages",
+        "addressLine2": "Apt. 591",
+        "city": "West Patricia",
+        "county": "Arkansas",
+        "postcode": "52305-0346"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 162
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:47 GMT
+Etag: W/"a2-ZJnfLnPa2UaPSKfQZ7N4EEXy6A4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5trh2-1765660306656-9f25248f2cd8
+
+{
+    "deletedAddress": {
+        "id": 985,
+        "addressLine1": "9687 Josefina Villages",
+        "addressLine2": "Apt. 591",
+        "city": "West Patricia",
+        "county": "Arkansas",
+        "postcode": "52305-0346"
+    }
+}

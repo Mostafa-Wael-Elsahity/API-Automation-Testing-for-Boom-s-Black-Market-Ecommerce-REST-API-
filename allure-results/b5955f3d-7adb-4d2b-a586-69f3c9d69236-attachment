@@ -1,0 +1,41 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 591
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:54 GMT
+Etag: W/"24f-AG5iQLlWyfxjsKmXcLQu/D6jeaY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q788z-1765660493857-8bc1397f84f1
+
+{
+    "newReview": {
+        "id": 1172,
+        "customerId": 328,
+        "productId": 11,
+        "orderId": 765,
+        "title": "Harum doloremque officia.",
+        "body": "Et laborum deleniti est atque. Expedita est non et maxime id tempora. Sit dolorem magni velit architecto aperiam libero.",
+        "recommend": true,
+        "rating": 1,
+        "createdAt": "2025-12-13T21:14:54.077Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 11,
+            "name": "Nailgun rounds",
+            "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+            "price": "14.87",
+            "stock": 5,
+            "categoryName": "Consumables",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "45.png"
+        }
+    }
+}

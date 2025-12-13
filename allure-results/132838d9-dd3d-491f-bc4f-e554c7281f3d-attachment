@@ -1,0 +1,238 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/381/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=381
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A54s_6EvTe7aF9I8umZm_Sq8J8K4hJA--.jFV4pdsSukXTNOiZzsHcfHFu5fEG%2BCKB0lf%2FdlEZcks;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "471 Erma Circles",
+        "addressLine2": "Apt. 927",
+        "city": "Dickinsonbury",
+        "county": "Wisconsin",
+        "postcode": "52872"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/381/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=381
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A54s_6EvTe7aF9I8umZm_Sq8J8K4hJA--.jFV4pdsSukXTNOiZzsHcfHFu5fEG%2BCKB0lf%2FdlEZcks;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "471 Erma Circles",
+        "addressLine2": "Apt. 927",
+        "city": "Dickinsonbury",
+        "county": "Wisconsin",
+        "postcode": "52872"
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/381/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=381
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AVXAdHcAmsk7W9PmjKONg15aIrD38sn6r.Kg0R2AkJ6vwJ%2BLuZpeq0Dmj%2B8Eo0V3%2F6Aj6vkaFMH9I;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/381/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=381
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AVXAdHcAmsk7W9PmjKONg15aIrD38sn6r.Kg0R2AkJ6vwJ%2BLuZpeq0Dmj%2B8Eo0V3%2F6Aj6vkaFMH9I;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A-wXvgklGzgQ7xh08g3MRkXNFGjM-s0hH.h01IHniWILLCtgHQgKx0UCZbB3Pm9pmtMQmoYlKwfPk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 381,
+    "productId": 13,
+    "orderId": 899,
+    "title": "Ipsa assumenda nostrum possimus quibusdam.",
+    "body": "Explicabo omnis occaecati vero corporis quia quia. Autem excepturi tenetur. Quidem autem veniam quibusdam accusantium officia amet.",
+    "recommend": false,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A-wXvgklGzgQ7xh08g3MRkXNFGjM-s0hH.h01IHniWILLCtgHQgKx0UCZbB3Pm9pmtMQmoYlKwfPk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 381,
+    "productId": 13,
+    "orderId": 899,
+    "title": "Ipsa assumenda nostrum possimus quibusdam.",
+    "body": "Explicabo omnis occaecati vero corporis quia quia. Autem excepturi tenetur. Quidem autem veniam quibusdam accusantium officia amet.",
+    "recommend": false,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/382/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=382
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AGV9pn1HeS1hWQ71cnBP29IEiM5ftCR9e.EsYPMtJo6iomtUBH4VYgypN4NZoqDKsICJhNeTdoNfg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "10588 Theressa Inlet",
+        "addressLine2": "Suite 369",
+        "city": "South Enda",
+        "county": "North Carolina",
+        "postcode": "94057"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/382/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=382
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AGV9pn1HeS1hWQ71cnBP29IEiM5ftCR9e.EsYPMtJo6iomtUBH4VYgypN4NZoqDKsICJhNeTdoNfg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "10588 Theressa Inlet",
+        "addressLine2": "Suite 369",
+        "city": "South Enda",
+        "county": "North Carolina",
+        "postcode": "94057"
+    }
+}

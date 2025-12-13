@@ -1,0 +1,168 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/322/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=322
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Am8zVc5W99-lTGuLwifgwM-Z2BMlbQj-s.bN8Ba6rvo1TqmjGMJUIsN2H1fQ6mmMYpdvD2ZR9AFZE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "3100 Schmeler Run",
+        "addressLine2": "Apt. 226",
+        "city": "West Jerebury",
+        "county": "Florida",
+        "postcode": "74387"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "837 Gibson Parkway",
+        "addressLine2": "Suite 517",
+        "city": "Trantowfort",
+        "county": "Nevada",
+        "postcode": "57497"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 9,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/322/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=322
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Am8zVc5W99-lTGuLwifgwM-Z2BMlbQj-s.bN8Ba6rvo1TqmjGMJUIsN2H1fQ6mmMYpdvD2ZR9AFZE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "3100 Schmeler Run",
+        "addressLine2": "Apt. 226",
+        "city": "West Jerebury",
+        "county": "Florida",
+        "postcode": "74387"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "837 Gibson Parkway",
+        "addressLine2": "Suite 517",
+        "city": "Trantowfort",
+        "county": "Nevada",
+        "postcode": "57497"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 9,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/322/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=322
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Am8zVc5W99-lTGuLwifgwM-Z2BMlbQj-s.bN8Ba6rvo1TqmjGMJUIsN2H1fQ6mmMYpdvD2ZR9AFZE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "3100 Schmeler Run",
+        "addressLine2": "Apt. 226",
+        "city": "West Jerebury",
+        "county": "Florida",
+        "postcode": "74387"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "837 Gibson Parkway",
+        "addressLine2": "Suite 517",
+        "city": "Trantowfort",
+        "county": "Nevada",
+        "postcode": "57497"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 9,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

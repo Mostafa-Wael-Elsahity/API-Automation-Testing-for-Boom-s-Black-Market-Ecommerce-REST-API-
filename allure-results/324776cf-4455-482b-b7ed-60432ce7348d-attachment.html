@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/321/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;969 Amanda Stream&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 169&quot;,
+        &quot;city&quot;: &quot;West Alejandro&quot;,
+        &quot;county&quot;: &quot;Delaware&quot;,
+        &quot;postcode&quot;: &quot;48795-0985&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;35609 Rosenbaum Pike&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 505&quot;,
+        &quot;city&quot;: &quot;Cliffburgh&quot;,
+        &quot;county&quot;: &quot;Kentucky&quot;,
+        &quot;postcode&quot;: &quot;71327&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 9,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3ARbqTLrezduunRw-qbtVkhzu-N786vHQb.50EftAPBYjslQaERtsq1U7CUTF1Ugb0WFBzbx9NoSZo</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/321/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3ARbqTLrezduunRw-qbtVkhzu-N786vHQb.50EftAPBYjslQaERtsq1U7CUTF1Ugb0WFBzbx9NoSZo&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;969 Amanda Stream&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 169&quot;,
+        &quot;city&quot;: &quot;West Alejandro&quot;,
+        &quot;county&quot;: &quot;Delaware&quot;,
+        &quot;postcode&quot;: &quot;48795-0985&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;35609 Rosenbaum Pike&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 505&quot;,
+        &quot;city&quot;: &quot;Cliffburgh&quot;,
+        &quot;county&quot;: &quot;Kentucky&quot;,
+        &quot;postcode&quot;: &quot;71327&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 9,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

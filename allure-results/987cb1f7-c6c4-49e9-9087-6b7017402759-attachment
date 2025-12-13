@@ -1,0 +1,58 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:49 GMT
+Etag: W/"f1-n1LasV/ZEhykLilK/2y+FhjqfDs"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AU7yLVvuJ7pdv1MQi5iy-yOoGAZ7EADen.X35IGjALdDxfcRGVdPJkzyLzGfIjbcgAHlytrFke23E; Path=/; Expires=Mon, 12 Jan 2026 20:57:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765659468963-d4bb62d0abdb
+
+{
+    "customer": {
+        "id": 306,
+        "name": "Gabrielle Hansen",
+        "username": "alexnes",
+        "email": "casie.rempel@gmail.com",
+        "joinDate": "2025-12-13T20:57:49.175Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:49 GMT
+Etag: W/"f1-n1LasV/ZEhykLilK/2y+FhjqfDs"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AU7yLVvuJ7pdv1MQi5iy-yOoGAZ7EADen.X35IGjALdDxfcRGVdPJkzyLzGfIjbcgAHlytrFke23E; Path=/; Expires=Mon, 12 Jan 2026 20:57:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765659468963-d4bb62d0abdb
+
+{
+    "customer": {
+        "id": 306,
+        "name": "Gabrielle Hansen",
+        "username": "alexnes",
+        "email": "casie.rempel@gmail.com",
+        "joinDate": "2025-12-13T20:57:49.175Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

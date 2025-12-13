@@ -1,0 +1,3186 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AO_9OrzJK47-h5KKlzJdhvO9DHmA6V-YP.37Hhuxb5pM3OsF6%2F5owEXsCRxmKDkgR%2BWfquTEA9G64; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::t6j7m-1765661333962-486ccec88eb1
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AO_9OrzJK47-h5KKlzJdhvO9DHmA6V-YP.37Hhuxb5pM3OsF6%2F5owEXsCRxmKDkgR%2BWfquTEA9G64; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::t6j7m-1765661333962-486ccec88eb1
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AO_9OrzJK47-h5KKlzJdhvO9DHmA6V-YP.37Hhuxb5pM3OsF6%2F5owEXsCRxmKDkgR%2BWfquTEA9G64; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::t6j7m-1765661333962-486ccec88eb1
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AtxdySJBA9OtJ_RNFLTHHGF1eZ0RwsVLB.bY2qs%2BT4kA9d%2BNSTKDTmikI7egptHsOHRIKq6vwZoZo; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qfp7f-1765661333961-0710eb677220
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AtxdySJBA9OtJ_RNFLTHHGF1eZ0RwsVLB.bY2qs%2BT4kA9d%2BNSTKDTmikI7egptHsOHRIKq6vwZoZo; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qfp7f-1765661333961-0710eb677220
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AtxdySJBA9OtJ_RNFLTHHGF1eZ0RwsVLB.bY2qs%2BT4kA9d%2BNSTKDTmikI7egptHsOHRIKq6vwZoZo; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qfp7f-1765661333961-0710eb677220
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AO4zT_XtTOAPbviwphBjFHDtWvFc67Iy4.ff3t8ygKI18awqkwFGeTj%2Fccb2tLOmFfqSPROv7BjYw; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::n9mjk-1765661334067-85c4554c5d8e
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AO4zT_XtTOAPbviwphBjFHDtWvFc67Iy4.ff3t8ygKI18awqkwFGeTj%2Fccb2tLOmFfqSPROv7BjYw; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::n9mjk-1765661334067-85c4554c5d8e
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AO4zT_XtTOAPbviwphBjFHDtWvFc67Iy4.ff3t8ygKI18awqkwFGeTj%2Fccb2tLOmFfqSPROv7BjYw; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::n9mjk-1765661334067-85c4554c5d8e
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ao7HcDiDh7coTayTgIOLyNCwFKQbO_9Yu.tDHPRLiyKFF49F5WFj%2ByK6ULKzPHC1vAQX7QLqlN9Dw; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kfbjm-1765661334213-b2a235a5bc11
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ao7HcDiDh7coTayTgIOLyNCwFKQbO_9Yu.tDHPRLiyKFF49F5WFj%2ByK6ULKzPHC1vAQX7QLqlN9Dw; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kfbjm-1765661334213-b2a235a5bc11
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ao7HcDiDh7coTayTgIOLyNCwFKQbO_9Yu.tDHPRLiyKFF49F5WFj%2ByK6ULKzPHC1vAQX7QLqlN9Dw; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kfbjm-1765661334213-b2a235a5bc11
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A9fnsQgXNnliubJ_kMm8w0H_HVz0oJRZy.u3RGl5WlpwRQZxZQV2S4jmoXBQrSEn5bzQQ3emXHIjY; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::c4brw-1765661334265-14d169bb20ce
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A9fnsQgXNnliubJ_kMm8w0H_HVz0oJRZy.u3RGl5WlpwRQZxZQV2S4jmoXBQrSEn5bzQQ3emXHIjY; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::c4brw-1765661334265-14d169bb20ce
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A9fnsQgXNnliubJ_kMm8w0H_HVz0oJRZy.u3RGl5WlpwRQZxZQV2S4jmoXBQrSEn5bzQQ3emXHIjY; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::c4brw-1765661334265-14d169bb20ce
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AajE5OR5K9b3ZZP-7aVwKChZxuMZh_Oa3.FbvwKMIWX94wVfTB%2FQ1Ofw0DobEGgUxjI8uw5yhncOI; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v8fnq-1765661334376-420ac6ccad33
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AajE5OR5K9b3ZZP-7aVwKChZxuMZh_Oa3.FbvwKMIWX94wVfTB%2FQ1Ofw0DobEGgUxjI8uw5yhncOI; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v8fnq-1765661334376-420ac6ccad33
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AajE5OR5K9b3ZZP-7aVwKChZxuMZh_Oa3.FbvwKMIWX94wVfTB%2FQ1Ofw0DobEGgUxjI8uw5yhncOI; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v8fnq-1765661334376-420ac6ccad33
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0P8UkrdjtMmlN8tEK_hVEmjjrV_kyeB5.7bquD3PAwK8VRzTtCu4eT0zoIpouuG3%2FnDWOlZwlneY; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::47wrs-1765661334490-42c667ac4fcb
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0P8UkrdjtMmlN8tEK_hVEmjjrV_kyeB5.7bquD3PAwK8VRzTtCu4eT0zoIpouuG3%2FnDWOlZwlneY; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::47wrs-1765661334490-42c667ac4fcb
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:54 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0P8UkrdjtMmlN8tEK_hVEmjjrV_kyeB5.7bquD3PAwK8VRzTtCu4eT0zoIpouuG3%2FnDWOlZwlneY; Path=/; Expires=Mon, 12 Jan 2026 21:28:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::47wrs-1765661334490-42c667ac4fcb
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A7olqQnBamBEnTerYoqSocLQnuF6Ku8M4.5Fh1kHrthwmD%2Bcw4i4BnIZysiLZD9J%2FIz0ok25TN39k; Path=/; Expires=Mon, 12 Jan 2026 21:28:55 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wng64-1765661334553-8739ae200d94
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A7olqQnBamBEnTerYoqSocLQnuF6Ku8M4.5Fh1kHrthwmD%2Bcw4i4BnIZysiLZD9J%2FIz0ok25TN39k; Path=/; Expires=Mon, 12 Jan 2026 21:28:55 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wng64-1765661334553-8739ae200d94
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A7olqQnBamBEnTerYoqSocLQnuF6Ku8M4.5Fh1kHrthwmD%2Bcw4i4BnIZysiLZD9J%2FIz0ok25TN39k; Path=/; Expires=Mon, 12 Jan 2026 21:28:55 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wng64-1765661334553-8739ae200d94
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"2b46-Lb2IjlxxqoNjgFO37I5U62VClWk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::k6qmn-1765661334913-124f021f9279
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 25,
+    "totalResults": 205,
+    "products": [
+        {
+            "id": 1,
+            "name": "20 kilovolt powercell (pack of 2)",
+            "numOfTimesOrdered": 20,
+            "totalUnitsOrdered": 54,
+            "numOfReviews": 9,
+            "averageRating": "3.22",
+            "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "20.png"
+        },
+        {
+            "id": 2,
+            "name": "Short-range thermal sensors",
+            "numOfTimesOrdered": 24,
+            "totalUnitsOrdered": 41,
+            "numOfReviews": 6,
+            "averageRating": "3.5",
+            "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "28.png"
+        },
+        {
+            "id": 3,
+            "name": "CX-28 peripheral connector (mark IV)",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 6,
+            "averageRating": "3.67",
+            "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "29.png"
+        },
+        {
+            "id": 4,
+            "name": "G & B overcharged capacitor",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "With integrated 6-pole fused circuitry, this capacitor module boosts recharge speed of various types of cybernetic implants while keeping power usage within safe limits. Designed to integrate with mainframe components.",
+            "price": "46.56",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "30.png"
+        },
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 7,
+            "name": "Perception enhancer module",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 46,
+            "numOfReviews": 8,
+            "averageRating": "1.88",
+            "description": "Intended to be used with an existing circuit that supports sensory upgrades. Boosts noradrenaline levels and enhances fight-or-flight reflexes for a short duration.",
+            "price": "24.87",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "39.png"
+        },
+        {
+            "id": 10,
+            "name": "SFT5 nanite injector",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 32,
+            "numOfReviews": 7,
+            "averageRating": "2.86",
+            "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+            "price": "14.87",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "43.png"
+        },
+        {
+            "id": 11,
+            "name": "Nailgun rounds",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 22,
+            "numOfReviews": 6,
+            "averageRating": "4",
+            "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+            "price": "14.87",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "45.png"
+        },
+        {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "numOfTimesOrdered": 36,
+            "totalUnitsOrdered": 44,
+            "numOfReviews": 7,
+            "averageRating": "2.71",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 85,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        },
+        {
+            "id": 14,
+            "name": "Replica ballista missile",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 2,
+            "averageRating": "4",
+            "description": "A replica model of the supersonic ballista ordnance created by Vladof for wide area of effect impact.",
+            "price": "43.19",
+            "stock": 89,
+            "categoryName": "Replicas",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "91.png"
+        },
+        {
+            "id": 15,
+            "name": "X-62 hydraulic assembly connector",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 15,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Can be added to different types of hydraulic assemblies for cybernetic limbs, modified powertools and even some small vehicles.",
+            "price": "43.19",
+            "stock": 107,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "92.png"
+        },
+        {
+            "id": 16,
+            "name": "Tachyon emitter",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 5,
+            "numOfReviews": 1,
+            "averageRating": "3",
+            "description": "Part of a quantum entanglement communication assembly used for trasmitting pulsed tachyon signals across temporal boundaries. Pre-calibrated for backwards compatibility with quantum interfacers that do not rely on polarised photon streams.",
+            "price": "72.77",
+            "stock": 287,
+            "categoryName": "Components",
+            "supplierName": "Novina",
+            "thumbnail": "93.png"
+        },
+        {
+            "id": 17,
+            "name": "Kinetic round",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 17,
+            "numOfReviews": 6,
+            "averageRating": "1.67",
+            "description": "Low-tech, fast imapct projectile inspired by early 22nd century vacuum ballistics reserach. No longer in production but highly sought after by collectors and enthusiasts.",
+            "price": "122.06",
+            "stock": 259,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "99.png"
+        },
+        {
+            "id": 18,
+            "name": "Replica nanobot corruptor missile",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 6,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "A replica of the nanobot corruptor orignally designed by Victor Forsa in 2115 to target nanobot-powered devices. The original missile worked by emitting a long-range, variable-wavelength signal that completely disabled affected annobots, including their ability to self-repair.",
+            "price": "65.78",
+            "stock": 64,
+            "categoryName": "Replicas",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "100.png"
+        },
+        {
+            "id": 19,
+            "name": "Viridium-infused chest plate",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 39,
+            "numOfReviews": 8,
+            "averageRating": "1.63",
+            "description": "Exoskeleton chest armour forged from superheated viridum alloy, completed with a frictionless lining and embedded nanocircuitry for monitoring the wearer's vitals. Suitable for extreme applications.",
+            "price": "420",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "24.png"
+        },
+        {
+            "id": 20,
+            "name": "Mark II Charrid bone exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 9,
+            "numOfReviews": 3,
+            "averageRating": "2.67",
+            "description": "Second generation exoskeleton made of synthetic materials resembling Charrad bone in appearance and density. Not the most reliable choice for combat, but handy for most basic and non-critical applications.",
+            "price": "29",
+            "stock": 241,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "46.png"
+        },
+        {
+            "id": 21,
+            "name": "XTRU combat exoskeleton",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 34,
+            "numOfReviews": 8,
+            "averageRating": "1.75",
+            "description": "Modelled after the Spartan programme's armour, the XTRU exoskeleton is lightweight, tough and able to be connected to a secondary power source to provide increased movement speed and power generation. Also comes equipped with hidden internal pouches for tactical equipment.",
+            "price": "162",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "47.png"
+        },
+        {
+            "id": 22,
+            "name": "Salarian STG recon exoskeleton",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.6",
+            "description": "Used by the Salarian STG during the Rachni encounters, this design contains high-tech parts built with a patented specification. Integrates effectively with electronic assistive technology and other STG gear.",
+            "price": "142",
+            "stock": 212,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "48.png"
+        },
+        {
+            "id": 23,
+            "name": "Workman's exoshell",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 7,
+            "numOfReviews": 1,
+            "averageRating": "2",
+            "description": "Low tech universal work gear for professional labour applications. Single size fits all. It's not upgradeable, but it can take a hell of a beating.",
+            "price": "67",
+            "stock": 413,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "49.png"
+        },
+        {
+            "id": 24,
+            "name": "Ceryllium alloy exosuit (VTG-12 Enhanced Edition)",
+            "numOfTimesOrdered": 4,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Ultra rare prototype built by Cerberus to integrate with specific ship modules, allowing pilots to interface directly with ship systems via neural link. Equipped with an advanced onboard computer specialised in monitoring ship systems and providing diagnostics to the user via a holographic display.",
+            "price": "220",
+            "stock": 56,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "62.png"
+        },
+        {
+            "id": 25,
+            "name": "Mark IV vanadium demolishionist armour",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.4",
+            "description": "Hardened against medium-impact blasts, providing good protection in high-risk environments. Popular in construction applications but has also been known to be used by Cerberus infantry in the past.",
+            "price": "127",
+            "stock": 247,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "64.png"
+        },
+        {
+            "id": 26,
+            "name": "Electronull exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 13,
+            "numOfReviews": 3,
+            "averageRating": "4.33",
+            "description": "Low density insulator exoskeleton, excelling in protecting against electrical hazrads. This is the exoskeleton of choice for many engineers working on ship electircal systems or performing EVA in the midst of an electrical storm.",
+            "price": "89",
+            "stock": 387,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "66.png"
+        },
+        {
+            "id": 27,
+            "name": "Reinforced titanium plates",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 27,
+            "numOfReviews": 7,
+            "averageRating": "2.71",
+            "description": "Moldable, transverse titanium plates which can be affixed to most types of exoskeletons to enhance impact strength and defence capabilities. Comes with the tools necessary to attach each plate to your existing exoskeleton.",
+            "price": "34",
+            "stock": 864,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "69.png"
+        },
+        {
+            "id": 28,
+            "name": "G&B LEV9 exoskeleton",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 6,
+            "averageRating": "2.5",
+            "description": "Equipped with levitation technology to counteract the wearer's weight in high gravity environments, or for making short work of strenuous tasks involving heavy lifting.",
+            "price": "77.8",
+            "stock": 422,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "72.png"
+        },
+        {
+            "id": 29,
+            "name": "Armax infiltrator exoskeleton",
+            "numOfTimesOrdered": 2,
+            "totalUnitsOrdered": 11,
+            "numOfReviews": 2,
+            "averageRating": "3",
+            "description": "Camouflage-enabled exterior that adapts to surrounding light levels and conceals the wearer. Includes exterior motion and thermal sensors for detecting neraby lifeforms. Useful for many applications, including combat, recon, wildlife exploration, or genral usage.",
+            "price": "77.8",
+            "stock": 422,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "73.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A3MhGKhuBt_jSPZeMjMHvxhcBjVdjz9Do.sEJnahjbzqfAmV8Gi9MLOvSK2yjLNAGZfRxnfveEIkI; Path=/; Expires=Mon, 12 Jan 2026 21:28:55 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v9nhh-1765661334605-cb87c35dc37f
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A3MhGKhuBt_jSPZeMjMHvxhcBjVdjz9Do.sEJnahjbzqfAmV8Gi9MLOvSK2yjLNAGZfRxnfveEIkI; Path=/; Expires=Mon, 12 Jan 2026 21:28:55 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v9nhh-1765661334605-cb87c35dc37f
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A3MhGKhuBt_jSPZeMjMHvxhcBjVdjz9Do.sEJnahjbzqfAmV8Gi9MLOvSK2yjLNAGZfRxnfveEIkI; Path=/; Expires=Mon, 12 Jan 2026 21:28:55 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v9nhh-1765661334605-cb87c35dc37f
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"2b46-Lb2IjlxxqoNjgFO37I5U62VClWk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::k6qmn-1765661334913-124f021f9279
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 25,
+    "totalResults": 205,
+    "products": [
+        {
+            "id": 1,
+            "name": "20 kilovolt powercell (pack of 2)",
+            "numOfTimesOrdered": 20,
+            "totalUnitsOrdered": 54,
+            "numOfReviews": 9,
+            "averageRating": "3.22",
+            "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "20.png"
+        },
+        {
+            "id": 2,
+            "name": "Short-range thermal sensors",
+            "numOfTimesOrdered": 24,
+            "totalUnitsOrdered": 41,
+            "numOfReviews": 6,
+            "averageRating": "3.5",
+            "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "28.png"
+        },
+        {
+            "id": 3,
+            "name": "CX-28 peripheral connector (mark IV)",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 6,
+            "averageRating": "3.67",
+            "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "29.png"
+        },
+        {
+            "id": 4,
+            "name": "G & B overcharged capacitor",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "With integrated 6-pole fused circuitry, this capacitor module boosts recharge speed of various types of cybernetic implants while keeping power usage within safe limits. Designed to integrate with mainframe components.",
+            "price": "46.56",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "30.png"
+        },
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 7,
+            "name": "Perception enhancer module",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 46,
+            "numOfReviews": 8,
+            "averageRating": "1.88",
+            "description": "Intended to be used with an existing circuit that supports sensory upgrades. Boosts noradrenaline levels and enhances fight-or-flight reflexes for a short duration.",
+            "price": "24.87",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "39.png"
+        },
+        {
+            "id": 10,
+            "name": "SFT5 nanite injector",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 32,
+            "numOfReviews": 7,
+            "averageRating": "2.86",
+            "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+            "price": "14.87",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "43.png"
+        },
+        {
+            "id": 11,
+            "name": "Nailgun rounds",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 22,
+            "numOfReviews": 6,
+            "averageRating": "4",
+            "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+            "price": "14.87",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "45.png"
+        },
+        {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "numOfTimesOrdered": 36,
+            "totalUnitsOrdered": 44,
+            "numOfReviews": 7,
+            "averageRating": "2.71",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 85,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        },
+        {
+            "id": 14,
+            "name": "Replica ballista missile",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 2,
+            "averageRating": "4",
+            "description": "A replica model of the supersonic ballista ordnance created by Vladof for wide area of effect impact.",
+            "price": "43.19",
+            "stock": 89,
+            "categoryName": "Replicas",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "91.png"
+        },
+        {
+            "id": 15,
+            "name": "X-62 hydraulic assembly connector",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 15,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Can be added to different types of hydraulic assemblies for cybernetic limbs, modified powertools and even some small vehicles.",
+            "price": "43.19",
+            "stock": 107,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "92.png"
+        },
+        {
+            "id": 16,
+            "name": "Tachyon emitter",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 5,
+            "numOfReviews": 1,
+            "averageRating": "3",
+            "description": "Part of a quantum entanglement communication assembly used for trasmitting pulsed tachyon signals across temporal boundaries. Pre-calibrated for backwards compatibility with quantum interfacers that do not rely on polarised photon streams.",
+            "price": "72.77",
+            "stock": 287,
+            "categoryName": "Components",
+            "supplierName": "Novina",
+            "thumbnail": "93.png"
+        },
+        {
+            "id": 17,
+            "name": "Kinetic round",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 17,
+            "numOfReviews": 6,
+            "averageRating": "1.67",
+            "description": "Low-tech, fast imapct projectile inspired by early 22nd century vacuum ballistics reserach. No longer in production but highly sought after by collectors and enthusiasts.",
+            "price": "122.06",
+            "stock": 259,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "99.png"
+        },
+        {
+            "id": 18,
+            "name": "Replica nanobot corruptor missile",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 6,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "A replica of the nanobot corruptor orignally designed by Victor Forsa in 2115 to target nanobot-powered devices. The original missile worked by emitting a long-range, variable-wavelength signal that completely disabled affected annobots, including their ability to self-repair.",
+            "price": "65.78",
+            "stock": 64,
+            "categoryName": "Replicas",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "100.png"
+        },
+        {
+            "id": 19,
+            "name": "Viridium-infused chest plate",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 39,
+            "numOfReviews": 8,
+            "averageRating": "1.63",
+            "description": "Exoskeleton chest armour forged from superheated viridum alloy, completed with a frictionless lining and embedded nanocircuitry for monitoring the wearer's vitals. Suitable for extreme applications.",
+            "price": "420",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "24.png"
+        },
+        {
+            "id": 20,
+            "name": "Mark II Charrid bone exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 9,
+            "numOfReviews": 3,
+            "averageRating": "2.67",
+            "description": "Second generation exoskeleton made of synthetic materials resembling Charrad bone in appearance and density. Not the most reliable choice for combat, but handy for most basic and non-critical applications.",
+            "price": "29",
+            "stock": 241,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "46.png"
+        },
+        {
+            "id": 21,
+            "name": "XTRU combat exoskeleton",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 34,
+            "numOfReviews": 8,
+            "averageRating": "1.75",
+            "description": "Modelled after the Spartan programme's armour, the XTRU exoskeleton is lightweight, tough and able to be connected to a secondary power source to provide increased movement speed and power generation. Also comes equipped with hidden internal pouches for tactical equipment.",
+            "price": "162",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "47.png"
+        },
+        {
+            "id": 22,
+            "name": "Salarian STG recon exoskeleton",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.6",
+            "description": "Used by the Salarian STG during the Rachni encounters, this design contains high-tech parts built with a patented specification. Integrates effectively with electronic assistive technology and other STG gear.",
+            "price": "142",
+            "stock": 212,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "48.png"
+        },
+        {
+            "id": 23,
+            "name": "Workman's exoshell",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 7,
+            "numOfReviews": 1,
+            "averageRating": "2",
+            "description": "Low tech universal work gear for professional labour applications. Single size fits all. It's not upgradeable, but it can take a hell of a beating.",
+            "price": "67",
+            "stock": 413,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "49.png"
+        },
+        {
+            "id": 24,
+            "name": "Ceryllium alloy exosuit (VTG-12 Enhanced Edition)",
+            "numOfTimesOrdered": 4,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Ultra rare prototype built by Cerberus to integrate with specific ship modules, allowing pilots to interface directly with ship systems via neural link. Equipped with an advanced onboard computer specialised in monitoring ship systems and providing diagnostics to the user via a holographic display.",
+            "price": "220",
+            "stock": 56,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "62.png"
+        },
+        {
+            "id": 25,
+            "name": "Mark IV vanadium demolishionist armour",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.4",
+            "description": "Hardened against medium-impact blasts, providing good protection in high-risk environments. Popular in construction applications but has also been known to be used by Cerberus infantry in the past.",
+            "price": "127",
+            "stock": 247,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "64.png"
+        },
+        {
+            "id": 26,
+            "name": "Electronull exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 13,
+            "numOfReviews": 3,
+            "averageRating": "4.33",
+            "description": "Low density insulator exoskeleton, excelling in protecting against electrical hazrads. This is the exoskeleton of choice for many engineers working on ship electircal systems or performing EVA in the midst of an electrical storm.",
+            "price": "89",
+            "stock": 387,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "66.png"
+        },
+        {
+            "id": 27,
+            "name": "Reinforced titanium plates",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 27,
+            "numOfReviews": 7,
+            "averageRating": "2.71",
+            "description": "Moldable, transverse titanium plates which can be affixed to most types of exoskeletons to enhance impact strength and defence capabilities. Comes with the tools necessary to attach each plate to your existing exoskeleton.",
+            "price": "34",
+            "stock": 864,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "69.png"
+        },
+        {
+            "id": 28,
+            "name": "G&B LEV9 exoskeleton",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 6,
+            "averageRating": "2.5",
+            "description": "Equipped with levitation technology to counteract the wearer's weight in high gravity environments, or for making short work of strenuous tasks involving heavy lifting.",
+            "price": "77.8",
+            "stock": 422,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "72.png"
+        },
+        {
+            "id": 29,
+            "name": "Armax infiltrator exoskeleton",
+            "numOfTimesOrdered": 2,
+            "totalUnitsOrdered": 11,
+            "numOfReviews": 2,
+            "averageRating": "3",
+            "description": "Camouflage-enabled exterior that adapts to surrounding light levels and conceals the wearer. Includes exterior motion and thermal sensors for detecting neraby lifeforms. Useful for many applications, including combat, recon, wildlife exploration, or genral usage.",
+            "price": "77.8",
+            "stock": 422,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "73.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"2b46-Lb2IjlxxqoNjgFO37I5U62VClWk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::k6qmn-1765661334913-124f021f9279
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 25,
+    "totalResults": 205,
+    "products": [
+        {
+            "id": 1,
+            "name": "20 kilovolt powercell (pack of 2)",
+            "numOfTimesOrdered": 20,
+            "totalUnitsOrdered": 54,
+            "numOfReviews": 9,
+            "averageRating": "3.22",
+            "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "20.png"
+        },
+        {
+            "id": 2,
+            "name": "Short-range thermal sensors",
+            "numOfTimesOrdered": 24,
+            "totalUnitsOrdered": 41,
+            "numOfReviews": 6,
+            "averageRating": "3.5",
+            "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "28.png"
+        },
+        {
+            "id": 3,
+            "name": "CX-28 peripheral connector (mark IV)",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 6,
+            "averageRating": "3.67",
+            "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "29.png"
+        },
+        {
+            "id": 4,
+            "name": "G & B overcharged capacitor",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "With integrated 6-pole fused circuitry, this capacitor module boosts recharge speed of various types of cybernetic implants while keeping power usage within safe limits. Designed to integrate with mainframe components.",
+            "price": "46.56",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "30.png"
+        },
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 7,
+            "name": "Perception enhancer module",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 46,
+            "numOfReviews": 8,
+            "averageRating": "1.88",
+            "description": "Intended to be used with an existing circuit that supports sensory upgrades. Boosts noradrenaline levels and enhances fight-or-flight reflexes for a short duration.",
+            "price": "24.87",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "39.png"
+        },
+        {
+            "id": 10,
+            "name": "SFT5 nanite injector",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 32,
+            "numOfReviews": 7,
+            "averageRating": "2.86",
+            "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+            "price": "14.87",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "43.png"
+        },
+        {
+            "id": 11,
+            "name": "Nailgun rounds",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 22,
+            "numOfReviews": 6,
+            "averageRating": "4",
+            "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+            "price": "14.87",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "45.png"
+        },
+        {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "numOfTimesOrdered": 36,
+            "totalUnitsOrdered": 44,
+            "numOfReviews": 7,
+            "averageRating": "2.71",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 85,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        },
+        {
+            "id": 14,
+            "name": "Replica ballista missile",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 2,
+            "averageRating": "4",
+            "description": "A replica model of the supersonic ballista ordnance created by Vladof for wide area of effect impact.",
+            "price": "43.19",
+            "stock": 89,
+            "categoryName": "Replicas",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "91.png"
+        },
+        {
+            "id": 15,
+            "name": "X-62 hydraulic assembly connector",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 15,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Can be added to different types of hydraulic assemblies for cybernetic limbs, modified powertools and even some small vehicles.",
+            "price": "43.19",
+            "stock": 107,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "92.png"
+        },
+        {
+            "id": 16,
+            "name": "Tachyon emitter",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 5,
+            "numOfReviews": 1,
+            "averageRating": "3",
+            "description": "Part of a quantum entanglement communication assembly used for trasmitting pulsed tachyon signals across temporal boundaries. Pre-calibrated for backwards compatibility with quantum interfacers that do not rely on polarised photon streams.",
+            "price": "72.77",
+            "stock": 287,
+            "categoryName": "Components",
+            "supplierName": "Novina",
+            "thumbnail": "93.png"
+        },
+        {
+            "id": 17,
+            "name": "Kinetic round",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 17,
+            "numOfReviews": 6,
+            "averageRating": "1.67",
+            "description": "Low-tech, fast imapct projectile inspired by early 22nd century vacuum ballistics reserach. No longer in production but highly sought after by collectors and enthusiasts.",
+            "price": "122.06",
+            "stock": 259,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "99.png"
+        },
+        {
+            "id": 18,
+            "name": "Replica nanobot corruptor missile",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 6,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "A replica of the nanobot corruptor orignally designed by Victor Forsa in 2115 to target nanobot-powered devices. The original missile worked by emitting a long-range, variable-wavelength signal that completely disabled affected annobots, including their ability to self-repair.",
+            "price": "65.78",
+            "stock": 64,
+            "categoryName": "Replicas",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "100.png"
+        },
+        {
+            "id": 19,
+            "name": "Viridium-infused chest plate",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 39,
+            "numOfReviews": 8,
+            "averageRating": "1.63",
+            "description": "Exoskeleton chest armour forged from superheated viridum alloy, completed with a frictionless lining and embedded nanocircuitry for monitoring the wearer's vitals. Suitable for extreme applications.",
+            "price": "420",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "24.png"
+        },
+        {
+            "id": 20,
+            "name": "Mark II Charrid bone exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 9,
+            "numOfReviews": 3,
+            "averageRating": "2.67",
+            "description": "Second generation exoskeleton made of synthetic materials resembling Charrad bone in appearance and density. Not the most reliable choice for combat, but handy for most basic and non-critical applications.",
+            "price": "29",
+            "stock": 241,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "46.png"
+        },
+        {
+            "id": 21,
+            "name": "XTRU combat exoskeleton",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 34,
+            "numOfReviews": 8,
+            "averageRating": "1.75",
+            "description": "Modelled after the Spartan programme's armour, the XTRU exoskeleton is lightweight, tough and able to be connected to a secondary power source to provide increased movement speed and power generation. Also comes equipped with hidden internal pouches for tactical equipment.",
+            "price": "162",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "47.png"
+        },
+        {
+            "id": 22,
+            "name": "Salarian STG recon exoskeleton",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.6",
+            "description": "Used by the Salarian STG during the Rachni encounters, this design contains high-tech parts built with a patented specification. Integrates effectively with electronic assistive technology and other STG gear.",
+            "price": "142",
+            "stock": 212,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "48.png"
+        },
+        {
+            "id": 23,
+            "name": "Workman's exoshell",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 7,
+            "numOfReviews": 1,
+            "averageRating": "2",
+            "description": "Low tech universal work gear for professional labour applications. Single size fits all. It's not upgradeable, but it can take a hell of a beating.",
+            "price": "67",
+            "stock": 413,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "49.png"
+        },
+        {
+            "id": 24,
+            "name": "Ceryllium alloy exosuit (VTG-12 Enhanced Edition)",
+            "numOfTimesOrdered": 4,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Ultra rare prototype built by Cerberus to integrate with specific ship modules, allowing pilots to interface directly with ship systems via neural link. Equipped with an advanced onboard computer specialised in monitoring ship systems and providing diagnostics to the user via a holographic display.",
+            "price": "220",
+            "stock": 56,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "62.png"
+        },
+        {
+            "id": 25,
+            "name": "Mark IV vanadium demolishionist armour",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.4",
+            "description": "Hardened against medium-impact blasts, providing good protection in high-risk environments. Popular in construction applications but has also been known to be used by Cerberus infantry in the past.",
+            "price": "127",
+            "stock": 247,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "64.png"
+        },
+        {
+            "id": 26,
+            "name": "Electronull exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 13,
+            "numOfReviews": 3,
+            "averageRating": "4.33",
+            "description": "Low density insulator exoskeleton, excelling in protecting against electrical hazrads. This is the exoskeleton of choice for many engineers working on ship electircal systems or performing EVA in the midst of an electrical storm.",
+            "price": "89",
+            "stock": 387,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "66.png"
+        },
+        {
+            "id": 27,
+            "name": "Reinforced titanium plates",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 27,
+            "numOfReviews": 7,
+            "averageRating": "2.71",
+            "description": "Moldable, transverse titanium plates which can be affixed to most types of exoskeletons to enhance impact strength and defence capabilities. Comes with the tools necessary to attach each plate to your existing exoskeleton.",
+            "price": "34",
+            "stock": 864,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "69.png"
+        },
+        {
+            "id": 28,
+            "name": "G&B LEV9 exoskeleton",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 6,
+            "averageRating": "2.5",
+            "description": "Equipped with levitation technology to counteract the wearer's weight in high gravity environments, or for making short work of strenuous tasks involving heavy lifting.",
+            "price": "77.8",
+            "stock": 422,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "72.png"
+        },
+        {
+            "id": 29,
+            "name": "Armax infiltrator exoskeleton",
+            "numOfTimesOrdered": 2,
+            "totalUnitsOrdered": 11,
+            "numOfReviews": 2,
+            "averageRating": "3",
+            "description": "Camouflage-enabled exterior that adapts to surrounding light levels and conceals the wearer. Includes exterior motion and thermal sensors for detecting neraby lifeforms. Useful for many applications, including combat, recon, wildlife exploration, or genral usage.",
+            "price": "77.8",
+            "stock": 422,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "73.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ABwK-HbqGF8eLsINrVruwy-aEVywXSpkI.F6x1pE2o14ap0BWKj%2FivLmuYPeZV50Vyh9NGOdddWoE; Path=/; Expires=Mon, 12 Jan 2026 21:28:55 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k8pxz-1765661334667-5baa5d893687
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ABwK-HbqGF8eLsINrVruwy-aEVywXSpkI.F6x1pE2o14ap0BWKj%2FivLmuYPeZV50Vyh9NGOdddWoE; Path=/; Expires=Mon, 12 Jan 2026 21:28:55 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k8pxz-1765661334667-5baa5d893687
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 247
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"f7-l8PLXsOs3/nA5UZ1I61Q/tpmApA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ABwK-HbqGF8eLsINrVruwy-aEVywXSpkI.F6x1pE2o14ap0BWKj%2FivLmuYPeZV50Vyh9NGOdddWoE; Path=/; Expires=Mon, 12 Jan 2026 21:28:55 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k8pxz-1765661334667-5baa5d893687
+
+{
+    "customer": {
+        "id": 398,
+        "name": "Dorthea Koelpin DDS",
+        "username": "alexnes",
+        "email": "sadie.rodriguez@yahoo.com",
+        "joinDate": "2025-12-13T21:28:53.866Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"2b46-Lb2IjlxxqoNjgFO37I5U62VClWk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::mxkmh-1765661335174-99ae1d18feb7
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 25,
+    "totalResults": 205,
+    "products": [
+        {
+            "id": 1,
+            "name": "20 kilovolt powercell (pack of 2)",
+            "numOfTimesOrdered": 20,
+            "totalUnitsOrdered": 54,
+            "numOfReviews": 9,
+            "averageRating": "3.22",
+            "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "20.png"
+        },
+        {
+            "id": 2,
+            "name": "Short-range thermal sensors",
+            "numOfTimesOrdered": 24,
+            "totalUnitsOrdered": 41,
+            "numOfReviews": 6,
+            "averageRating": "3.5",
+            "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "28.png"
+        },
+        {
+            "id": 3,
+            "name": "CX-28 peripheral connector (mark IV)",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 6,
+            "averageRating": "3.67",
+            "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "29.png"
+        },
+        {
+            "id": 4,
+            "name": "G & B overcharged capacitor",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "With integrated 6-pole fused circuitry, this capacitor module boosts recharge speed of various types of cybernetic implants while keeping power usage within safe limits. Designed to integrate with mainframe components.",
+            "price": "46.56",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "30.png"
+        },
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 7,
+            "name": "Perception enhancer module",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 46,
+            "numOfReviews": 8,
+            "averageRating": "1.88",
+            "description": "Intended to be used with an existing circuit that supports sensory upgrades. Boosts noradrenaline levels and enhances fight-or-flight reflexes for a short duration.",
+            "price": "24.87",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "39.png"
+        },
+        {
+            "id": 10,
+            "name": "SFT5 nanite injector",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 32,
+            "numOfReviews": 7,
+            "averageRating": "2.86",
+            "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+            "price": "14.87",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "43.png"
+        },
+        {
+            "id": 11,
+            "name": "Nailgun rounds",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 22,
+            "numOfReviews": 6,
+            "averageRating": "4",
+            "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+            "price": "14.87",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "45.png"
+        },
+        {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "numOfTimesOrdered": 36,
+            "totalUnitsOrdered": 44,
+            "numOfReviews": 7,
+            "averageRating": "2.71",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 85,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        },
+        {
+            "id": 14,
+            "name": "Replica ballista missile",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 2,
+            "averageRating": "4",
+            "description": "A replica model of the supersonic ballista ordnance created by Vladof for wide area of effect impact.",
+            "price": "43.19",
+            "stock": 89,
+            "categoryName": "Replicas",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "91.png"
+        },
+        {
+            "id": 15,
+            "name": "X-62 hydraulic assembly connector",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 15,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Can be added to different types of hydraulic assemblies for cybernetic limbs, modified powertools and even some small vehicles.",
+            "price": "43.19",
+            "stock": 107,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "92.png"
+        },
+        {
+            "id": 16,
+            "name": "Tachyon emitter",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 5,
+            "numOfReviews": 1,
+            "averageRating": "3",
+            "description": "Part of a quantum entanglement communication assembly used for trasmitting pulsed tachyon signals across temporal boundaries. Pre-calibrated for backwards compatibility with quantum interfacers that do not rely on polarised photon streams.",
+            "price": "72.77",
+            "stock": 287,
+            "categoryName": "Components",
+            "supplierName": "Novina",
+            "thumbnail": "93.png"
+        },
+        {
+            "id": 17,
+            "name": "Kinetic round",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 17,
+            "numOfReviews": 6,
+            "averageRating": "1.67",
+            "description": "Low-tech, fast imapct projectile inspired by early 22nd century vacuum ballistics reserach. No longer in production but highly sought after by collectors and enthusiasts.",
+            "price": "122.06",
+            "stock": 259,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "99.png"
+        },
+        {
+            "id": 18,
+            "name": "Replica nanobot corruptor missile",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 6,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "A replica of the nanobot corruptor orignally designed by Victor Forsa in 2115 to target nanobot-powered devices. The original missile worked by emitting a long-range, variable-wavelength signal that completely disabled affected annobots, including their ability to self-repair.",
+            "price": "65.78",
+            "stock": 64,
+            "categoryName": "Replicas",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "100.png"
+        },
+        {
+            "id": 19,
+            "name": "Viridium-infused chest plate",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 39,
+            "numOfReviews": 8,
+            "averageRating": "1.63",
+            "description": "Exoskeleton chest armour forged from superheated viridum alloy, completed with a frictionless lining and embedded nanocircuitry for monitoring the wearer's vitals. Suitable for extreme applications.",
+            "price": "420",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "24.png"
+        },
+        {
+            "id": 20,
+            "name": "Mark II Charrid bone exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 9,
+            "numOfReviews": 3,
+            "averageRating": "2.67",
+            "description": "Second generation exoskeleton made of synthetic materials resembling Charrad bone in appearance and density. Not the most reliable choice for combat, but handy for most basic and non-critical applications.",
+            "price": "29",
+            "stock": 241,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "46.png"
+        },
+        {
+            "id": 21,
+            "name": "XTRU combat exoskeleton",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 34,
+            "numOfReviews": 8,
+            "averageRating": "1.75",
+            "description": "Modelled after the Spartan programme's armour, the XTRU exoskeleton is lightweight, tough and able to be connected to a secondary power source to provide increased movement speed and power generation. Also comes equipped with hidden internal pouches for tactical equipment.",
+            "price": "162",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "47.png"
+        },
+        {
+            "id": 22,
+            "name": "Salarian STG recon exoskeleton",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.6",
+            "description": "Used by the Salarian STG during the Rachni encounters, this design contains high-tech parts built with a patented specification. Integrates effectively with electronic assistive technology and other STG gear.",
+            "price": "142",
+            "stock": 212,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "48.png"
+        },
+        {
+            "id": 23,
+            "name": "Workman's exoshell",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 7,
+            "numOfReviews": 1,
+            "averageRating": "2",
+            "description": "Low tech universal work gear for professional labour applications. Single size fits all. It's not upgradeable, but it can take a hell of a beating.",
+            "price": "67",
+            "stock": 413,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "49.png"
+        },
+        {
+            "id": 24,
+            "name": "Ceryllium alloy exosuit (VTG-12 Enhanced Edition)",
+            "numOfTimesOrdered": 4,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Ultra rare prototype built by Cerberus to integrate with specific ship modules, allowing pilots to interface directly with ship systems via neural link. Equipped with an advanced onboard computer specialised in monitoring ship systems and providing diagnostics to the user via a holographic display.",
+            "price": "220",
+            "stock": 56,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "62.png"
+        },
+        {
+            "id": 25,
+            "name": "Mark IV vanadium demolishionist armour",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.4",
+            "description": "Hardened against medium-impact blasts, providing good protection in high-risk environments. Popular in construction applications but has also been known to be used by Cerberus infantry in the past.",
+            "price": "127",
+            "stock": 247,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "64.png"
+        },
+        {
+            "id": 26,
+            "name": "Electronull exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 13,
+            "numOfReviews": 3,
+            "averageRating": "4.33",
+            "description": "Low density insulator exoskeleton, excelling in protecting against electrical hazrads. This is the exoskeleton of choice for many engineers working on ship electircal systems or performing EVA in the midst of an electrical storm.",
+            "price": "89",
+            "stock": 387,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "66.png"
+        },
+        {
+            "id": 27,
+            "name": "Reinforced titanium plates",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 27,
+            "numOfReviews": 7,
+            "averageRating": "2.71",
+            "description": "Moldable, transverse titanium plates which can be affixed to most types of exoskeletons to enhance impact strength and defence capabilities. Comes with the tools necessary to attach each plate to your existing exoskeleton.",
+            "price": "34",
+            "stock": 864,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "69.png"
+        },
+        {
+            "id": 28,
+            "name": "G&B LEV9 exoskeleton",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 6,
+            "averageRating": "2.5",
+            "description": "Equipped with levitation technology to counteract the wearer's weight in high gravity environments, or for making short work of strenuous tasks involving heavy lifting.",
+            "price": "77.8",
+            "stock": 422,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "72.png"
+        },
+        {
+            "id": 29,
+            "name": "Armax infiltrator exoskeleton",
+            "numOfTimesOrdered": 2,
+            "totalUnitsOrdered": 11,
+            "numOfReviews": 2,
+            "averageRating": "3",
+            "description": "Camouflage-enabled exterior that adapts to surrounding light levels and conceals the wearer. Includes exterior motion and thermal sensors for detecting neraby lifeforms. Useful for many applications, including combat, recon, wildlife exploration, or genral usage.",
+            "price": "77.8",
+            "stock": 422,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "73.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"2b46-Lb2IjlxxqoNjgFO37I5U62VClWk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::mxkmh-1765661335174-99ae1d18feb7
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 25,
+    "totalResults": 205,
+    "products": [
+        {
+            "id": 1,
+            "name": "20 kilovolt powercell (pack of 2)",
+            "numOfTimesOrdered": 20,
+            "totalUnitsOrdered": 54,
+            "numOfReviews": 9,
+            "averageRating": "3.22",
+            "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "20.png"
+        },
+        {
+            "id": 2,
+            "name": "Short-range thermal sensors",
+            "numOfTimesOrdered": 24,
+            "totalUnitsOrdered": 41,
+            "numOfReviews": 6,
+            "averageRating": "3.5",
+            "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "28.png"
+        },
+        {
+            "id": 3,
+            "name": "CX-28 peripheral connector (mark IV)",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 6,
+            "averageRating": "3.67",
+            "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "29.png"
+        },
+        {
+            "id": 4,
+            "name": "G & B overcharged capacitor",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "With integrated 6-pole fused circuitry, this capacitor module boosts recharge speed of various types of cybernetic implants while keeping power usage within safe limits. Designed to integrate with mainframe components.",
+            "price": "46.56",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "30.png"
+        },
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 7,
+            "name": "Perception enhancer module",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 46,
+            "numOfReviews": 8,
+            "averageRating": "1.88",
+            "description": "Intended to be used with an existing circuit that supports sensory upgrades. Boosts noradrenaline levels and enhances fight-or-flight reflexes for a short duration.",
+            "price": "24.87",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "39.png"
+        },
+        {
+            "id": 10,
+            "name": "SFT5 nanite injector",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 32,
+            "numOfReviews": 7,
+            "averageRating": "2.86",
+            "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+            "price": "14.87",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "43.png"
+        },
+        {
+            "id": 11,
+            "name": "Nailgun rounds",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 22,
+            "numOfReviews": 6,
+            "averageRating": "4",
+            "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+            "price": "14.87",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "45.png"
+        },
+        {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "numOfTimesOrdered": 36,
+            "totalUnitsOrdered": 44,
+            "numOfReviews": 7,
+            "averageRating": "2.71",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 85,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        },
+        {
+            "id": 14,
+            "name": "Replica ballista missile",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 2,
+            "averageRating": "4",
+            "description": "A replica model of the supersonic ballista ordnance created by Vladof for wide area of effect impact.",
+            "price": "43.19",
+            "stock": 89,
+            "categoryName": "Replicas",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "91.png"
+        },
+        {
+            "id": 15,
+            "name": "X-62 hydraulic assembly connector",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 15,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Can be added to different types of hydraulic assemblies for cybernetic limbs, modified powertools and even some small vehicles.",
+            "price": "43.19",
+            "stock": 107,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "92.png"
+        },
+        {
+            "id": 16,
+            "name": "Tachyon emitter",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 5,
+            "numOfReviews": 1,
+            "averageRating": "3",
+            "description": "Part of a quantum entanglement communication assembly used for trasmitting pulsed tachyon signals across temporal boundaries. Pre-calibrated for backwards compatibility with quantum interfacers that do not rely on polarised photon streams.",
+            "price": "72.77",
+            "stock": 287,
+            "categoryName": "Components",
+            "supplierName": "Novina",
+            "thumbnail": "93.png"
+        },
+        {
+            "id": 17,
+            "name": "Kinetic round",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 17,
+            "numOfReviews": 6,
+            "averageRating": "1.67",
+            "description": "Low-tech, fast imapct projectile inspired by early 22nd century vacuum ballistics reserach. No longer in production but highly sought after by collectors and enthusiasts.",
+            "price": "122.06",
+            "stock": 259,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "99.png"
+        },
+        {
+            "id": 18,
+            "name": "Replica nanobot corruptor missile",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 6,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "A replica of the nanobot corruptor orignally designed by Victor Forsa in 2115 to target nanobot-powered devices. The original missile worked by emitting a long-range, variable-wavelength signal that completely disabled affected annobots, including their ability to self-repair.",
+            "price": "65.78",
+            "stock": 64,
+            "categoryName": "Replicas",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "100.png"
+        },
+        {
+            "id": 19,
+            "name": "Viridium-infused chest plate",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 39,
+            "numOfReviews": 8,
+            "averageRating": "1.63",
+            "description": "Exoskeleton chest armour forged from superheated viridum alloy, completed with a frictionless lining and embedded nanocircuitry for monitoring the wearer's vitals. Suitable for extreme applications.",
+            "price": "420",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "24.png"
+        },
+        {
+            "id": 20,
+            "name": "Mark II Charrid bone exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 9,
+            "numOfReviews": 3,
+            "averageRating": "2.67",
+            "description": "Second generation exoskeleton made of synthetic materials resembling Charrad bone in appearance and density. Not the most reliable choice for combat, but handy for most basic and non-critical applications.",
+            "price": "29",
+            "stock": 241,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "46.png"
+        },
+        {
+            "id": 21,
+            "name": "XTRU combat exoskeleton",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 34,
+            "numOfReviews": 8,
+            "averageRating": "1.75",
+            "description": "Modelled after the Spartan programme's armour, the XTRU exoskeleton is lightweight, tough and able to be connected to a secondary power source to provide increased movement speed and power generation. Also comes equipped with hidden internal pouches for tactical equipment.",
+            "price": "162",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "47.png"
+        },
+        {
+            "id": 22,
+            "name": "Salarian STG recon exoskeleton",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.6",
+            "description": "Used by the Salarian STG during the Rachni encounters, this design contains high-tech parts built with a patented specification. Integrates effectively with electronic assistive technology and other STG gear.",
+            "price": "142",
+            "stock": 212,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "48.png"
+        },
+        {
+            "id": 23,
+            "name": "Workman's exoshell",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 7,
+            "numOfReviews": 1,
+            "averageRating": "2",
+            "description": "Low tech universal work gear for professional labour applications. Single size fits all. It's not upgradeable, but it can take a hell of a beating.",
+            "price": "67",
+            "stock": 413,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "49.png"
+        },
+        {
+            "id": 24,
+            "name": "Ceryllium alloy exosuit (VTG-12 Enhanced Edition)",
+            "numOfTimesOrdered": 4,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Ultra rare prototype built by Cerberus to integrate with specific ship modules, allowing pilots to interface directly with ship systems via neural link. Equipped with an advanced onboard computer specialised in monitoring ship systems and providing diagnostics to the user via a holographic display.",
+            "price": "220",
+            "stock": 56,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "62.png"
+        },
+        {
+            "id": 25,
+            "name": "Mark IV vanadium demolishionist armour",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.4",
+            "description": "Hardened against medium-impact blasts, providing good protection in high-risk environments. Popular in construction applications but has also been known to be used by Cerberus infantry in the past.",
+            "price": "127",
+            "stock": 247,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "64.png"
+        },
+        {
+            "id": 26,
+            "name": "Electronull exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 13,
+            "numOfReviews": 3,
+            "averageRating": "4.33",
+            "description": "Low density insulator exoskeleton, excelling in protecting against electrical hazrads. This is the exoskeleton of choice for many engineers working on ship electircal systems or performing EVA in the midst of an electrical storm.",
+            "price": "89",
+            "stock": 387,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "66.png"
+        },
+        {
+            "id": 27,
+            "name": "Reinforced titanium plates",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 27,
+            "numOfReviews": 7,
+            "averageRating": "2.71",
+            "description": "Moldable, transverse titanium plates which can be affixed to most types of exoskeletons to enhance impact strength and defence capabilities. Comes with the tools necessary to attach each plate to your existing exoskeleton.",
+            "price": "34",
+            "stock": 864,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "69.png"
+        },
+        {
+            "id": 28,
+            "name": "G&B LEV9 exoskeleton",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 6,
+            "averageRating": "2.5",
+            "description": "Equipped with levitation technology to counteract the wearer's weight in high gravity environments, or for making short work of strenuous tasks involving heavy lifting.",
+            "price": "77.8",
+            "stock": 422,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "72.png"
+        },
+        {
+            "id": 29,
+            "name": "Armax infiltrator exoskeleton",
+            "numOfTimesOrdered": 2,
+            "totalUnitsOrdered": 11,
+            "numOfReviews": 2,
+            "averageRating": "3",
+            "description": "Camouflage-enabled exterior that adapts to surrounding light levels and conceals the wearer. Includes exterior motion and thermal sensors for detecting neraby lifeforms. Useful for many applications, including combat, recon, wildlife exploration, or genral usage.",
+            "price": "77.8",
+            "stock": 422,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "73.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"2b46-Lb2IjlxxqoNjgFO37I5U62VClWk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::mxkmh-1765661335174-99ae1d18feb7
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 25,
+    "totalResults": 205,
+    "products": [
+        {
+            "id": 1,
+            "name": "20 kilovolt powercell (pack of 2)",
+            "numOfTimesOrdered": 20,
+            "totalUnitsOrdered": 54,
+            "numOfReviews": 9,
+            "averageRating": "3.22",
+            "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "20.png"
+        },
+        {
+            "id": 2,
+            "name": "Short-range thermal sensors",
+            "numOfTimesOrdered": 24,
+            "totalUnitsOrdered": 41,
+            "numOfReviews": 6,
+            "averageRating": "3.5",
+            "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "28.png"
+        },
+        {
+            "id": 3,
+            "name": "CX-28 peripheral connector (mark IV)",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 6,
+            "averageRating": "3.67",
+            "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "29.png"
+        },
+        {
+            "id": 4,
+            "name": "G & B overcharged capacitor",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "With integrated 6-pole fused circuitry, this capacitor module boosts recharge speed of various types of cybernetic implants while keeping power usage within safe limits. Designed to integrate with mainframe components.",
+            "price": "46.56",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "30.png"
+        },
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 7,
+            "name": "Perception enhancer module",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 46,
+            "numOfReviews": 8,
+            "averageRating": "1.88",
+            "description": "Intended to be used with an existing circuit that supports sensory upgrades. Boosts noradrenaline levels and enhances fight-or-flight reflexes for a short duration.",
+            "price": "24.87",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "39.png"
+        },
+        {
+            "id": 10,
+            "name": "SFT5 nanite injector",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 32,
+            "numOfReviews": 7,
+            "averageRating": "2.86",
+            "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+            "price": "14.87",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "43.png"
+        },
+        {
+            "id": 11,
+            "name": "Nailgun rounds",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 22,
+            "numOfReviews": 6,
+            "averageRating": "4",
+            "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+            "price": "14.87",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "45.png"
+        },
+        {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "numOfTimesOrdered": 36,
+            "totalUnitsOrdered": 44,
+            "numOfReviews": 7,
+            "averageRating": "2.71",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 85,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        },
+        {
+            "id": 14,
+            "name": "Replica ballista missile",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 2,
+            "averageRating": "4",
+            "description": "A replica model of the supersonic ballista ordnance created by Vladof for wide area of effect impact.",
+            "price": "43.19",
+            "stock": 89,
+            "categoryName": "Replicas",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "91.png"
+        },
+        {
+            "id": 15,
+            "name": "X-62 hydraulic assembly connector",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 15,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Can be added to different types of hydraulic assemblies for cybernetic limbs, modified powertools and even some small vehicles.",
+            "price": "43.19",
+            "stock": 107,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "92.png"
+        },
+        {
+            "id": 16,
+            "name": "Tachyon emitter",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 5,
+            "numOfReviews": 1,
+            "averageRating": "3",
+            "description": "Part of a quantum entanglement communication assembly used for trasmitting pulsed tachyon signals across temporal boundaries. Pre-calibrated for backwards compatibility with quantum interfacers that do not rely on polarised photon streams.",
+            "price": "72.77",
+            "stock": 287,
+            "categoryName": "Components",
+            "supplierName": "Novina",
+            "thumbnail": "93.png"
+        },
+        {
+            "id": 17,
+            "name": "Kinetic round",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 17,
+            "numOfReviews": 6,
+            "averageRating": "1.67",
+            "description": "Low-tech, fast imapct projectile inspired by early 22nd century vacuum ballistics reserach. No longer in production but highly sought after by collectors and enthusiasts.",
+            "price": "122.06",
+            "stock": 259,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "99.png"
+        },
+        {
+            "id": 18,
+            "name": "Replica nanobot corruptor missile",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 6,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "A replica of the nanobot corruptor orignally designed by Victor Forsa in 2115 to target nanobot-powered devices. The original missile worked by emitting a long-range, variable-wavelength signal that completely disabled affected annobots, including their ability to self-repair.",
+            "price": "65.78",
+            "stock": 64,
+            "categoryName": "Replicas",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "100.png"
+        },
+        {
+            "id": 19,
+            "name": "Viridium-infused chest plate",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 39,
+            "numOfReviews": 8,
+            "averageRating": "1.63",
+            "description": "Exoskeleton chest armour forged from superheated viridum alloy, completed with a frictionless lining and embedded nanocircuitry for monitoring the wearer's vitals. Suitable for extreme applications.",
+            "price": "420",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "24.png"
+        },
+        {
+            "id": 20,
+            "name": "Mark II Charrid bone exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 9,
+            "numOfReviews": 3,
+            "averageRating": "2.67",
+            "description": "Second generation exoskeleton made of synthetic materials resembling Charrad bone in appearance and density. Not the most reliable choice for combat, but handy for most basic and non-critical applications.",
+            "price": "29",
+            "stock": 241,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "46.png"
+        },
+        {
+            "id": 21,
+            "name": "XTRU combat exoskeleton",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 34,
+            "numOfReviews": 8,
+            "averageRating": "1.75",
+            "description": "Modelled after the Spartan programme's armour, the XTRU exoskeleton is lightweight, tough and able to be connected to a secondary power source to provide increased movement speed and power generation. Also comes equipped with hidden internal pouches for tactical equipment.",
+            "price": "162",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "47.png"
+        },
+        {
+            "id": 22,
+            "name": "Salarian STG recon exoskeleton",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.6",
+            "description": "Used by the Salarian STG during the Rachni encounters, this design contains high-tech parts built with a patented specification. Integrates effectively with electronic assistive technology and other STG gear.",
+            "price": "142",
+            "stock": 212,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "48.png"
+        },
+        {
+            "id": 23,
+            "name": "Workman's exoshell",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 7,
+            "numOfReviews": 1,
+            "averageRating": "2",
+            "description": "Low tech universal work gear for professional labour applications. Single size fits all. It's not upgradeable, but it can take a hell of a beating.",
+            "price": "67",
+            "stock": 413,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "49.png"
+        },
+        {
+            "id": 24,
+            "name": "Ceryllium alloy exosuit (VTG-12 Enhanced Edition)",
+            "numOfTimesOrdered": 4,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Ultra rare prototype built by Cerberus to integrate with specific ship modules, allowing pilots to interface directly with ship systems via neural link. Equipped with an advanced onboard computer specialised in monitoring ship systems and providing diagnostics to the user via a holographic display.",
+            "price": "220",
+            "stock": 56,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "62.png"
+        },
+        {
+            "id": 25,
+            "name": "Mark IV vanadium demolishionist armour",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.4",
+            "description": "Hardened against medium-impact blasts, providing good protection in high-risk environments. Popular in construction applications but has also been known to be used by Cerberus infantry in the past.",
+            "price": "127",
+            "stock": 247,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "64.png"
+        },
+        {
+            "id": 26,
+            "name": "Electronull exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 13,
+            "numOfReviews": 3,
+            "averageRating": "4.33",
+            "description": "Low density insulator exoskeleton, excelling in protecting against electrical hazrads. This is the exoskeleton of choice for many engineers working on ship electircal systems or performing EVA in the midst of an electrical storm.",
+            "price": "89",
+            "stock": 387,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "66.png"
+        },
+        {
+            "id": 27,
+            "name": "Reinforced titanium plates",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 27,
+            "numOfReviews": 7,
+            "averageRating": "2.71",
+            "description": "Moldable, transverse titanium plates which can be affixed to most types of exoskeletons to enhance impact strength and defence capabilities. Comes with the tools necessary to attach each plate to your existing exoskeleton.",
+            "price": "34",
+            "stock": 864,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "69.png"
+        },
+        {
+            "id": 28,
+            "name": "G&B LEV9 exoskeleton",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 6,
+            "averageRating": "2.5",
+            "description": "Equipped with levitation technology to counteract the wearer's weight in high gravity environments, or for making short work of strenuous tasks involving heavy lifting.",
+            "price": "77.8",
+            "stock": 422,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "72.png"
+        },
+        {
+            "id": 29,
+            "name": "Armax infiltrator exoskeleton",
+            "numOfTimesOrdered": 2,
+            "totalUnitsOrdered": 11,
+            "numOfReviews": 2,
+            "averageRating": "3",
+            "description": "Camouflage-enabled exterior that adapts to surrounding light levels and conceals the wearer. Includes exterior motion and thermal sensors for detecting neraby lifeforms. Useful for many applications, including combat, recon, wildlife exploration, or genral usage.",
+            "price": "77.8",
+            "stock": 422,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "73.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 297
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"129-0vSOITqRFMN/S+ffkVCIbtEoNJg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xvbwb-1765661334898-a43d940f5c1b
+
+{
+    "id": 398,
+    "name": "Amos Stamm",
+    "username": "clementina.moore",
+    "password": "**********",
+    "email": "rhiannon.parker@yahoo.com",
+    "joinDate": "2025-12-13T21:28:53.866Z",
+    "phone": "(894) 362-8258 x8155",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 297
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"129-0vSOITqRFMN/S+ffkVCIbtEoNJg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xvbwb-1765661334898-a43d940f5c1b
+
+{
+    "id": 398,
+    "name": "Amos Stamm",
+    "username": "clementina.moore",
+    "password": "**********",
+    "email": "rhiannon.parker@yahoo.com",
+    "joinDate": "2025-12-13T21:28:53.866Z",
+    "phone": "(894) 362-8258 x8155",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 297
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:55 GMT
+Etag: W/"129-0vSOITqRFMN/S+ffkVCIbtEoNJg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xvbwb-1765661334898-a43d940f5c1b
+
+{
+    "id": 398,
+    "name": "Amos Stamm",
+    "username": "clementina.moore",
+    "password": "**********",
+    "email": "rhiannon.parker@yahoo.com",
+    "joinDate": "2025-12-13T21:28:53.866Z",
+    "phone": "(894) 362-8258 x8155",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null
+}

@@ -1,0 +1,116 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/355/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=355
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AOc-cq4pKE3FqRWBNtOVg3xmPyuc11knZ.8C30QXehC0AjJrMtwgKA7EaTTt33ZRP7HSNeFj9AEH4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "142 Nicholas Wells",
+        "addressLine2": "Suite 231",
+        "city": "Bauchhaven",
+        "county": "South Dakota",
+        "postcode": "18413-6643"
+    }
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/355
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=355
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3At7_lYxw5dhUxvqKnJan_ZGpU3P7wY589.pDvertywjkMEn6m2iDcwmplUIV5Ahyyn4JBzbirYdXc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Brian Kling",
+    "username": "dominick.nolan",
+    "email": "toccara.schultz@hotmail.com",
+    "joinDate": null,
+    "phone": "291.794.4894",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/355/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=355
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ate_Lt9IzO0e4GAJceTqalmiTDno1g9Vt.PrNauJA1Jz7e89OHZnBJzDPPk5QTeEzNCUnE1zFw8X4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "28580 Nicolas Well",
+        "addressLine2": "Apt. 507",
+        "city": "Patrinachester",
+        "county": "Alabama",
+        "postcode": "83959-6361"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A87PAxiaHbIR0WYSpjh688CcAsS6PUW3A.fVT03SGz6CY7IuhvXkt6YmmEf8CHKpbavmyR7iU%2Bu%2B4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 355,
+    "productId": 13,
+    "orderId": 829,
+    "title": "Deserunt unde dolore.",
+    "body": "Necessitatibus molestiae sapiente modi. Illo aut pariatur. Saepe assumenda quis illo est. Culpa maiores nobis magni impedit ab.",
+    "recommend": false,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

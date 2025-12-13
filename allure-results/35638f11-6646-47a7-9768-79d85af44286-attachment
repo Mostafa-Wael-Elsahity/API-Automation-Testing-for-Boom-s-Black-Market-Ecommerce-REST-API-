@@ -1,0 +1,1281 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ALfbNGyE2BOluBYe1a0NKJqoO_hPMUwZL.Pc66xpAcTMp%2F1tH3IPhCAorToVQYIgJDW8CdCFCoBOM; Path=/; Expires=Mon, 12 Jan 2026 21:29:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wmsmp-1765661348917-08bc3e029388
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ALfbNGyE2BOluBYe1a0NKJqoO_hPMUwZL.Pc66xpAcTMp%2F1tH3IPhCAorToVQYIgJDW8CdCFCoBOM; Path=/; Expires=Mon, 12 Jan 2026 21:29:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wmsmp-1765661348917-08bc3e029388
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ALfbNGyE2BOluBYe1a0NKJqoO_hPMUwZL.Pc66xpAcTMp%2F1tH3IPhCAorToVQYIgJDW8CdCFCoBOM; Path=/; Expires=Mon, 12 Jan 2026 21:29:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wmsmp-1765661348917-08bc3e029388
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AHFcYLXe0ut-z4zqWHjD6so7gpCaIR7lO.CMUN8HOtdVxiCHhycjE3C0AhRExT%2FGVN7QEl1KS3JkI; Path=/; Expires=Mon, 12 Jan 2026 21:29:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6vt58-1765661348989-aafb4994498d
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AHFcYLXe0ut-z4zqWHjD6so7gpCaIR7lO.CMUN8HOtdVxiCHhycjE3C0AhRExT%2FGVN7QEl1KS3JkI; Path=/; Expires=Mon, 12 Jan 2026 21:29:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6vt58-1765661348989-aafb4994498d
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AHFcYLXe0ut-z4zqWHjD6so7gpCaIR7lO.CMUN8HOtdVxiCHhycjE3C0AhRExT%2FGVN7QEl1KS3JkI; Path=/; Expires=Mon, 12 Jan 2026 21:29:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6vt58-1765661348989-aafb4994498d
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 621
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"26d-fhQ5n4j3LOT+jQmySurrFq/2EC0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tmrvb-1765661349067-c4bf7a2101e5
+
+{
+    "newAddress": {
+        "id": 1589,
+        "addressLine1": "82981 Bogisich Streets",
+        "addressLine2": "Suite 352",
+        "city": "New Patricia",
+        "county": "Idaho",
+        "postcode": "65564"
+    },
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "password": "$2b$10$y0A759/gXr0oYHn9oSkoBOyHWMdZ2uhqeLlG9byTX.6gHt.PdqC5G",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1589,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1589,
+            "addressLine1": "82981 Bogisich Streets",
+            "addressLine2": "Suite 352",
+            "city": "New Patricia",
+            "county": "Idaho",
+            "postcode": "65564"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 621
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"26d-fhQ5n4j3LOT+jQmySurrFq/2EC0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tmrvb-1765661349067-c4bf7a2101e5
+
+{
+    "newAddress": {
+        "id": 1589,
+        "addressLine1": "82981 Bogisich Streets",
+        "addressLine2": "Suite 352",
+        "city": "New Patricia",
+        "county": "Idaho",
+        "postcode": "65564"
+    },
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "password": "$2b$10$y0A759/gXr0oYHn9oSkoBOyHWMdZ2uhqeLlG9byTX.6gHt.PdqC5G",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1589,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1589,
+            "addressLine1": "82981 Bogisich Streets",
+            "addressLine2": "Suite 352",
+            "city": "New Patricia",
+            "county": "Idaho",
+            "postcode": "65564"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 621
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"26d-fhQ5n4j3LOT+jQmySurrFq/2EC0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tmrvb-1765661349067-c4bf7a2101e5
+
+{
+    "newAddress": {
+        "id": 1589,
+        "addressLine1": "82981 Bogisich Streets",
+        "addressLine2": "Suite 352",
+        "city": "New Patricia",
+        "county": "Idaho",
+        "postcode": "65564"
+    },
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "password": "$2b$10$y0A759/gXr0oYHn9oSkoBOyHWMdZ2uhqeLlG9byTX.6gHt.PdqC5G",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1589,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1589,
+            "addressLine1": "82981 Bogisich Streets",
+            "addressLine2": "Suite 352",
+            "city": "New Patricia",
+            "county": "Idaho",
+            "postcode": "65564"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 897
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"381-ip8uxJELsAL7P2nXkz4OdH+pYJ0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lq5g5-1765661349767-224ce325fcfc
+
+{
+    "id": 964,
+    "customerId": 402,
+    "billingAddressId": 1592,
+    "shippingAddressId": 1594,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:10.344Z",
+    "billingAddress": {
+        "id": 1592,
+        "addressLine1": "9609 Gulgowski Isle",
+        "addressLine2": "Suite 367",
+        "city": "West Marcellbury",
+        "county": "Nebraska",
+        "postcode": "17799-9111"
+    },
+    "shippingAddress": {
+        "id": 1594,
+        "addressLine1": "844 Shanahan Village",
+        "addressLine2": "Apt. 000",
+        "city": "Lake Reyna",
+        "county": "Washington",
+        "postcode": "16171-4446"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 72,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 897
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"381-ip8uxJELsAL7P2nXkz4OdH+pYJ0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lq5g5-1765661349767-224ce325fcfc
+
+{
+    "id": 964,
+    "customerId": 402,
+    "billingAddressId": 1592,
+    "shippingAddressId": 1594,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:10.344Z",
+    "billingAddress": {
+        "id": 1592,
+        "addressLine1": "9609 Gulgowski Isle",
+        "addressLine2": "Suite 367",
+        "city": "West Marcellbury",
+        "county": "Nebraska",
+        "postcode": "17799-9111"
+    },
+    "shippingAddress": {
+        "id": 1594,
+        "addressLine1": "844 Shanahan Village",
+        "addressLine2": "Apt. 000",
+        "city": "Lake Reyna",
+        "county": "Washington",
+        "postcode": "16171-4446"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 72,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 897
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"381-ip8uxJELsAL7P2nXkz4OdH+pYJ0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lq5g5-1765661349767-224ce325fcfc
+
+{
+    "id": 964,
+    "customerId": 402,
+    "billingAddressId": 1592,
+    "shippingAddressId": 1594,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:10.344Z",
+    "billingAddress": {
+        "id": 1592,
+        "addressLine1": "9609 Gulgowski Isle",
+        "addressLine2": "Suite 367",
+        "city": "West Marcellbury",
+        "county": "Nebraska",
+        "postcode": "17799-9111"
+    },
+    "shippingAddress": {
+        "id": 1594,
+        "addressLine1": "844 Shanahan Village",
+        "addressLine2": "Apt. 000",
+        "city": "Lake Reyna",
+        "county": "Washington",
+        "postcode": "16171-4446"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 72,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"f4-sm1SFgzqaIXTIGERRr51g/uF2+k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AdwCEPFGVW14gMIoALBsBlkweahTXOYag.N8SQ6KEzT9T6618tLO8QmJwcxJyT2wB4oJ8kqrk4z8U; Path=/; Expires=Mon, 12 Jan 2026 21:29:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::75snn-1765661349768-d414dac7d92c
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1589,
+        "shippingAddressId": 1590,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"f4-sm1SFgzqaIXTIGERRr51g/uF2+k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AdwCEPFGVW14gMIoALBsBlkweahTXOYag.N8SQ6KEzT9T6618tLO8QmJwcxJyT2wB4oJ8kqrk4z8U; Path=/; Expires=Mon, 12 Jan 2026 21:29:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::75snn-1765661349768-d414dac7d92c
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1589,
+        "shippingAddressId": 1590,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AUnlmhWJIQsIkm5v-1w0PIFiFH56ZR0i_.5Y%2FCt5pZApzG6Ab95whIunktTaK%2F03VDAxI2p2iZkE0; Path=/; Expires=Mon, 12 Jan 2026 21:29:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wng64-1765661349133-9e593c44fa7e
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AUnlmhWJIQsIkm5v-1w0PIFiFH56ZR0i_.5Y%2FCt5pZApzG6Ab95whIunktTaK%2F03VDAxI2p2iZkE0; Path=/; Expires=Mon, 12 Jan 2026 21:29:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wng64-1765661349133-9e593c44fa7e
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"f4-sm1SFgzqaIXTIGERRr51g/uF2+k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AdwCEPFGVW14gMIoALBsBlkweahTXOYag.N8SQ6KEzT9T6618tLO8QmJwcxJyT2wB4oJ8kqrk4z8U; Path=/; Expires=Mon, 12 Jan 2026 21:29:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::75snn-1765661349768-d414dac7d92c
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1589,
+        "shippingAddressId": 1590,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AUnlmhWJIQsIkm5v-1w0PIFiFH56ZR0i_.5Y%2FCt5pZApzG6Ab95whIunktTaK%2F03VDAxI2p2iZkE0; Path=/; Expires=Mon, 12 Jan 2026 21:29:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wng64-1765661349133-9e593c44fa7e
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 890
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"37a-yBfcgEoHbMFbaeA5K/ROdMuRKNE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d852p-1765661348656-efe0c1fc4f8e
+
+{
+    "id": 962,
+    "customerId": 402,
+    "billingAddressId": 1587,
+    "shippingAddressId": 1588,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:09.186Z",
+    "billingAddress": {
+        "id": 1587,
+        "addressLine1": "3388 Julius Skyway",
+        "addressLine2": "Suite 588",
+        "city": "Treuteltown",
+        "county": "North Carolina",
+        "postcode": "29307-3572"
+    },
+    "shippingAddress": {
+        "id": 1588,
+        "addressLine1": "1227 Fernando Unions",
+        "addressLine2": "Apt. 517",
+        "city": "Yundtfort",
+        "county": "Louisiana",
+        "postcode": "10763"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 74,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 890
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"37a-yBfcgEoHbMFbaeA5K/ROdMuRKNE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d852p-1765661348656-efe0c1fc4f8e
+
+{
+    "id": 962,
+    "customerId": 402,
+    "billingAddressId": 1587,
+    "shippingAddressId": 1588,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:09.186Z",
+    "billingAddress": {
+        "id": 1587,
+        "addressLine1": "3388 Julius Skyway",
+        "addressLine2": "Suite 588",
+        "city": "Treuteltown",
+        "county": "North Carolina",
+        "postcode": "29307-3572"
+    },
+    "shippingAddress": {
+        "id": 1588,
+        "addressLine1": "1227 Fernando Unions",
+        "addressLine2": "Apt. 517",
+        "city": "Yundtfort",
+        "county": "Louisiana",
+        "postcode": "10763"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 74,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 890
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"37a-yBfcgEoHbMFbaeA5K/ROdMuRKNE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d852p-1765661348656-efe0c1fc4f8e
+
+{
+    "id": 962,
+    "customerId": 402,
+    "billingAddressId": 1587,
+    "shippingAddressId": 1588,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:09.186Z",
+    "billingAddress": {
+        "id": 1587,
+        "addressLine1": "3388 Julius Skyway",
+        "addressLine2": "Suite 588",
+        "city": "Treuteltown",
+        "county": "North Carolina",
+        "postcode": "29307-3572"
+    },
+    "shippingAddress": {
+        "id": 1588,
+        "addressLine1": "1227 Fernando Unions",
+        "addressLine2": "Apt. 517",
+        "city": "Yundtfort",
+        "county": "Louisiana",
+        "postcode": "10763"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 74,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 895
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"37f-SmgBQCrWvh7+uJxjC4aBeDK4/AQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::j6ltj-1765661349767-cecd6483e55e
+
+{
+    "id": 963,
+    "customerId": 402,
+    "billingAddressId": 1591,
+    "shippingAddressId": 1593,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:10.271Z",
+    "billingAddress": {
+        "id": 1591,
+        "addressLine1": "153 Gottlieb Groves",
+        "addressLine2": "Apt. 296",
+        "city": "Lake Trentontown",
+        "county": "Virginia",
+        "postcode": "09957-0658"
+    },
+    "shippingAddress": {
+        "id": 1593,
+        "addressLine1": "252 Rutherford Cove",
+        "addressLine2": "Apt. 200",
+        "city": "Bodemouth",
+        "county": "Mississippi",
+        "postcode": "18508-6576"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 72,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 757
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"2f5-pWX3+jD5JmM/uRX2XDk5FX8cTA8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6bdsm-1765661349110-97b6cad139ec
+
+{
+    "newAddress": {
+        "id": 1590,
+        "addressLine1": "66829 Durgan Divide",
+        "addressLine2": "Apt. 535",
+        "city": "Hartmannfort",
+        "county": "Hawaii",
+        "postcode": "54540-3299"
+    },
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "password": "$2b$10$y0A759/gXr0oYHn9oSkoBOyHWMdZ2uhqeLlG9byTX.6gHt.PdqC5G",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1589,
+        "shippingAddressId": 1590,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1589,
+            "addressLine1": "82981 Bogisich Streets",
+            "addressLine2": "Suite 352",
+            "city": "New Patricia",
+            "county": "Idaho",
+            "postcode": "65564"
+        },
+        "shippingAddress": {
+            "id": 1590,
+            "addressLine1": "66829 Durgan Divide",
+            "addressLine2": "Apt. 535",
+            "city": "Hartmannfort",
+            "county": "Hawaii",
+            "postcode": "54540-3299"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"f4-sm1SFgzqaIXTIGERRr51g/uF2+k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0EONeLt7rVesx_Jw1qu-q1eFOT09Li02.DmBYy4FYm8bsjf2%2BavtXO7hMwKPfbIGitONCcY2nCak; Path=/; Expires=Mon, 12 Jan 2026 21:29:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xw6pw-1765661349683-f4b91888f20a
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1589,
+        "shippingAddressId": 1590,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 895
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"37f-SmgBQCrWvh7+uJxjC4aBeDK4/AQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::j6ltj-1765661349767-cecd6483e55e
+
+{
+    "id": 963,
+    "customerId": 402,
+    "billingAddressId": 1591,
+    "shippingAddressId": 1593,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:10.271Z",
+    "billingAddress": {
+        "id": 1591,
+        "addressLine1": "153 Gottlieb Groves",
+        "addressLine2": "Apt. 296",
+        "city": "Lake Trentontown",
+        "county": "Virginia",
+        "postcode": "09957-0658"
+    },
+    "shippingAddress": {
+        "id": 1593,
+        "addressLine1": "252 Rutherford Cove",
+        "addressLine2": "Apt. 200",
+        "city": "Bodemouth",
+        "county": "Mississippi",
+        "postcode": "18508-6576"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 72,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"f4-sm1SFgzqaIXTIGERRr51g/uF2+k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0EONeLt7rVesx_Jw1qu-q1eFOT09Li02.DmBYy4FYm8bsjf2%2BavtXO7hMwKPfbIGitONCcY2nCak; Path=/; Expires=Mon, 12 Jan 2026 21:29:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xw6pw-1765661349683-f4b91888f20a
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1589,
+        "shippingAddressId": 1590,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::4hvrb-1765661349796-cb524c1f2b73
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::4hvrb-1765661349796-cb524c1f2b73
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::4hvrb-1765661349796-cb524c1f2b73
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"f4-sm1SFgzqaIXTIGERRr51g/uF2+k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0EONeLt7rVesx_Jw1qu-q1eFOT09Li02.DmBYy4FYm8bsjf2%2BavtXO7hMwKPfbIGitONCcY2nCak; Path=/; Expires=Mon, 12 Jan 2026 21:29:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xw6pw-1765661349683-f4b91888f20a
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1589,
+        "shippingAddressId": 1590,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 757
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"2f5-pWX3+jD5JmM/uRX2XDk5FX8cTA8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6bdsm-1765661349110-97b6cad139ec
+
+{
+    "newAddress": {
+        "id": 1590,
+        "addressLine1": "66829 Durgan Divide",
+        "addressLine2": "Apt. 535",
+        "city": "Hartmannfort",
+        "county": "Hawaii",
+        "postcode": "54540-3299"
+    },
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "password": "$2b$10$y0A759/gXr0oYHn9oSkoBOyHWMdZ2uhqeLlG9byTX.6gHt.PdqC5G",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1589,
+        "shippingAddressId": 1590,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1589,
+            "addressLine1": "82981 Bogisich Streets",
+            "addressLine2": "Suite 352",
+            "city": "New Patricia",
+            "county": "Idaho",
+            "postcode": "65564"
+        },
+        "shippingAddress": {
+            "id": 1590,
+            "addressLine1": "66829 Durgan Divide",
+            "addressLine2": "Apt. 535",
+            "city": "Hartmannfort",
+            "county": "Hawaii",
+            "postcode": "54540-3299"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 895
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:10 GMT
+Etag: W/"37f-SmgBQCrWvh7+uJxjC4aBeDK4/AQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::j6ltj-1765661349767-cecd6483e55e
+
+{
+    "id": 963,
+    "customerId": 402,
+    "billingAddressId": 1591,
+    "shippingAddressId": 1593,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:10.271Z",
+    "billingAddress": {
+        "id": 1591,
+        "addressLine1": "153 Gottlieb Groves",
+        "addressLine2": "Apt. 296",
+        "city": "Lake Trentontown",
+        "county": "Virginia",
+        "postcode": "09957-0658"
+    },
+    "shippingAddress": {
+        "id": 1593,
+        "addressLine1": "252 Rutherford Cove",
+        "addressLine2": "Apt. 200",
+        "city": "Bodemouth",
+        "county": "Mississippi",
+        "postcode": "18508-6576"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 72,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 757
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:09 GMT
+Etag: W/"2f5-pWX3+jD5JmM/uRX2XDk5FX8cTA8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6bdsm-1765661349110-97b6cad139ec
+
+{
+    "newAddress": {
+        "id": 1590,
+        "addressLine1": "66829 Durgan Divide",
+        "addressLine2": "Apt. 535",
+        "city": "Hartmannfort",
+        "county": "Hawaii",
+        "postcode": "54540-3299"
+    },
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "password": "$2b$10$y0A759/gXr0oYHn9oSkoBOyHWMdZ2uhqeLlG9byTX.6gHt.PdqC5G",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1589,
+        "shippingAddressId": 1590,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1589,
+            "addressLine1": "82981 Bogisich Streets",
+            "addressLine2": "Suite 352",
+            "city": "New Patricia",
+            "county": "Idaho",
+            "postcode": "65564"
+        },
+        "shippingAddress": {
+            "id": 1590,
+            "addressLine1": "66829 Durgan Divide",
+            "addressLine2": "Apt. 535",
+            "city": "Hartmannfort",
+            "county": "Hawaii",
+            "postcode": "54540-3299"
+        }
+    }
+}

@@ -1,0 +1,152 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Ms. Coy Douglas",
+    "email": "cherry.schroeder@gmail.com",
+    "phone": "1-540-826-1138"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/382/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=382
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ak3J0ar_-YSGwsGwpvng_dHscLjT_o2pj.pSxpb3XhdVjLjUHxszQ%2FkHADM2wLvdVH45KY1ODDnio;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "92745 Joe Points",
+        "addressLine2": "Apt. 992",
+        "city": "Connellyland",
+        "county": "Texas",
+        "postcode": "75706-4662"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "627 Fadel Turnpike",
+        "addressLine2": "Apt. 675",
+        "city": "Lakeshiashire",
+        "county": "Georgia",
+        "postcode": "87793"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Ms. Coy Douglas",
+    "email": "cherry.schroeder@gmail.com",
+    "phone": "1-540-826-1138"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/382/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=382
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ak3J0ar_-YSGwsGwpvng_dHscLjT_o2pj.pSxpb3XhdVjLjUHxszQ%2FkHADM2wLvdVH45KY1ODDnio;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "92745 Joe Points",
+        "addressLine2": "Apt. 992",
+        "city": "Connellyland",
+        "county": "Texas",
+        "postcode": "75706-4662"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "627 Fadel Turnpike",
+        "addressLine2": "Apt. 675",
+        "city": "Lakeshiashire",
+        "county": "Georgia",
+        "postcode": "87793"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

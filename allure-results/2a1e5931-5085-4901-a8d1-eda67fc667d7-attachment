@@ -1,0 +1,354 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Al2uPN972eMfdN7ij16IgiNjAlu1cA_qE.c0PzA38x8cIbwHzqweCKjZ%2BdercLht%2BrkOAkk9JMC0U;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2110 Connelly Manor",
+        "addressLine2": "Suite 954",
+        "city": "Trantowfort",
+        "county": "Wisconsin",
+        "postcode": "32063-6799"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "26320 Joseph Streets",
+        "addressLine2": "Apt. 768",
+        "city": "Friesenside",
+        "county": "Delaware",
+        "postcode": "27283-4239"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Al2uPN972eMfdN7ij16IgiNjAlu1cA_qE.c0PzA38x8cIbwHzqweCKjZ%2BdercLht%2BrkOAkk9JMC0U;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2110 Connelly Manor",
+        "addressLine2": "Suite 954",
+        "city": "Trantowfort",
+        "county": "Wisconsin",
+        "postcode": "32063-6799"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "26320 Joseph Streets",
+        "addressLine2": "Apt. 768",
+        "city": "Friesenside",
+        "county": "Delaware",
+        "postcode": "27283-4239"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Al2uPN972eMfdN7ij16IgiNjAlu1cA_qE.c0PzA38x8cIbwHzqweCKjZ%2BdercLht%2BrkOAkk9JMC0U;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2110 Connelly Manor",
+        "addressLine2": "Suite 954",
+        "city": "Trantowfort",
+        "county": "Wisconsin",
+        "postcode": "32063-6799"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "26320 Joseph Streets",
+        "addressLine2": "Apt. 768",
+        "city": "Friesenside",
+        "county": "Delaware",
+        "postcode": "27283-4239"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders/973
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+				orderId=973
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders/973
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+				orderId=973
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders/973
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+				orderId=973
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AFKL_dT0EZLr4D2Wq9Nwf3mRgyY-Xrm57.%2Fk6GSITImpOTPvJ0ltO7ketM70nF%2F8JrpZDEt86KInU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6463 Arlyne Forks",
+        "addressLine2": "Apt. 420",
+        "city": "Braunview",
+        "county": "Montana",
+        "postcode": "02132-0691"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0413 Frances Motorway",
+        "addressLine2": "Apt. 853",
+        "city": "Lake Lesleyview",
+        "county": "North Dakota",
+        "postcode": "40877"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AFKL_dT0EZLr4D2Wq9Nwf3mRgyY-Xrm57.%2Fk6GSITImpOTPvJ0ltO7ketM70nF%2F8JrpZDEt86KInU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6463 Arlyne Forks",
+        "addressLine2": "Apt. 420",
+        "city": "Braunview",
+        "county": "Montana",
+        "postcode": "02132-0691"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0413 Frances Motorway",
+        "addressLine2": "Apt. 853",
+        "city": "Lake Lesleyview",
+        "county": "North Dakota",
+        "postcode": "40877"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AFKL_dT0EZLr4D2Wq9Nwf3mRgyY-Xrm57.%2Fk6GSITImpOTPvJ0ltO7ketM70nF%2F8JrpZDEt86KInU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6463 Arlyne Forks",
+        "addressLine2": "Apt. 420",
+        "city": "Braunview",
+        "county": "Montana",
+        "postcode": "02132-0691"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0413 Frances Motorway",
+        "addressLine2": "Apt. 853",
+        "city": "Lake Lesleyview",
+        "county": "North Dakota",
+        "postcode": "40877"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Af9MI1dzJAHT41lF27H9tL0GENrBXtgxT.WweC2DF6nOvp%2BqFiR8LoE90GWH9RSjps7H%2F4Zw%2Bxb3E;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 402,
+    "productId": 13,
+    "orderId": 974,
+    "title": "Nesciunt debitis aperiam impedit magni distinctio odio.",
+    "body": "Eum praesentium accusantium ea qui repellat. Dolores sit ipsam tempore id eos. Praesentium non est. Deleniti illo aperiam ut mollitia dolor nobis consequatur.",
+    "recommend": true,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Af9MI1dzJAHT41lF27H9tL0GENrBXtgxT.WweC2DF6nOvp%2BqFiR8LoE90GWH9RSjps7H%2F4Zw%2Bxb3E;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 402,
+    "productId": 13,
+    "orderId": 974,
+    "title": "Nesciunt debitis aperiam impedit magni distinctio odio.",
+    "body": "Eum praesentium accusantium ea qui repellat. Dolores sit ipsam tempore id eos. Praesentium non est. Deleniti illo aperiam ut mollitia dolor nobis consequatur.",
+    "recommend": true,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Af9MI1dzJAHT41lF27H9tL0GENrBXtgxT.WweC2DF6nOvp%2BqFiR8LoE90GWH9RSjps7H%2F4Zw%2Bxb3E;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 402,
+    "productId": 13,
+    "orderId": 974,
+    "title": "Nesciunt debitis aperiam impedit magni distinctio odio.",
+    "body": "Eum praesentium accusantium ea qui repellat. Dolores sit ipsam tempore id eos. Praesentium non est. Deleniti illo aperiam ut mollitia dolor nobis consequatur.",
+    "recommend": true,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

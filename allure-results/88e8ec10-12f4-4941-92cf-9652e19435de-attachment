@@ -1,0 +1,117 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ab267g-7p4x4K3Z_6Y5SDTIc99njNXj44.tIkR2Dtj8%2F47nTC97UXqxjlcJLSUR1V%2FYOB7ZuGmUg0;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "5762 Arnulfo Cape",
+        "addressLine2": "Suite 816",
+        "city": "Lake Dulce",
+        "county": "Alaska",
+        "postcode": "42503-3335"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "89952 Long Lodge",
+        "addressLine2": "Suite 712",
+        "city": "Reneport",
+        "county": "Missouri",
+        "postcode": "95315"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ab267g-7p4x4K3Z_6Y5SDTIc99njNXj44.tIkR2Dtj8%2F47nTC97UXqxjlcJLSUR1V%2FYOB7ZuGmUg0;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "5762 Arnulfo Cape",
+        "addressLine2": "Suite 816",
+        "city": "Lake Dulce",
+        "county": "Alaska",
+        "postcode": "42503-3335"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "89952 Long Lodge",
+        "addressLine2": "Suite 712",
+        "city": "Reneport",
+        "county": "Missouri",
+        "postcode": "95315"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ab267g-7p4x4K3Z_6Y5SDTIc99njNXj44.tIkR2Dtj8%2F47nTC97UXqxjlcJLSUR1V%2FYOB7ZuGmUg0;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "5762 Arnulfo Cape",
+        "addressLine2": "Suite 816",
+        "city": "Lake Dulce",
+        "county": "Alaska",
+        "postcode": "42503-3335"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "89952 Long Lodge",
+        "addressLine2": "Suite 712",
+        "city": "Reneport",
+        "county": "Missouri",
+        "postcode": "95315"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

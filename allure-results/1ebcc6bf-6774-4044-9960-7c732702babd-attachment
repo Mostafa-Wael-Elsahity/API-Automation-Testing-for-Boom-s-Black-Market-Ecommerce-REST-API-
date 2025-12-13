@@ -1,0 +1,104 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AN6sHKGuEIcfsdXQYof2dwrkCr3Uw4u6q.kz%2FmLP8LPNswDQgjMiaoD%2BJdR%2BDbY9u6tGCv30wphAw;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 364,
+    "productId": 13,
+    "orderId": 851,
+    "title": "Consequatur qui repellendus commodi.",
+    "body": "Ut perspiciatis voluptas qui similique in doloremque. Alias ut dolores sunt officiis dolores vitae. Laboriosam id est esse. Quia ea atque pariatur recusandae et quos. Nesciunt facilis cum dicta beatae molestiae unde dolor.",
+    "recommend": false,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/364/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=364
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A9AkEiq6Mu4pLQCIL3tLClW2vcrVGX_pW.%2FUI%2B%2FLtuE7B9xNweCKtDASBkEMeNHmhA5dhFJlxrw6g;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "42456 My Inlet",
+        "addressLine2": "Suite 601",
+        "city": "Wildermanhaven",
+        "county": "Virginia",
+        "postcode": "48923"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "130 Karima Motorway",
+        "addressLine2": "Suite 488",
+        "city": "North Johniechester",
+        "county": "Utah",
+        "postcode": "16875"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AzU0NDolRDhTwHTzdZdu2HmbRjDfhC9Kr.XfSEwwZhKLvrC%2Box6%2BMsVDkVauc4nqJBGvD5ljiZDLA;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 364,
+    "productId": 13,
+    "orderId": 854,
+    "title": "Qui minus doloribus molestias et odit.",
+    "body": "Similique quis consequatur. Et nesciunt rem eum qui. Ipsum corporis alias quas. Eveniet voluptatem voluptatem. Rerum voluptatem deleniti voluptas atque maiores rerum.",
+    "recommend": false,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

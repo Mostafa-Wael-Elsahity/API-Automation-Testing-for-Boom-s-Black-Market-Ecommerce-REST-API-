@@ -1,0 +1,72 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:50 GMT
+Etag: W/"9c-X4bs8qd3sQOA85Z1j8wEXtnu46Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ppc7f-1765661090337-34847d67e520
+
+{
+    "deletedAddress": {
+        "id": 1402,
+        "addressLine1": "31305 Beier Summit",
+        "addressLine2": "Suite 760",
+        "city": "East Lashawn",
+        "county": "California",
+        "postcode": "41223"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:50 GMT
+Etag: W/"9c-X4bs8qd3sQOA85Z1j8wEXtnu46Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ppc7f-1765661090337-34847d67e520
+
+{
+    "deletedAddress": {
+        "id": 1402,
+        "addressLine1": "31305 Beier Summit",
+        "addressLine2": "Suite 760",
+        "city": "East Lashawn",
+        "county": "California",
+        "postcode": "41223"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:50 GMT
+Etag: W/"9c-X4bs8qd3sQOA85Z1j8wEXtnu46Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ppc7f-1765661090337-34847d67e520
+
+{
+    "deletedAddress": {
+        "id": 1402,
+        "addressLine1": "31305 Beier Summit",
+        "addressLine2": "Suite 760",
+        "city": "East Lashawn",
+        "county": "California",
+        "postcode": "41223"
+    }
+}

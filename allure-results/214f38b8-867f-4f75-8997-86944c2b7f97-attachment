@@ -1,0 +1,210 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders/99999
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+				orderId=99999
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AvxVIGhHFKE_IoSjjOVU7dUnop95ersyJ.HYwsbp8%2FT2zIJLXmAtudUy5gGAUw4Xb7mlDyvJEWwVc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders/99999
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+				orderId=99999
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AvxVIGhHFKE_IoSjjOVU7dUnop95ersyJ.HYwsbp8%2FT2zIJLXmAtudUy5gGAUw4Xb7mlDyvJEWwVc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders/99999
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+				orderId=99999
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AvxVIGhHFKE_IoSjjOVU7dUnop95ersyJ.HYwsbp8%2FT2zIJLXmAtudUy5gGAUw4Xb7mlDyvJEWwVc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AbtY-Nh2UzWvsDonaRj6R_SOA45fC7VPM.cPWmPzhX%2FFngJazEoU3LLeM1HpLaRhhN%2BQjiqKQAneQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "303 Batz Union",
+        "addressLine2": "Apt. 429",
+        "city": "East Cornell",
+        "county": "North Dakota",
+        "postcode": "76345-5005"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "502 Jimmie Lake",
+        "addressLine2": "Apt. 943",
+        "city": "Wardburgh",
+        "county": "Tennessee",
+        "postcode": "63045-6585"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 10,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AbtY-Nh2UzWvsDonaRj6R_SOA45fC7VPM.cPWmPzhX%2FFngJazEoU3LLeM1HpLaRhhN%2BQjiqKQAneQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "303 Batz Union",
+        "addressLine2": "Apt. 429",
+        "city": "East Cornell",
+        "county": "North Dakota",
+        "postcode": "76345-5005"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "502 Jimmie Lake",
+        "addressLine2": "Apt. 943",
+        "city": "Wardburgh",
+        "county": "Tennessee",
+        "postcode": "63045-6585"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 10,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AbtY-Nh2UzWvsDonaRj6R_SOA45fC7VPM.cPWmPzhX%2FFngJazEoU3LLeM1HpLaRhhN%2BQjiqKQAneQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "303 Batz Union",
+        "addressLine2": "Apt. 429",
+        "city": "East Cornell",
+        "county": "North Dakota",
+        "postcode": "76345-5005"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "502 Jimmie Lake",
+        "addressLine2": "Apt. 943",
+        "city": "Wardburgh",
+        "county": "Tennessee",
+        "postcode": "63045-6585"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 10,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

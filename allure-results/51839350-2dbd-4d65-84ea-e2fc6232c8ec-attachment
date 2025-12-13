@@ -1,0 +1,159 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:18 GMT
+Etag: W/"f8-joZ5KG3GE1Go9kHbAy4boAjcynE"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ADzdKtcegtzLtxQEajQ9F3YG6sKPjGwhg.%2F%2FFCweQMwORAInIQbsKR4cBUVAiWjmuZgJ3oFX%2B1xHQ; Path=/; Expires=Mon, 12 Jan 2026 21:12:18 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xvbwb-1765660337861-93a23b48219f
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1056,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:18 GMT
+Etag: W/"f8-joZ5KG3GE1Go9kHbAy4boAjcynE"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ADzdKtcegtzLtxQEajQ9F3YG6sKPjGwhg.%2F%2FFCweQMwORAInIQbsKR4cBUVAiWjmuZgJ3oFX%2B1xHQ; Path=/; Expires=Mon, 12 Jan 2026 21:12:18 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xvbwb-1765660337861-93a23b48219f
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1056,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:18 GMT
+Etag: W/"f8-joZ5KG3GE1Go9kHbAy4boAjcynE"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ADzdKtcegtzLtxQEajQ9F3YG6sKPjGwhg.%2F%2FFCweQMwORAInIQbsKR4cBUVAiWjmuZgJ3oFX%2B1xHQ; Path=/; Expires=Mon, 12 Jan 2026 21:12:18 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xvbwb-1765660337861-93a23b48219f
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1056,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 144
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:18 GMT
+Etag: W/"90-qIuuL2YZpjH0mCaNxpvPcz1fDJ0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765660338316-d77ddf03c90d
+
+{
+    "deletedAddress": {
+        "id": 1056,
+        "addressLine1": "008 Pagac Creek",
+        "addressLine2": "Apt. 944",
+        "city": "West Lane",
+        "county": "Maine",
+        "postcode": "40231"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 144
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:18 GMT
+Etag: W/"90-qIuuL2YZpjH0mCaNxpvPcz1fDJ0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765660338316-d77ddf03c90d
+
+{
+    "deletedAddress": {
+        "id": 1056,
+        "addressLine1": "008 Pagac Creek",
+        "addressLine2": "Apt. 944",
+        "city": "West Lane",
+        "county": "Maine",
+        "postcode": "40231"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 144
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:18 GMT
+Etag: W/"90-qIuuL2YZpjH0mCaNxpvPcz1fDJ0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765660338316-d77ddf03c90d
+
+{
+    "deletedAddress": {
+        "id": 1056,
+        "addressLine1": "008 Pagac Creek",
+        "addressLine2": "Apt. 944",
+        "city": "West Lane",
+        "county": "Maine",
+        "postcode": "40231"
+    }
+}

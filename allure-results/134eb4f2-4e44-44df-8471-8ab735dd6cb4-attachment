@@ -1,0 +1,86 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/393
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=393
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3APSRxgsM_irumB1fDmYVsp7zsarQt_6yM.vaC6bBz4mmnixmxxEHFcrhF0vKSEwFgbGVz3uPCs6YA;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/393
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=393
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3APSRxgsM_irumB1fDmYVsp7zsarQt_6yM.vaC6bBz4mmnixmxxEHFcrhF0vKSEwFgbGVz3uPCs6YA;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/393
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=393
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A96Tg5FhoofHGcTfijvRPV94jx7VSdpRt.Vfw%2BoaDxuqPjjdUtMc590UbX7UQ8U23EKIURuxak4bo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/393
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=393
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A96Tg5FhoofHGcTfijvRPV94jx7VSdpRt.Vfw%2BoaDxuqPjjdUtMc590UbX7UQ8U23EKIURuxak4bo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

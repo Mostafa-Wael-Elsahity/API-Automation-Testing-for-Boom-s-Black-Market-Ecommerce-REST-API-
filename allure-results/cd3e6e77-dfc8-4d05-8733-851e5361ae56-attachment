@@ -1,0 +1,94 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:57 GMT
+Etag: W/"f4-fkcbskdFsQJkBEOzKAA4F86ZHXo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A6dwIYmEF41GGqMLyHXTda1-zvr_6Dn_X.HzFXn%2FTxeZv0emuzb%2BE%2FfdksEpVjjfBRJAItoACM8qI; Path=/; Expires=Mon, 12 Jan 2026 21:17:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::crl2q-1765660676764-78d05f8578ca
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": 1186,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 631
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:57 GMT
+Etag: W/"277-WDlFxrY/8pWUCNrifhHzU3/NRnM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ktwlq-1765660676869-196ce31b8457
+
+{
+    "newAddress": {
+        "id": 1190,
+        "addressLine1": "483 Harris Ramp",
+        "addressLine2": "Suite 259",
+        "city": "Jacobsonshire",
+        "county": "Mississippi",
+        "postcode": "69511-2865"
+    },
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "password": "$2b$10$8byR7LbIYLBRA6NV4/cs/O/fU1kpREr1rXufuiyEztOad7SoLYtXO",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1190,
+        "avatar": null,
+        "billingAddress": null,
+        "shippingAddress": {
+            "id": 1190,
+            "addressLine1": "483 Harris Ramp",
+            "addressLine2": "Suite 259",
+            "city": "Jacobsonshire",
+            "county": "Mississippi",
+            "postcode": "69511-2865"
+        }
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:57 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765660677217-5b415ccf5030
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}

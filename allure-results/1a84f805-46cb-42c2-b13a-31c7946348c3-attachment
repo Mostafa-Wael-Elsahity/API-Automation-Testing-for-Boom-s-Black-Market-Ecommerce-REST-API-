@@ -1,0 +1,312 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:16 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ASv5DC3g5vGNxCs27S6kAvAkMOmzFSTRk.KjraylG2nb%2FzWifsR4mUgefvun4Yvypa9kNkspbYyRs; Path=/; Expires=Mon, 12 Jan 2026 21:29:16 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k2b72-1765661355669-c0ab87ac18a9
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:16 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ASv5DC3g5vGNxCs27S6kAvAkMOmzFSTRk.KjraylG2nb%2FzWifsR4mUgefvun4Yvypa9kNkspbYyRs; Path=/; Expires=Mon, 12 Jan 2026 21:29:16 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k2b72-1765661355669-c0ab87ac18a9
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:16 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ASv5DC3g5vGNxCs27S6kAvAkMOmzFSTRk.KjraylG2nb%2FzWifsR4mUgefvun4Yvypa9kNkspbYyRs; Path=/; Expires=Mon, 12 Jan 2026 21:29:16 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k2b72-1765661355669-c0ab87ac18a9
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 879
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:16 GMT
+Etag: W/"36f-qTWICQYvfxOA6qq1ZAVL4rZltOI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765661355233-f085358720e8
+
+{
+    "id": 971,
+    "customerId": 402,
+    "billingAddressId": 1609,
+    "shippingAddressId": 1610,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:15.807Z",
+    "billingAddress": {
+        "id": 1609,
+        "addressLine1": "320 Spencer Locks",
+        "addressLine2": "Suite 942",
+        "city": "West Janise",
+        "county": "Rhode Island",
+        "postcode": "17625-4469"
+    },
+    "shippingAddress": {
+        "id": 1610,
+        "addressLine1": "279 Tremblay Plaza",
+        "addressLine2": "Apt. 836",
+        "city": "Oscarton",
+        "county": "Utah",
+        "postcode": "77378"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 64,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 879
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:16 GMT
+Etag: W/"36f-qTWICQYvfxOA6qq1ZAVL4rZltOI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765661355233-f085358720e8
+
+{
+    "id": 971,
+    "customerId": 402,
+    "billingAddressId": 1609,
+    "shippingAddressId": 1610,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:15.807Z",
+    "billingAddress": {
+        "id": 1609,
+        "addressLine1": "320 Spencer Locks",
+        "addressLine2": "Suite 942",
+        "city": "West Janise",
+        "county": "Rhode Island",
+        "postcode": "17625-4469"
+    },
+    "shippingAddress": {
+        "id": 1610,
+        "addressLine1": "279 Tremblay Plaza",
+        "addressLine2": "Apt. 836",
+        "city": "Oscarton",
+        "county": "Utah",
+        "postcode": "77378"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 64,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 879
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:16 GMT
+Etag: W/"36f-qTWICQYvfxOA6qq1ZAVL4rZltOI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765661355233-f085358720e8
+
+{
+    "id": 971,
+    "customerId": 402,
+    "billingAddressId": 1609,
+    "shippingAddressId": 1610,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:15.807Z",
+    "billingAddress": {
+        "id": 1609,
+        "addressLine1": "320 Spencer Locks",
+        "addressLine2": "Suite 942",
+        "city": "West Janise",
+        "county": "Rhode Island",
+        "postcode": "17625-4469"
+    },
+    "shippingAddress": {
+        "id": 1610,
+        "addressLine1": "279 Tremblay Plaza",
+        "addressLine2": "Apt. 836",
+        "city": "Oscarton",
+        "county": "Utah",
+        "postcode": "77378"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 64,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:16 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hhrhs-1765661356231-3d40a0df9c24
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:16 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hhrhs-1765661356231-3d40a0df9c24
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:16 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hhrhs-1765661356231-3d40a0df9c24
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

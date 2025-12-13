@@ -1,0 +1,99 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/319/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=319
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A0pRW64qky0RVcZpINT8Ph3DJYM7FoXDN.1Q9Ya08%2FpeTJ0oOAKmU34GbZhvooOjjPsRvM9fv94Eo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+[
+    
+]
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/319/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=319
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A0pRW64qky0RVcZpINT8Ph3DJYM7FoXDN.1Q9Ya08%2FpeTJ0oOAKmU34GbZhvooOjjPsRvM9fv94Eo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+[
+    
+]
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/319/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=319
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A0pRW64qky0RVcZpINT8Ph3DJYM7FoXDN.1Q9Ya08%2FpeTJ0oOAKmU34GbZhvooOjjPsRvM9fv94Eo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+[
+    
+]

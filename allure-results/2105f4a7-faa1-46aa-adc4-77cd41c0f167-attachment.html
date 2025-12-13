@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/402/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;9010 Hickle Manors&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 532&quot;,
+        &quot;city&quot;: &quot;New Gustavo&quot;,
+        &quot;county&quot;: &quot;West Virginia&quot;,
+        &quot;postcode&quot;: &quot;50271-6154&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5235 Roberts Hill&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 933&quot;,
+        &quot;city&quot;: &quot;Lorenzoburgh&quot;,
+        &quot;county&quot;: &quot;Iowa&quot;,
+        &quot;postcode&quot;: &quot;94808-3537&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A9CNLrMK9U0RjMmWrXtRRKpbe8QYMVlcw.t8TA0o4VUi%2FJRnhxauYU7pqm08BtwXRRs1822CSM2dU</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/402/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A9CNLrMK9U0RjMmWrXtRRKpbe8QYMVlcw.t8TA0o4VUi%2FJRnhxauYU7pqm08BtwXRRs1822CSM2dU&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;9010 Hickle Manors&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 532&quot;,
+        &quot;city&quot;: &quot;New Gustavo&quot;,
+        &quot;county&quot;: &quot;West Virginia&quot;,
+        &quot;postcode&quot;: &quot;50271-6154&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5235 Roberts Hill&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 933&quot;,
+        &quot;city&quot;: &quot;Lorenzoburgh&quot;,
+        &quot;county&quot;: &quot;Iowa&quot;,
+        &quot;postcode&quot;: &quot;94808-3537&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

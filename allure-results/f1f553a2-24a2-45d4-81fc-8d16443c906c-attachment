@@ -1,0 +1,66 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders/864
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+				orderId=864
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AAX1eJ0cmN4bFqgcOh5BLps1IYtj95cPe.HPUKHM6mKdBCaqjwbKoCJH%2BKFL%2BZHfLcV1bem%2F275ME;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AE4gB9DATinK7BMKANxJmRgGsung9YUKW.qyMfo%2BtwBzuPpRjL00lHyhi%2FlB60bZpTuWY%2Fou6HaHc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 374,
+    "productId": 13,
+    "orderId": 866,
+    "title": "Minus delectus in autem amet id sit.",
+    "body": "Saepe facere rerum dignissimos et accusantium molestias ut. Et impedit id. Numquam voluptatum ut doloribus aliquam blanditiis cupiditate. Et voluptatibus repellat enim non et ut repellat. Qui ab non laudantium eum inventore sit porro.",
+    "recommend": true,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AE4gB9DATinK7BMKANxJmRgGsung9YUKW.qyMfo%2BtwBzuPpRjL00lHyhi%2FlB60bZpTuWY%2Fou6HaHc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 374,
+    "productId": 13,
+    "orderId": 866,
+    "title": "Minus delectus in autem amet id sit.",
+    "body": "Saepe facere rerum dignissimos et accusantium molestias ut. Et impedit id. Numquam voluptatum ut doloribus aliquam blanditiis cupiditate. Et voluptatibus repellat enim non et ut repellat. Qui ab non laudantium eum inventore sit porro.",
+    "recommend": true,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

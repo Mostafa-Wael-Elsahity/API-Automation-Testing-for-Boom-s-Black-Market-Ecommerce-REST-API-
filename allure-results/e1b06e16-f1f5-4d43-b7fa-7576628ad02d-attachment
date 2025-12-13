@@ -1,0 +1,609 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AmrsQLcaYoE2YTO2Ku6IPhJt5bn76r8uz.fFuGvfP%2BU%2Bf90g%2FOEZcCmhYEWv0aN9MnhGSLu%2Fg%2BJN8;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "504 Bernhard Track",
+        "addressLine2": "Apt. 535",
+        "city": "Lake Latoyia",
+        "county": "Michigan",
+        "postcode": "78393-0194"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "45749 Lawrence Common",
+        "addressLine2": "Suite 954",
+        "city": "Ellanchester",
+        "county": "Idaho",
+        "postcode": "64450"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AmrsQLcaYoE2YTO2Ku6IPhJt5bn76r8uz.fFuGvfP%2BU%2Bf90g%2FOEZcCmhYEWv0aN9MnhGSLu%2Fg%2BJN8;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "504 Bernhard Track",
+        "addressLine2": "Apt. 535",
+        "city": "Lake Latoyia",
+        "county": "Michigan",
+        "postcode": "78393-0194"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "45749 Lawrence Common",
+        "addressLine2": "Suite 954",
+        "city": "Ellanchester",
+        "county": "Idaho",
+        "postcode": "64450"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AmrsQLcaYoE2YTO2Ku6IPhJt5bn76r8uz.fFuGvfP%2BU%2Bf90g%2FOEZcCmhYEWv0aN9MnhGSLu%2Fg%2BJN8;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "504 Bernhard Track",
+        "addressLine2": "Apt. 535",
+        "city": "Lake Latoyia",
+        "county": "Michigan",
+        "postcode": "78393-0194"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "45749 Lawrence Common",
+        "addressLine2": "Suite 954",
+        "city": "Ellanchester",
+        "county": "Idaho",
+        "postcode": "64450"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ax9_rOFhEkGakw9j-mRDUvl2BnVi7ZH8j.sEa5Kl39ReSz5bUvdRFf7U4s9S1SY1zl5xGAdJGVJ20;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "88812 Tyree Place",
+        "addressLine2": "Suite 713",
+        "city": "New Chi",
+        "county": "Arizona",
+        "postcode": "98151"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "37182 Yolanda Turnpike",
+        "addressLine2": "Suite 620",
+        "city": "Schulistton",
+        "county": "Georgia",
+        "postcode": "56555"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ax9_rOFhEkGakw9j-mRDUvl2BnVi7ZH8j.sEa5Kl39ReSz5bUvdRFf7U4s9S1SY1zl5xGAdJGVJ20;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "88812 Tyree Place",
+        "addressLine2": "Suite 713",
+        "city": "New Chi",
+        "county": "Arizona",
+        "postcode": "98151"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "37182 Yolanda Turnpike",
+        "addressLine2": "Suite 620",
+        "city": "Schulistton",
+        "county": "Georgia",
+        "postcode": "56555"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ax9_rOFhEkGakw9j-mRDUvl2BnVi7ZH8j.sEa5Kl39ReSz5bUvdRFf7U4s9S1SY1zl5xGAdJGVJ20;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "88812 Tyree Place",
+        "addressLine2": "Suite 713",
+        "city": "New Chi",
+        "county": "Arizona",
+        "postcode": "98151"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "37182 Yolanda Turnpike",
+        "addressLine2": "Suite 620",
+        "city": "Schulistton",
+        "county": "Georgia",
+        "postcode": "56555"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AJSWCk3lIx5nE0s4vP0ojMq6_amRY-QYU.fOACkci5fkHLYMl%2FA1%2Be27CAg5unF4m7hLYrQeWiUkk;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "8957 Curtis Rapid",
+        "addressLine2": "Apt. 858",
+        "city": "Rodolfoborough",
+        "county": "Delaware",
+        "postcode": "17434"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "2411 Parker Run",
+        "addressLine2": "Suite 432",
+        "city": "Lake Jerechester",
+        "county": "Kansas",
+        "postcode": "20337"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AJSWCk3lIx5nE0s4vP0ojMq6_amRY-QYU.fOACkci5fkHLYMl%2FA1%2Be27CAg5unF4m7hLYrQeWiUkk;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "8957 Curtis Rapid",
+        "addressLine2": "Apt. 858",
+        "city": "Rodolfoborough",
+        "county": "Delaware",
+        "postcode": "17434"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "2411 Parker Run",
+        "addressLine2": "Suite 432",
+        "city": "Lake Jerechester",
+        "county": "Kansas",
+        "postcode": "20337"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AJSWCk3lIx5nE0s4vP0ojMq6_amRY-QYU.fOACkci5fkHLYMl%2FA1%2Be27CAg5unF4m7hLYrQeWiUkk;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "8957 Curtis Rapid",
+        "addressLine2": "Apt. 858",
+        "city": "Rodolfoborough",
+        "county": "Delaware",
+        "postcode": "17434"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "2411 Parker Run",
+        "addressLine2": "Suite 432",
+        "city": "Lake Jerechester",
+        "county": "Kansas",
+        "postcode": "20337"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AXCjP9bY5ewm_mH4hPo6IG12mytlrVxhf.3YrJYiVK6A1cpyFgbpRVXrkZCqeXeIFl9NcMF37TW24;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6301 Sarita Motorway",
+        "addressLine2": "Suite 957",
+        "city": "Lake Larhondamouth",
+        "county": "Minnesota",
+        "postcode": "80626"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AXCjP9bY5ewm_mH4hPo6IG12mytlrVxhf.3YrJYiVK6A1cpyFgbpRVXrkZCqeXeIFl9NcMF37TW24;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6301 Sarita Motorway",
+        "addressLine2": "Suite 957",
+        "city": "Lake Larhondamouth",
+        "county": "Minnesota",
+        "postcode": "80626"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AXCjP9bY5ewm_mH4hPo6IG12mytlrVxhf.3YrJYiVK6A1cpyFgbpRVXrkZCqeXeIFl9NcMF37TW24;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6301 Sarita Motorway",
+        "addressLine2": "Suite 957",
+        "city": "Lake Larhondamouth",
+        "county": "Minnesota",
+        "postcode": "80626"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Aa5EzaG8BoNE0vaMspKgfzX72UMPF6kyN.BbAtqVzoTsNn6z6FdXtu3Em0IqiW%2B26LZtyLCHknsvg;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "366 Kirk Light",
+        "addressLine2": "Suite 655",
+        "city": "Carterport",
+        "county": "Missouri",
+        "postcode": "86069"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Aa5EzaG8BoNE0vaMspKgfzX72UMPF6kyN.BbAtqVzoTsNn6z6FdXtu3Em0IqiW%2B26LZtyLCHknsvg;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "366 Kirk Light",
+        "addressLine2": "Suite 655",
+        "city": "Carterport",
+        "county": "Missouri",
+        "postcode": "86069"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Aa5EzaG8BoNE0vaMspKgfzX72UMPF6kyN.BbAtqVzoTsNn6z6FdXtu3Em0IqiW%2B26LZtyLCHknsvg;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "366 Kirk Light",
+        "addressLine2": "Suite 655",
+        "city": "Carterport",
+        "county": "Missouri",
+        "postcode": "86069"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ASeiJFszl4QL9yWBBaE-RegOLifXeeq8k.ghv7C6Y7Z3DptlvYys7eDoeAWI9upLegmsJDyR6Gn74;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6694 Kim Knoll",
+        "addressLine2": "Apt. 948",
+        "city": "West Renaldo",
+        "county": "New Jersey",
+        "postcode": "68076"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ASeiJFszl4QL9yWBBaE-RegOLifXeeq8k.ghv7C6Y7Z3DptlvYys7eDoeAWI9upLegmsJDyR6Gn74;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6694 Kim Knoll",
+        "addressLine2": "Apt. 948",
+        "city": "West Renaldo",
+        "county": "New Jersey",
+        "postcode": "68076"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/309/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=309
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ASeiJFszl4QL9yWBBaE-RegOLifXeeq8k.ghv7C6Y7Z3DptlvYys7eDoeAWI9upLegmsJDyR6Gn74;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6694 Kim Knoll",
+        "addressLine2": "Apt. 948",
+        "city": "West Renaldo",
+        "county": "New Jersey",
+        "postcode": "68076"
+    }
+}

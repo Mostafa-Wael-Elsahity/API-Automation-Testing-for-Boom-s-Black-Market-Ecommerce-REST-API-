@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/408/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;426 Kovacek Bypass&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 828&quot;,
+        &quot;city&quot;: &quot;East Leopoldochester&quot;,
+        &quot;county&quot;: &quot;Virginia&quot;,
+        &quot;postcode&quot;: &quot;73565&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;22678 Cummerata Prairie&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 690&quot;,
+        &quot;city&quot;: &quot;Legrosmouth&quot;,
+        &quot;county&quot;: &quot;Ohio&quot;,
+        &quot;postcode&quot;: &quot;44379-2443&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A1zZfgWRXqmuO9gC5J7lhhTgDQbcJo0fe.g3oRaYNlBwSV7a9mD77UTUCEZsm63eYJ9jD5%2BTN3eAo</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/408/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A1zZfgWRXqmuO9gC5J7lhhTgDQbcJo0fe.g3oRaYNlBwSV7a9mD77UTUCEZsm63eYJ9jD5%2BTN3eAo&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;426 Kovacek Bypass&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 828&quot;,
+        &quot;city&quot;: &quot;East Leopoldochester&quot;,
+        &quot;county&quot;: &quot;Virginia&quot;,
+        &quot;postcode&quot;: &quot;73565&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;22678 Cummerata Prairie&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 690&quot;,
+        &quot;city&quot;: &quot;Legrosmouth&quot;,
+        &quot;county&quot;: &quot;Ohio&quot;,
+        &quot;postcode&quot;: &quot;44379-2443&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

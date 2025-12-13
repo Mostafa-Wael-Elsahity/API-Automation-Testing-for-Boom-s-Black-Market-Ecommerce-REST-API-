@@ -1,0 +1,75 @@
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:37 GMT
+Etag: W/"33-v5ErfQ0x07MTCaIy9miMnCzBLdU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AfhWSpRrE98_N41KoSC_5dwsTVuMSmQTS.11GXIvek2gtZBjNPgp1nUNy%2B5Ca7Hlg2NaNTpWN0%2FeU; Path=/; Expires=Mon, 12 Jan 2026 21:20:37 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hwmc4-1765660836838-f9ccbd8952c5
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid password."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 11
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:37 GMT
+Etag: W/"b-JhGfHnhuObE/jm2a3naJgm/D404"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kjpgx-1765660837012-171eec0d0423
+
+{
+    "cart": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 376
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:37 GMT
+Etag: W/"178-aV4iwE3DSKFqHsLMRggQQzBB6Kg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::ldl5x-1765660836996-a4c16cacef99
+
+{
+    "wishlist": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}

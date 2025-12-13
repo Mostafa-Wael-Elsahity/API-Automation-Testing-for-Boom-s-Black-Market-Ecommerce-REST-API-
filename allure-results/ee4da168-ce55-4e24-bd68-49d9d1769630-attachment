@@ -1,0 +1,644 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 755
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:57 GMT
+Etag: W/"2f3-MNr12LJuhFDwY7V5tL+U81y08fE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vjfn6-1765660496172-daa4cc4fbe39
+
+{
+    "id": 766,
+    "customerId": 328,
+    "billingAddressId": 1077,
+    "shippingAddressId": 1078,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:14:56.714Z",
+    "billingAddress": {
+        "id": 1077,
+        "addressLine1": "672 Koss Lights",
+        "addressLine2": "Apt. 125",
+        "city": "East Madeleine",
+        "county": "Nebraska",
+        "postcode": "04250-3807"
+    },
+    "shippingAddress": {
+        "id": 1078,
+        "addressLine1": "0226 Crooks Mission",
+        "addressLine2": "Apt. 896",
+        "city": "Gerrymouth",
+        "county": "North Carolina",
+        "postcode": "16598"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 11,
+                "name": "Nailgun rounds",
+                "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                "price": "14.87",
+                "stock": 4,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "45.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 755
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:57 GMT
+Etag: W/"2f3-MNr12LJuhFDwY7V5tL+U81y08fE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vjfn6-1765660496172-daa4cc4fbe39
+
+{
+    "id": 766,
+    "customerId": 328,
+    "billingAddressId": 1077,
+    "shippingAddressId": 1078,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:14:56.714Z",
+    "billingAddress": {
+        "id": 1077,
+        "addressLine1": "672 Koss Lights",
+        "addressLine2": "Apt. 125",
+        "city": "East Madeleine",
+        "county": "Nebraska",
+        "postcode": "04250-3807"
+    },
+    "shippingAddress": {
+        "id": 1078,
+        "addressLine1": "0226 Crooks Mission",
+        "addressLine2": "Apt. 896",
+        "city": "Gerrymouth",
+        "county": "North Carolina",
+        "postcode": "16598"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 11,
+                "name": "Nailgun rounds",
+                "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                "price": "14.87",
+                "stock": 4,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "45.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:57 GMT
+Etag: W/"9a1-ScOBvNR1S4Un9JVEhXDuEFSOnW8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::d8gjg-1765660497568-099c0d04c46b
+Transfer-Encoding: chunked
+
+{
+    "id": 328,
+    "name": "Eric Will",
+    "username": "gary.parker",
+    "orders": [
+        {
+            "id": 767,
+            "customerId": 328,
+            "billingAddressId": 1080,
+            "shippingAddressId": 1081,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:14:57.376Z",
+            "shippingAddress": {
+                "id": 1081,
+                "addressLine1": "9277 Morissette Common",
+                "addressLine2": "Apt. 250",
+                "city": "Youlandaburgh",
+                "county": "Wisconsin",
+                "postcode": "25770-5296"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 11,
+                        "name": "Nailgun rounds",
+                        "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                        "price": "14.87",
+                        "stock": 3,
+                        "categoryName": "Consumables",
+                        "supplierName": "Volkov-Rusi",
+                        "thumbnail": "45.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 766,
+            "customerId": 328,
+            "billingAddressId": 1077,
+            "shippingAddressId": 1078,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:14:56.714Z",
+            "shippingAddress": {
+                "id": 1078,
+                "addressLine1": "0226 Crooks Mission",
+                "addressLine2": "Apt. 896",
+                "city": "Gerrymouth",
+                "county": "North Carolina",
+                "postcode": "16598"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 11,
+                        "name": "Nailgun rounds",
+                        "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                        "price": "14.87",
+                        "stock": 3,
+                        "categoryName": "Consumables",
+                        "supplierName": "Volkov-Rusi",
+                        "thumbnail": "45.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 765,
+            "customerId": 328,
+            "billingAddressId": 1073,
+            "shippingAddressId": 1075,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:14:52.922Z",
+            "shippingAddress": {
+                "id": 1075,
+                "addressLine1": "04952 Mendy Flat",
+                "addressLine2": "Apt. 659",
+                "city": "Osinskifurt",
+                "county": "Delaware",
+                "postcode": "02942-5255"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 11,
+                        "name": "Nailgun rounds",
+                        "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                        "price": "14.87",
+                        "stock": 3,
+                        "categoryName": "Consumables",
+                        "supplierName": "Volkov-Rusi",
+                        "thumbnail": "45.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 764,
+            "customerId": 328,
+            "billingAddressId": 1072,
+            "shippingAddressId": 1074,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:14:52.858Z",
+            "shippingAddress": {
+                "id": 1074,
+                "addressLine1": "75176 Carlos Squares",
+                "addressLine2": "Apt. 932",
+                "city": "Eddaborough",
+                "county": "Utah",
+                "postcode": "28151-7380"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 11,
+                        "name": "Nailgun rounds",
+                        "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                        "price": "14.87",
+                        "stock": 3,
+                        "categoryName": "Consumables",
+                        "supplierName": "Volkov-Rusi",
+                        "thumbnail": "45.png"
+                    }
+                }
+            ]
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 757
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:57 GMT
+Etag: W/"2f5-7mxUIiF3wFgRy9zxFr0YkAEOz0Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wkktr-1765660496800-e125a12b9340
+
+{
+    "id": 767,
+    "customerId": 328,
+    "billingAddressId": 1080,
+    "shippingAddressId": 1081,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:14:57.376Z",
+    "billingAddress": {
+        "id": 1080,
+        "addressLine1": "890 Osinski Via",
+        "addressLine2": "Apt. 050",
+        "city": "O'Konport",
+        "county": "North Carolina",
+        "postcode": "38128"
+    },
+    "shippingAddress": {
+        "id": 1081,
+        "addressLine1": "9277 Morissette Common",
+        "addressLine2": "Apt. 250",
+        "city": "Youlandaburgh",
+        "county": "Wisconsin",
+        "postcode": "25770-5296"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 11,
+                "name": "Nailgun rounds",
+                "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                "price": "14.87",
+                "stock": 3,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "45.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 757
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:57 GMT
+Etag: W/"2f5-7mxUIiF3wFgRy9zxFr0YkAEOz0Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wkktr-1765660496800-e125a12b9340
+
+{
+    "id": 767,
+    "customerId": 328,
+    "billingAddressId": 1080,
+    "shippingAddressId": 1081,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:14:57.376Z",
+    "billingAddress": {
+        "id": 1080,
+        "addressLine1": "890 Osinski Via",
+        "addressLine2": "Apt. 050",
+        "city": "O'Konport",
+        "county": "North Carolina",
+        "postcode": "38128"
+    },
+    "shippingAddress": {
+        "id": 1081,
+        "addressLine1": "9277 Morissette Common",
+        "addressLine2": "Apt. 250",
+        "city": "Youlandaburgh",
+        "county": "Wisconsin",
+        "postcode": "25770-5296"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 11,
+                "name": "Nailgun rounds",
+                "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                "price": "14.87",
+                "stock": 3,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "45.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:57 GMT
+Etag: W/"9a1-ScOBvNR1S4Un9JVEhXDuEFSOnW8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::d8gjg-1765660497568-099c0d04c46b
+Transfer-Encoding: chunked
+
+{
+    "id": 328,
+    "name": "Eric Will",
+    "username": "gary.parker",
+    "orders": [
+        {
+            "id": 767,
+            "customerId": 328,
+            "billingAddressId": 1080,
+            "shippingAddressId": 1081,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:14:57.376Z",
+            "shippingAddress": {
+                "id": 1081,
+                "addressLine1": "9277 Morissette Common",
+                "addressLine2": "Apt. 250",
+                "city": "Youlandaburgh",
+                "county": "Wisconsin",
+                "postcode": "25770-5296"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 11,
+                        "name": "Nailgun rounds",
+                        "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                        "price": "14.87",
+                        "stock": 3,
+                        "categoryName": "Consumables",
+                        "supplierName": "Volkov-Rusi",
+                        "thumbnail": "45.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 766,
+            "customerId": 328,
+            "billingAddressId": 1077,
+            "shippingAddressId": 1078,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:14:56.714Z",
+            "shippingAddress": {
+                "id": 1078,
+                "addressLine1": "0226 Crooks Mission",
+                "addressLine2": "Apt. 896",
+                "city": "Gerrymouth",
+                "county": "North Carolina",
+                "postcode": "16598"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 11,
+                        "name": "Nailgun rounds",
+                        "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                        "price": "14.87",
+                        "stock": 3,
+                        "categoryName": "Consumables",
+                        "supplierName": "Volkov-Rusi",
+                        "thumbnail": "45.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 765,
+            "customerId": 328,
+            "billingAddressId": 1073,
+            "shippingAddressId": 1075,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:14:52.922Z",
+            "shippingAddress": {
+                "id": 1075,
+                "addressLine1": "04952 Mendy Flat",
+                "addressLine2": "Apt. 659",
+                "city": "Osinskifurt",
+                "county": "Delaware",
+                "postcode": "02942-5255"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 11,
+                        "name": "Nailgun rounds",
+                        "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                        "price": "14.87",
+                        "stock": 3,
+                        "categoryName": "Consumables",
+                        "supplierName": "Volkov-Rusi",
+                        "thumbnail": "45.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 764,
+            "customerId": 328,
+            "billingAddressId": 1072,
+            "shippingAddressId": 1074,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:14:52.858Z",
+            "shippingAddress": {
+                "id": 1074,
+                "addressLine1": "75176 Carlos Squares",
+                "addressLine2": "Apt. 932",
+                "city": "Eddaborough",
+                "county": "Utah",
+                "postcode": "28151-7380"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 11,
+                        "name": "Nailgun rounds",
+                        "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                        "price": "14.87",
+                        "stock": 3,
+                        "categoryName": "Consumables",
+                        "supplierName": "Volkov-Rusi",
+                        "thumbnail": "45.png"
+                    }
+                }
+            ]
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:57 GMT
+Etag: W/"ef-8sRPmuLDxg80/8ztmxXYDlh54LQ"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Aw7ly3fZr4WaqlLMlJkqootL5QmPcmb7M.bXdfrTcjg5st45CuiRo1%2B4NdilBCWPq%2B3HgpO1kpaqo; Path=/; Expires=Mon, 12 Jan 2026 21:14:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m82hw-1765660496821-8bb6977c5171
+
+{
+    "customer": {
+        "id": 329,
+        "name": "Doug Effertz",
+        "username": "alexnes",
+        "email": "dean.spencer@hotmail.com",
+        "joinDate": "2025-12-13T21:14:57.037Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:58 GMT
+Etag: W/"ef-8sRPmuLDxg80/8ztmxXYDlh54LQ"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Arr6RE73QxoxBAGtx__jBzCYy9OWngwY3.RpcSqP02YHxl%2B0syg4h8Ua%2BZbzANl0z%2BIBh0B22EuzA; Path=/; Expires=Mon, 12 Jan 2026 21:14:58 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jl4j7-1765660497553-6028ce2fd11e
+
+{
+    "customer": {
+        "id": 329,
+        "name": "Doug Effertz",
+        "username": "alexnes",
+        "email": "dean.spencer@hotmail.com",
+        "joinDate": "2025-12-13T21:14:57.037Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:57 GMT
+Etag: W/"ef-8sRPmuLDxg80/8ztmxXYDlh54LQ"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Aw7ly3fZr4WaqlLMlJkqootL5QmPcmb7M.bXdfrTcjg5st45CuiRo1%2B4NdilBCWPq%2B3HgpO1kpaqo; Path=/; Expires=Mon, 12 Jan 2026 21:14:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m82hw-1765660496821-8bb6977c5171
+
+{
+    "customer": {
+        "id": 329,
+        "name": "Doug Effertz",
+        "username": "alexnes",
+        "email": "dean.spencer@hotmail.com",
+        "joinDate": "2025-12-13T21:14:57.037Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:58 GMT
+Etag: W/"ef-8sRPmuLDxg80/8ztmxXYDlh54LQ"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Arr6RE73QxoxBAGtx__jBzCYy9OWngwY3.RpcSqP02YHxl%2B0syg4h8Ua%2BZbzANl0z%2BIBh0B22EuzA; Path=/; Expires=Mon, 12 Jan 2026 21:14:58 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jl4j7-1765660497553-6028ce2fd11e
+
+{
+    "customer": {
+        "id": 329,
+        "name": "Doug Effertz",
+        "username": "alexnes",
+        "email": "dean.spencer@hotmail.com",
+        "joinDate": "2025-12-13T21:14:57.037Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

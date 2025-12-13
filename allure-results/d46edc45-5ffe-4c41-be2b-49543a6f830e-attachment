@@ -1,0 +1,29 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:45 GMT
+Etag: W/"f1-joLTqk1xBHRRUu8O9SjjAPSbwqw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0JfvzPRqfBKAgXA03CVl6-AyQVhdDybl.JkY9ateGF8UeM1AxpqG7INZqU1xjeXm2OtXjCRu9oF0; Path=/; Expires=Mon, 12 Jan 2026 21:23:45 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6pmcm-1765661025117-82b17bf3a5ab
+
+{
+    "customer": {
+        "id": 370,
+        "name": "Carmela Schumm",
+        "username": "alexnes",
+        "email": "jonas.zemlak@hotmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

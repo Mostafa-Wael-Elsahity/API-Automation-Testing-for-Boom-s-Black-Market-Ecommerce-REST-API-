@@ -1,0 +1,124 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/301/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=301
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AcEqXIZ7CZLAAUj1-tapYUpbQtyjgvE5e.4kXzvpNd7uihqzTSXwY5QWNekxq%2BdkxWBW9rD9NaVFE;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "992 Normand Skyway",
+        "addressLine2": "Apt. 855",
+        "city": "East Camelliachester",
+        "county": "Texas",
+        "postcode": "91445"
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/301/wishlist
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=301
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AZO5SRl0S5zLhME71hoUBfb2-ExzJcE-g.oCccnSUhEgC46272R1kJ9I3xg%2FOxQM9R3cmGP%2FdOsTY;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:
+[
+    {
+        "productId": 1,
+        "customerId": 301
+    }
+]
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/301
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=301
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AX0Y29NMZQKT6GnOywUt-gk1JNQ6AyEYN.AaS6zqIJT5KucFBfcW70NsChnwuH9iCBhZJmEMvkJ1I;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/301/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=301
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ASDOeU7QhiXpGvIOGxrBody2wWrlQFGqZ.RblSWaWnsowIo4zMG18sY4rCYbx82MbeT6JL5u2b19A;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "328 Arline Island",
+        "addressLine2": "Apt. 656",
+        "city": "Lake Wm",
+        "county": "New Hampshire",
+        "postcode": "61124"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "59169 Claud Mission",
+        "addressLine2": "Apt. 087",
+        "city": "North Keva",
+        "county": "North Dakota",
+        "postcode": "72603-2826"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

@@ -1,0 +1,141 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/355/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=355
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AOc-cq4pKE3FqRWBNtOVg3xmPyuc11knZ.8C30QXehC0AjJrMtwgKA7EaTTt33ZRP7HSNeFj9AEH4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "859 Hansen Terrace",
+        "addressLine2": "Suite 464",
+        "city": "North Olimpia",
+        "county": "Mississippi",
+        "postcode": "50935"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/355/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=355
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ate_Lt9IzO0e4GAJceTqalmiTDno1g9Vt.PrNauJA1Jz7e89OHZnBJzDPPk5QTeEzNCUnE1zFw8X4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "827 Thao Stravenue",
+        "addressLine2": "Suite 690",
+        "city": "East Waltonside",
+        "county": "Louisiana",
+        "postcode": "07537-7931"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/355/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=355
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AZqWMyWFhSyVdFlzv7bq3amiufQJzX75Z.xAg4GY%2FJ8QGYproLpZPQQUVhmLw2MuDu1os0UiIH7AA;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "9373 Feeney Tunnel",
+        "addressLine2": "Apt. 454",
+        "city": "West Warnerport",
+        "county": "Kentucky",
+        "postcode": "05410-7944"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "57773 Carolyne Mountains",
+        "addressLine2": "Suite 901",
+        "city": "New Edythstad",
+        "county": "South Dakota",
+        "postcode": "47931"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/355/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=355
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A87PAxiaHbIR0WYSpjh688CcAsS6PUW3A.fVT03SGz6CY7IuhvXkt6YmmEf8CHKpbavmyR7iU%2Bu%2B4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "992 Jere Plain",
+        "addressLine2": "Suite 710",
+        "city": "New Jae",
+        "county": "Maryland",
+        "postcode": "96848-7604"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0710 Celena Glen",
+        "addressLine2": "Suite 975",
+        "city": "Carterfort",
+        "county": "Montana",
+        "postcode": "54666-7053"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

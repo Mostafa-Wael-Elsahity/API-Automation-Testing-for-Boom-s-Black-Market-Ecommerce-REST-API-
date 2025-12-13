@@ -1,0 +1,101 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/389/wishlist
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AxHEzuz0mJdVDGD9-CSddXsOUDIg4Lbix.vrY0ZeoZFrr3Bw%2BCfKXvGdJnbBiAJMkQX%2B1AYWyMRcE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+[
+    {
+        "productId": 1,
+        "customerId": 389
+    }
+]
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AtpQPd-S53fDQr4sCqifiv68WjwP8YIm-.Si5vnsBKMeQVuFrO8sPi67rM2RsIkjsSndH5uHYvrGw;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "35395 Tonda Parkway",
+        "addressLine2": "Apt. 009",
+        "city": "Langshire",
+        "county": "Missouri",
+        "postcode": "82259-2412"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "4766 Dominque Curve",
+        "addressLine2": "Suite 020",
+        "city": "Batzmouth",
+        "county": "Vermont",
+        "postcode": "87893-4895"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/389
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A1y7CGeDHiGItV8oYQUrV43cRRIvM_TeL.NfgVzy0QNHzl2vWf3eW8AKF3g%2BQJXclCfEVPgsiYjYw;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

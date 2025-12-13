@@ -1,0 +1,56 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/346/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=346
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AzodwiaiLL8t7XuH-83NGIPa9Fxuiw488.%2Fz4r6BQMVRXBU5iQ4S%2FeWii%2Bu6w%2Bc2XzolnMGLhemvg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "429 Swaniawski Mills",
+        "addressLine2": "Apt. 680",
+        "city": "Watersmouth",
+        "county": "North Dakota",
+        "postcode": "37038-2429"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "821 Harris Drive",
+        "addressLine2": "Apt. 192",
+        "city": "Jarrodbury",
+        "county": "Utah",
+        "postcode": "03201-0787"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

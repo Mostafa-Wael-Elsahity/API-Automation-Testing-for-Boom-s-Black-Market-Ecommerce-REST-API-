@@ -1,0 +1,198 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:23 GMT
+Etag: W/"773-qrFIZ6Jgf0DEsvkWfamHBqkvjSY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::dspp2-1765660283087-7d2ce713a80f
+Transfer-Encoding: chunked
+
+{
+    "categories": [
+        {
+            "id": 1,
+            "name": "Consumables",
+            "description": "Single-use utility items as well as payloads and charges for various types of equipment.",
+            "thumbnail": "1",
+            "products": 36
+        },
+        {
+            "id": 2,
+            "name": "Replicas",
+            "description": "Small-scale toy models of popular armaments used during the Corporia Conflagration of war-era Ionia. And if you're wondering why we're selling toy guns: the Galatic Authority revoked our firearms dealers license, so all we can do now is sell toys.",
+            "thumbnail": "2",
+            "products": 26
+        },
+        {
+            "id": 3,
+            "name": "Exoskeletons",
+            "description": "Hardened armour shells designed for strenuous activity and defence applications.",
+            "thumbnail": "3",
+            "products": 16
+        },
+        {
+            "id": 4,
+            "name": "Prototypes",
+            "description": "Supplies and consumables for various applications, including storage, medical and technological.",
+            "thumbnail": "4",
+            "products": 31
+        },
+        {
+            "id": 5,
+            "name": "Cybernetics",
+            "description": "Highly customisable nanocircuitry that can be used to upgrade or tune various types of electronics at small, medium and large scales.",
+            "thumbnail": "5",
+            "products": 13
+        },
+        {
+            "id": 6,
+            "name": "Components",
+            "description": "Assorted electronic and mechanical components for a wide range of applications.",
+            "thumbnail": "6",
+            "products": 13
+        },
+        {
+            "id": 7,
+            "name": "Upgrades",
+            "description": "Patented software and hardware upgrades for armour, assorted ship parts and untested prototypes.",
+            "thumbnail": "7",
+            "products": 16
+        },
+        {
+            "id": 8,
+            "name": "Junk",
+            "description": "Boom's Black Market doesn't just sell high-value merchandise - we also stock a wide variety of mundane junk items. As the old saying goes, one man's rubbish is another man's treasure. You never know what you'll come across in our collection of junk items.",
+            "thumbnail": "8",
+            "products": 47
+        },
+        {
+            "id": 9,
+            "name": "Lost & Found",
+            "description": "Items reported lost, misplaced or stolen and eventually (mysteriously) found their way to the black market. Might be worth taking a look.",
+            "thumbnail": "9",
+            "products": 11
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:24 GMT
+Etag: W/"f1-4kRMtXmBudWUbf56kdo+FGO+LWk"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AFkOspePKc26LODjam64laJdXVssfj_bF.cPdl0wJIzxafoj5FZlisJvzvOx%2F2kFChd%2FWRvjx5Zls; Path=/; Expires=Mon, 12 Jan 2026 21:11:24 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765660283094-79791ee63b25
+
+{
+    "customer": {
+        "id": 315,
+        "name": "Dewayne Ledner",
+        "username": "alexnes",
+        "email": "terrence.bruen@yahoo.com",
+        "joinDate": "2025-12-13T21:03:50.947Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:24 GMT
+Etag: W/"f1-4kRMtXmBudWUbf56kdo+FGO+LWk"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A7sNOfRVL3cukJt6FsdAVT2tBUVMbbsMz.bBUhM%2FIJObPIHtsyC2Dbyi6MaaVbvINrvTMAhhPGvdo; Path=/; Expires=Mon, 12 Jan 2026 21:11:24 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::rqstn-1765660283093-9aadb8e814c3
+
+{
+    "customer": {
+        "id": 315,
+        "name": "Dewayne Ledner",
+        "username": "alexnes",
+        "email": "terrence.bruen@yahoo.com",
+        "joinDate": "2025-12-13T21:03:50.947Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:24 GMT
+Etag: W/"f1-4kRMtXmBudWUbf56kdo+FGO+LWk"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A_KpTxSZ_np1sUMSLtEMdcmgi05Ecqrrj.7Ien9a0MVS8I%2FtIeXgv9GqL8NamQuWGhhUzMJD0Fs9Q; Path=/; Expires=Mon, 12 Jan 2026 21:11:24 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ktwlq-1765660283092-af53f75d8025
+
+{
+    "customer": {
+        "id": 315,
+        "name": "Dewayne Ledner",
+        "username": "alexnes",
+        "email": "terrence.bruen@yahoo.com",
+        "joinDate": "2025-12-13T21:03:50.947Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:24 GMT
+Etag: W/"f1-4kRMtXmBudWUbf56kdo+FGO+LWk"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AW7jjueowedoqH4hfz9KixegV1K6xMbdc.qRDg0AP0DIVu0dpN5C4GUnjv7VEBpollPzW%2BqrtDFgw; Path=/; Expires=Mon, 12 Jan 2026 21:11:24 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::j74sm-1765660283096-7f7435ca4340
+
+{
+    "customer": {
+        "id": 315,
+        "name": "Dewayne Ledner",
+        "username": "alexnes",
+        "email": "terrence.bruen@yahoo.com",
+        "joinDate": "2025-12-13T21:03:50.947Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

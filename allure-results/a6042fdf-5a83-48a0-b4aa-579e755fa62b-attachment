@@ -1,0 +1,78 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/304/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=304
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AFkm_qqVjMiYfYKNvNXqDbL1Rga7mWZDw.rxCL6WGkTWtxF%2FhOTDocq%2FsBLHIdHi1bz5xSZnGyrb0;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "30655 Edwardo Station",
+        "addressLine2": "Apt. 835",
+        "city": "Rosinachester",
+        "county": "Iowa",
+        "postcode": "77507-5967"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "489 Shannon Crossing",
+        "addressLine2": "Suite 264",
+        "city": "Maggiefurt",
+        "county": "Nebraska",
+        "postcode": "16615-1985"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AFkm_qqVjMiYfYKNvNXqDbL1Rga7mWZDw.rxCL6WGkTWtxF%2FhOTDocq%2FsBLHIdHi1bz5xSZnGyrb0;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 304,
+    "productId": 6,
+    "orderId": 685,
+    "title": "Quia in quaerat.",
+    "body": "Dignissimos dicta consectetur eius beatae et consectetur soluta. Ab iure harum reprehenderit. Et doloribus est enim corporis hic. Saepe aperiam modi omnis deserunt sed aliquam. Ut culpa minima voluptatem.",
+    "recommend": false,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

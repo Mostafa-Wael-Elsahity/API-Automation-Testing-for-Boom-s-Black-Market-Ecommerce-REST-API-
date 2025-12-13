@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/364/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;42290 Marya Branch&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 219&quot;,
+        &quot;city&quot;: &quot;East Brantshire&quot;,
+        &quot;county&quot;: &quot;Vermont&quot;,
+        &quot;postcode&quot;: &quot;78451-5233&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;680 Baumbach Spurs&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 744&quot;,
+        &quot;city&quot;: &quot;Lake Sherri&quot;,
+        &quot;county&quot;: &quot;Iowa&quot;,
+        &quot;postcode&quot;: &quot;13292&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A6iZHg0zp1x0Gwmf2tTc-swzPKWyZQzqz.vdTaDU17HiHJf7u3%2B1nQSRyZakpaQ%2BkSXp%2BeNwIbxZU</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/364/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A6iZHg0zp1x0Gwmf2tTc-swzPKWyZQzqz.vdTaDU17HiHJf7u3%2B1nQSRyZakpaQ%2BkSXp%2BeNwIbxZU&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;42290 Marya Branch&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 219&quot;,
+        &quot;city&quot;: &quot;East Brantshire&quot;,
+        &quot;county&quot;: &quot;Vermont&quot;,
+        &quot;postcode&quot;: &quot;78451-5233&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;680 Baumbach Spurs&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 744&quot;,
+        &quot;city&quot;: &quot;Lake Sherri&quot;,
+        &quot;county&quot;: &quot;Iowa&quot;,
+        &quot;postcode&quot;: &quot;13292&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

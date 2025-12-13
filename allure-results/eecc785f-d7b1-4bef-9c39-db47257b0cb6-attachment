@@ -1,0 +1,60 @@
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:28 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::zw7x4-1765660528396-2211806e07ed
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:28 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::zw7x4-1765660528396-2211806e07ed
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:28 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::zw7x4-1765660528396-2211806e07ed
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}

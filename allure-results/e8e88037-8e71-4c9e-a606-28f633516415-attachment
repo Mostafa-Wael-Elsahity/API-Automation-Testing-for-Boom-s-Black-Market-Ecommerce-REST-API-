@@ -1,0 +1,165 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products/1/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	productId=1
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Janay Grant",
+    "email": "vida.fahey@gmail.com",
+    "phone": "010-698-7350 x11799"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Janay Grant",
+    "email": "vida.fahey@gmail.com",
+    "phone": "010-698-7350 x11799"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/395/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=395
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AriYOpON9mo6wRBVwY0AOItXWKmpHhB8O.tb5qlQPSMBh2%2FXv78w49FyGUHfsYc8RTotW1iSvSUlA;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "284 Monroe Cove",
+        "addressLine2": "Suite 834",
+        "city": "Jerdechester",
+        "county": "Iowa",
+        "postcode": "76701"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "42920 Konopelski Hills",
+        "addressLine2": "Apt. 749",
+        "city": "West Dorseyton",
+        "county": "Kansas",
+        "postcode": "64220-8555"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/395/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=395
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AriYOpON9mo6wRBVwY0AOItXWKmpHhB8O.tb5qlQPSMBh2%2FXv78w49FyGUHfsYc8RTotW1iSvSUlA;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "284 Monroe Cove",
+        "addressLine2": "Suite 834",
+        "city": "Jerdechester",
+        "county": "Iowa",
+        "postcode": "76701"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "42920 Konopelski Hills",
+        "addressLine2": "Apt. 749",
+        "city": "West Dorseyton",
+        "county": "Kansas",
+        "postcode": "64220-8555"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

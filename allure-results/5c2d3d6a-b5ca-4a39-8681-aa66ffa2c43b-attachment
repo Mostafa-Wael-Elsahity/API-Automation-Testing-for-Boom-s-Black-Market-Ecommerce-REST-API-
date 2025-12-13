@@ -1,0 +1,360 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AKYp1LNgFV0MsYIXi8JcuoK_dACn1FEo-.OhURmdpQLh78UaRlP9jkJzV55h9lMK%2BUjaUc2YjiV1E;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0570 Tomiko Summit",
+        "addressLine2": "Apt. 043",
+        "city": "North Shasta",
+        "county": "Maryland",
+        "postcode": "57218-8415"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AKYp1LNgFV0MsYIXi8JcuoK_dACn1FEo-.OhURmdpQLh78UaRlP9jkJzV55h9lMK%2BUjaUc2YjiV1E;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0570 Tomiko Summit",
+        "addressLine2": "Apt. 043",
+        "city": "North Shasta",
+        "county": "Maryland",
+        "postcode": "57218-8415"
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/397/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AjH4Guqa6aNOf0ATXWc3M4Yxd8UA6p9TC.pIm%2FyoB4AFhGqYrUBN7ev9ZHsgUrTA8r39F40MN%2FM%2F0;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/397/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AjH4Guqa6aNOf0ATXWc3M4Yxd8UA6p9TC.pIm%2FyoB4AFhGqYrUBN7ev9ZHsgUrTA8r39F40MN%2FM%2F0;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AFBdHiklYUo5peP30nbIZRFifc-r1RMvP.TDCm0LaHLWUWjXqpNbKD4NRJ2fFZnjEion8Yh69kW0g;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "0158 McGlynn Island",
+        "addressLine2": "Suite 625",
+        "city": "West Jesicafort",
+        "county": "New Mexico",
+        "postcode": "91259"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AFBdHiklYUo5peP30nbIZRFifc-r1RMvP.TDCm0LaHLWUWjXqpNbKD4NRJ2fFZnjEion8Yh69kW0g;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "0158 McGlynn Island",
+        "addressLine2": "Suite 625",
+        "city": "West Jesicafort",
+        "county": "New Mexico",
+        "postcode": "91259"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3APa5c9WjAqCKEYr8WuH6h51U1YImTrmFR.u9x1aLVichlrhyaFcTXQ2pDhjU%2BGy8rRIviNVeOxt4s;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "1607 Pfannerstill Hill",
+        "addressLine2": "Apt. 539",
+        "city": "Lake Timothyton",
+        "county": "Colorado",
+        "postcode": "78497-9757"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "08467 Baumbach Neck",
+        "addressLine2": "Suite 755",
+        "city": "South Saulland",
+        "county": "Hawaii",
+        "postcode": "29105"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3APa5c9WjAqCKEYr8WuH6h51U1YImTrmFR.u9x1aLVichlrhyaFcTXQ2pDhjU%2BGy8rRIviNVeOxt4s;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "1607 Pfannerstill Hill",
+        "addressLine2": "Apt. 539",
+        "city": "Lake Timothyton",
+        "county": "Colorado",
+        "postcode": "78497-9757"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "08467 Baumbach Neck",
+        "addressLine2": "Suite 755",
+        "city": "South Saulland",
+        "county": "Hawaii",
+        "postcode": "29105"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AneBEd1KndeBKlVQhFVYrodlagH15lUuh.dLweZGjA8Z5n%2BA10PU9X0%2F46%2F9tFBKahvZAljsg3gUE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "36891 Tonja Street",
+        "addressLine2": "Suite 354",
+        "city": "Johnathanburgh",
+        "county": "Nebraska",
+        "postcode": "79544-3524"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "609 VonRueden Squares",
+        "addressLine2": "Suite 672",
+        "city": "Port Gregg",
+        "county": "Maine",
+        "postcode": "25719"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AneBEd1KndeBKlVQhFVYrodlagH15lUuh.dLweZGjA8Z5n%2BA10PU9X0%2F46%2F9tFBKahvZAljsg3gUE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "36891 Tonja Street",
+        "addressLine2": "Suite 354",
+        "city": "Johnathanburgh",
+        "county": "Nebraska",
+        "postcode": "79544-3524"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "609 VonRueden Squares",
+        "addressLine2": "Suite 672",
+        "city": "Port Gregg",
+        "county": "Maine",
+        "postcode": "25719"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

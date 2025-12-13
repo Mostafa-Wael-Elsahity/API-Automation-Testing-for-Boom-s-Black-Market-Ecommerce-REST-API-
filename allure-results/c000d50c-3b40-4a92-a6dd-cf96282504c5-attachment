@@ -1,0 +1,133 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:51 GMT
+Etag: W/"ef-eacsVHUCR/nqhxXL6AdRc0Bb91k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Afy8isxg-7Vgfbvm8qDAOrueRbAE7QiJn.SxCG0%2BSuO3UPzVUT5lZCmxzNuTUGSz9sdeSQZo8H1OU; Path=/; Expires=Mon, 12 Jan 2026 21:14:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::rjdnb-1765660490711-f5821e984d34
+
+{
+    "customer": {
+        "id": 328,
+        "name": "Ozzie Windler",
+        "username": "alexnes",
+        "email": "lorene.sporer@yahoo.com",
+        "joinDate": "2025-12-13T21:14:50.295Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:51 GMT
+Etag: W/"ef-eacsVHUCR/nqhxXL6AdRc0Bb91k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AVH8Q_VX6JnQNZtJ8S1CLa_6bh6VjSrQL.QWfnL%2F8O9Wde4f5nQ3p1E%2BPwBlYlJW6o8pibwp%2FtWQQ; Path=/; Expires=Mon, 12 Jan 2026 21:14:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nvvjv-1765660490822-87ea5e1ccb13
+
+{
+    "customer": {
+        "id": 328,
+        "name": "Ozzie Windler",
+        "username": "alexnes",
+        "email": "lorene.sporer@yahoo.com",
+        "joinDate": "2025-12-13T21:14:50.295Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:51 GMT
+Etag: W/"ef-eacsVHUCR/nqhxXL6AdRc0Bb91k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AZA_q_oHzCsIQ3ckTwH7LPZweMptZ7qAh.h46k9LvJXHxNqQNaJ1LXmiasXwu12sr9GzqxcM54Yb8; Path=/; Expires=Mon, 12 Jan 2026 21:14:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9c8d2-1765660490818-dc705857ebbc
+
+{
+    "customer": {
+        "id": 328,
+        "name": "Ozzie Windler",
+        "username": "alexnes",
+        "email": "lorene.sporer@yahoo.com",
+        "joinDate": "2025-12-13T21:14:50.295Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:51 GMT
+Etag: W/"ef-eacsVHUCR/nqhxXL6AdRc0Bb91k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ALvbxySZ52tb5Cd7U-x7QWB0jJLVaYtJR.HeJjp9qgGxReSPMzXghhMW1n5wDceZga8sEIiAKm2xs; Path=/; Expires=Mon, 12 Jan 2026 21:14:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::c6mfm-1765660490824-2e3b4875fb53
+
+{
+    "customer": {
+        "id": 328,
+        "name": "Ozzie Windler",
+        "username": "alexnes",
+        "email": "lorene.sporer@yahoo.com",
+        "joinDate": "2025-12-13T21:14:50.295Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 34
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:51 GMT
+Etag: W/"22-E6XhR+ix4+jaeA+r8SETKWmmqy8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::h4m64-1765660491608-94e0caaf5bf8
+
+{
+    "msg": "Successfully logged out."
+}

@@ -1,6 +1,7 @@
 package org.example.context;
 
 import org.example.context.address.AddressContext;
+import org.example.context.auth.AuthContext;
 import org.example.context.customer.CustomerContext;
 import org.example.context.order.OrderContext;
 import org.example.context.product.ProductContext;
@@ -19,6 +20,7 @@ public class TestContext {
      * memory leaks and data from one test polluting another.
      */
     public static void clear() {
+        AuthContext.clear();
         CustomerContext.clear();
         ProductContext.clear();
         OrderContext.clear();

@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/355/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;1450 Quitzon Harbors&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 075&quot;,
+        &quot;city&quot;: &quot;Port Fredrickville&quot;,
+        &quot;county&quot;: &quot;Florida&quot;,
+        &quot;postcode&quot;: &quot;17420-9549&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;958 Lang Circles&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 025&quot;,
+        &quot;city&quot;: &quot;Bruenland&quot;,
+        &quot;county&quot;: &quot;Wyoming&quot;,
+        &quot;postcode&quot;: &quot;93030-9235&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AG_L1ZV-THd6tj3jKJxwTqd_F00coLgMf.kGgCGCwWcue3UtI3ZIG46%2BkiiymlUq8VcsuruAgchoc</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/355/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AG_L1ZV-THd6tj3jKJxwTqd_F00coLgMf.kGgCGCwWcue3UtI3ZIG46%2BkiiymlUq8VcsuruAgchoc&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;1450 Quitzon Harbors&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 075&quot;,
+        &quot;city&quot;: &quot;Port Fredrickville&quot;,
+        &quot;county&quot;: &quot;Florida&quot;,
+        &quot;postcode&quot;: &quot;17420-9549&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;958 Lang Circles&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 025&quot;,
+        &quot;city&quot;: &quot;Bruenland&quot;,
+        &quot;county&quot;: &quot;Wyoming&quot;,
+        &quot;postcode&quot;: &quot;93030-9235&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

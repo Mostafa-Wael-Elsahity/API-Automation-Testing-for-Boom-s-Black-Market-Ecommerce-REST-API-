@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/402/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;2110 Connelly Manor&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 954&quot;,
+        &quot;city&quot;: &quot;Trantowfort&quot;,
+        &quot;county&quot;: &quot;Wisconsin&quot;,
+        &quot;postcode&quot;: &quot;32063-6799&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;26320 Joseph Streets&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 768&quot;,
+        &quot;city&quot;: &quot;Friesenside&quot;,
+        &quot;county&quot;: &quot;Delaware&quot;,
+        &quot;postcode&quot;: &quot;27283-4239&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3Al2uPN972eMfdN7ij16IgiNjAlu1cA_qE.c0PzA38x8cIbwHzqweCKjZ%2BdercLht%2BrkOAkk9JMC0U</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/402/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3Al2uPN972eMfdN7ij16IgiNjAlu1cA_qE.c0PzA38x8cIbwHzqweCKjZ%2BdercLht%2BrkOAkk9JMC0U&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;2110 Connelly Manor&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 954&quot;,
+        &quot;city&quot;: &quot;Trantowfort&quot;,
+        &quot;county&quot;: &quot;Wisconsin&quot;,
+        &quot;postcode&quot;: &quot;32063-6799&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;26320 Joseph Streets&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 768&quot;,
+        &quot;city&quot;: &quot;Friesenside&quot;,
+        &quot;county&quot;: &quot;Delaware&quot;,
+        &quot;postcode&quot;: &quot;27283-4239&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

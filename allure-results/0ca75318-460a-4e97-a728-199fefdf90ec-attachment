@@ -1,0 +1,94 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 860
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:35 GMT
+Etag: W/"35c-Rz3chu2U5NhBQtfUn8h31baLF4g"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::zw7x4-1765660655323-857634541306
+
+{
+    "page": 1,
+    "count": 2,
+    "totalResults": 2,
+    "products": [
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 119,
+            "name": "Double-Bulleit Frontier Bourbon",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 3,
+            "numOfReviews": 1,
+            "averageRating": "0",
+            "description": "Original Kentucky bourbon whiskey with high-rye content, distinctive oaky aroma, spicy notes, subtle toffee flavour and an ultra smooth finish.",
+            "price": "32",
+            "stock": 572,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "bottle_01.png"
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 614
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:35 GMT
+Etag: W/"266-Q1Shl983lRPqY8TypaeiazZM5Vc"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ptgm8-1765660654926-f0df1768d1d5
+
+{
+    "newAddress": {
+        "id": 1163,
+        "addressLine1": "77911 Wolff Estate",
+        "addressLine2": "Apt. 987",
+        "city": "North Zachary",
+        "county": "Colorado",
+        "postcode": "63026"
+    },
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "password": "$2b$10$BFaKIPpOetr8tRSQZJq9YuVwAXKjJ0QXWkWRW0LBS6DpBbLb92ke2",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": 1163,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1163,
+            "addressLine1": "77911 Wolff Estate",
+            "addressLine2": "Apt. 987",
+            "city": "North Zachary",
+            "county": "Colorado",
+            "postcode": "63026"
+        },
+        "shippingAddress": null
+    }
+}

@@ -1,0 +1,162 @@
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:56 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AoS211JOcN1yRxaBueg8Hsip81fpmdhi7.DlsO3qu8QKZi3zITbDKvjoJhmPg2ZgiXHJIz4tSSwSo; Path=/; Expires=Mon, 12 Jan 2026 21:28:56 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qfp7f-1765661336332-d5152b3ea1be
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:56 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AoS211JOcN1yRxaBueg8Hsip81fpmdhi7.DlsO3qu8QKZi3zITbDKvjoJhmPg2ZgiXHJIz4tSSwSo; Path=/; Expires=Mon, 12 Jan 2026 21:28:56 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qfp7f-1765661336332-d5152b3ea1be
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 65
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:56 GMT
+Etag: W/"41-1lXC3Rs4zYRKITeyJ9NXqyM/dqs"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765661336304-aaa319cb6b60
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is already taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 65
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:56 GMT
+Etag: W/"41-1lXC3Rs4zYRKITeyJ9NXqyM/dqs"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765661336304-aaa319cb6b60
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is already taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 65
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:56 GMT
+Etag: W/"41-1lXC3Rs4zYRKITeyJ9NXqyM/dqs"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765661336304-aaa319cb6b60
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is already taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:56 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q788z-1765661336534-174ccd6c0f85
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:56 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q788z-1765661336534-174ccd6c0f85
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:56 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q788z-1765661336534-174ccd6c0f85
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}

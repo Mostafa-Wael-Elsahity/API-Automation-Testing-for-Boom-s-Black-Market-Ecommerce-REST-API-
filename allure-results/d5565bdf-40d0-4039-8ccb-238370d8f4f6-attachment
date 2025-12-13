@@ -1,0 +1,147 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:06 GMT
+Etag: W/"f0-V7403txJ/Bi1/wxnM7lw/kZ61lc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AktN6atXtTAgvhDHjKzDj7eb7FdrRKnbg.3Ak8poG%2BFHwWIdNL4VzUCjQtuNe2rvLLSD4SE1VvoDU; Path=/; Expires=Mon, 12 Jan 2026 21:27:06 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765661225722-456ed379f764
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:06 GMT
+Etag: W/"f0-V7403txJ/Bi1/wxnM7lw/kZ61lc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AktN6atXtTAgvhDHjKzDj7eb7FdrRKnbg.3Ak8poG%2BFHwWIdNL4VzUCjQtuNe2rvLLSD4SE1VvoDU; Path=/; Expires=Mon, 12 Jan 2026 21:27:06 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765661225722-456ed379f764
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:06 GMT
+Etag: W/"f0-V7403txJ/Bi1/wxnM7lw/kZ61lc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AktN6atXtTAgvhDHjKzDj7eb7FdrRKnbg.3Ak8poG%2BFHwWIdNL4VzUCjQtuNe2rvLLSD4SE1VvoDU; Path=/; Expires=Mon, 12 Jan 2026 21:27:06 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765661225722-456ed379f764
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:06 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6kj46-1765661226478-2fb12be5cd5a
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:06 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6kj46-1765661226478-2fb12be5cd5a
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:06 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6kj46-1765661226478-2fb12be5cd5a
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

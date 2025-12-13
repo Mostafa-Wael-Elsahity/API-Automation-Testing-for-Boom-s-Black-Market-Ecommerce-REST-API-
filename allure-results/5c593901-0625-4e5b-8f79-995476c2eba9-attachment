@@ -1,0 +1,41 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 675
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:34 GMT
+Etag: W/"2a3-CD8TmK6cC0eMDSFuadxTTMoEO0o"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ptgm8-1765660294097-c371847ca342
+
+{
+    "newReview": {
+        "id": 1163,
+        "customerId": 316,
+        "productId": 8,
+        "orderId": 727,
+        "title": "Repellat dolore nulla temporibus et occaecati quia.",
+        "body": "Rerum magni corrupti. Earum voluptas dicta quasi aut voluptatem consectetur. Occaecati itaque quaerat nisi.",
+        "recommend": null,
+        "rating": 2,
+        "createdAt": "2025-12-13T21:11:34.325Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 8,
+            "name": "Cryo rounds",
+            "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "24.87",
+            "stock": -1,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40.png"
+        }
+    }
+}

@@ -1,0 +1,72 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 161
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:07 GMT
+Etag: W/"a1-VW6tCwy10Y7ijq8kGIzwmrHIZWU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jcg4x-1765660326831-027ac3d58e86
+
+{
+    "deletedAddress": {
+        "id": 1011,
+        "addressLine1": "6228 Marcelle Cliff",
+        "addressLine2": "Suite 750",
+        "city": "New Andersonborough",
+        "county": "Indiana",
+        "postcode": "09715"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 161
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:07 GMT
+Etag: W/"a1-VW6tCwy10Y7ijq8kGIzwmrHIZWU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jcg4x-1765660326831-027ac3d58e86
+
+{
+    "deletedAddress": {
+        "id": 1011,
+        "addressLine1": "6228 Marcelle Cliff",
+        "addressLine2": "Suite 750",
+        "city": "New Andersonborough",
+        "county": "Indiana",
+        "postcode": "09715"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 161
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:07 GMT
+Etag: W/"a1-VW6tCwy10Y7ijq8kGIzwmrHIZWU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jcg4x-1765660326831-027ac3d58e86
+
+{
+    "deletedAddress": {
+        "id": 1011,
+        "addressLine1": "6228 Marcelle Cliff",
+        "addressLine2": "Suite 750",
+        "city": "New Andersonborough",
+        "county": "Indiana",
+        "postcode": "09715"
+    }
+}

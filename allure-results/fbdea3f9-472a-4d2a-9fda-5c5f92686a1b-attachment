@@ -1,0 +1,198 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:39 GMT
+Etag: W/"773-qrFIZ6Jgf0DEsvkWfamHBqkvjSY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::h6b48-1765661018849-da0030efc38e
+Transfer-Encoding: chunked
+
+{
+    "categories": [
+        {
+            "id": 1,
+            "name": "Consumables",
+            "description": "Single-use utility items as well as payloads and charges for various types of equipment.",
+            "thumbnail": "1",
+            "products": 36
+        },
+        {
+            "id": 2,
+            "name": "Replicas",
+            "description": "Small-scale toy models of popular armaments used during the Corporia Conflagration of war-era Ionia. And if you're wondering why we're selling toy guns: the Galatic Authority revoked our firearms dealers license, so all we can do now is sell toys.",
+            "thumbnail": "2",
+            "products": 26
+        },
+        {
+            "id": 3,
+            "name": "Exoskeletons",
+            "description": "Hardened armour shells designed for strenuous activity and defence applications.",
+            "thumbnail": "3",
+            "products": 16
+        },
+        {
+            "id": 4,
+            "name": "Prototypes",
+            "description": "Supplies and consumables for various applications, including storage, medical and technological.",
+            "thumbnail": "4",
+            "products": 31
+        },
+        {
+            "id": 5,
+            "name": "Cybernetics",
+            "description": "Highly customisable nanocircuitry that can be used to upgrade or tune various types of electronics at small, medium and large scales.",
+            "thumbnail": "5",
+            "products": 13
+        },
+        {
+            "id": 6,
+            "name": "Components",
+            "description": "Assorted electronic and mechanical components for a wide range of applications.",
+            "thumbnail": "6",
+            "products": 13
+        },
+        {
+            "id": 7,
+            "name": "Upgrades",
+            "description": "Patented software and hardware upgrades for armour, assorted ship parts and untested prototypes.",
+            "thumbnail": "7",
+            "products": 16
+        },
+        {
+            "id": 8,
+            "name": "Junk",
+            "description": "Boom's Black Market doesn't just sell high-value merchandise - we also stock a wide variety of mundane junk items. As the old saying goes, one man's rubbish is another man's treasure. You never know what you'll come across in our collection of junk items.",
+            "thumbnail": "8",
+            "products": 47
+        },
+        {
+            "id": 9,
+            "name": "Lost & Found",
+            "description": "Items reported lost, misplaced or stolen and eventually (mysteriously) found their way to the black market. Might be worth taking a look.",
+            "thumbnail": "9",
+            "products": 11
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:39 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AowthFZo5PMEAtTKqtnEaoWI90YR9Zmxd.7ZLRd28W%2BG1%2FyE0G7u4bCin%2Bdnx%2B4AQR9onzMQ%2FsfiY; Path=/; Expires=Mon, 12 Jan 2026 21:23:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k6qmn-1765661018850-02bda2ebfbbe
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:39 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ATi2BhMaHE8c_1jJvPAwP4MGaEB6kMWRS.Bs%2FQ7ljy77ra4lWTIYvPDFxZ2KbVmjvB95UvnUInEA8; Path=/; Expires=Mon, 12 Jan 2026 21:23:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::rqstn-1765661018851-185483b9da19
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:39 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A9nqn8R0ACdyS8_XhUo9Bn16IjMpcV6Yd.58vxrGBtafWpVP92cO6jdtEdOjxs8NgmsJH2yS1mf18; Path=/; Expires=Mon, 12 Jan 2026 21:23:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::bmgcc-1765661018849-7fca76b996c5
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:39 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AYz_82BZswZnThwkJUKMyMRnPSCShch1q.ey%2Fl70KbLTi7W0Qg5M1MnhnRf2ucvBF05tIZdd6Vyj8; Path=/; Expires=Mon, 12 Jan 2026 21:23:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9c49k-1765661018851-734a0e1cbfda
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

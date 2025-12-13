@@ -1,0 +1,234 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ai_z0a6HkowUMAf5Zf79vAcNIScbCqF8D.ekjbX8K8aZNxnlX1dm%2F3AT3TBPbvmFHLOg%2BAsyreE2E;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "0154 Fritsch Trail",
+        "addressLine2": "Apt. 958",
+        "city": "Port Edgardo",
+        "county": "Tennessee",
+        "postcode": "45820-3533"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "62419 Keith Overpass",
+        "addressLine2": "Suite 899",
+        "city": "Fadelfurt",
+        "county": "Wyoming",
+        "postcode": "84009-6017"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ai_z0a6HkowUMAf5Zf79vAcNIScbCqF8D.ekjbX8K8aZNxnlX1dm%2F3AT3TBPbvmFHLOg%2BAsyreE2E;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "0154 Fritsch Trail",
+        "addressLine2": "Apt. 958",
+        "city": "Port Edgardo",
+        "county": "Tennessee",
+        "postcode": "45820-3533"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "62419 Keith Overpass",
+        "addressLine2": "Suite 899",
+        "city": "Fadelfurt",
+        "county": "Wyoming",
+        "postcode": "84009-6017"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ai_z0a6HkowUMAf5Zf79vAcNIScbCqF8D.ekjbX8K8aZNxnlX1dm%2F3AT3TBPbvmFHLOg%2BAsyreE2E;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "0154 Fritsch Trail",
+        "addressLine2": "Apt. 958",
+        "city": "Port Edgardo",
+        "county": "Tennessee",
+        "postcode": "45820-3533"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "62419 Keith Overpass",
+        "addressLine2": "Suite 899",
+        "city": "Fadelfurt",
+        "county": "Wyoming",
+        "postcode": "84009-6017"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AwffgZF9M9UbXt6ZKi8yv6oIvtWe4Blt9.3Tn3%2BwOZhGbhVOQcxU6ECRqBHiKBlC3VpTRAzPfpAP8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 389,
+    "productId": 13,
+    "orderId": 934,
+    "title": "Reprehenderit et qui rerum officiis.",
+    "body": "Et tenetur id. Vitae fuga vitae nihil quasi nesciunt. Delectus sit expedita et consequatur. Aut eaque modi eveniet velit. Qui cumque consequatur enim.",
+    "recommend": false,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AwffgZF9M9UbXt6ZKi8yv6oIvtWe4Blt9.3Tn3%2BwOZhGbhVOQcxU6ECRqBHiKBlC3VpTRAzPfpAP8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 389,
+    "productId": 13,
+    "orderId": 934,
+    "title": "Reprehenderit et qui rerum officiis.",
+    "body": "Et tenetur id. Vitae fuga vitae nihil quasi nesciunt. Delectus sit expedita et consequatur. Aut eaque modi eveniet velit. Qui cumque consequatur enim.",
+    "recommend": false,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AwffgZF9M9UbXt6ZKi8yv6oIvtWe4Blt9.3Tn3%2BwOZhGbhVOQcxU6ECRqBHiKBlC3VpTRAzPfpAP8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 389,
+    "productId": 13,
+    "orderId": 934,
+    "title": "Reprehenderit et qui rerum officiis.",
+    "body": "Et tenetur id. Vitae fuga vitae nihil quasi nesciunt. Delectus sit expedita et consequatur. Aut eaque modi eveniet velit. Qui cumque consequatur enim.",
+    "recommend": false,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>

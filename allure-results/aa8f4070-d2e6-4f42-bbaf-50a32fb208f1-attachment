@@ -1,0 +1,41 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 805
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:10 GMT
+Etag: W/"325-qTUMZQ34jrwZn9xwd6URAwAkcbY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::trqbj-1765661170265-5d3485f31d4e
+
+{
+    "newReview": {
+        "id": 1189,
+        "customerId": 381,
+        "productId": 13,
+        "orderId": 897,
+        "title": "Unde doloribus ipsum suscipit voluptatibus vel.",
+        "body": "Voluptatibus assumenda maxime aut ut perspiciatis voluptatibus. Omnis excepturi facilis est ipsum reprehenderit. Dolores nesciunt ducimus excepturi quibusdam beatae culpa beatae.",
+        "recommend": null,
+        "rating": 2,
+        "createdAt": "2025-12-13T21:26:10.491Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 133,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        }
+    }
+}

@@ -1,0 +1,53 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 293
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:47 GMT
+Etag: W/"125-TVBLdlIw/bhcT64uCgOe0keoWSI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::l8z7k-1765660486981-5e49296e4791
+
+{
+    "id": 324,
+    "name": "Mrs. Dylan Homenick",
+    "username": "alexnes",
+    "password": "**********",
+    "email": "keisha.wilderman@yahoo.com",
+    "joinDate": "2025-12-13T21:12:04.155Z",
+    "phone": null,
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null,
+    "oAuth": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:47 GMT
+Etag: W/"54-aIwErlYxeSO/RE1NqFBr+1o110k"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::rjdnb-1765660486981-4a375f1f886f
+
+{
+    "cart": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "cartItems": [
+            
+        ]
+    }
+}

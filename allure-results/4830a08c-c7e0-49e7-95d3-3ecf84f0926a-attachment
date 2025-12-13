@@ -1,0 +1,207 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products?supplier=Ferrous%20Corp&limit=10&orderBy=id&page=1&maxPrice=10000.0&category=Consumables&order=asc
+Proxy:			<none>
+Request params:	<none>
+Query params:	supplier=Ferrous Corp
+				limit=10
+				orderBy=id
+				page=1
+				maxPrice=10000.0
+				category=Consumables
+				order=asc
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products?supplier=Ferrous%20Corp&limit=10&orderBy=id&page=1&maxPrice=10000.0&category=Consumables&order=asc
+Proxy:			<none>
+Request params:	<none>
+Query params:	supplier=Ferrous Corp
+				limit=10
+				orderBy=id
+				page=1
+				maxPrice=10000.0
+				category=Consumables
+				order=asc
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products?supplier=Ferrous%20Corp&limit=10&orderBy=id&page=1&maxPrice=10000.0&category=Consumables&order=asc
+Proxy:			<none>
+Request params:	<none>
+Query params:	supplier=Ferrous Corp
+				limit=10
+				orderBy=id
+				page=1
+				maxPrice=10000.0
+				category=Consumables
+				order=asc
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/384
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=384
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A9le0CBE3v2poOF6DLQQPYKZB_m9CeuJ9.wot2RqxcKXqRg5Lsbj9tcTE1iQLRuswqSvCh3VQMiiU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Layne Senger",
+    "username": "kera.koch",
+    "email": "stephaine.simonis@gmail.com",
+    "joinDate": null,
+    "phone": "788.567.3071 x69363",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/384
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=384
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A9le0CBE3v2poOF6DLQQPYKZB_m9CeuJ9.wot2RqxcKXqRg5Lsbj9tcTE1iQLRuswqSvCh3VQMiiU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Layne Senger",
+    "username": "kera.koch",
+    "email": "stephaine.simonis@gmail.com",
+    "joinDate": null,
+    "phone": "788.567.3071 x69363",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/384
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=384
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A9le0CBE3v2poOF6DLQQPYKZB_m9CeuJ9.wot2RqxcKXqRg5Lsbj9tcTE1iQLRuswqSvCh3VQMiiU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Layne Senger",
+    "username": "kera.koch",
+    "email": "stephaine.simonis@gmail.com",
+    "joinDate": null,
+    "phone": "788.567.3071 x69363",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/384/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=384
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Aw6ZdtNcUUhpDYX6VyupT-dThDBg8TtWY.rGBOgK345vzFSxfB4ZKxvJzbUurRn5E5CSJsmKsNzlo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "65746 Kuphal Trail",
+        "addressLine2": "Apt. 256",
+        "city": "Tremblaymouth",
+        "county": "Arizona",
+        "postcode": "24115-7667"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/384/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=384
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Aw6ZdtNcUUhpDYX6VyupT-dThDBg8TtWY.rGBOgK345vzFSxfB4ZKxvJzbUurRn5E5CSJsmKsNzlo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "65746 Kuphal Trail",
+        "addressLine2": "Apt. 256",
+        "city": "Tremblaymouth",
+        "county": "Arizona",
+        "postcode": "24115-7667"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/384/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=384
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Aw6ZdtNcUUhpDYX6VyupT-dThDBg8TtWY.rGBOgK345vzFSxfB4ZKxvJzbUurRn5E5CSJsmKsNzlo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "65746 Kuphal Trail",
+        "addressLine2": "Apt. 256",
+        "city": "Tremblaymouth",
+        "county": "Arizona",
+        "postcode": "24115-7667"
+    }
+}

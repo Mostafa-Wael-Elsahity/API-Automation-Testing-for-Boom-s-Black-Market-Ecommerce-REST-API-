@@ -1,0 +1,172 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:40 GMT
+Etag: W/"f2-OoEhOkkwq80g7jK6bmG2qvUeoec"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AklhuMseJTWn6_TcKNVs1qa4xMMny10DS.AmBkTpM9ZQoK3AHkBYWp1uqW9g6vL5uAPO3apJxAMRg; Path=/; Expires=Mon, 12 Jan 2026 21:17:40 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4hvrb-1765660660337-c11ad5a997eb
+
+{
+    "customer": {
+        "id": 346,
+        "name": "Darcie Deckow",
+        "username": "alexnes",
+        "email": "quentin.mayert@hotmail.com",
+        "joinDate": "2025-12-13T21:17:39.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:40 GMT
+Etag: W/"f2-OoEhOkkwq80g7jK6bmG2qvUeoec"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AQU-bWAUxRKXyOOHJe2SustSS21FUmULT.RJP0RlrSaHEMpVrte3BxX%2FOPtVYbpgMtNK3h%2B2yZ%2Bkc; Path=/; Expires=Mon, 12 Jan 2026 21:17:40 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::96kvh-1765660660328-bc7990688586
+
+{
+    "customer": {
+        "id": 346,
+        "name": "Darcie Deckow",
+        "username": "alexnes",
+        "email": "quentin.mayert@hotmail.com",
+        "joinDate": "2025-12-13T21:17:39.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:40 GMT
+Etag: W/"f2-OoEhOkkwq80g7jK6bmG2qvUeoec"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AyylPdub3o7_ZroyuSWIpYqpuLNjT3lbi.WORxs7yYKelr3fagNfgz74hfiG65njGrDLsbNxs%2BblI; Path=/; Expires=Mon, 12 Jan 2026 21:17:40 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dxmxg-1765660660396-b3ec2d6782bb
+
+{
+    "customer": {
+        "id": 346,
+        "name": "Darcie Deckow",
+        "username": "alexnes",
+        "email": "quentin.mayert@hotmail.com",
+        "joinDate": "2025-12-13T21:17:39.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:40 GMT
+Etag: W/"f2-OoEhOkkwq80g7jK6bmG2qvUeoec"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AT3NaieTodY1Dbz4xfYqexjuzjIjvrzfc.66L6RrC5Su8wzS95r7UFLcjybFT%2FonBLtmLvSNDCw7A; Path=/; Expires=Mon, 12 Jan 2026 21:17:40 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q5m8t-1765660660398-3e08ce2f8bad
+
+{
+    "customer": {
+        "id": 346,
+        "name": "Darcie Deckow",
+        "username": "alexnes",
+        "email": "quentin.mayert@hotmail.com",
+        "joinDate": "2025-12-13T21:17:39.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 367
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:41 GMT
+Etag: W/"16f-0KCmNrYrBu/JaJSF/xRBwuwM4T0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::cbv5k-1765660660892-20aad3cf5f61
+
+{
+    "id": 3,
+    "name": "CX-28 peripheral connector (mark IV)",
+    "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "G & B Supplies",
+    "thumbnail": "29.png",
+    "averageRating": "3.7",
+    "totalRatings": 6,
+    "numOfTimesOrdered": 6
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:40 GMT
+Etag: W/"f2-OoEhOkkwq80g7jK6bmG2qvUeoec"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ACm8pJ3vRJlNv5_a7y1NbhQ6HfCX7WE1_.G4aVZDmWo9YEZARwmGvayM4a4TXsxqJtejpIODboIh0; Path=/; Expires=Mon, 12 Jan 2026 21:17:40 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nbhhd-1765660660423-164ae506be80
+
+{
+    "customer": {
+        "id": 346,
+        "name": "Darcie Deckow",
+        "username": "alexnes",
+        "email": "quentin.mayert@hotmail.com",
+        "joinDate": "2025-12-13T21:17:39.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

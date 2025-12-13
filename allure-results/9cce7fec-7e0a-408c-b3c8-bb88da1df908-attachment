@@ -1,0 +1,231 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 857
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"359-WQk5CQI6Xm1MKKgfRrcFYtDGcb8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kjpgx-1765660327590-560730cfadf2
+
+{
+    "deletedOrder": {
+        "id": 740,
+        "customerId": 324,
+        "billingAddressId": 1012,
+        "shippingAddressId": 1013,
+        "status": "completed",
+        "paymentMethod": "Card",
+        "total": "10",
+        "createdAt": "2025-12-13T21:12:06.583Z",
+        "billingAddress": {
+            "id": 1012,
+            "addressLine1": "708 Arianna Key",
+            "addressLine2": "Apt. 691",
+            "city": "Doylefurt",
+            "county": "Hawaii",
+            "postcode": "39201-0564"
+        },
+        "shippingAddress": {
+            "id": 1013,
+            "addressLine1": "317 Purdy Branch",
+            "addressLine2": "Apt. 326",
+            "city": "Majorton",
+            "county": "New Hampshire",
+            "postcode": "24275-3806"
+        },
+        "orderItems": [
+            {
+                "quantity": 1,
+                "product": {
+                    "id": 9,
+                    "name": "Large caliber cryo rounds",
+                    "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                    "price": "14.87",
+                    "stock": 2,
+                    "categoryName": "Consumables",
+                    "supplierName": "Novina",
+                    "thumbnail": "40_02.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 857
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"359-WQk5CQI6Xm1MKKgfRrcFYtDGcb8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kjpgx-1765660327590-560730cfadf2
+
+{
+    "deletedOrder": {
+        "id": 740,
+        "customerId": 324,
+        "billingAddressId": 1012,
+        "shippingAddressId": 1013,
+        "status": "completed",
+        "paymentMethod": "Card",
+        "total": "10",
+        "createdAt": "2025-12-13T21:12:06.583Z",
+        "billingAddress": {
+            "id": 1012,
+            "addressLine1": "708 Arianna Key",
+            "addressLine2": "Apt. 691",
+            "city": "Doylefurt",
+            "county": "Hawaii",
+            "postcode": "39201-0564"
+        },
+        "shippingAddress": {
+            "id": 1013,
+            "addressLine1": "317 Purdy Branch",
+            "addressLine2": "Apt. 326",
+            "city": "Majorton",
+            "county": "New Hampshire",
+            "postcode": "24275-3806"
+        },
+        "orderItems": [
+            {
+                "quantity": 1,
+                "product": {
+                    "id": 9,
+                    "name": "Large caliber cryo rounds",
+                    "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                    "price": "14.87",
+                    "stock": 2,
+                    "categoryName": "Consumables",
+                    "supplierName": "Novina",
+                    "thumbnail": "40_02.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 857
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"359-WQk5CQI6Xm1MKKgfRrcFYtDGcb8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kjpgx-1765660327590-560730cfadf2
+
+{
+    "deletedOrder": {
+        "id": 740,
+        "customerId": 324,
+        "billingAddressId": 1012,
+        "shippingAddressId": 1013,
+        "status": "completed",
+        "paymentMethod": "Card",
+        "total": "10",
+        "createdAt": "2025-12-13T21:12:06.583Z",
+        "billingAddress": {
+            "id": 1012,
+            "addressLine1": "708 Arianna Key",
+            "addressLine2": "Apt. 691",
+            "city": "Doylefurt",
+            "county": "Hawaii",
+            "postcode": "39201-0564"
+        },
+        "shippingAddress": {
+            "id": 1013,
+            "addressLine1": "317 Purdy Branch",
+            "addressLine2": "Apt. 326",
+            "city": "Majorton",
+            "county": "New Hampshire",
+            "postcode": "24275-3806"
+        },
+        "orderItems": [
+            {
+                "quantity": 1,
+                "product": {
+                    "id": 9,
+                    "name": "Large caliber cryo rounds",
+                    "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                    "price": "14.87",
+                    "stock": 2,
+                    "categoryName": "Consumables",
+                    "supplierName": "Novina",
+                    "thumbnail": "40_02.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pq455-1765660328248-ac514610c27e
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pq455-1765660328248-ac514610c27e
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pq455-1765660328248-ac514610c27e
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

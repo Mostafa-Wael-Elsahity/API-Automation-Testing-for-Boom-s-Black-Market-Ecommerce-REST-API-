@@ -1,0 +1,52 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A7ytk_FMmpU0j646ff2p213FnXm1ssDvd.%2Fbxu5pLCU0YQ4z8nOlNK2XEmN%2FfwNqYKjRLNjnsucSU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "846 Mueller Plain",
+        "addressLine2": "Suite 763",
+        "city": "Port Willowview",
+        "county": "Nevada",
+        "postcode": "11070-0984"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "7377 Crooks Camp",
+        "addressLine2": "Apt. 215",
+        "city": "West Rodrigotown",
+        "county": "Oregon",
+        "postcode": "56103"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products/1
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	productId=1
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>

@@ -1,0 +1,194 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/319/orders/731
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=319
+				orderId=731
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AyNeoSyV-i0bKw71Ply567-JFOIoq03AX.4fAWJTLW3KqL68LTKUAgYDQ%2FnkGOBKjusjRT9pteBbg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/319/orders/731
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=319
+				orderId=731
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AyNeoSyV-i0bKw71Ply567-JFOIoq03AX.4fAWJTLW3KqL68LTKUAgYDQ%2FnkGOBKjusjRT9pteBbg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/319/orders/732
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=319
+				orderId=732
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A3uTFq2YrjKOT3UlXN5_FdmpH1zyb4SS2.%2BLuZxlpaeGyE5GiN%2BlH5tze1cuYyl04askRRE41i%2Bi0;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/319/orders/732
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=319
+				orderId=732
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A3uTFq2YrjKOT3UlXN5_FdmpH1zyb4SS2.%2BLuZxlpaeGyE5GiN%2BlH5tze1cuYyl04askRRE41i%2Bi0;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/319/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=319
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AlcBGxExJ8DphO_zs7wAMoT6ed9_pS1Tb.6h7DU9LghtMA9m3hZ7PtZu%2FLUgPGGIEW78UoDUyYKeI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "04148 Feest Trafficway",
+        "addressLine2": "Suite 632",
+        "city": "Monserratebury",
+        "county": "Kansas",
+        "postcode": "89543"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0931 Phyllis Ville",
+        "addressLine2": "Suite 470",
+        "city": "Nickside",
+        "county": "Hawaii",
+        "postcode": "37967"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 9,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/319/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=319
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AlcBGxExJ8DphO_zs7wAMoT6ed9_pS1Tb.6h7DU9LghtMA9m3hZ7PtZu%2FLUgPGGIEW78UoDUyYKeI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "04148 Feest Trafficway",
+        "addressLine2": "Suite 632",
+        "city": "Monserratebury",
+        "county": "Kansas",
+        "postcode": "89543"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0931 Phyllis Ville",
+        "addressLine2": "Suite 470",
+        "city": "Nickside",
+        "county": "Hawaii",
+        "postcode": "37967"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 9,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

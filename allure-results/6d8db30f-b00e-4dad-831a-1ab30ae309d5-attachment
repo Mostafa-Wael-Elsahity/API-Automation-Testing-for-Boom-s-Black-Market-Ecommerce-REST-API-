@@ -1,0 +1,444 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:28 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AzrC1qtv5MBj3x9gV01j2eABpWxqujswx.3U%2FChyeb%2B02JwfL7BRHoQTUTeAgu%2BhgKzZwC8lcnyp8; Path=/; Expires=Mon, 12 Jan 2026 21:15:28 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q5m8t-1765660528492-8ba02cfaae56
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:28 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AzrC1qtv5MBj3x9gV01j2eABpWxqujswx.3U%2FChyeb%2B02JwfL7BRHoQTUTeAgu%2BhgKzZwC8lcnyp8; Path=/; Expires=Mon, 12 Jan 2026 21:15:28 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q5m8t-1765660528492-8ba02cfaae56
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:28 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AzrC1qtv5MBj3x9gV01j2eABpWxqujswx.3U%2FChyeb%2B02JwfL7BRHoQTUTeAgu%2BhgKzZwC8lcnyp8; Path=/; Expires=Mon, 12 Jan 2026 21:15:28 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q5m8t-1765660528492-8ba02cfaae56
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 675
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:29 GMT
+Etag: W/"2a3-9O+42HhWEltbVPvyvFqxQmN1UYI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765660528747-b7d346036b4a
+
+{
+    "deletedReview": {
+        "id": 1175,
+        "customerId": 342,
+        "productId": 12,
+        "orderId": 776,
+        "title": "Cupiditate voluptatem maxime.",
+        "body": "Omnis eos harum dolor. Ipsum veritatis sed culpa sunt unde. Perferendis dicta itaque sed nulla incidunt laborum similique.",
+        "recommend": true,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:15:28.184Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 12,
+            "name": "Replica type-3 VRG incendiary payload",
+            "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+            "price": "44.13",
+            "stock": 7,
+            "categoryName": "Replicas",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "57.png"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 675
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:29 GMT
+Etag: W/"2a3-9O+42HhWEltbVPvyvFqxQmN1UYI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765660528747-b7d346036b4a
+
+{
+    "deletedReview": {
+        "id": 1175,
+        "customerId": 342,
+        "productId": 12,
+        "orderId": 776,
+        "title": "Cupiditate voluptatem maxime.",
+        "body": "Omnis eos harum dolor. Ipsum veritatis sed culpa sunt unde. Perferendis dicta itaque sed nulla incidunt laborum similique.",
+        "recommend": true,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:15:28.184Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 12,
+            "name": "Replica type-3 VRG incendiary payload",
+            "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+            "price": "44.13",
+            "stock": 7,
+            "categoryName": "Replicas",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "57.png"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 675
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:29 GMT
+Etag: W/"2a3-9O+42HhWEltbVPvyvFqxQmN1UYI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765660528747-b7d346036b4a
+
+{
+    "deletedReview": {
+        "id": 1175,
+        "customerId": 342,
+        "productId": 12,
+        "orderId": 776,
+        "title": "Cupiditate voluptatem maxime.",
+        "body": "Omnis eos harum dolor. Ipsum veritatis sed culpa sunt unde. Perferendis dicta itaque sed nulla incidunt laborum similique.",
+        "recommend": true,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:15:28.184Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 12,
+            "name": "Replica type-3 VRG incendiary payload",
+            "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+            "price": "44.13",
+            "stock": 7,
+            "categoryName": "Replicas",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "57.png"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:29 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3As-uqDdU0pXoTxj-_fpT9tJ9W1nIDMPrz.8RXNdy2J%2BUJgh%2BkSVniUdevPpwl8cJfM9cRRvK8uBlw; Path=/; Expires=Mon, 12 Jan 2026 21:15:29 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvpld-1765660528728-00ad53228e65
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:29 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3As-uqDdU0pXoTxj-_fpT9tJ9W1nIDMPrz.8RXNdy2J%2BUJgh%2BkSVniUdevPpwl8cJfM9cRRvK8uBlw; Path=/; Expires=Mon, 12 Jan 2026 21:15:29 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvpld-1765660528728-00ad53228e65
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:29 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3As-uqDdU0pXoTxj-_fpT9tJ9W1nIDMPrz.8RXNdy2J%2BUJgh%2BkSVniUdevPpwl8cJfM9cRRvK8uBlw; Path=/; Expires=Mon, 12 Jan 2026 21:15:29 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvpld-1765660528728-00ad53228e65
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:29 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ADMN6KY4VgMiWG1TTrFhfpCMnM5mYUfhv.o8HHUyh1HSGRjeKC6Vvij1bLLJW8ObXR7%2FiEcEIDxJg; Path=/; Expires=Mon, 12 Jan 2026 21:15:29 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::t6j7m-1765660528770-ffca401d04db
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:29 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ADMN6KY4VgMiWG1TTrFhfpCMnM5mYUfhv.o8HHUyh1HSGRjeKC6Vvij1bLLJW8ObXR7%2FiEcEIDxJg; Path=/; Expires=Mon, 12 Jan 2026 21:15:29 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::t6j7m-1765660528770-ffca401d04db
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:29 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ADMN6KY4VgMiWG1TTrFhfpCMnM5mYUfhv.o8HHUyh1HSGRjeKC6Vvij1bLLJW8ObXR7%2FiEcEIDxJg; Path=/; Expires=Mon, 12 Jan 2026 21:15:29 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::t6j7m-1765660528770-ffca401d04db
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 68
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:29 GMT
+Etag: W/"44-/qLTZaWD83izusK4XkQQ2/NKnAQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k8pxz-1765660528960-94b1639a5385
+
+{
+    "error": {
+        "status": 404,
+        "info": "Address not found on your account."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 68
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:29 GMT
+Etag: W/"44-/qLTZaWD83izusK4XkQQ2/NKnAQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k8pxz-1765660528960-94b1639a5385
+
+{
+    "error": {
+        "status": 404,
+        "info": "Address not found on your account."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 68
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:29 GMT
+Etag: W/"44-/qLTZaWD83izusK4XkQQ2/NKnAQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k8pxz-1765660528960-94b1639a5385
+
+{
+    "error": {
+        "status": 404,
+        "info": "Address not found on your account."
+    }
+}

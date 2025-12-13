@@ -1,0 +1,122 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 777
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:46 GMT
+Etag: W/"309-LZ4BYwdgWl0//iHzrIQgmr6xX64"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lc2c5-1765661325776-2985ad80fdc9
+
+{
+    "deletedReview": {
+        "id": 1193,
+        "customerId": 397,
+        "productId": 13,
+        "orderId": 946,
+        "title": "Vel molestiae sit ut velit quaerat illo veniam.",
+        "body": "Sequi sint facilis veniam impedit est fuga ad. Possimus minus modi illum dignissimos est ut consequatur. Et velit ex libero nostrum occaecati quos.",
+        "recommend": true,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:28:45.208Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 86,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 777
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:46 GMT
+Etag: W/"309-LZ4BYwdgWl0//iHzrIQgmr6xX64"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lc2c5-1765661325776-2985ad80fdc9
+
+{
+    "deletedReview": {
+        "id": 1193,
+        "customerId": 397,
+        "productId": 13,
+        "orderId": 946,
+        "title": "Vel molestiae sit ut velit quaerat illo veniam.",
+        "body": "Sequi sint facilis veniam impedit est fuga ad. Possimus minus modi illum dignissimos est ut consequatur. Et velit ex libero nostrum occaecati quos.",
+        "recommend": true,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:28:45.208Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 86,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        }
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:46 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::6bdsm-1765661326639-847aae303472
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:46 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::6bdsm-1765661326639-847aae303472
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

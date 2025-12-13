@@ -1,0 +1,165 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 872
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:17 GMT
+Etag: W/"368-5Lnck6RzYUUunmupUu+g1CCcU3Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::sqb9x-1765660337399-a66ea5a9d663
+
+{
+    "id": 756,
+    "customerId": 324,
+    "billingAddressId": 1050,
+    "shippingAddressId": 1052,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:12:16.484Z",
+    "billingAddress": {
+        "id": 1050,
+        "addressLine1": "11952 Bruno Creek",
+        "addressLine2": "Suite 454",
+        "city": "North Nicolleside",
+        "county": "Alabama",
+        "postcode": "53818-7850"
+    },
+    "shippingAddress": {
+        "id": 1052,
+        "addressLine1": "5470 Chu Freeway",
+        "addressLine2": "Apt. 592",
+        "city": "Ryanborough",
+        "county": "Kentucky",
+        "postcode": "63577"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 10,
+                "name": "SFT5 nanite injector",
+                "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+                "price": "14.87",
+                "stock": 0,
+                "categoryName": "Consumables",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "43.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 872
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:17 GMT
+Etag: W/"368-5Lnck6RzYUUunmupUu+g1CCcU3Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::sqb9x-1765660337399-a66ea5a9d663
+
+{
+    "id": 756,
+    "customerId": 324,
+    "billingAddressId": 1050,
+    "shippingAddressId": 1052,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:12:16.484Z",
+    "billingAddress": {
+        "id": 1050,
+        "addressLine1": "11952 Bruno Creek",
+        "addressLine2": "Suite 454",
+        "city": "North Nicolleside",
+        "county": "Alabama",
+        "postcode": "53818-7850"
+    },
+    "shippingAddress": {
+        "id": 1052,
+        "addressLine1": "5470 Chu Freeway",
+        "addressLine2": "Apt. 592",
+        "city": "Ryanborough",
+        "county": "Kentucky",
+        "postcode": "63577"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 10,
+                "name": "SFT5 nanite injector",
+                "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+                "price": "14.87",
+                "stock": 0,
+                "categoryName": "Consumables",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "43.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 872
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:17 GMT
+Etag: W/"368-5Lnck6RzYUUunmupUu+g1CCcU3Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::sqb9x-1765660337399-a66ea5a9d663
+
+{
+    "id": 756,
+    "customerId": 324,
+    "billingAddressId": 1050,
+    "shippingAddressId": 1052,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:12:16.484Z",
+    "billingAddress": {
+        "id": 1050,
+        "addressLine1": "11952 Bruno Creek",
+        "addressLine2": "Suite 454",
+        "city": "North Nicolleside",
+        "county": "Alabama",
+        "postcode": "53818-7850"
+    },
+    "shippingAddress": {
+        "id": 1052,
+        "addressLine1": "5470 Chu Freeway",
+        "addressLine2": "Apt. 592",
+        "city": "Ryanborough",
+        "county": "Kentucky",
+        "postcode": "63577"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 10,
+                "name": "SFT5 nanite injector",
+                "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+                "price": "14.87",
+                "stock": 0,
+                "categoryName": "Consumables",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "43.png"
+            }
+        }
+    ]
+}

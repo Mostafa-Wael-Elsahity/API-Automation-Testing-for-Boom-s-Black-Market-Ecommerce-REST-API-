@@ -1,0 +1,129 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AD9jh7LtfkNjW30XXGqy9kx_c7IFvZKGj.4%2FDdtCPR7VMOrvagplDKYiddT9LVj22LixdLHFu2lr8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 402,
+    "productId": 13,
+    "orderId": 978,
+    "title": "Molestiae fugit veritatis.",
+    "body": "Consequatur similique est et enim ut dicta quis. Voluptas ut pariatur. Veniam est sit. Recusandae in reprehenderit qui quis eius eius. Ea in magnam sunt.",
+    "recommend": false,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AD9jh7LtfkNjW30XXGqy9kx_c7IFvZKGj.4%2FDdtCPR7VMOrvagplDKYiddT9LVj22LixdLHFu2lr8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 402,
+    "productId": 13,
+    "orderId": 978,
+    "title": "Molestiae fugit veritatis.",
+    "body": "Consequatur similique est et enim ut dicta quis. Voluptas ut pariatur. Veniam est sit. Recusandae in reprehenderit qui quis eius eius. Ea in magnam sunt.",
+    "recommend": false,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AD9jh7LtfkNjW30XXGqy9kx_c7IFvZKGj.4%2FDdtCPR7VMOrvagplDKYiddT9LVj22LixdLHFu2lr8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 402,
+    "productId": 13,
+    "orderId": 978,
+    "title": "Molestiae fugit veritatis.",
+    "body": "Consequatur similique est et enim ut dicta quis. Voluptas ut pariatur. Veniam est sit. Recusandae in reprehenderit qui quis eius eius. Ea in magnam sunt.",
+    "recommend": false,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

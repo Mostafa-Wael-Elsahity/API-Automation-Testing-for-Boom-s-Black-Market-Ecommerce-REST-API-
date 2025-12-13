@@ -1,0 +1,81 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 340
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:30 GMT
+Etag: W/"154-iAckSCQHH3aDV2KL7ImKa/AKbSk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661070265-cdadbc3f2dd1
+
+{
+    "id": 1,
+    "name": "20 kilovolt powercell (pack of 2)",
+    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "Ferrous Corp",
+    "thumbnail": "20.png",
+    "averageRating": "3.2",
+    "totalRatings": 9,
+    "numOfTimesOrdered": 20
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 340
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:30 GMT
+Etag: W/"154-iAckSCQHH3aDV2KL7ImKa/AKbSk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661070265-cdadbc3f2dd1
+
+{
+    "id": 1,
+    "name": "20 kilovolt powercell (pack of 2)",
+    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "Ferrous Corp",
+    "thumbnail": "20.png",
+    "averageRating": "3.2",
+    "totalRatings": 9,
+    "numOfTimesOrdered": 20
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 340
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:30 GMT
+Etag: W/"154-iAckSCQHH3aDV2KL7ImKa/AKbSk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661070265-cdadbc3f2dd1
+
+{
+    "id": 1,
+    "name": "20 kilovolt powercell (pack of 2)",
+    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "Ferrous Corp",
+    "thumbnail": "20.png",
+    "averageRating": "3.2",
+    "totalRatings": 9,
+    "numOfTimesOrdered": 20
+}

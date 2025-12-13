@@ -1,0 +1,264 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AwffgZF9M9UbXt6ZKi8yv6oIvtWe4Blt9.3Tn3%2BwOZhGbhVOQcxU6ECRqBHiKBlC3VpTRAzPfpAP8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "59292 Lindgren Throughway",
+        "addressLine2": "Apt. 487",
+        "city": "Cyrilview",
+        "county": "Indiana",
+        "postcode": "37437-9313"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "7143 Marquardt Drive",
+        "addressLine2": "Apt. 050",
+        "city": "Port Grettaborough",
+        "county": "New Hampshire",
+        "postcode": "28873"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AwffgZF9M9UbXt6ZKi8yv6oIvtWe4Blt9.3Tn3%2BwOZhGbhVOQcxU6ECRqBHiKBlC3VpTRAzPfpAP8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "59292 Lindgren Throughway",
+        "addressLine2": "Apt. 487",
+        "city": "Cyrilview",
+        "county": "Indiana",
+        "postcode": "37437-9313"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "7143 Marquardt Drive",
+        "addressLine2": "Apt. 050",
+        "city": "Port Grettaborough",
+        "county": "New Hampshire",
+        "postcode": "28873"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AwffgZF9M9UbXt6ZKi8yv6oIvtWe4Blt9.3Tn3%2BwOZhGbhVOQcxU6ECRqBHiKBlC3VpTRAzPfpAP8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "59292 Lindgren Throughway",
+        "addressLine2": "Apt. 487",
+        "city": "Cyrilview",
+        "county": "Indiana",
+        "postcode": "37437-9313"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "7143 Marquardt Drive",
+        "addressLine2": "Apt. 050",
+        "city": "Port Grettaborough",
+        "county": "New Hampshire",
+        "postcode": "28873"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AK8nDRmkEVrMqc29gKJxcCWUyAzL_akFZ.6vR9BR3pcAPyqRAPYMyRr%2BLvSdN9SKY3rEs7uSXSzv4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 389,
+    "productId": 13,
+    "orderId": 931,
+    "title": "Doloribus illum id aspernatur sint quaerat maxime incidunt.",
+    "body": "Repellendus molestias saepe ullam autem. Omnis recusandae sit beatae et alias. Nobis aliquid quae quaerat sit.",
+    "recommend": true,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AK8nDRmkEVrMqc29gKJxcCWUyAzL_akFZ.6vR9BR3pcAPyqRAPYMyRr%2BLvSdN9SKY3rEs7uSXSzv4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 389,
+    "productId": 13,
+    "orderId": 931,
+    "title": "Doloribus illum id aspernatur sint quaerat maxime incidunt.",
+    "body": "Repellendus molestias saepe ullam autem. Omnis recusandae sit beatae et alias. Nobis aliquid quae quaerat sit.",
+    "recommend": true,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AK8nDRmkEVrMqc29gKJxcCWUyAzL_akFZ.6vR9BR3pcAPyqRAPYMyRr%2BLvSdN9SKY3rEs7uSXSzv4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 389,
+    "productId": 13,
+    "orderId": 931,
+    "title": "Doloribus illum id aspernatur sint quaerat maxime incidunt.",
+    "body": "Repellendus molestias saepe ullam autem. Omnis recusandae sit beatae et alias. Nobis aliquid quae quaerat sit.",
+    "recommend": true,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AktN6atXtTAgvhDHjKzDj7eb7FdrRKnbg.3Ak8poG%2BFHwWIdNL4VzUCjQtuNe2rvLLSD4SE1VvoDU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "405 Romaguera Mews",
+        "addressLine2": "Apt. 993",
+        "city": "North Stanford",
+        "county": "Idaho",
+        "postcode": "18985-8279"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AktN6atXtTAgvhDHjKzDj7eb7FdrRKnbg.3Ak8poG%2BFHwWIdNL4VzUCjQtuNe2rvLLSD4SE1VvoDU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "405 Romaguera Mews",
+        "addressLine2": "Apt. 993",
+        "city": "North Stanford",
+        "county": "Idaho",
+        "postcode": "18985-8279"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AktN6atXtTAgvhDHjKzDj7eb7FdrRKnbg.3Ak8poG%2BFHwWIdNL4VzUCjQtuNe2rvLLSD4SE1VvoDU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "405 Romaguera Mews",
+        "addressLine2": "Apt. 993",
+        "city": "North Stanford",
+        "county": "Idaho",
+        "postcode": "18985-8279"
+    }
+}

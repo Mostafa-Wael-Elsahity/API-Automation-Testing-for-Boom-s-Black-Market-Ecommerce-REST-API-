@@ -1,0 +1,102 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 338
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:16 GMT
+Etag: W/"152-ozH2hzk3sOAISX0IrJN8fmMELNE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::9wm22-1765659495760-25f4c11b8533
+
+{
+    "page": 1,
+    "count": 0,
+    "totalResults": 0,
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "password": "$2b$10$qyJwKO75.jS0BOnrDuRykenE2V9lbOp5L70fJmiCSoqGUFDhQCtRO",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 888,
+        "avatar": null
+    },
+    "reviews": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 338
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:16 GMT
+Etag: W/"152-ozH2hzk3sOAISX0IrJN8fmMELNE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::9wm22-1765659495760-25f4c11b8533
+
+{
+    "page": 1,
+    "count": 0,
+    "totalResults": 0,
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "password": "$2b$10$qyJwKO75.jS0BOnrDuRykenE2V9lbOp5L70fJmiCSoqGUFDhQCtRO",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 888,
+        "avatar": null
+    },
+    "reviews": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 338
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:16 GMT
+Etag: W/"152-ozH2hzk3sOAISX0IrJN8fmMELNE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::9wm22-1765659495760-25f4c11b8533
+
+{
+    "page": 1,
+    "count": 0,
+    "totalResults": 0,
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "password": "$2b$10$qyJwKO75.jS0BOnrDuRykenE2V9lbOp5L70fJmiCSoqGUFDhQCtRO",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 888,
+        "avatar": null
+    },
+    "reviews": [
+        
+    ]
+}

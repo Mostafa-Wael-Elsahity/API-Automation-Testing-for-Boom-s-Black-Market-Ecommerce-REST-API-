@@ -1,0 +1,309 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/378/orders/99999
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+				orderId=99999
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Acbd8cXebirft0V876i79fYxh7Y5bKChm.RXbeMFuqrFmlWC%2BntVvPNKo%2FArpccwkV7XVIqwlfJl8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/378/orders/99999
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+				orderId=99999
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Acbd8cXebirft0V876i79fYxh7Y5bKChm.RXbeMFuqrFmlWC%2BntVvPNKo%2FArpccwkV7XVIqwlfJl8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/378/orders/99999
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+				orderId=99999
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Acbd8cXebirft0V876i79fYxh7Y5bKChm.RXbeMFuqrFmlWC%2BntVvPNKo%2FArpccwkV7XVIqwlfJl8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/378/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ALdQCi9eVozEhWm0nU9twnh_d4eBdPN3G.0K%2BZHNpXgeLkqebiLUADiJhwIEHq7i1oAP2KgIhdJ4s;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "31305 Beier Summit",
+        "addressLine2": "Suite 760",
+        "city": "East Lashawn",
+        "county": "California",
+        "postcode": "41223"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/378/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ALdQCi9eVozEhWm0nU9twnh_d4eBdPN3G.0K%2BZHNpXgeLkqebiLUADiJhwIEHq7i1oAP2KgIhdJ4s;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "31305 Beier Summit",
+        "addressLine2": "Suite 760",
+        "city": "East Lashawn",
+        "county": "California",
+        "postcode": "41223"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/378/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ALdQCi9eVozEhWm0nU9twnh_d4eBdPN3G.0K%2BZHNpXgeLkqebiLUADiJhwIEHq7i1oAP2KgIhdJ4s;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "31305 Beier Summit",
+        "addressLine2": "Suite 760",
+        "city": "East Lashawn",
+        "county": "California",
+        "postcode": "41223"
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/378/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A0LJRxEGRbfP_IJGmSDO4ga1n5hqy3V5H.FbAeDLc4W9TYTQ1uSUZZgVTFQqbCrqq5hVg1FvhYNo4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "95957 Jack Ranch",
+        "addressLine2": "Apt. 298",
+        "city": "Benitaburgh",
+        "county": "Alabama",
+        "postcode": "36720-2874"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/378/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A0LJRxEGRbfP_IJGmSDO4ga1n5hqy3V5H.FbAeDLc4W9TYTQ1uSUZZgVTFQqbCrqq5hVg1FvhYNo4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "95957 Jack Ranch",
+        "addressLine2": "Apt. 298",
+        "city": "Benitaburgh",
+        "county": "Alabama",
+        "postcode": "36720-2874"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/378/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A0LJRxEGRbfP_IJGmSDO4ga1n5hqy3V5H.FbAeDLc4W9TYTQ1uSUZZgVTFQqbCrqq5hVg1FvhYNo4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "95957 Jack Ranch",
+        "addressLine2": "Apt. 298",
+        "city": "Benitaburgh",
+        "county": "Alabama",
+        "postcode": "36720-2874"
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>

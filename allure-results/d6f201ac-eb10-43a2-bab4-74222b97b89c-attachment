@@ -1,0 +1,114 @@
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:49 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AHUI5sFnwwULVttho-dtJrUVXqpI5zB-v.PWQyKA2lfOtfNRfW364Lm%2Fwh6Wh1NiYlfeWc1eb3wI0; Path=/; Expires=Mon, 12 Jan 2026 21:26:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tbwhm-1765661209145-95edac09ba9f
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:49 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AHUI5sFnwwULVttho-dtJrUVXqpI5zB-v.PWQyKA2lfOtfNRfW364Lm%2Fwh6Wh1NiYlfeWc1eb3wI0; Path=/; Expires=Mon, 12 Jan 2026 21:26:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tbwhm-1765661209145-95edac09ba9f
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:49 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AHUI5sFnwwULVttho-dtJrUVXqpI5zB-v.PWQyKA2lfOtfNRfW364Lm%2Fwh6Wh1NiYlfeWc1eb3wI0; Path=/; Expires=Mon, 12 Jan 2026 21:26:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tbwhm-1765661209145-95edac09ba9f
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 34
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:49 GMT
+Etag: W/"22-E6XhR+ix4+jaeA+r8SETKWmmqy8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dspp2-1765661209145-008a1c2f4d37
+
+{
+    "msg": "Successfully logged out."
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 34
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:49 GMT
+Etag: W/"22-E6XhR+ix4+jaeA+r8SETKWmmqy8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dspp2-1765661209145-008a1c2f4d37
+
+{
+    "msg": "Successfully logged out."
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 34
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:49 GMT
+Etag: W/"22-E6XhR+ix4+jaeA+r8SETKWmmqy8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dspp2-1765661209145-008a1c2f4d37
+
+{
+    "msg": "Successfully logged out."
+}

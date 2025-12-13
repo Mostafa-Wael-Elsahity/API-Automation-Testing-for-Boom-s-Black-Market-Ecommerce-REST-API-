@@ -1,0 +1,182 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AlcBGxExJ8DphO_zs7wAMoT6ed9_pS1Tb.6h7DU9LghtMA9m3hZ7PtZu%2FLUgPGGIEW78UoDUyYKeI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 319,
+    "productId": 9,
+    "orderId": 733,
+    "title": "Ipsam aliquam hic aliquam saepe.",
+    "body": "Libero neque et dolor. Consequatur aliquam consequatur pariatur optio tempore. Sit nam libero architecto ea nisi.",
+    "recommend": true,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AlcBGxExJ8DphO_zs7wAMoT6ed9_pS1Tb.6h7DU9LghtMA9m3hZ7PtZu%2FLUgPGGIEW78UoDUyYKeI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 319,
+    "productId": 9,
+    "orderId": 733,
+    "title": "Ipsam aliquam hic aliquam saepe.",
+    "body": "Libero neque et dolor. Consequatur aliquam consequatur pariatur optio tempore. Sit nam libero architecto ea nisi.",
+    "recommend": true,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/reviews/1165
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	reviewId=1165
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AlcBGxExJ8DphO_zs7wAMoT6ed9_pS1Tb.6h7DU9LghtMA9m3hZ7PtZu%2FLUgPGGIEW78UoDUyYKeI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/reviews/1165
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	reviewId=1165
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AlcBGxExJ8DphO_zs7wAMoT6ed9_pS1Tb.6h7DU9LghtMA9m3hZ7PtZu%2FLUgPGGIEW78UoDUyYKeI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ao8XLjKLpqY_YNCwpMg2_D0M5nKWuc-BB.ik3DLhprnGRl%2B8K3EGeJo94JtB%2BVeh1BqWLS18Va09Q;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 319,
+    "productId": 9,
+    "orderId": 734,
+    "title": "Nisi ut dolores ullam in qui voluptatem culpa.",
+    "body": "Reiciendis ex dolor commodi non eius. Et expedita molestias quibusdam eum nulla esse. Deleniti voluptatum placeat hic quis ut. Qui id occaecati quae sunt suscipit.",
+    "recommend": false,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ao8XLjKLpqY_YNCwpMg2_D0M5nKWuc-BB.ik3DLhprnGRl%2B8K3EGeJo94JtB%2BVeh1BqWLS18Va09Q;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 319,
+    "productId": 9,
+    "orderId": 734,
+    "title": "Nisi ut dolores ullam in qui voluptatem culpa.",
+    "body": "Reiciendis ex dolor commodi non eius. Et expedita molestias quibusdam eum nulla esse. Deleniti voluptatum placeat hic quis ut. Qui id occaecati quae sunt suscipit.",
+    "recommend": false,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/reviews/1165
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	reviewId=1165
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AlcBGxExJ8DphO_zs7wAMoT6ed9_pS1Tb.6h7DU9LghtMA9m3hZ7PtZu%2FLUgPGGIEW78UoDUyYKeI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/reviews/1165
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	reviewId=1165
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AlcBGxExJ8DphO_zs7wAMoT6ed9_pS1Tb.6h7DU9LghtMA9m3hZ7PtZu%2FLUgPGGIEW78UoDUyYKeI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/reviews/1166
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	reviewId=1166
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ao8XLjKLpqY_YNCwpMg2_D0M5nKWuc-BB.ik3DLhprnGRl%2B8K3EGeJo94JtB%2BVeh1BqWLS18Va09Q;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/reviews/1166
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	reviewId=1166
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ao8XLjKLpqY_YNCwpMg2_D0M5nKWuc-BB.ik3DLhprnGRl%2B8K3EGeJo94JtB%2BVeh1BqWLS18Va09Q;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

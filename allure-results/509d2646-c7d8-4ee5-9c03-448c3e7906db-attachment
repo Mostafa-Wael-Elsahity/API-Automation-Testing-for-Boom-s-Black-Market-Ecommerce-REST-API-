@@ -1,0 +1,48 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 160
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:42 GMT
+Etag: W/"a0-uhRfGq85nAKjyP966ZhzSNEkre0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7g57q-1765661321923-17e2e3153a56
+
+{
+    "deletedAddress": {
+        "id": 1543,
+        "addressLine1": "0158 McGlynn Island",
+        "addressLine2": "Suite 625",
+        "city": "West Jesicafort",
+        "county": "New Mexico",
+        "postcode": "91259"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 160
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:42 GMT
+Etag: W/"a0-uhRfGq85nAKjyP966ZhzSNEkre0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7g57q-1765661321923-17e2e3153a56
+
+{
+    "deletedAddress": {
+        "id": 1543,
+        "addressLine1": "0158 McGlynn Island",
+        "addressLine2": "Suite 625",
+        "city": "West Jesicafort",
+        "county": "New Mexico",
+        "postcode": "91259"
+    }
+}

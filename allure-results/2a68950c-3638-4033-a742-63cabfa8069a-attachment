@@ -1,0 +1,132 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 147
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:19 GMT
+Etag: W/"93-++weigPo9C1365RFHDxGXlH4eao"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ai7nrJ85F4Qlbk0N37tiNRIm82KnK1REj.nFGtxnMz4%2B5A57NAq1SgxbQgt%2BYHv71Tg7SOMG9x0bc; Path=/; Expires=Mon, 12 Jan 2026 21:15:19 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::crl2q-1765660518753-a279777f60a4
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 334,
+        "name": "Ardelle Gutkowski",
+        "username": "alexnes",
+        "email": "derek.hills@hotmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 147
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:19 GMT
+Etag: W/"93-++weigPo9C1365RFHDxGXlH4eao"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ai7nrJ85F4Qlbk0N37tiNRIm82KnK1REj.nFGtxnMz4%2B5A57NAq1SgxbQgt%2BYHv71Tg7SOMG9x0bc; Path=/; Expires=Mon, 12 Jan 2026 21:15:19 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::crl2q-1765660518753-a279777f60a4
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 334,
+        "name": "Ardelle Gutkowski",
+        "username": "alexnes",
+        "email": "derek.hills@hotmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 147
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:19 GMT
+Etag: W/"93-++weigPo9C1365RFHDxGXlH4eao"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ai7nrJ85F4Qlbk0N37tiNRIm82KnK1REj.nFGtxnMz4%2B5A57NAq1SgxbQgt%2BYHv71Tg7SOMG9x0bc; Path=/; Expires=Mon, 12 Jan 2026 21:15:19 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::crl2q-1765660518753-a279777f60a4
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 334,
+        "name": "Ardelle Gutkowski",
+        "username": "alexnes",
+        "email": "derek.hills@hotmail.com"
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 62
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:19 GMT
+Etag: W/"3e-HiBjUImp9cc1u3RzV2bUIB1eFrw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7fmr5-1765660518900-b4977c063b38
+
+{
+    "error": {
+        "status": 400,
+        "info": "Error querying the database."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 62
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:19 GMT
+Etag: W/"3e-HiBjUImp9cc1u3RzV2bUIB1eFrw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7fmr5-1765660518900-b4977c063b38
+
+{
+    "error": {
+        "status": 400,
+        "info": "Error querying the database."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 62
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:19 GMT
+Etag: W/"3e-HiBjUImp9cc1u3RzV2bUIB1eFrw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7fmr5-1765660518900-b4977c063b38
+
+{
+    "error": {
+        "status": 400,
+        "info": "Error querying the database."
+    }
+}

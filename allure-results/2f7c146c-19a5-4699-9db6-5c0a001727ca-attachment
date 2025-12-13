@@ -1,0 +1,830 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 834
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:38 GMT
+Etag: W/"342-tJNXUg4PdyeJE30iQaWKQkdk5mE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wkktr-1765660296982-eed320e05c58
+
+{
+    "id": 729,
+    "customerId": 316,
+    "billingAddressId": 976,
+    "shippingAddressId": 977,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:11:37.536Z",
+    "billingAddress": {
+        "id": 976,
+        "addressLine1": "441 Jerde Loop",
+        "addressLine2": "Suite 836",
+        "city": "Melvinamouth",
+        "county": "Iowa",
+        "postcode": "01983-5956"
+    },
+    "shippingAddress": {
+        "id": 977,
+        "addressLine1": "928 Alex Lane",
+        "addressLine2": "Apt. 571",
+        "city": "Port Sharilyn",
+        "county": "Vermont",
+        "postcode": "22852-5741"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 9,
+                "name": "Large caliber cryo rounds",
+                "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "14.87",
+                "stock": 10,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40_02.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 834
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:38 GMT
+Etag: W/"342-tJNXUg4PdyeJE30iQaWKQkdk5mE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wkktr-1765660296982-eed320e05c58
+
+{
+    "id": 729,
+    "customerId": 316,
+    "billingAddressId": 976,
+    "shippingAddressId": 977,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:11:37.536Z",
+    "billingAddress": {
+        "id": 976,
+        "addressLine1": "441 Jerde Loop",
+        "addressLine2": "Suite 836",
+        "city": "Melvinamouth",
+        "county": "Iowa",
+        "postcode": "01983-5956"
+    },
+    "shippingAddress": {
+        "id": 977,
+        "addressLine1": "928 Alex Lane",
+        "addressLine2": "Apt. 571",
+        "city": "Port Sharilyn",
+        "county": "Vermont",
+        "postcode": "22852-5741"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 9,
+                "name": "Large caliber cryo rounds",
+                "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "14.87",
+                "stock": 10,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40_02.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 846
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:38 GMT
+Etag: W/"34e-LBXJhKWBzGTc6xXxDXmBrtmS9mo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765660297512-30fd92cd087b
+
+{
+    "id": 730,
+    "customerId": 316,
+    "billingAddressId": 979,
+    "shippingAddressId": 980,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:11:38.080Z",
+    "billingAddress": {
+        "id": 979,
+        "addressLine1": "432 Mueller Divide",
+        "addressLine2": "Suite 817",
+        "city": "Veummouth",
+        "county": "Louisiana",
+        "postcode": "70187"
+    },
+    "shippingAddress": {
+        "id": 980,
+        "addressLine1": "295 Tambra Unions",
+        "addressLine2": "Suite 674",
+        "city": "Lake Deshawnville",
+        "county": "Washington",
+        "postcode": "48732-7075"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 9,
+                "name": "Large caliber cryo rounds",
+                "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "14.87",
+                "stock": 9,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40_02.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 846
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:38 GMT
+Etag: W/"34e-LBXJhKWBzGTc6xXxDXmBrtmS9mo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765660297512-30fd92cd087b
+
+{
+    "id": 730,
+    "customerId": 316,
+    "billingAddressId": 979,
+    "shippingAddressId": 980,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:11:38.080Z",
+    "billingAddress": {
+        "id": 979,
+        "addressLine1": "432 Mueller Divide",
+        "addressLine2": "Suite 817",
+        "city": "Veummouth",
+        "county": "Louisiana",
+        "postcode": "70187"
+    },
+    "shippingAddress": {
+        "id": 980,
+        "addressLine1": "295 Tambra Unions",
+        "addressLine2": "Suite 674",
+        "city": "Lake Deshawnville",
+        "county": "Washington",
+        "postcode": "48732-7075"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 9,
+                "name": "Large caliber cryo rounds",
+                "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "14.87",
+                "stock": 9,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40_02.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 238
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:39 GMT
+Etag: W/"ee-5INZO4uJyzKVhpEKJsy8i6mJ7o0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AM4yLGfZtQO2jrAIzb9AI_r8_60VkO7fH.TE3rQmgsYSou8CDPvGY6W6V3Gx5yhUs5VHB%2FiYL6ygg; Path=/; Expires=Mon, 12 Jan 2026 21:11:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::x2h7s-1765660298557-e3885f8d2130
+
+{
+    "customer": {
+        "id": 317,
+        "name": "Lucas O'Kon",
+        "username": "alexnes",
+        "email": "sidney.stroman@yahoo.com",
+        "joinDate": "2025-12-13T21:11:37.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 238
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:39 GMT
+Etag: W/"ee-5INZO4uJyzKVhpEKJsy8i6mJ7o0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AAEHEdFMmnFSaPP7moPFTTriRVGwJ2d7F.bg%2Bi%2F9hpnjC%2FrvxqosFry05nft0etHvXkM%2Bq41TNdrU; Path=/; Expires=Mon, 12 Jan 2026 21:11:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dt2wh-1765660298555-529f701bcd18
+
+{
+    "customer": {
+        "id": 317,
+        "name": "Lucas O'Kon",
+        "username": "alexnes",
+        "email": "sidney.stroman@yahoo.com",
+        "joinDate": "2025-12-13T21:11:37.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 238
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:39 GMT
+Etag: W/"ee-5INZO4uJyzKVhpEKJsy8i6mJ7o0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AM4yLGfZtQO2jrAIzb9AI_r8_60VkO7fH.TE3rQmgsYSou8CDPvGY6W6V3Gx5yhUs5VHB%2FiYL6ygg; Path=/; Expires=Mon, 12 Jan 2026 21:11:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::x2h7s-1765660298557-e3885f8d2130
+
+{
+    "customer": {
+        "id": 317,
+        "name": "Lucas O'Kon",
+        "username": "alexnes",
+        "email": "sidney.stroman@yahoo.com",
+        "joinDate": "2025-12-13T21:11:37.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 238
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:39 GMT
+Etag: W/"ee-5INZO4uJyzKVhpEKJsy8i6mJ7o0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AAEHEdFMmnFSaPP7moPFTTriRVGwJ2d7F.bg%2Bi%2F9hpnjC%2FrvxqosFry05nft0etHvXkM%2Bq41TNdrU; Path=/; Expires=Mon, 12 Jan 2026 21:11:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dt2wh-1765660298555-529f701bcd18
+
+{
+    "customer": {
+        "id": 317,
+        "name": "Lucas O'Kon",
+        "username": "alexnes",
+        "email": "sidney.stroman@yahoo.com",
+        "joinDate": "2025-12-13T21:11:37.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:39 GMT
+Etag: W/"ae9-/ano9ppAVVcv2VVEiyHnjeUC9o0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765660298774-fce338a85831
+Transfer-Encoding: chunked
+
+{
+    "id": 316,
+    "name": "Mercedez Streich",
+    "username": "dorcas.bayer",
+    "orders": [
+        {
+            "id": 730,
+            "customerId": 316,
+            "billingAddressId": 979,
+            "shippingAddressId": 980,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:11:38.080Z",
+            "shippingAddress": {
+                "id": 980,
+                "addressLine1": "295 Tambra Unions",
+                "addressLine2": "Suite 674",
+                "city": "Lake Deshawnville",
+                "county": "Washington",
+                "postcode": "48732-7075"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 9,
+                        "name": "Large caliber cryo rounds",
+                        "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                        "price": "14.87",
+                        "stock": 9,
+                        "categoryName": "Consumables",
+                        "supplierName": "Novina",
+                        "thumbnail": "40_02.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 729,
+            "customerId": 316,
+            "billingAddressId": 976,
+            "shippingAddressId": 977,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:11:37.536Z",
+            "shippingAddress": {
+                "id": 977,
+                "addressLine1": "928 Alex Lane",
+                "addressLine2": "Apt. 571",
+                "city": "Port Sharilyn",
+                "county": "Vermont",
+                "postcode": "22852-5741"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 9,
+                        "name": "Large caliber cryo rounds",
+                        "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                        "price": "14.87",
+                        "stock": 9,
+                        "categoryName": "Consumables",
+                        "supplierName": "Novina",
+                        "thumbnail": "40_02.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 728,
+            "customerId": 316,
+            "billingAddressId": 972,
+            "shippingAddressId": 974,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:11:33.034Z",
+            "shippingAddress": {
+                "id": 974,
+                "addressLine1": "6593 Tillman Island",
+                "addressLine2": "Apt. 452",
+                "city": "Joshuaton",
+                "county": "Tennessee",
+                "postcode": "77305-5875"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 8,
+                        "name": "Cryo rounds",
+                        "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                        "price": "24.87",
+                        "stock": -1,
+                        "categoryName": "Consumables",
+                        "supplierName": "Novina",
+                        "thumbnail": "40.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 727,
+            "customerId": 316,
+            "billingAddressId": 971,
+            "shippingAddressId": 973,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:11:33.013Z",
+            "shippingAddress": {
+                "id": 973,
+                "addressLine1": "68594 Lockman Gateway",
+                "addressLine2": "Apt. 637",
+                "city": "East Fredmouth",
+                "county": "Wisconsin",
+                "postcode": "65492"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 8,
+                        "name": "Cryo rounds",
+                        "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                        "price": "24.87",
+                        "stock": -1,
+                        "categoryName": "Consumables",
+                        "supplierName": "Novina",
+                        "thumbnail": "40.png"
+                    }
+                }
+            ]
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:39 GMT
+Etag: W/"ae9-/ano9ppAVVcv2VVEiyHnjeUC9o0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765660298774-fce338a85831
+Transfer-Encoding: chunked
+
+{
+    "id": 316,
+    "name": "Mercedez Streich",
+    "username": "dorcas.bayer",
+    "orders": [
+        {
+            "id": 730,
+            "customerId": 316,
+            "billingAddressId": 979,
+            "shippingAddressId": 980,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:11:38.080Z",
+            "shippingAddress": {
+                "id": 980,
+                "addressLine1": "295 Tambra Unions",
+                "addressLine2": "Suite 674",
+                "city": "Lake Deshawnville",
+                "county": "Washington",
+                "postcode": "48732-7075"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 9,
+                        "name": "Large caliber cryo rounds",
+                        "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                        "price": "14.87",
+                        "stock": 9,
+                        "categoryName": "Consumables",
+                        "supplierName": "Novina",
+                        "thumbnail": "40_02.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 729,
+            "customerId": 316,
+            "billingAddressId": 976,
+            "shippingAddressId": 977,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:11:37.536Z",
+            "shippingAddress": {
+                "id": 977,
+                "addressLine1": "928 Alex Lane",
+                "addressLine2": "Apt. 571",
+                "city": "Port Sharilyn",
+                "county": "Vermont",
+                "postcode": "22852-5741"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 9,
+                        "name": "Large caliber cryo rounds",
+                        "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                        "price": "14.87",
+                        "stock": 9,
+                        "categoryName": "Consumables",
+                        "supplierName": "Novina",
+                        "thumbnail": "40_02.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 728,
+            "customerId": 316,
+            "billingAddressId": 972,
+            "shippingAddressId": 974,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:11:33.034Z",
+            "shippingAddress": {
+                "id": 974,
+                "addressLine1": "6593 Tillman Island",
+                "addressLine2": "Apt. 452",
+                "city": "Joshuaton",
+                "county": "Tennessee",
+                "postcode": "77305-5875"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 8,
+                        "name": "Cryo rounds",
+                        "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                        "price": "24.87",
+                        "stock": -1,
+                        "categoryName": "Consumables",
+                        "supplierName": "Novina",
+                        "thumbnail": "40.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 727,
+            "customerId": 316,
+            "billingAddressId": 971,
+            "shippingAddressId": 973,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:11:33.013Z",
+            "shippingAddress": {
+                "id": 973,
+                "addressLine1": "68594 Lockman Gateway",
+                "addressLine2": "Apt. 637",
+                "city": "East Fredmouth",
+                "county": "Wisconsin",
+                "postcode": "65492"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 8,
+                        "name": "Cryo rounds",
+                        "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                        "price": "24.87",
+                        "stock": -1,
+                        "categoryName": "Consumables",
+                        "supplierName": "Novina",
+                        "thumbnail": "40.png"
+                    }
+                }
+            ]
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 759
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:39 GMT
+Etag: W/"2f7-eqkrt8mV8DvzV2Mz+wdItyqmK78"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::rmbz9-1765660298644-9484cdff4533
+
+{
+    "newAddress": {
+        "id": 981,
+        "addressLine1": "0176 Borer Points",
+        "addressLine2": "Apt. 679",
+        "city": "Rippinville",
+        "county": "Missouri",
+        "postcode": "75133"
+    },
+    "customer": {
+        "id": 316,
+        "name": "Mercedez Streich",
+        "username": "dorcas.bayer",
+        "password": "$2b$10$QMmE4Gqo/pFhKHGFGxiH5eP1q.TtRXcy.9Rzwxi8UhUy31Wt5ClHa",
+        "email": "roman.torp@yahoo.com",
+        "joinDate": "2025-12-13T21:11:29.920Z",
+        "phone": "(047) 341-0437 x44965",
+        "billingAddressId": 981,
+        "shippingAddressId": 978,
+        "avatar": null,
+        "billingAddress": {
+            "id": 981,
+            "addressLine1": "0176 Borer Points",
+            "addressLine2": "Apt. 679",
+            "city": "Rippinville",
+            "county": "Missouri",
+            "postcode": "75133"
+        },
+        "shippingAddress": {
+            "id": 978,
+            "addressLine1": "896 Tracey Field",
+            "addressLine2": "Apt. 009",
+            "city": "Stromanside",
+            "county": "Colorado",
+            "postcode": "50931-3326"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 759
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:39 GMT
+Etag: W/"2f7-eqkrt8mV8DvzV2Mz+wdItyqmK78"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::rmbz9-1765660298644-9484cdff4533
+
+{
+    "newAddress": {
+        "id": 981,
+        "addressLine1": "0176 Borer Points",
+        "addressLine2": "Apt. 679",
+        "city": "Rippinville",
+        "county": "Missouri",
+        "postcode": "75133"
+    },
+    "customer": {
+        "id": 316,
+        "name": "Mercedez Streich",
+        "username": "dorcas.bayer",
+        "password": "$2b$10$QMmE4Gqo/pFhKHGFGxiH5eP1q.TtRXcy.9Rzwxi8UhUy31Wt5ClHa",
+        "email": "roman.torp@yahoo.com",
+        "joinDate": "2025-12-13T21:11:29.920Z",
+        "phone": "(047) 341-0437 x44965",
+        "billingAddressId": 981,
+        "shippingAddressId": 978,
+        "avatar": null,
+        "billingAddress": {
+            "id": 981,
+            "addressLine1": "0176 Borer Points",
+            "addressLine2": "Apt. 679",
+            "city": "Rippinville",
+            "county": "Missouri",
+            "postcode": "75133"
+        },
+        "shippingAddress": {
+            "id": 978,
+            "addressLine1": "896 Tracey Field",
+            "addressLine2": "Apt. 009",
+            "city": "Stromanside",
+            "county": "Colorado",
+            "postcode": "50931-3326"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 743
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:39 GMT
+Etag: W/"2e7-aG1/8D2BXYMMfKxXJ1iUK5I0Aw4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hhrhs-1765660299307-174ee8ca2885
+
+{
+    "newReview": {
+        "id": 1164,
+        "customerId": 316,
+        "productId": 9,
+        "orderId": 730,
+        "title": "Nulla doloribus ea rerum ut vel minima voluptatem.",
+        "body": "Aut neque ducimus possimus. Est fugiat corporis et. Accusamus quia non. Tenetur vero numquam rerum. Officia quo et totam quos reprehenderit excepturi.",
+        "recommend": null,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:11:39.525Z",
+        "customer": {
+            "username": "dorcas.bayer",
+            "avatar": null
+        },
+        "product": {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 9,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 743
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:39 GMT
+Etag: W/"2e7-aG1/8D2BXYMMfKxXJ1iUK5I0Aw4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hhrhs-1765660299307-174ee8ca2885
+
+{
+    "newReview": {
+        "id": 1164,
+        "customerId": 316,
+        "productId": 9,
+        "orderId": 730,
+        "title": "Nulla doloribus ea rerum ut vel minima voluptatem.",
+        "body": "Aut neque ducimus possimus. Est fugiat corporis et. Accusamus quia non. Tenetur vero numquam rerum. Officia quo et totam quos reprehenderit excepturi.",
+        "recommend": null,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:11:39.525Z",
+        "customer": {
+            "username": "dorcas.bayer",
+            "avatar": null
+        },
+        "product": {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 9,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        }
+    }
+}

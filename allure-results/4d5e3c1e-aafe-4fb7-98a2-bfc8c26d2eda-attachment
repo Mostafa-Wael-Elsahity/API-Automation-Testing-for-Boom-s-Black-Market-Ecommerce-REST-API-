@@ -1,0 +1,141 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/342/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=342
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Af8SfbQ-iM8JKsQhgjJEq31SUvkb7ucKQ.y8O%2FN5yuC%2BSJG%2FLGOkCvqlc56PXb5J6HFpXDqrdICyU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "23004 Kuphal Inlet",
+        "addressLine2": "Apt. 420",
+        "city": "Adamston",
+        "county": "Maine",
+        "postcode": "90549-3118"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/342/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=342
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A8yPNEeTzDOS0ZmR2lL05uIxW99WWSTan.xZvtgDfoWRcmMSr77h2Zo9PeOdtganpcGDlIRWp2JnE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "77911 Wolff Estate",
+        "addressLine2": "Apt. 987",
+        "city": "North Zachary",
+        "county": "Colorado",
+        "postcode": "63026"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/342/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=342
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A97COAhEsCSjRkANgPKWHNpxoQMIsFkSh.myQd6HhNJzu76TXZz2ORox6oOdi1JyUfk6mgzhdrNPg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "7048 Auer Villages",
+        "addressLine2": "Suite 788",
+        "city": "New Jeremiah",
+        "county": "Arizona",
+        "postcode": "37875"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "99788 Jenkins Crest",
+        "addressLine2": "Apt. 118",
+        "city": "South Ilda",
+        "county": "Massachusetts",
+        "postcode": "49184"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/342/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=342
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AhtyttW3CycvHE8p6fUKbosNaCJBdF0DE.IOBZ3VL%2FtUM2sDFD3IY2Cs4yI0eeNvAKwKXVEHoUZtw;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "931 Hahn Harbor",
+        "addressLine2": "Suite 361",
+        "city": "West Eddieshire",
+        "county": "Louisiana",
+        "postcode": "15286"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "99055 Morar Motorway",
+        "addressLine2": "Suite 731",
+        "city": "Audryport",
+        "county": "New Jersey",
+        "postcode": "10761"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

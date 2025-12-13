@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/384/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;036 Mazie Island&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 781&quot;,
+        &quot;city&quot;: &quot;Balistrerihaven&quot;,
+        &quot;county&quot;: &quot;Minnesota&quot;,
+        &quot;postcode&quot;: &quot;42669&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;879 Lorenzo Passage&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 910&quot;,
+        &quot;city&quot;: &quot;New Shizukoville&quot;,
+        &quot;county&quot;: &quot;Oklahoma&quot;,
+        &quot;postcode&quot;: &quot;86627&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AqitmC6kUd_6GhnEFpazBmOm-RGQguFqx.ll4o4TITJFCguZiCEysPvHhENTtYKabcAtP%2BOspyi2U</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/384/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AqitmC6kUd_6GhnEFpazBmOm-RGQguFqx.ll4o4TITJFCguZiCEysPvHhENTtYKabcAtP%2BOspyi2U&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;036 Mazie Island&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 781&quot;,
+        &quot;city&quot;: &quot;Balistrerihaven&quot;,
+        &quot;county&quot;: &quot;Minnesota&quot;,
+        &quot;postcode&quot;: &quot;42669&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;879 Lorenzo Passage&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 910&quot;,
+        &quot;city&quot;: &quot;New Shizukoville&quot;,
+        &quot;county&quot;: &quot;Oklahoma&quot;,
+        &quot;postcode&quot;: &quot;86627&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

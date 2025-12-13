@@ -1,0 +1,65 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/355/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=355
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AG_L1ZV-THd6tj3jKJxwTqd_F00coLgMf.kGgCGCwWcue3UtI3ZIG46%2BkiiymlUq8VcsuruAgchoc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:19 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "1450 Quitzon Harbors",
+        "addressLine2": "Apt. 075",
+        "city": "Port Fredrickville",
+        "county": "Florida",
+        "postcode": "17420-9549"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "958 Lang Circles",
+        "addressLine2": "Suite 025",
+        "city": "Bruenland",
+        "county": "Wyoming",
+        "postcode": "93030-9235"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AXjHj0C36gvpkyAk3V4tYkISrR1WjXxrS.7XLRzFmj%2Bq77yrgJC0t1UP9FHAvHmJ9y4bNJN369ubY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:19 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 355,
+    "productId": 13,
+    "orderId": 827,
+    "title": "Blanditiis nisi aliquam ut et laboriosam ut quod.",
+    "body": "Porro numquam fugiat. Ullam repudiandae quis eligendi. Molestiae sint accusamus aspernatur eum. A odit est sequi recusandae veritatis consequatur. Commodi ut fuga qui tempore deleniti cumque unde.",
+    "recommend": true,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

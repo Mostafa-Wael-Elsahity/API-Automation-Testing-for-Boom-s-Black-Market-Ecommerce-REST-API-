@@ -1,0 +1,223 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:10 GMT
+Etag: W/"ef-9qDPL7696xjEJahnUsLsUnlBn0E"
+Server: Vercel
+Set-Cookie: connect.sid=s%3At7_lYxw5dhUxvqKnJan_ZGpU3P7wY589.pDvertywjkMEn6m2iDcwmplUIV5Ahyyn4JBzbirYdXc; Path=/; Expires=Mon, 12 Jan 2026 21:20:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5kltc-1765660809570-0af9d8696bdd
+
+{
+    "customer": {
+        "id": 355,
+        "name": "Nelida Kuhlman",
+        "username": "alexnes",
+        "email": "milo.goodwin@gmail.com",
+        "joinDate": "2025-12-13T21:19:09.081Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 622
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:10 GMT
+Etag: W/"26e-ZVOr9TtSKFDBFQGjWCOnuHM0vDQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7snvq-1765660809629-b0a6f2ef14ca
+
+{
+    "newAddress": {
+        "id": 1247,
+        "addressLine1": "859 Hansen Terrace",
+        "addressLine2": "Suite 464",
+        "city": "North Olimpia",
+        "county": "Mississippi",
+        "postcode": "50935"
+    },
+    "customer": {
+        "id": 355,
+        "name": "Nelida Kuhlman",
+        "username": "alexnes",
+        "password": "$2b$10$bgsqE.Rj4h87cbc/PTJ39.ql/aDYtWMqlpgV7xRH49.OQ831Bbq3m",
+        "email": "milo.goodwin@gmail.com",
+        "joinDate": "2025-12-13T21:19:09.081Z",
+        "phone": null,
+        "billingAddressId": 1247,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1247,
+            "addressLine1": "859 Hansen Terrace",
+            "addressLine2": "Suite 464",
+            "city": "North Olimpia",
+            "county": "Mississippi",
+            "postcode": "50935"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 632
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:10 GMT
+Etag: W/"278-hbyG7DNffIH9ep7V1/ibzRQNF30"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m9vwx-1765660809741-55acde80aee3
+
+{
+    "newAddress": {
+        "id": 1248,
+        "addressLine1": "827 Thao Stravenue",
+        "addressLine2": "Suite 690",
+        "city": "East Waltonside",
+        "county": "Louisiana",
+        "postcode": "07537-7931"
+    },
+    "customer": {
+        "id": 355,
+        "name": "Nelida Kuhlman",
+        "username": "alexnes",
+        "password": "$2b$10$bgsqE.Rj4h87cbc/PTJ39.ql/aDYtWMqlpgV7xRH49.OQ831Bbq3m",
+        "email": "milo.goodwin@gmail.com",
+        "joinDate": "2025-12-13T21:19:09.081Z",
+        "phone": null,
+        "billingAddressId": 1248,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1248,
+            "addressLine1": "827 Thao Stravenue",
+            "addressLine2": "Suite 690",
+            "city": "East Waltonside",
+            "county": "Louisiana",
+            "postcode": "07537-7931"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 878
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:10 GMT
+Etag: W/"36e-xr1+uqwM74Ea6VnB0rMZDiJb9wc"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k2b72-1765660809979-49b36134192b
+
+{
+    "id": 829,
+    "customerId": 355,
+    "billingAddressId": 1249,
+    "shippingAddressId": 1251,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:20:10.505Z",
+    "billingAddress": {
+        "id": 1249,
+        "addressLine1": "0710 Celena Glen",
+        "addressLine2": "Suite 975",
+        "city": "Carterfort",
+        "county": "Montana",
+        "postcode": "54666-7053"
+    },
+    "shippingAddress": {
+        "id": 1251,
+        "addressLine1": "992 Jere Plain",
+        "addressLine2": "Suite 710",
+        "city": "New Jae",
+        "county": "Maryland",
+        "postcode": "96848-7604"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 190,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 860
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:11 GMT
+Etag: W/"35c-Rz3chu2U5NhBQtfUn8h31baLF4g"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::b59c5-1765660810917-935f0fd98de7
+
+{
+    "page": 1,
+    "count": 2,
+    "totalResults": 2,
+    "products": [
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 119,
+            "name": "Double-Bulleit Frontier Bourbon",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 3,
+            "numOfReviews": 1,
+            "averageRating": "0",
+            "description": "Original Kentucky bourbon whiskey with high-rye content, distinctive oaky aroma, spicy notes, subtle toffee flavour and an ultra smooth finish.",
+            "price": "32",
+            "stock": 572,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "bottle_01.png"
+        }
+    ]
+}

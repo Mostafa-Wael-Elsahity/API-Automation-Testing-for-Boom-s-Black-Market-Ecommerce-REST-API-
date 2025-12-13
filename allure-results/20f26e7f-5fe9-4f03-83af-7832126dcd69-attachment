@@ -1,0 +1,420 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"f4-Dz4Tqa70+7wbBoGq5ClA5HuTOs8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A5YmAmBzfHVWY5fYe6aP8udl1HD5PrPM-.V%2FdVG77BSzyAzWyd44o3ffFaB7efZUixNygpE7mSmpA; Path=/; Expires=Mon, 12 Jan 2026 21:29:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q788z-1765661342184-25bf96ce86c9
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1566,
+        "shippingAddressId": 1567,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"f4-Dz4Tqa70+7wbBoGq5ClA5HuTOs8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A5YmAmBzfHVWY5fYe6aP8udl1HD5PrPM-.V%2FdVG77BSzyAzWyd44o3ffFaB7efZUixNygpE7mSmpA; Path=/; Expires=Mon, 12 Jan 2026 21:29:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q788z-1765661342184-25bf96ce86c9
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1566,
+        "shippingAddressId": 1567,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"f4-Dz4Tqa70+7wbBoGq5ClA5HuTOs8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A5YmAmBzfHVWY5fYe6aP8udl1HD5PrPM-.V%2FdVG77BSzyAzWyd44o3ffFaB7efZUixNygpE7mSmpA; Path=/; Expires=Mon, 12 Jan 2026 21:29:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q788z-1765661342184-25bf96ce86c9
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1566,
+        "shippingAddressId": 1567,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"f4-Dz4Tqa70+7wbBoGq5ClA5HuTOs8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AAG981_shQtqGQlxSu_ee2oJVRxjOa9NL.uevxMU%2BdvxPO%2BqXlr5z2nQcciacjCpsXwm6wz3YeyHQ; Path=/; Expires=Mon, 12 Jan 2026 21:29:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d852p-1765661342173-7b2bd45ee635
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1566,
+        "shippingAddressId": 1567,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"f4-Dz4Tqa70+7wbBoGq5ClA5HuTOs8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AAG981_shQtqGQlxSu_ee2oJVRxjOa9NL.uevxMU%2BdvxPO%2BqXlr5z2nQcciacjCpsXwm6wz3YeyHQ; Path=/; Expires=Mon, 12 Jan 2026 21:29:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d852p-1765661342173-7b2bd45ee635
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1566,
+        "shippingAddressId": 1567,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"f4-Dz4Tqa70+7wbBoGq5ClA5HuTOs8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AAG981_shQtqGQlxSu_ee2oJVRxjOa9NL.uevxMU%2BdvxPO%2BqXlr5z2nQcciacjCpsXwm6wz3YeyHQ; Path=/; Expires=Mon, 12 Jan 2026 21:29:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d852p-1765661342173-7b2bd45ee635
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1566,
+        "shippingAddressId": 1567,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"f4-Dz4Tqa70+7wbBoGq5ClA5HuTOs8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A04XHrJrjY3CYm8ojZ4Jir0vVTJiLIhBY.lDSvNW9WoIXYYjEpUURpRqfpR4hZdI29Wkgpsv2Eykc; Path=/; Expires=Mon, 12 Jan 2026 21:29:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v8fnq-1765661342332-7b3a1970365c
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1566,
+        "shippingAddressId": 1567,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"f4-Dz4Tqa70+7wbBoGq5ClA5HuTOs8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A09zeLkiLuzxkbYB_hwnu4d808LmQHo-g.oswu54epatfc0Ys%2BOr97Y%2BBbTXsLonKiZpblgJHUgyk; Path=/; Expires=Mon, 12 Jan 2026 21:29:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::x2h7s-1765661342342-d986c31554bc
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1566,
+        "shippingAddressId": 1567,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"f4-Dz4Tqa70+7wbBoGq5ClA5HuTOs8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A09zeLkiLuzxkbYB_hwnu4d808LmQHo-g.oswu54epatfc0Ys%2BOr97Y%2BBbTXsLonKiZpblgJHUgyk; Path=/; Expires=Mon, 12 Jan 2026 21:29:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::x2h7s-1765661342342-d986c31554bc
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1566,
+        "shippingAddressId": 1567,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"f4-Dz4Tqa70+7wbBoGq5ClA5HuTOs8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A04XHrJrjY3CYm8ojZ4Jir0vVTJiLIhBY.lDSvNW9WoIXYYjEpUURpRqfpR4hZdI29Wkgpsv2Eykc; Path=/; Expires=Mon, 12 Jan 2026 21:29:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v8fnq-1765661342332-7b3a1970365c
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1566,
+        "shippingAddressId": 1567,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"f4-Dz4Tqa70+7wbBoGq5ClA5HuTOs8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A09zeLkiLuzxkbYB_hwnu4d808LmQHo-g.oswu54epatfc0Ys%2BOr97Y%2BBbTXsLonKiZpblgJHUgyk; Path=/; Expires=Mon, 12 Jan 2026 21:29:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::x2h7s-1765661342342-d986c31554bc
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1566,
+        "shippingAddressId": 1567,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"f4-Dz4Tqa70+7wbBoGq5ClA5HuTOs8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A04XHrJrjY3CYm8ojZ4Jir0vVTJiLIhBY.lDSvNW9WoIXYYjEpUURpRqfpR4hZdI29Wkgpsv2Eykc; Path=/; Expires=Mon, 12 Jan 2026 21:29:02 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v8fnq-1765661342332-7b3a1970365c
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": 1566,
+        "shippingAddressId": 1567,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 159
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"9f-LEuczvKTABkWrhshPuyMW9tWIxA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qm9dq-1765661342465-1e51e9fff33f
+
+{
+    "deletedAddress": {
+        "id": 1566,
+        "addressLine1": "85538 Steve Glen",
+        "addressLine2": "Apt. 811",
+        "city": "North Wanetta",
+        "county": "Washington",
+        "postcode": "28943-5419"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 159
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"9f-LEuczvKTABkWrhshPuyMW9tWIxA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qm9dq-1765661342465-1e51e9fff33f
+
+{
+    "deletedAddress": {
+        "id": 1566,
+        "addressLine1": "85538 Steve Glen",
+        "addressLine2": "Apt. 811",
+        "city": "North Wanetta",
+        "county": "Washington",
+        "postcode": "28943-5419"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 159
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:02 GMT
+Etag: W/"9f-LEuczvKTABkWrhshPuyMW9tWIxA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qm9dq-1765661342465-1e51e9fff33f
+
+{
+    "deletedAddress": {
+        "id": 1566,
+        "addressLine1": "85538 Steve Glen",
+        "addressLine2": "Apt. 811",
+        "city": "North Wanetta",
+        "county": "Washington",
+        "postcode": "28943-5419"
+    }
+}

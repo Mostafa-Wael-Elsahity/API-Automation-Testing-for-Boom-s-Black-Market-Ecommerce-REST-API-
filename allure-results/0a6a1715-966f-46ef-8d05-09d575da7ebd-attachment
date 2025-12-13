@@ -1,0 +1,178 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 617
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:48 GMT
+Etag: W/"269-ZgL1ZKONsZudn5ncVfsaqB5q2Jo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::h896v-1765660848406-b41a4a32fe84
+
+{
+    "newAddress": {
+        "id": 1304,
+        "addressLine1": "991 Paola Harbors",
+        "addressLine2": "Apt. 054",
+        "city": "Townebury",
+        "county": "Arkansas",
+        "postcode": "26504-1988"
+    },
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "password": "$2b$10$VG9CHS2TOafriIiOJGE17.vwEvdECRMG2AHw58RfZRyr.z645skFS",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": 1304,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1304,
+            "addressLine1": "991 Paola Harbors",
+            "addressLine2": "Apt. 054",
+            "city": "Townebury",
+            "county": "Arkansas",
+            "postcode": "26504-1988"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 878
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:49 GMT
+Etag: W/"36e-IYScpEAR9siHzROnqUAAS/sIkDU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pnk9r-1765660848160-94d4b654c4d2
+
+{
+    "id": 850,
+    "customerId": 364,
+    "billingAddressId": 1302,
+    "shippingAddressId": 1303,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:20:48.712Z",
+    "billingAddress": {
+        "id": 1302,
+        "addressLine1": "4738 Irina Turnpike",
+        "addressLine2": "Suite 499",
+        "city": "New Valorie",
+        "county": "Alabama",
+        "postcode": "85250"
+    },
+    "shippingAddress": {
+        "id": 1303,
+        "addressLine1": "458 Bruna Square",
+        "addressLine2": "Apt. 572",
+        "city": "Schoenbury",
+        "county": "New Jersey",
+        "postcode": "70212"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 173,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:49 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AnAbeLaDMM7c2etSaIuFwppYZuN0tMAyK.L4N2ZlQsMfKcd%2BQSnd7RF851jgHfWF7zVZILFFdU%2FPM; Path=/; Expires=Mon, 12 Jan 2026 21:20:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vcxzc-1765660848847-2c20eda01f12
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:49 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AN6sHKGuEIcfsdXQYof2dwrkCr3Uw4u6q.kz%2FmLP8LPNswDQgjMiaoD%2BJdR%2BDbY9u6tGCv30wphAw; Path=/; Expires=Mon, 12 Jan 2026 21:20:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::c4brw-1765660848842-4b4061ad543e
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:49 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::5trh2-1765660849320-d43efffcbb52
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

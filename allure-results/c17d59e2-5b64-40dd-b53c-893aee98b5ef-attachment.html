@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/403/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5341 Zulauf Rapid&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 888&quot;,
+        &quot;city&quot;: &quot;Hoegerside&quot;,
+        &quot;county&quot;: &quot;South Carolina&quot;,
+        &quot;postcode&quot;: &quot;70266&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;73678 Mosciski Harbors&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 668&quot;,
+        &quot;city&quot;: &quot;Donettabury&quot;,
+        &quot;county&quot;: &quot;Nebraska&quot;,
+        &quot;postcode&quot;: &quot;92315-8690&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3ANpP4LayFhC6H1jkm4_qSgNTRaXQS25QE.usRwr%2B77r9ca5nUxpYBA1d9BBVPvd8rnAAI8daiYW60</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/403/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3ANpP4LayFhC6H1jkm4_qSgNTRaXQS25QE.usRwr%2B77r9ca5nUxpYBA1d9BBVPvd8rnAAI8daiYW60&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5341 Zulauf Rapid&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 888&quot;,
+        &quot;city&quot;: &quot;Hoegerside&quot;,
+        &quot;county&quot;: &quot;South Carolina&quot;,
+        &quot;postcode&quot;: &quot;70266&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;73678 Mosciski Harbors&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 668&quot;,
+        &quot;city&quot;: &quot;Donettabury&quot;,
+        &quot;county&quot;: &quot;Nebraska&quot;,
+        &quot;postcode&quot;: &quot;92315-8690&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

@@ -1,0 +1,29 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:50 GMT
+Etag: W/"ef-eacsVHUCR/nqhxXL6AdRc0Bb91k"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AlN0TxyISk_JA-gEm8rjlWmEDr8demtuv.dzAjgVlZE%2FzYy7z%2BIBIWOw1CMzcFE3hGwi%2FiPwer%2BZg; Path=/; Expires=Mon, 12 Jan 2026 21:14:50 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ttkjk-1765660490089-71081cf8614b
+
+{
+    "customer": {
+        "id": 328,
+        "name": "Ozzie Windler",
+        "username": "alexnes",
+        "email": "lorene.sporer@yahoo.com",
+        "joinDate": "2025-12-13T21:14:50.295Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

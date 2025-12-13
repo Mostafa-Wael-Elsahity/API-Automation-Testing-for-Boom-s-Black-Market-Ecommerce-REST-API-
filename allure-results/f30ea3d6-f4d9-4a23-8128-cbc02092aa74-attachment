@@ -1,0 +1,132 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 177
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:25 GMT
+Etag: W/"b1-kurau7J7SdQjNlT28bJT2AT4IGM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nd6fz-1765661065394-be0c22c370d6
+
+{
+    "newAddress": {
+        "id": 1352,
+        "addressLine1": "314 Champlin Dale",
+        "addressLine2": "Suite 529",
+        "city": "Powlowskiberg",
+        "county": "South Carolina",
+        "postcode": "47964-3414"
+    },
+    "customer": null
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 177
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:25 GMT
+Etag: W/"b1-kurau7J7SdQjNlT28bJT2AT4IGM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nd6fz-1765661065394-be0c22c370d6
+
+{
+    "newAddress": {
+        "id": 1352,
+        "addressLine1": "314 Champlin Dale",
+        "addressLine2": "Suite 529",
+        "city": "Powlowskiberg",
+        "county": "South Carolina",
+        "postcode": "47964-3414"
+    },
+    "customer": null
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 177
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:25 GMT
+Etag: W/"b1-kurau7J7SdQjNlT28bJT2AT4IGM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nd6fz-1765661065394-be0c22c370d6
+
+{
+    "newAddress": {
+        "id": 1352,
+        "addressLine1": "314 Champlin Dale",
+        "addressLine2": "Suite 529",
+        "city": "Powlowskiberg",
+        "county": "South Carolina",
+        "postcode": "47964-3414"
+    },
+    "customer": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 11
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:25 GMT
+Etag: W/"b-JhGfHnhuObE/jm2a3naJgm/D404"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::x2h7s-1765661065574-211bd4c5d09d
+
+{
+    "cart": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 11
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:25 GMT
+Etag: W/"b-JhGfHnhuObE/jm2a3naJgm/D404"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::x2h7s-1765661065574-211bd4c5d09d
+
+{
+    "cart": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 11
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:25 GMT
+Etag: W/"b-JhGfHnhuObE/jm2a3naJgm/D404"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::x2h7s-1765661065574-211bd4c5d09d
+
+{
+    "cart": [
+        
+    ]
+}

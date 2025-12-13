@@ -1,0 +1,192 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/316/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=316
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AszVxZwO188GjKFu6dvmspEgey9z8vm96.DWPH5qJCeevdDIXKJUAPluBVE65zlOGbynHXAYzoh68;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+[
+    
+]
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/316/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=316
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AszVxZwO188GjKFu6dvmspEgey9z8vm96.DWPH5qJCeevdDIXKJUAPluBVE65zlOGbynHXAYzoh68;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+[
+    
+]
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/316/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=316
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AzZZ9J3NsSeeTNkiveIHWooZhDzFf9Xvb.o0vdApgB6k9xmiZTLKevUcH4wXjxK%2BLj%2B%2Fz1baCuZcY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "8388 Dudley Crest",
+        "addressLine2": "Suite 143",
+        "city": "Arielview",
+        "county": "Michigan",
+        "postcode": "35080"
+    }
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/316
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=316
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AMClzDkhdW0RtmkiDhYY-t-2v-hxHhZpR.L%2FCnGug3bSZIOj2VuIX88svX%2FGRqnoC8o2D2ov99wBI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Mercedez Streich",
+    "username": "dorcas.bayer",
+    "email": "roman.torp@yahoo.com",
+    "joinDate": null,
+    "phone": "(047) 341-0437 x44965",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/316/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=316
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AzZZ9J3NsSeeTNkiveIHWooZhDzFf9Xvb.o0vdApgB6k9xmiZTLKevUcH4wXjxK%2BLj%2B%2Fz1baCuZcY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "8388 Dudley Crest",
+        "addressLine2": "Suite 143",
+        "city": "Arielview",
+        "county": "Michigan",
+        "postcode": "35080"
+    }
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/316
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=316
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AMClzDkhdW0RtmkiDhYY-t-2v-hxHhZpR.L%2FCnGug3bSZIOj2VuIX88svX%2FGRqnoC8o2D2ov99wBI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:11 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Mercedez Streich",
+    "username": "dorcas.bayer",
+    "email": "roman.torp@yahoo.com",
+    "joinDate": null,
+    "phone": "(047) 341-0437 x44965",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}

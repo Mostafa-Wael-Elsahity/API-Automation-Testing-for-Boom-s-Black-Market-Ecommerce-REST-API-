@@ -1,0 +1,207 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "invalid_username",
+    "password": ""
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "invalid_username",
+    "password": ""
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "invalid_username",
+    "password": ""
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A00eSWk8B2YLh0prkkZKFF1bPOvaB8Gbj.fZJ9HyDh0jI5hjx0xytbUKxhm22cslWjQ9bMnAWAwg8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "52594 Gregory Landing",
+        "addressLine2": "Suite 022",
+        "city": "Smithstad",
+        "county": "Oregon",
+        "postcode": "96795"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "526 Dibbert Port",
+        "addressLine2": "Apt. 196",
+        "city": "South Feltonmouth",
+        "county": "Florida",
+        "postcode": "25522-1352"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 9,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A00eSWk8B2YLh0prkkZKFF1bPOvaB8Gbj.fZJ9HyDh0jI5hjx0xytbUKxhm22cslWjQ9bMnAWAwg8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "52594 Gregory Landing",
+        "addressLine2": "Suite 022",
+        "city": "Smithstad",
+        "county": "Oregon",
+        "postcode": "96795"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "526 Dibbert Port",
+        "addressLine2": "Apt. 196",
+        "city": "South Feltonmouth",
+        "county": "Florida",
+        "postcode": "25522-1352"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 9,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A00eSWk8B2YLh0prkkZKFF1bPOvaB8Gbj.fZJ9HyDh0jI5hjx0xytbUKxhm22cslWjQ9bMnAWAwg8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "52594 Gregory Landing",
+        "addressLine2": "Suite 022",
+        "city": "Smithstad",
+        "county": "Oregon",
+        "postcode": "96795"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "526 Dibbert Port",
+        "addressLine2": "Apt. 196",
+        "city": "South Feltonmouth",
+        "county": "Florida",
+        "postcode": "25522-1352"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 9,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>

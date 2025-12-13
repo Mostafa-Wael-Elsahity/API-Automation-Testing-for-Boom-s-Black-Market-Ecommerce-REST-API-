@@ -1,0 +1,152 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 728
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:54 GMT
+Etag: W/"2d8-6r5+jJ79yyrzTI37gL9BlBD2F3c"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765659473677-3f3d3806a401
+
+{
+    "newAddress": {
+        "id": 862,
+        "addressLine1": "862 Braun Key",
+        "addressLine2": "Apt. 424",
+        "city": "Dooleystad",
+        "county": "Minnesota",
+        "postcode": "65445"
+    },
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "password": "$2b$10$42yBNggikgZ/5HDQI21EueSVFTjVNa.bvYyY5rrRSs/A/Azhd4ITe",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": 862,
+        "shippingAddressId": 861,
+        "avatar": null,
+        "billingAddress": {
+            "id": 862,
+            "addressLine1": "862 Braun Key",
+            "addressLine2": "Apt. 424",
+            "city": "Dooleystad",
+            "county": "Minnesota",
+            "postcode": "65445"
+        },
+        "shippingAddress": {
+            "id": 861,
+            "addressLine1": "441 Adriana Plains",
+            "addressLine2": "Apt. 137",
+            "city": "Port Oscar",
+            "county": "Montana",
+            "postcode": "92541"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 728
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:54 GMT
+Etag: W/"2d8-6r5+jJ79yyrzTI37gL9BlBD2F3c"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765659473677-3f3d3806a401
+
+{
+    "newAddress": {
+        "id": 862,
+        "addressLine1": "862 Braun Key",
+        "addressLine2": "Apt. 424",
+        "city": "Dooleystad",
+        "county": "Minnesota",
+        "postcode": "65445"
+    },
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "password": "$2b$10$42yBNggikgZ/5HDQI21EueSVFTjVNa.bvYyY5rrRSs/A/Azhd4ITe",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": 862,
+        "shippingAddressId": 861,
+        "avatar": null,
+        "billingAddress": {
+            "id": 862,
+            "addressLine1": "862 Braun Key",
+            "addressLine2": "Apt. 424",
+            "city": "Dooleystad",
+            "county": "Minnesota",
+            "postcode": "65445"
+        },
+        "shippingAddress": {
+            "id": 861,
+            "addressLine1": "441 Adriana Plains",
+            "addressLine2": "Apt. 137",
+            "city": "Port Oscar",
+            "county": "Montana",
+            "postcode": "92541"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 149
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:54 GMT
+Etag: W/"95-sa/T9umUzkH58U7bMu+oTa2Gs00"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kls5n-1765659473975-de904dbf538a
+
+{
+    "deletedAddress": {
+        "id": 861,
+        "addressLine1": "441 Adriana Plains",
+        "addressLine2": "Apt. 137",
+        "city": "Port Oscar",
+        "county": "Montana",
+        "postcode": "92541"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 149
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:54 GMT
+Etag: W/"95-sa/T9umUzkH58U7bMu+oTa2Gs00"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kls5n-1765659473975-de904dbf538a
+
+{
+    "deletedAddress": {
+        "id": 861,
+        "addressLine1": "441 Adriana Plains",
+        "addressLine2": "Apt. 137",
+        "city": "Port Oscar",
+        "county": "Montana",
+        "postcode": "92541"
+    }
+}

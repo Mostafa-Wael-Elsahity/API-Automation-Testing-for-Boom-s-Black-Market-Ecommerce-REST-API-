@@ -1,0 +1,63 @@
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AWiQ-siTfQvIa_zNk-PLI6oQOAc7qa4QA.Q4yzDqhXzjLp49Rcv4j18X%2F3rlChSEOgu5ze9hdkMnE; Path=/; Expires=Mon, 12 Jan 2026 21:24:41 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v97w4-1765661080895-46918408bdf7
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AWiQ-siTfQvIa_zNk-PLI6oQOAc7qa4QA.Q4yzDqhXzjLp49Rcv4j18X%2F3rlChSEOgu5ze9hdkMnE; Path=/; Expires=Mon, 12 Jan 2026 21:24:41 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v97w4-1765661080895-46918408bdf7
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AWiQ-siTfQvIa_zNk-PLI6oQOAc7qa4QA.Q4yzDqhXzjLp49Rcv4j18X%2F3rlChSEOgu5ze9hdkMnE; Path=/; Expires=Mon, 12 Jan 2026 21:24:41 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v97w4-1765661080895-46918408bdf7
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}

@@ -1,0 +1,171 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 830
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"33e-bkPwEkUj0YRnZ09YEiu9F9eZUCw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wp2t6-1765659510416-1abb1df08936
+
+{
+    "deletedOrder": {
+        "id": 720,
+        "customerId": 312,
+        "billingAddressId": 942,
+        "shippingAddressId": 943,
+        "status": "completed",
+        "paymentMethod": "Card",
+        "total": "10",
+        "createdAt": "2025-12-13T20:58:29.524Z",
+        "billingAddress": {
+            "id": 942,
+            "addressLine1": "5300 Miquel Place",
+            "addressLine2": "Apt. 235",
+            "city": "Zacheryton",
+            "county": "Indiana",
+            "postcode": "87012-6409"
+        },
+        "shippingAddress": {
+            "id": 943,
+            "addressLine1": "30875 Ninfa Mill",
+            "addressLine2": "Apt. 388",
+            "city": "New John",
+            "county": "Delaware",
+            "postcode": "48234-0451"
+        },
+        "orderItems": [
+            {
+                "quantity": 1,
+                "product": {
+                    "id": 8,
+                    "name": "Cryo rounds",
+                    "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                    "price": "24.87",
+                    "stock": 4,
+                    "categoryName": "Consumables",
+                    "supplierName": "Novina",
+                    "thumbnail": "40.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 830
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"33e-bkPwEkUj0YRnZ09YEiu9F9eZUCw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wp2t6-1765659510416-1abb1df08936
+
+{
+    "deletedOrder": {
+        "id": 720,
+        "customerId": 312,
+        "billingAddressId": 942,
+        "shippingAddressId": 943,
+        "status": "completed",
+        "paymentMethod": "Card",
+        "total": "10",
+        "createdAt": "2025-12-13T20:58:29.524Z",
+        "billingAddress": {
+            "id": 942,
+            "addressLine1": "5300 Miquel Place",
+            "addressLine2": "Apt. 235",
+            "city": "Zacheryton",
+            "county": "Indiana",
+            "postcode": "87012-6409"
+        },
+        "shippingAddress": {
+            "id": 943,
+            "addressLine1": "30875 Ninfa Mill",
+            "addressLine2": "Apt. 388",
+            "city": "New John",
+            "county": "Delaware",
+            "postcode": "48234-0451"
+        },
+        "orderItems": [
+            {
+                "quantity": 1,
+                "product": {
+                    "id": 8,
+                    "name": "Cryo rounds",
+                    "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                    "price": "24.87",
+                    "stock": 4,
+                    "categoryName": "Consumables",
+                    "supplierName": "Novina",
+                    "thumbnail": "40.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 830
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:30 GMT
+Etag: W/"33e-bkPwEkUj0YRnZ09YEiu9F9eZUCw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wp2t6-1765659510416-1abb1df08936
+
+{
+    "deletedOrder": {
+        "id": 720,
+        "customerId": 312,
+        "billingAddressId": 942,
+        "shippingAddressId": 943,
+        "status": "completed",
+        "paymentMethod": "Card",
+        "total": "10",
+        "createdAt": "2025-12-13T20:58:29.524Z",
+        "billingAddress": {
+            "id": 942,
+            "addressLine1": "5300 Miquel Place",
+            "addressLine2": "Apt. 235",
+            "city": "Zacheryton",
+            "county": "Indiana",
+            "postcode": "87012-6409"
+        },
+        "shippingAddress": {
+            "id": 943,
+            "addressLine1": "30875 Ninfa Mill",
+            "addressLine2": "Apt. 388",
+            "city": "New John",
+            "county": "Delaware",
+            "postcode": "48234-0451"
+        },
+        "orderItems": [
+            {
+                "quantity": 1,
+                "product": {
+                    "id": 8,
+                    "name": "Cryo rounds",
+                    "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                    "price": "24.87",
+                    "stock": 4,
+                    "categoryName": "Consumables",
+                    "supplierName": "Novina",
+                    "thumbnail": "40.png"
+                }
+            }
+        ]
+    }
+}

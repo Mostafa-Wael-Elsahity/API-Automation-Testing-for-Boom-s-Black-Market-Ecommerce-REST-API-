@@ -1,0 +1,159 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/logout
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/logout
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/logout
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AIocz-hCKCac-PrrKeidTqfZaba5xTGMz.tyGQPmnh7139l5Yr6vTjZOwWAxbqYlQl2ZLMdEDTBbY;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 312,
+    "productId": 6,
+    "orderId": 698,
+    "title": "Distinctio laborum earum quas vel nostrum accusantium doloremque.",
+    "body": "Velit nisi quis. Maxime dolorum asperiores laudantium sed non expedita. Doloribus expedita rem sint sunt voluptatum.",
+    "recommend": true,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AIocz-hCKCac-PrrKeidTqfZaba5xTGMz.tyGQPmnh7139l5Yr6vTjZOwWAxbqYlQl2ZLMdEDTBbY;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 312,
+    "productId": 6,
+    "orderId": 698,
+    "title": "Distinctio laborum earum quas vel nostrum accusantium doloremque.",
+    "body": "Velit nisi quis. Maxime dolorum asperiores laudantium sed non expedita. Doloribus expedita rem sint sunt voluptatum.",
+    "recommend": true,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AIocz-hCKCac-PrrKeidTqfZaba5xTGMz.tyGQPmnh7139l5Yr6vTjZOwWAxbqYlQl2ZLMdEDTBbY;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 312,
+    "productId": 6,
+    "orderId": 698,
+    "title": "Distinctio laborum earum quas vel nostrum accusantium doloremque.",
+    "body": "Velit nisi quis. Maxime dolorum asperiores laudantium sed non expedita. Doloribus expedita rem sint sunt voluptatum.",
+    "recommend": true,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/312/orders/699
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=312
+				orderId=699
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A46sWYWQdjETbOUXMN_hpKELfcVSxL_bD.XK0K5nlUV%2Fssf4jC8mvFDHJ3dMfNs7fDCuGMmS9pWDQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/312/orders/699
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=312
+				orderId=699
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A46sWYWQdjETbOUXMN_hpKELfcVSxL_bD.XK0K5nlUV%2Fssf4jC8mvFDHJ3dMfNs7fDCuGMmS9pWDQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/312/orders/699
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=312
+				orderId=699
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A46sWYWQdjETbOUXMN_hpKELfcVSxL_bD.XK0K5nlUV%2Fssf4jC8mvFDHJ3dMfNs7fDCuGMmS9pWDQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

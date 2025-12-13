@@ -1,0 +1,354 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "016 Loma Mews",
+        "addressLine2": "Suite 852",
+        "city": "East Tommye",
+        "county": "Kentucky",
+        "postcode": "76306-9858"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "81730 Desire Greens",
+        "addressLine2": "Suite 080",
+        "city": "Rowefort",
+        "county": "Minnesota",
+        "postcode": "56303-3909"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "016 Loma Mews",
+        "addressLine2": "Suite 852",
+        "city": "East Tommye",
+        "county": "Kentucky",
+        "postcode": "76306-9858"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "81730 Desire Greens",
+        "addressLine2": "Suite 080",
+        "city": "Rowefort",
+        "county": "Minnesota",
+        "postcode": "56303-3909"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "016 Loma Mews",
+        "addressLine2": "Suite 852",
+        "city": "East Tommye",
+        "county": "Kentucky",
+        "postcode": "76306-9858"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "81730 Desire Greens",
+        "addressLine2": "Suite 080",
+        "city": "Rowefort",
+        "county": "Minnesota",
+        "postcode": "56303-3909"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A7lx2K_G4otNpwlAiFdMsBY3DHWXhAqAb.KUUw%2FTeJcY7Ae25sknLrezFm3qd%2BsP%2FQBlvH5sjM4C4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "406 Halvorson Ford",
+        "addressLine2": "Suite 727",
+        "city": "New Isidra",
+        "county": "West Virginia",
+        "postcode": "96183-2122"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A7lx2K_G4otNpwlAiFdMsBY3DHWXhAqAb.KUUw%2FTeJcY7Ae25sknLrezFm3qd%2BsP%2FQBlvH5sjM4C4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "406 Halvorson Ford",
+        "addressLine2": "Suite 727",
+        "city": "New Isidra",
+        "county": "West Virginia",
+        "postcode": "96183-2122"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A7lx2K_G4otNpwlAiFdMsBY3DHWXhAqAb.KUUw%2FTeJcY7Ae25sknLrezFm3qd%2BsP%2FQBlvH5sjM4C4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "406 Halvorson Ford",
+        "addressLine2": "Suite 727",
+        "city": "New Isidra",
+        "county": "West Virginia",
+        "postcode": "96183-2122"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AgB6nHSfAGrOLcTHdo4eGMslTJOe0XeJK.zdDXfcmyViogfdSiCHstwBO481P5CMJ23oRxuhWz%2Btw;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "7226 Esther Field",
+        "addressLine2": "Apt. 584",
+        "city": "Rubenbury",
+        "county": "South Dakota",
+        "postcode": "26233-6754"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "5274 Ernie Islands",
+        "addressLine2": "Suite 256",
+        "city": "Lake Jessehaven",
+        "county": "Arizona",
+        "postcode": "97146"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AgB6nHSfAGrOLcTHdo4eGMslTJOe0XeJK.zdDXfcmyViogfdSiCHstwBO481P5CMJ23oRxuhWz%2Btw;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "7226 Esther Field",
+        "addressLine2": "Apt. 584",
+        "city": "Rubenbury",
+        "county": "South Dakota",
+        "postcode": "26233-6754"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "5274 Ernie Islands",
+        "addressLine2": "Suite 256",
+        "city": "Lake Jessehaven",
+        "county": "Arizona",
+        "postcode": "97146"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AgB6nHSfAGrOLcTHdo4eGMslTJOe0XeJK.zdDXfcmyViogfdSiCHstwBO481P5CMJ23oRxuhWz%2Btw;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "7226 Esther Field",
+        "addressLine2": "Apt. 584",
+        "city": "Rubenbury",
+        "county": "South Dakota",
+        "postcode": "26233-6754"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "5274 Ernie Islands",
+        "addressLine2": "Suite 256",
+        "city": "Lake Jessehaven",
+        "county": "Arizona",
+        "postcode": "97146"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

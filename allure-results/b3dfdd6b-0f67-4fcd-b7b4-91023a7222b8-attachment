@@ -1,0 +1,198 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:44 GMT
+Etag: W/"773-qrFIZ6Jgf0DEsvkWfamHBqkvjSY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::6kj46-1765660484465-52ce88d12dc4
+Transfer-Encoding: chunked
+
+{
+    "categories": [
+        {
+            "id": 1,
+            "name": "Consumables",
+            "description": "Single-use utility items as well as payloads and charges for various types of equipment.",
+            "thumbnail": "1",
+            "products": 36
+        },
+        {
+            "id": 2,
+            "name": "Replicas",
+            "description": "Small-scale toy models of popular armaments used during the Corporia Conflagration of war-era Ionia. And if you're wondering why we're selling toy guns: the Galatic Authority revoked our firearms dealers license, so all we can do now is sell toys.",
+            "thumbnail": "2",
+            "products": 26
+        },
+        {
+            "id": 3,
+            "name": "Exoskeletons",
+            "description": "Hardened armour shells designed for strenuous activity and defence applications.",
+            "thumbnail": "3",
+            "products": 16
+        },
+        {
+            "id": 4,
+            "name": "Prototypes",
+            "description": "Supplies and consumables for various applications, including storage, medical and technological.",
+            "thumbnail": "4",
+            "products": 31
+        },
+        {
+            "id": 5,
+            "name": "Cybernetics",
+            "description": "Highly customisable nanocircuitry that can be used to upgrade or tune various types of electronics at small, medium and large scales.",
+            "thumbnail": "5",
+            "products": 13
+        },
+        {
+            "id": 6,
+            "name": "Components",
+            "description": "Assorted electronic and mechanical components for a wide range of applications.",
+            "thumbnail": "6",
+            "products": 13
+        },
+        {
+            "id": 7,
+            "name": "Upgrades",
+            "description": "Patented software and hardware upgrades for armour, assorted ship parts and untested prototypes.",
+            "thumbnail": "7",
+            "products": 16
+        },
+        {
+            "id": 8,
+            "name": "Junk",
+            "description": "Boom's Black Market doesn't just sell high-value merchandise - we also stock a wide variety of mundane junk items. As the old saying goes, one man's rubbish is another man's treasure. You never know what you'll come across in our collection of junk items.",
+            "thumbnail": "8",
+            "products": 47
+        },
+        {
+            "id": 9,
+            "name": "Lost & Found",
+            "description": "Items reported lost, misplaced or stolen and eventually (mysteriously) found their way to the black market. Might be worth taking a look.",
+            "thumbnail": "9",
+            "products": 11
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:44 GMT
+Etag: W/"f8-1MWG8rvKRaCZtZBN7Q+4dVWPcvY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AuG8uAQnYUdzCO1IGKL1dDTut3v8q5TSa.w%2BNX81AekyxG59wSgQ7sfmSsXs%2FqkDcoU4BLuaxrcGY; Path=/; Expires=Mon, 12 Jan 2026 21:14:44 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5vqg9-1765660484464-c20c6993e7c9
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:45 GMT
+Etag: W/"f8-1MWG8rvKRaCZtZBN7Q+4dVWPcvY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AwvyajIgPxiRIUEk-zQPxPKwJqqrpKvt6.VVZdLvgaBLSDnr0qJ%2B9bWjReehWe0uN3K9pTq7UhJhw; Path=/; Expires=Mon, 12 Jan 2026 21:14:45 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d8gjg-1765660484467-083e97cd7de0
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:45 GMT
+Etag: W/"f8-1MWG8rvKRaCZtZBN7Q+4dVWPcvY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AVF9iia63yHOjSpcIJjzgGnIdKqfX7ePj.4F9lXB67v80GPTgQz3lOKC%2BcqyGQu7gzg6xNol2REWo; Path=/; Expires=Mon, 12 Jan 2026 21:14:45 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vjfn6-1765660484466-2dc413a07a42
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:45 GMT
+Etag: W/"f8-1MWG8rvKRaCZtZBN7Q+4dVWPcvY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A2U_IF40S2dxLb11j0Tr7oY_ffJpe_Q24.7LxoExStGkZ0Id5V1iglUsC3%2FMBjWzTNpQHh0CsiLxE; Path=/; Expires=Mon, 12 Jan 2026 21:14:45 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::2kl4n-1765660484477-02b7b88b5140
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

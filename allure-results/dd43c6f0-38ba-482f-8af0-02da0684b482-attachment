@@ -1,0 +1,471 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ADzdKtcegtzLtxQEajQ9F3YG6sKPjGwhg.%2F%2FFCweQMwORAInIQbsKR4cBUVAiWjmuZgJ3oFX%2B1xHQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2096 Jolynn Estate",
+        "addressLine2": "Apt. 536",
+        "city": "Williamsontown",
+        "county": "Michigan",
+        "postcode": "36783-4743"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "897 Leeanna Crossroad",
+        "addressLine2": "Suite 095",
+        "city": "Lake Ednaborough",
+        "county": "New Hampshire",
+        "postcode": "27629"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ADzdKtcegtzLtxQEajQ9F3YG6sKPjGwhg.%2F%2FFCweQMwORAInIQbsKR4cBUVAiWjmuZgJ3oFX%2B1xHQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2096 Jolynn Estate",
+        "addressLine2": "Apt. 536",
+        "city": "Williamsontown",
+        "county": "Michigan",
+        "postcode": "36783-4743"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "897 Leeanna Crossroad",
+        "addressLine2": "Suite 095",
+        "city": "Lake Ednaborough",
+        "county": "New Hampshire",
+        "postcode": "27629"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ADzdKtcegtzLtxQEajQ9F3YG6sKPjGwhg.%2F%2FFCweQMwORAInIQbsKR4cBUVAiWjmuZgJ3oFX%2B1xHQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2096 Jolynn Estate",
+        "addressLine2": "Apt. 536",
+        "city": "Williamsontown",
+        "county": "Michigan",
+        "postcode": "36783-4743"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "897 Leeanna Crossroad",
+        "addressLine2": "Suite 095",
+        "city": "Lake Ednaborough",
+        "county": "New Hampshire",
+        "postcode": "27629"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders/758
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+				orderId=758
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders/758
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+				orderId=758
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders/758
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+				orderId=758
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A1GXiXLpSi-OCfmZptrL2T03DaT-rSh32.oisINBhSu%2BJl%2FrrE5JhsM5a4Azb1dg3pISKr3UX%2F1qE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "37105 Patricia Well",
+        "addressLine2": "Apt. 913",
+        "city": "North Margerybury",
+        "county": "Florida",
+        "postcode": "34043-2658"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "117 Hartmann Ranch",
+        "addressLine2": "Apt. 375",
+        "city": "Patriaberg",
+        "county": "Vermont",
+        "postcode": "72599-0889"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A1GXiXLpSi-OCfmZptrL2T03DaT-rSh32.oisINBhSu%2BJl%2FrrE5JhsM5a4Azb1dg3pISKr3UX%2F1qE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "37105 Patricia Well",
+        "addressLine2": "Apt. 913",
+        "city": "North Margerybury",
+        "county": "Florida",
+        "postcode": "34043-2658"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "117 Hartmann Ranch",
+        "addressLine2": "Apt. 375",
+        "city": "Patriaberg",
+        "county": "Vermont",
+        "postcode": "72599-0889"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A1GXiXLpSi-OCfmZptrL2T03DaT-rSh32.oisINBhSu%2BJl%2FrrE5JhsM5a4Azb1dg3pISKr3UX%2F1qE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "37105 Patricia Well",
+        "addressLine2": "Apt. 913",
+        "city": "North Margerybury",
+        "county": "Florida",
+        "postcode": "34043-2658"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "117 Hartmann Ranch",
+        "addressLine2": "Apt. 375",
+        "city": "Patriaberg",
+        "county": "Vermont",
+        "postcode": "72599-0889"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Askshm78OWzcR-UoMqtCVTeDLs5VK--hS.5RS4bOccwTfawIicbXo82kL193KrGig5NA%2B%2BbahIjrg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "305 Antonia Crossing",
+        "addressLine2": "Suite 694",
+        "city": "Jessimouth",
+        "county": "Massachusetts",
+        "postcode": "56412-4286"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "5475 Pouros Lock",
+        "addressLine2": "Suite 542",
+        "city": "Port Jay",
+        "county": "Maryland",
+        "postcode": "58615-3412"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Askshm78OWzcR-UoMqtCVTeDLs5VK--hS.5RS4bOccwTfawIicbXo82kL193KrGig5NA%2B%2BbahIjrg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "305 Antonia Crossing",
+        "addressLine2": "Suite 694",
+        "city": "Jessimouth",
+        "county": "Massachusetts",
+        "postcode": "56412-4286"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "5475 Pouros Lock",
+        "addressLine2": "Suite 542",
+        "city": "Port Jay",
+        "county": "Maryland",
+        "postcode": "58615-3412"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Askshm78OWzcR-UoMqtCVTeDLs5VK--hS.5RS4bOccwTfawIicbXo82kL193KrGig5NA%2B%2BbahIjrg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "305 Antonia Crossing",
+        "addressLine2": "Suite 694",
+        "city": "Jessimouth",
+        "county": "Massachusetts",
+        "postcode": "56412-4286"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "5475 Pouros Lock",
+        "addressLine2": "Suite 542",
+        "city": "Port Jay",
+        "county": "Maryland",
+        "postcode": "58615-3412"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

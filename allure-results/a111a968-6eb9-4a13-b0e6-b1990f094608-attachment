@@ -1,0 +1,90 @@
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:05 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ABgaNDlq5GNcpzrMyuGm1eUhjqV81AF1x.1Ab%2BWAONS%2FX%2BtW0NF8qr2nOCI24uyKIkP8VhO2zg6VU; Path=/; Expires=Mon, 12 Jan 2026 21:26:05 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::rhqzk-1765661165462-9ead4a9ab74b
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:05 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Awrg2sIzM_2nCrL_sRVY5w4ZV_aGQSq0W.jMlyLDCiWA0Pf8RUqz3FYzBZqEmX6MjgMkoIAlIM69g; Path=/; Expires=Mon, 12 Jan 2026 21:26:05 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::t6zvd-1765661165484-e99cf1d721b0
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:05 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Abo491sIo0v70Bh40FUZ8oHXAY42JrnGu.vJGOtUr0T9CDH0jBdyqlO5k28tfiYiDiTg5WYzYCcsA; Path=/; Expires=Mon, 12 Jan 2026 21:26:05 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nm4pv-1765661165781-872c40785dd1
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 367
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:06 GMT
+Etag: W/"16f-0KCmNrYrBu/JaJSF/xRBwuwM4T0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::jphjz-1765661165853-f48e36b9ee1b
+
+{
+    "id": 3,
+    "name": "CX-28 peripheral connector (mark IV)",
+    "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "G & B Supplies",
+    "thumbnail": "29.png",
+    "averageRating": "3.7",
+    "totalRatings": 6,
+    "numOfTimesOrdered": 6
+}

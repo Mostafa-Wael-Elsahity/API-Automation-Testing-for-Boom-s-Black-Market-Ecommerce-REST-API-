@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/338/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;990 Mauricio Corners&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 880&quot;,
+        &quot;city&quot;: &quot;Wiegandmouth&quot;,
+        &quot;county&quot;: &quot;Idaho&quot;,
+        &quot;postcode&quot;: &quot;95460&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;320 Mertz Court&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 150&quot;,
+        &quot;city&quot;: &quot;Emmerichstad&quot;,
+        &quot;county&quot;: &quot;Montana&quot;,
+        &quot;postcode&quot;: &quot;31545-0801&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 12,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AY2SG81jcugdVduITyE1JJG-1pmzzZGeA.y3rPmP95gT8LzfIVNEGE8QPibl83ofFws4NpUocmsBY</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/338/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AY2SG81jcugdVduITyE1JJG-1pmzzZGeA.y3rPmP95gT8LzfIVNEGE8QPibl83ofFws4NpUocmsBY&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;990 Mauricio Corners&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 880&quot;,
+        &quot;city&quot;: &quot;Wiegandmouth&quot;,
+        &quot;county&quot;: &quot;Idaho&quot;,
+        &quot;postcode&quot;: &quot;95460&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;320 Mertz Court&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 150&quot;,
+        &quot;city&quot;: &quot;Emmerichstad&quot;,
+        &quot;county&quot;: &quot;Montana&quot;,
+        &quot;postcode&quot;: &quot;31545-0801&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 12,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

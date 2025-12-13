@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/389/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;2151 Murphy Trace&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 018&quot;,
+        &quot;city&quot;: &quot;North Issac&quot;,
+        &quot;county&quot;: &quot;Minnesota&quot;,
+        &quot;postcode&quot;: &quot;12187-2576&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;4914 Steuber Summit&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 638&quot;,
+        &quot;city&quot;: &quot;Boganville&quot;,
+        &quot;county&quot;: &quot;Idaho&quot;,
+        &quot;postcode&quot;: &quot;20803&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AUqwbuE89wlPXf75ibNJscZt78SI9qbg8.4C8IjkP7odvLnPF6cwtRxi2rh6s6IDhCm4OcWHAmOfM</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/389/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AUqwbuE89wlPXf75ibNJscZt78SI9qbg8.4C8IjkP7odvLnPF6cwtRxi2rh6s6IDhCm4OcWHAmOfM&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;2151 Murphy Trace&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 018&quot;,
+        &quot;city&quot;: &quot;North Issac&quot;,
+        &quot;county&quot;: &quot;Minnesota&quot;,
+        &quot;postcode&quot;: &quot;12187-2576&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;4914 Steuber Summit&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 638&quot;,
+        &quot;city&quot;: &quot;Boganville&quot;,
+        &quot;county&quot;: &quot;Idaho&quot;,
+        &quot;postcode&quot;: &quot;20803&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

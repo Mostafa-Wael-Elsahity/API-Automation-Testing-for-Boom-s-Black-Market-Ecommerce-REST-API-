@@ -1,0 +1,390 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 746
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:35 GMT
+Etag: W/"2ea-AfZom1AQ+jGWy1yp8G7K/bukzcE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::zjl2t-1765661075103-52d0c309b54e
+
+{
+    "newAddress": {
+        "id": 1362,
+        "addressLine1": "6807 Hugh Drives",
+        "addressLine2": "Apt. 887",
+        "city": "North Latonia",
+        "county": "Kansas",
+        "postcode": "48058"
+    },
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "password": "$2b$10$luGVWasY1A6.aenAtvqk7..cuvKR9ls4uQqPvqLCvsvK089YtfdfS",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": 1362,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1361,
+            "addressLine1": "589 Lorenzo Club",
+            "addressLine2": "Apt. 888",
+            "city": "Jolandaborough",
+            "county": "North Dakota",
+            "postcode": "98137"
+        },
+        "shippingAddress": {
+            "id": 1362,
+            "addressLine1": "6807 Hugh Drives",
+            "addressLine2": "Apt. 887",
+            "city": "North Latonia",
+            "county": "Kansas",
+            "postcode": "48058"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 746
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:35 GMT
+Etag: W/"2ea-AfZom1AQ+jGWy1yp8G7K/bukzcE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::zjl2t-1765661075103-52d0c309b54e
+
+{
+    "newAddress": {
+        "id": 1362,
+        "addressLine1": "6807 Hugh Drives",
+        "addressLine2": "Apt. 887",
+        "city": "North Latonia",
+        "county": "Kansas",
+        "postcode": "48058"
+    },
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "password": "$2b$10$luGVWasY1A6.aenAtvqk7..cuvKR9ls4uQqPvqLCvsvK089YtfdfS",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": 1362,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1361,
+            "addressLine1": "589 Lorenzo Club",
+            "addressLine2": "Apt. 888",
+            "city": "Jolandaborough",
+            "county": "North Dakota",
+            "postcode": "98137"
+        },
+        "shippingAddress": {
+            "id": 1362,
+            "addressLine1": "6807 Hugh Drives",
+            "addressLine2": "Apt. 887",
+            "city": "North Latonia",
+            "county": "Kansas",
+            "postcode": "48058"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 746
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:35 GMT
+Etag: W/"2ea-AfZom1AQ+jGWy1yp8G7K/bukzcE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::zjl2t-1765661075103-52d0c309b54e
+
+{
+    "newAddress": {
+        "id": 1362,
+        "addressLine1": "6807 Hugh Drives",
+        "addressLine2": "Apt. 887",
+        "city": "North Latonia",
+        "county": "Kansas",
+        "postcode": "48058"
+    },
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "password": "$2b$10$luGVWasY1A6.aenAtvqk7..cuvKR9ls4uQqPvqLCvsvK089YtfdfS",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": 1362,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1361,
+            "addressLine1": "589 Lorenzo Club",
+            "addressLine2": "Apt. 888",
+            "city": "Jolandaborough",
+            "county": "North Dakota",
+            "postcode": "98137"
+        },
+        "shippingAddress": {
+            "id": 1362,
+            "addressLine1": "6807 Hugh Drives",
+            "addressLine2": "Apt. 887",
+            "city": "North Latonia",
+            "county": "Kansas",
+            "postcode": "48058"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:35 GMT
+Etag: W/"f5-mNvZ/ivaJn2MfsMDaDbSxHQ7xYw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AMRlMwCL-bhsk7Tpjr6kBqypU97qjN0GH.zEofpxPRuUYTsqg8%2BGaaABaTwUrO1nGk1O3DgaUlRBc; Path=/; Expires=Mon, 12 Jan 2026 21:24:35 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jphjz-1765661075474-b36a856439b1
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:35 GMT
+Etag: W/"f5-mNvZ/ivaJn2MfsMDaDbSxHQ7xYw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AMRlMwCL-bhsk7Tpjr6kBqypU97qjN0GH.zEofpxPRuUYTsqg8%2BGaaABaTwUrO1nGk1O3DgaUlRBc; Path=/; Expires=Mon, 12 Jan 2026 21:24:35 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jphjz-1765661075474-b36a856439b1
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:35 GMT
+Etag: W/"f5-mNvZ/ivaJn2MfsMDaDbSxHQ7xYw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AMRlMwCL-bhsk7Tpjr6kBqypU97qjN0GH.zEofpxPRuUYTsqg8%2BGaaABaTwUrO1nGk1O3DgaUlRBc; Path=/; Expires=Mon, 12 Jan 2026 21:24:35 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jphjz-1765661075474-b36a856439b1
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:35 GMT
+Etag: W/"f5-mNvZ/ivaJn2MfsMDaDbSxHQ7xYw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Af2M7VDcZZGI2TtN0LTtNffeG5VoOCY-L.zs1C8H5osfUmb0cjpXDfGmQx8lx10EYPFjgjEFmr0Tk; Path=/; Expires=Mon, 12 Jan 2026 21:24:35 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dbbkn-1765661075483-96e761211ca2
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:35 GMT
+Etag: W/"f5-mNvZ/ivaJn2MfsMDaDbSxHQ7xYw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Af2M7VDcZZGI2TtN0LTtNffeG5VoOCY-L.zs1C8H5osfUmb0cjpXDfGmQx8lx10EYPFjgjEFmr0Tk; Path=/; Expires=Mon, 12 Jan 2026 21:24:35 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dbbkn-1765661075483-96e761211ca2
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:35 GMT
+Etag: W/"f5-mNvZ/ivaJn2MfsMDaDbSxHQ7xYw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Af2M7VDcZZGI2TtN0LTtNffeG5VoOCY-L.zs1C8H5osfUmb0cjpXDfGmQx8lx10EYPFjgjEFmr0Tk; Path=/; Expires=Mon, 12 Jan 2026 21:24:35 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dbbkn-1765661075483-96e761211ca2
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:36 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::zzc9v-1765661076271-09f5afb16a1b
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:36 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::zzc9v-1765661076271-09f5afb16a1b
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:36 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::zzc9v-1765661076271-09f5afb16a1b
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

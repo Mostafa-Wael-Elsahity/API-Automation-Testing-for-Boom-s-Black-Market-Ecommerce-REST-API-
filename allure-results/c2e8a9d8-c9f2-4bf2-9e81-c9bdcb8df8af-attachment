@@ -1,0 +1,58 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/355/addresses/1237?identity=billingAddressId
+Proxy:			<none>
+Request params:	<none>
+Query params:	identity=billingAddressId
+Form params:	<none>
+Path params:	customerId=355
+				addressId=1237
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Au_yrgSc34Hk5-_dkp3J-HgHsJr3egvmd.dI9%2FBmJERPOOdFQMmzLTqrJwtcst1B86Hfy9c8dfD0E;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:19 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/355/addresses/1238?identity=shippingAddressId
+Proxy:			<none>
+Request params:	<none>
+Query params:	identity=shippingAddressId
+Form params:	<none>
+Path params:	customerId=355
+				addressId=1238
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3As4K4prRwUpgfYx9ZQR_ddC5zdUvPxEw0.jA6vCPMdA9qHmZJm32TFdnqrOC6louc%2F8HexbnWljlo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:19 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>

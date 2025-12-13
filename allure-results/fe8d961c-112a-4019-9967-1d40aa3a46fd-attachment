@@ -1,0 +1,24 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 82
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:33 GMT
+Etag: W/"52-psrUUQdYmbzfvYBv1YXoi7sdj5A"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::j6ltj-1765659453598-0498b987b617
+
+{
+    "cart": {
+        "id": 301,
+        "name": "Dr. Chin Dietrich",
+        "username": "alexnes",
+        "cartItems": [
+            
+        ]
+    }
+}

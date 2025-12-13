@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/312/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;734 Thiel Extension&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 411&quot;,
+        &quot;city&quot;: &quot;North Taneshatown&quot;,
+        &quot;county&quot;: &quot;Illinois&quot;,
+        &quot;postcode&quot;: &quot;94299-7956&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;36382 Daugherty Mountains&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 885&quot;,
+        &quot;city&quot;: &quot;Lucianoburgh&quot;,
+        &quot;county&quot;: &quot;Minnesota&quot;,
+        &quot;postcode&quot;: &quot;44225&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AKgO_7wrGLHBsnKjy3-vPqb0ttXSE9rD7.W2LDy6kwBRKS19SFCecXueuHcC0ZO2JOao8NdMI7x%2Fk</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/312/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AKgO_7wrGLHBsnKjy3-vPqb0ttXSE9rD7.W2LDy6kwBRKS19SFCecXueuHcC0ZO2JOao8NdMI7x%2Fk&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;734 Thiel Extension&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 411&quot;,
+        &quot;city&quot;: &quot;North Taneshatown&quot;,
+        &quot;county&quot;: &quot;Illinois&quot;,
+        &quot;postcode&quot;: &quot;94299-7956&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;36382 Daugherty Mountains&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 885&quot;,
+        &quot;city&quot;: &quot;Lucianoburgh&quot;,
+        &quot;county&quot;: &quot;Minnesota&quot;,
+        &quot;postcode&quot;: &quot;44225&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

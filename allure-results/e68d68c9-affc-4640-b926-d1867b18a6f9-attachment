@@ -1,0 +1,225 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 884
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:11 GMT
+Etag: W/"374-uiStZrk3J8IKrz0XyVvJBlLlXNk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xp7tj-1765661230116-60d280077363
+
+{
+    "id": 938,
+    "customerId": 389,
+    "billingAddressId": 1522,
+    "shippingAddressId": 1523,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:27:10.677Z",
+    "billingAddress": {
+        "id": 1522,
+        "addressLine1": "61100 Fabian Wall",
+        "addressLine2": "Apt. 643",
+        "city": "Lake Mana",
+        "county": "North Dakota",
+        "postcode": "35705"
+    },
+    "shippingAddress": {
+        "id": 1523,
+        "addressLine1": "72603 Jerde Village",
+        "addressLine2": "Apt. 240",
+        "city": "Bogisichburgh",
+        "county": "Nevada",
+        "postcode": "58956-3698"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 94,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 884
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:11 GMT
+Etag: W/"374-uiStZrk3J8IKrz0XyVvJBlLlXNk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xp7tj-1765661230116-60d280077363
+
+{
+    "id": 938,
+    "customerId": 389,
+    "billingAddressId": 1522,
+    "shippingAddressId": 1523,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:27:10.677Z",
+    "billingAddress": {
+        "id": 1522,
+        "addressLine1": "61100 Fabian Wall",
+        "addressLine2": "Apt. 643",
+        "city": "Lake Mana",
+        "county": "North Dakota",
+        "postcode": "35705"
+    },
+    "shippingAddress": {
+        "id": 1523,
+        "addressLine1": "72603 Jerde Village",
+        "addressLine2": "Apt. 240",
+        "city": "Bogisichburgh",
+        "county": "Nevada",
+        "postcode": "58956-3698"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 94,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 884
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:11 GMT
+Etag: W/"374-uiStZrk3J8IKrz0XyVvJBlLlXNk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xp7tj-1765661230116-60d280077363
+
+{
+    "id": 938,
+    "customerId": 389,
+    "billingAddressId": 1522,
+    "shippingAddressId": 1523,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:27:10.677Z",
+    "billingAddress": {
+        "id": 1522,
+        "addressLine1": "61100 Fabian Wall",
+        "addressLine2": "Apt. 643",
+        "city": "Lake Mana",
+        "county": "North Dakota",
+        "postcode": "35705"
+    },
+    "shippingAddress": {
+        "id": 1523,
+        "addressLine1": "72603 Jerde Village",
+        "addressLine2": "Apt. 240",
+        "city": "Bogisichburgh",
+        "county": "Nevada",
+        "postcode": "58956-3698"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 94,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:11 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lqc66-1765661231607-2781637598be
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:11 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lqc66-1765661231607-2781637598be
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:11 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lqc66-1765661231607-2781637598be
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}

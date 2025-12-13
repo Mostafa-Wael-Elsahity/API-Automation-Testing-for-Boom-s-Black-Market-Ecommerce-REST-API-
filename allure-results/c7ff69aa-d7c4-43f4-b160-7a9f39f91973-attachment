@@ -1,0 +1,52 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 810
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:19:02 GMT
+Etag: W/"32a-RgMcWsx40BlznCMALbg17cv7fx0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::h6b48-1765660741549-cb2c2b664442
+
+{
+    "newAddress": {
+        "id": 1233,
+        "addressLine1": "8041 Kuhlman Summit",
+        "addressLine2": "Suite 067",
+        "city": "South Ashantitown",
+        "county": "South Carolina",
+        "postcode": "48945-1141"
+    },
+    "customer": {
+        "id": 351,
+        "name": "Mrs. Alec Bailey",
+        "username": "buck.conroy",
+        "password": "$2b$10$NqkJkgLJ/sTOcwgvrcqQ8.00Y11RAmZFYVV7G3X3tz3lccBTjiXXm",
+        "email": "fanny.bartoletti@hotmail.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": "735-986-2964",
+        "billingAddressId": 1233,
+        "shippingAddressId": 1230,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1233,
+            "addressLine1": "8041 Kuhlman Summit",
+            "addressLine2": "Suite 067",
+            "city": "South Ashantitown",
+            "county": "South Carolina",
+            "postcode": "48945-1141"
+        },
+        "shippingAddress": {
+            "id": 1230,
+            "addressLine1": "8814 Willms Squares",
+            "addressLine2": "Suite 922",
+            "city": "New Carisamouth",
+            "county": "Nebraska",
+            "postcode": "80833-7897"
+        }
+    }
+}

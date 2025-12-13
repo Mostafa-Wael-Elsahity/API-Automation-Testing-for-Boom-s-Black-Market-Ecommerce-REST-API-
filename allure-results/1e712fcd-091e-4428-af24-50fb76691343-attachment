@@ -1,0 +1,674 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 792
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:31 GMT
+Etag: W/"318-kfpxyqzYN3cwa49C3lJLB1rQ3qM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::94t9k-1765661311001-b851e1025734
+
+{
+    "newAddress": {
+        "id": 1535,
+        "addressLine1": "4290 Carmelo Tunnel",
+        "addressLine2": "Suite 701",
+        "city": "North Jenevastad",
+        "county": "Maine",
+        "postcode": "16639-4255"
+    },
+    "customer": {
+        "id": 392,
+        "name": "Dorian Reichert",
+        "username": "merrill.mcglynn",
+        "password": "$2b$10$BRhHWEkPpzFPh4EYlzFTs.5QLkMMZShA6/9sE9khDGwFd2Ul8WJyW",
+        "email": "kourtney.graham@hotmail.com",
+        "joinDate": "2025-12-13T21:28:28.234Z",
+        "phone": "932-575-0825 x8581",
+        "billingAddressId": 1532,
+        "shippingAddressId": 1535,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1532,
+            "addressLine1": "4366 Rosaline Flat",
+            "addressLine2": "Apt. 706",
+            "city": "North Palmer",
+            "county": "Georgia",
+            "postcode": "27457-4622"
+        },
+        "shippingAddress": {
+            "id": 1535,
+            "addressLine1": "4290 Carmelo Tunnel",
+            "addressLine2": "Suite 701",
+            "city": "North Jenevastad",
+            "county": "Maine",
+            "postcode": "16639-4255"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 792
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:31 GMT
+Etag: W/"318-kfpxyqzYN3cwa49C3lJLB1rQ3qM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::94t9k-1765661311001-b851e1025734
+
+{
+    "newAddress": {
+        "id": 1535,
+        "addressLine1": "4290 Carmelo Tunnel",
+        "addressLine2": "Suite 701",
+        "city": "North Jenevastad",
+        "county": "Maine",
+        "postcode": "16639-4255"
+    },
+    "customer": {
+        "id": 392,
+        "name": "Dorian Reichert",
+        "username": "merrill.mcglynn",
+        "password": "$2b$10$BRhHWEkPpzFPh4EYlzFTs.5QLkMMZShA6/9sE9khDGwFd2Ul8WJyW",
+        "email": "kourtney.graham@hotmail.com",
+        "joinDate": "2025-12-13T21:28:28.234Z",
+        "phone": "932-575-0825 x8581",
+        "billingAddressId": 1532,
+        "shippingAddressId": 1535,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1532,
+            "addressLine1": "4366 Rosaline Flat",
+            "addressLine2": "Apt. 706",
+            "city": "North Palmer",
+            "county": "Georgia",
+            "postcode": "27457-4622"
+        },
+        "shippingAddress": {
+            "id": 1535,
+            "addressLine1": "4290 Carmelo Tunnel",
+            "addressLine2": "Suite 701",
+            "city": "North Jenevastad",
+            "county": "Maine",
+            "postcode": "16639-4255"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 890
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:31 GMT
+Etag: W/"37a-+atedRnhVxtkc4bYsd7i7BSrLeI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nd6fz-1765661310661-4fe83ebf4280
+
+{
+    "id": 942,
+    "customerId": 392,
+    "billingAddressId": 1533,
+    "shippingAddressId": 1534,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:28:31.227Z",
+    "billingAddress": {
+        "id": 1533,
+        "addressLine1": "43160 Murray Island",
+        "addressLine2": "Apt. 878",
+        "city": "Lake Erasmo",
+        "county": "Nebraska",
+        "postcode": "80019-6522"
+    },
+    "shippingAddress": {
+        "id": 1534,
+        "addressLine1": "13196 Johnie Passage",
+        "addressLine2": "Apt. 659",
+        "city": "South Charles",
+        "county": "Mississippi",
+        "postcode": "50857"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 91,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 890
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:31 GMT
+Etag: W/"37a-+atedRnhVxtkc4bYsd7i7BSrLeI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nd6fz-1765661310661-4fe83ebf4280
+
+{
+    "id": 942,
+    "customerId": 392,
+    "billingAddressId": 1533,
+    "shippingAddressId": 1534,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:28:31.227Z",
+    "billingAddress": {
+        "id": 1533,
+        "addressLine1": "43160 Murray Island",
+        "addressLine2": "Apt. 878",
+        "city": "Lake Erasmo",
+        "county": "Nebraska",
+        "postcode": "80019-6522"
+    },
+    "shippingAddress": {
+        "id": 1534,
+        "addressLine1": "13196 Johnie Passage",
+        "addressLine2": "Apt. 659",
+        "city": "South Charles",
+        "county": "Mississippi",
+        "postcode": "50857"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 91,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 246
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:31 GMT
+Etag: W/"f6-Uk040+D4GqGCQfwbgdyMoZC0MyM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AvCUyoibHNhIDbOFy4TwfkYhC3fWUuf4-.DbJkZwYZBn7TPAJMVfcpRA7X7DP5ryNPqgxMVo8sMRQ; Path=/; Expires=Mon, 12 Jan 2026 21:28:31 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6whwx-1765661311173-13f169e0ccf9
+
+{
+    "customer": {
+        "id": 393,
+        "name": "Dr. Stan Wintheiser",
+        "username": "alexnes",
+        "email": "ross.reichel@hotmail.com",
+        "joinDate": "2025-12-13T21:28:31.394Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 246
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:31 GMT
+Etag: W/"f6-Uk040+D4GqGCQfwbgdyMoZC0MyM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AvCUyoibHNhIDbOFy4TwfkYhC3fWUuf4-.DbJkZwYZBn7TPAJMVfcpRA7X7DP5ryNPqgxMVo8sMRQ; Path=/; Expires=Mon, 12 Jan 2026 21:28:31 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6whwx-1765661311173-13f169e0ccf9
+
+{
+    "customer": {
+        "id": 393,
+        "name": "Dr. Stan Wintheiser",
+        "username": "alexnes",
+        "email": "ross.reichel@hotmail.com",
+        "joinDate": "2025-12-13T21:28:31.394Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 899
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:32 GMT
+Etag: W/"383-sfwkJzPZGc2SuXMllpUdDNY2VyA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::h7p6z-1765661311150-82df54c67888
+
+{
+    "id": 943,
+    "customerId": 392,
+    "billingAddressId": 1536,
+    "shippingAddressId": 1537,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:28:31.716Z",
+    "billingAddress": {
+        "id": 1536,
+        "addressLine1": "19605 Huel Port",
+        "addressLine2": "Apt. 865",
+        "city": "McDermottton",
+        "county": "Connecticut",
+        "postcode": "48005-5472"
+    },
+    "shippingAddress": {
+        "id": 1537,
+        "addressLine1": "08967 Brock Manor",
+        "addressLine2": "Apt. 937",
+        "city": "Pfannerstillshire",
+        "county": "South Carolina",
+        "postcode": "04874-1974"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 90,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 899
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:32 GMT
+Etag: W/"383-sfwkJzPZGc2SuXMllpUdDNY2VyA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::h7p6z-1765661311150-82df54c67888
+
+{
+    "id": 943,
+    "customerId": 392,
+    "billingAddressId": 1536,
+    "shippingAddressId": 1537,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:28:31.716Z",
+    "billingAddress": {
+        "id": 1536,
+        "addressLine1": "19605 Huel Port",
+        "addressLine2": "Apt. 865",
+        "city": "McDermottton",
+        "county": "Connecticut",
+        "postcode": "48005-5472"
+    },
+    "shippingAddress": {
+        "id": 1537,
+        "addressLine1": "08967 Brock Manor",
+        "addressLine2": "Apt. 937",
+        "city": "Pfannerstillshire",
+        "county": "South Carolina",
+        "postcode": "04874-1974"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 90,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 246
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:32 GMT
+Etag: W/"f6-Uk040+D4GqGCQfwbgdyMoZC0MyM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AlCzwubTYT3PKfvqybjB0MFcJKexC1oO8.vrFo%2FexXNDFyUrm%2Fmqv%2BGPArsDaVNybwrmtLoq67z5E; Path=/; Expires=Mon, 12 Jan 2026 21:28:32 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::c4brw-1765661311925-56c155f2467f
+
+{
+    "customer": {
+        "id": 393,
+        "name": "Dr. Stan Wintheiser",
+        "username": "alexnes",
+        "email": "ross.reichel@hotmail.com",
+        "joinDate": "2025-12-13T21:28:31.394Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 246
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:32 GMT
+Etag: W/"f6-Uk040+D4GqGCQfwbgdyMoZC0MyM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AlCzwubTYT3PKfvqybjB0MFcJKexC1oO8.vrFo%2FexXNDFyUrm%2Fmqv%2BGPArsDaVNybwrmtLoq67z5E; Path=/; Expires=Mon, 12 Jan 2026 21:28:32 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::c4brw-1765661311925-56c155f2467f
+
+{
+    "customer": {
+        "id": 393,
+        "name": "Dr. Stan Wintheiser",
+        "username": "alexnes",
+        "email": "ross.reichel@hotmail.com",
+        "joinDate": "2025-12-13T21:28:31.394Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:32 GMT
+Etag: W/"610-lWgXe8Ztz56QBKNeSp4P10X1l/g"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::6whwx-1765661312135-c6c0d7d978de
+Transfer-Encoding: chunked
+
+{
+    "id": 392,
+    "name": "Dorian Reichert",
+    "username": "merrill.mcglynn",
+    "orders": [
+        {
+            "id": 943,
+            "customerId": 392,
+            "billingAddressId": 1536,
+            "shippingAddressId": 1537,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:28:31.716Z",
+            "shippingAddress": {
+                "id": 1537,
+                "addressLine1": "08967 Brock Manor",
+                "addressLine2": "Apt. 937",
+                "city": "Pfannerstillshire",
+                "county": "South Carolina",
+                "postcode": "04874-1974"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 90,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 942,
+            "customerId": 392,
+            "billingAddressId": 1533,
+            "shippingAddressId": 1534,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:28:31.227Z",
+            "shippingAddress": {
+                "id": 1534,
+                "addressLine1": "13196 Johnie Passage",
+                "addressLine2": "Apt. 659",
+                "city": "South Charles",
+                "county": "Mississippi",
+                "postcode": "50857"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 90,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:32 GMT
+Etag: W/"610-lWgXe8Ztz56QBKNeSp4P10X1l/g"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::6whwx-1765661312135-c6c0d7d978de
+Transfer-Encoding: chunked
+
+{
+    "id": 392,
+    "name": "Dorian Reichert",
+    "username": "merrill.mcglynn",
+    "orders": [
+        {
+            "id": 943,
+            "customerId": 392,
+            "billingAddressId": 1536,
+            "shippingAddressId": 1537,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:28:31.716Z",
+            "shippingAddress": {
+                "id": 1537,
+                "addressLine1": "08967 Brock Manor",
+                "addressLine2": "Apt. 937",
+                "city": "Pfannerstillshire",
+                "county": "South Carolina",
+                "postcode": "04874-1974"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 90,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 942,
+            "customerId": 392,
+            "billingAddressId": 1533,
+            "shippingAddressId": 1534,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:28:31.227Z",
+            "shippingAddress": {
+                "id": 1534,
+                "addressLine1": "13196 Johnie Passage",
+                "addressLine2": "Apt. 659",
+                "city": "South Charles",
+                "county": "Mississippi",
+                "postcode": "50857"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 90,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 246
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:32 GMT
+Etag: W/"f6-Uk040+D4GqGCQfwbgdyMoZC0MyM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AeaGGChW_wiA4-BgkEP2F304qkqxtuhkc.eO21pnGaFaVTC8tvXxkj3Ls7QhXets%2F15uo5rVWsm4M; Path=/; Expires=Mon, 12 Jan 2026 21:28:32 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765661312166-6342e1f30fb9
+
+{
+    "customer": {
+        "id": 393,
+        "name": "Dr. Stan Wintheiser",
+        "username": "alexnes",
+        "email": "ross.reichel@hotmail.com",
+        "joinDate": "2025-12-13T21:28:31.394Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 246
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:32 GMT
+Etag: W/"f6-Uk040+D4GqGCQfwbgdyMoZC0MyM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AeaGGChW_wiA4-BgkEP2F304qkqxtuhkc.eO21pnGaFaVTC8tvXxkj3Ls7QhXets%2F15uo5rVWsm4M; Path=/; Expires=Mon, 12 Jan 2026 21:28:32 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765661312166-6342e1f30fb9
+
+{
+    "customer": {
+        "id": 393,
+        "name": "Dr. Stan Wintheiser",
+        "username": "alexnes",
+        "email": "ross.reichel@hotmail.com",
+        "joinDate": "2025-12-13T21:28:31.394Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

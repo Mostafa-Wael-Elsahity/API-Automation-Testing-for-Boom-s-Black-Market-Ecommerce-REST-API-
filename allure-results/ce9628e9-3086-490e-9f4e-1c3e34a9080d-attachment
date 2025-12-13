@@ -1,0 +1,104 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 765
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:15 GMT
+Etag: W/"2fd-ukcDv4sHbDRE/Ml+BMXpsdAzIuU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5dlnh-1765661174530-52f5815e528f
+
+{
+    "newAddress": {
+        "id": 1428,
+        "addressLine1": "471 Erma Circles",
+        "addressLine2": "Apt. 927",
+        "city": "Dickinsonbury",
+        "county": "Wisconsin",
+        "postcode": "52872"
+    },
+    "customer": {
+        "id": 381,
+        "name": "Jenni Wuckert",
+        "username": "jacklyn.grimes",
+        "password": "$2b$10$UkcOCNYgakMMQYhtRQpOde2C2HXyZDfMTqe4W87SfR4CUbkE3agrS",
+        "email": "felicidad.kreiger@gmail.com",
+        "joinDate": "2025-12-13T21:26:05.797Z",
+        "phone": "1-179-185-3519",
+        "billingAddressId": 1428,
+        "shippingAddressId": 1425,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1428,
+            "addressLine1": "471 Erma Circles",
+            "addressLine2": "Apt. 927",
+            "city": "Dickinsonbury",
+            "county": "Wisconsin",
+            "postcode": "52872"
+        },
+        "shippingAddress": {
+            "id": 1425,
+            "addressLine1": "30669 Dickens Mills",
+            "addressLine2": "Suite 381",
+            "city": "Lazarotown",
+            "county": "Arkansas",
+            "postcode": "00651"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 765
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:15 GMT
+Etag: W/"2fd-ukcDv4sHbDRE/Ml+BMXpsdAzIuU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5dlnh-1765661174530-52f5815e528f
+
+{
+    "newAddress": {
+        "id": 1428,
+        "addressLine1": "471 Erma Circles",
+        "addressLine2": "Apt. 927",
+        "city": "Dickinsonbury",
+        "county": "Wisconsin",
+        "postcode": "52872"
+    },
+    "customer": {
+        "id": 381,
+        "name": "Jenni Wuckert",
+        "username": "jacklyn.grimes",
+        "password": "$2b$10$UkcOCNYgakMMQYhtRQpOde2C2HXyZDfMTqe4W87SfR4CUbkE3agrS",
+        "email": "felicidad.kreiger@gmail.com",
+        "joinDate": "2025-12-13T21:26:05.797Z",
+        "phone": "1-179-185-3519",
+        "billingAddressId": 1428,
+        "shippingAddressId": 1425,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1428,
+            "addressLine1": "471 Erma Circles",
+            "addressLine2": "Apt. 927",
+            "city": "Dickinsonbury",
+            "county": "Wisconsin",
+            "postcode": "52872"
+        },
+        "shippingAddress": {
+            "id": 1425,
+            "addressLine1": "30669 Dickens Mills",
+            "addressLine2": "Suite 381",
+            "city": "Lazarotown",
+            "county": "Arkansas",
+            "postcode": "00651"
+        }
+    }
+}

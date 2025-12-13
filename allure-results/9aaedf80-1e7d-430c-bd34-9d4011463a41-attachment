@@ -1,0 +1,146 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A9E_MjuSvNTcCTL7kFUUlqMqP2tKXPNC6.JxGD0nyMDsm4MFAaa9fNJdswxRAoCYmznQYXupDa444;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 304,
+    "productId": 6,
+    "orderId": 687,
+    "title": "Eum ut quisquam eius.",
+    "body": "Ducimus laudantium libero repellat. Autem qui commodi molestiae voluptate incidunt temporibus. Laboriosam ea et excepturi aut quam. Laboriosam est repudiandae repudiandae cum enim rerum quis. Est velit qui repudiandae dolorem at consequatur nulla.",
+    "recommend": false,
+    "rating": 1,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A9E_MjuSvNTcCTL7kFUUlqMqP2tKXPNC6.JxGD0nyMDsm4MFAaa9fNJdswxRAoCYmznQYXupDa444;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 304,
+    "productId": 6,
+    "orderId": 687,
+    "title": "Eum ut quisquam eius.",
+    "body": "Ducimus laudantium libero repellat. Autem qui commodi molestiae voluptate incidunt temporibus. Laboriosam ea et excepturi aut quam. Laboriosam est repudiandae repudiandae cum enim rerum quis. Est velit qui repudiandae dolorem at consequatur nulla.",
+    "recommend": false,
+    "rating": 1,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/305
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=305
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A23yoCDf774fdYRSpTI1MqW1EjU02O3cd.ymnp2NGlTGMC67CUe%2FeymcTjVMKWTcfFvO4tiPgsW1w;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/305
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=305
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A23yoCDf774fdYRSpTI1MqW1EjU02O3cd.ymnp2NGlTGMC67CUe%2FeymcTjVMKWTcfFvO4tiPgsW1w;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

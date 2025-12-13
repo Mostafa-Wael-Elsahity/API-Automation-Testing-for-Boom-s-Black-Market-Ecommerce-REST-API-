@@ -1,0 +1,104 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:30 GMT
+Etag: W/"f1-diikoq1UNlx1XULcACwbqqSLD3o"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AN_A-__abSQEtyXGZNDXas28pBHr2EDlp.2TbwAU6vuqbVchEBKmzg1ZSR3HglBHIlyhdj1tUF9cA; Path=/; Expires=Mon, 12 Jan 2026 21:11:30 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lc2c5-1765660290468-e9a474c16a05
+
+{
+    "customer": {
+        "id": 316,
+        "name": "Jimmy Emard",
+        "username": "alexnes",
+        "email": "shirley.streich@hotmail.com",
+        "joinDate": "2025-12-13T21:11:29.920Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:31 GMT
+Etag: W/"f1-diikoq1UNlx1XULcACwbqqSLD3o"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AWKZoLmAVW0wviG-0cyIaahJXaPdcTr1s.ZStbuSP8TraYjD6GjKSE3JyV2n3I14uEwJ4Bep5uNRg; Path=/; Expires=Mon, 12 Jan 2026 21:11:31 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::rmbz9-1765660290849-1d0c314d6b63
+
+{
+    "customer": {
+        "id": 316,
+        "name": "Jimmy Emard",
+        "username": "alexnes",
+        "email": "shirley.streich@hotmail.com",
+        "joinDate": "2025-12-13T21:11:29.920Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:31 GMT
+Etag: W/"f1-diikoq1UNlx1XULcACwbqqSLD3o"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AVJr0x-ZA4ZAnDmBCZO1JbGrv-5cGDxLn.Zc%2BDc2VgbT5clJrEoJCdTiQrOC3YsM3%2FK600DTQ5ZIk; Path=/; Expires=Mon, 12 Jan 2026 21:11:31 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dbbkn-1765660290850-a1e8d62805ee
+
+{
+    "customer": {
+        "id": 316,
+        "name": "Jimmy Emard",
+        "username": "alexnes",
+        "email": "shirley.streich@hotmail.com",
+        "joinDate": "2025-12-13T21:11:29.920Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 34
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:31 GMT
+Etag: W/"22-E6XhR+ix4+jaeA+r8SETKWmmqy8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::b9lf4-1765660291799-4044eadfe03e
+
+{
+    "msg": "Successfully logged out."
+}

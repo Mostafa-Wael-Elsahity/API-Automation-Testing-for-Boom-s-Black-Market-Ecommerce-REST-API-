@@ -1,0 +1,660 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-zrRhfSUpaBWmbgMPE9Ozs5Ihngc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Acbd8cXebirft0V876i79fYxh7Y5bKChm.RXbeMFuqrFmlWC%2BntVvPNKo%2FArpccwkV7XVIqwlfJl8; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v9nhh-1765661088550-9c161b67b8f6
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1387,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-zrRhfSUpaBWmbgMPE9Ozs5Ihngc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Acbd8cXebirft0V876i79fYxh7Y5bKChm.RXbeMFuqrFmlWC%2BntVvPNKo%2FArpccwkV7XVIqwlfJl8; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v9nhh-1765661088550-9c161b67b8f6
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1387,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-zrRhfSUpaBWmbgMPE9Ozs5Ihngc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Acbd8cXebirft0V876i79fYxh7Y5bKChm.RXbeMFuqrFmlWC%2BntVvPNKo%2FArpccwkV7XVIqwlfJl8; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v9nhh-1765661088550-9c161b67b8f6
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1387,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-zrRhfSUpaBWmbgMPE9Ozs5Ihngc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ALdQCi9eVozEhWm0nU9twnh_d4eBdPN3G.0K%2BZHNpXgeLkqebiLUADiJhwIEHq7i1oAP2KgIhdJ4s; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::t6zvd-1765661088588-fb0ddd596c37
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1387,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-zrRhfSUpaBWmbgMPE9Ozs5Ihngc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ALdQCi9eVozEhWm0nU9twnh_d4eBdPN3G.0K%2BZHNpXgeLkqebiLUADiJhwIEHq7i1oAP2KgIhdJ4s; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::t6zvd-1765661088588-fb0ddd596c37
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1387,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-zrRhfSUpaBWmbgMPE9Ozs5Ihngc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ALdQCi9eVozEhWm0nU9twnh_d4eBdPN3G.0K%2BZHNpXgeLkqebiLUADiJhwIEHq7i1oAP2KgIhdJ4s; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::t6zvd-1765661088588-fb0ddd596c37
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1387,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ABr18Q16ZbKTtOs9on1_k16fpNqo0RNTU.j1i7VpOfOjjkSDNgnb8S3ZtZluOUg%2Bn6FS1lf%2FESiIo; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dbbkn-1765661089065-42d1b41a1b0f
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ABr18Q16ZbKTtOs9on1_k16fpNqo0RNTU.j1i7VpOfOjjkSDNgnb8S3ZtZluOUg%2Bn6FS1lf%2FESiIo; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dbbkn-1765661089065-42d1b41a1b0f
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ABr18Q16ZbKTtOs9on1_k16fpNqo0RNTU.j1i7VpOfOjjkSDNgnb8S3ZtZluOUg%2Bn6FS1lf%2FESiIo; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dbbkn-1765661089065-42d1b41a1b0f
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0LJRxEGRbfP_IJGmSDO4ga1n5hqy3V5H.FbAeDLc4W9TYTQ1uSUZZgVTFQqbCrqq5hVg1FvhYNo4; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gdrml-1765661089150-b2b2c97d6d4f
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0LJRxEGRbfP_IJGmSDO4ga1n5hqy3V5H.FbAeDLc4W9TYTQ1uSUZZgVTFQqbCrqq5hVg1FvhYNo4; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gdrml-1765661089150-b2b2c97d6d4f
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0LJRxEGRbfP_IJGmSDO4ga1n5hqy3V5H.FbAeDLc4W9TYTQ1uSUZZgVTFQqbCrqq5hVg1FvhYNo4; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gdrml-1765661089150-b2b2c97d6d4f
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Az_8yaDu2gkyn2kq9Fb5Asu_vf0A7zNyR.TC9jCTBpX4VTa8NBv9XtDWHgBCxCPsEl3hNFHE8rTFc; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vwbc7-1765661089249-baba13b14e71
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Az_8yaDu2gkyn2kq9Fb5Asu_vf0A7zNyR.TC9jCTBpX4VTa8NBv9XtDWHgBCxCPsEl3hNFHE8rTFc; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vwbc7-1765661089249-baba13b14e71
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Az_8yaDu2gkyn2kq9Fb5Asu_vf0A7zNyR.TC9jCTBpX4VTa8NBv9XtDWHgBCxCPsEl3hNFHE8rTFc; Path=/; Expires=Mon, 12 Jan 2026 21:24:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vwbc7-1765661089249-baba13b14e71
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r9qws-1765661089456-dcf60e71764f
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r9qws-1765661089456-dcf60e71764f
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r9qws-1765661089456-dcf60e71764f
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 905
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"389-DbFDp5vNmuPhEHCigMJih49z3jI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::254mq-1765661088680-4ffe84fa8d16
+
+{
+    "id": 887,
+    "customerId": 378,
+    "billingAddressId": 1396,
+    "shippingAddressId": 1397,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:24:49.249Z",
+    "billingAddress": {
+        "id": 1396,
+        "addressLine1": "19265 Daron Shores",
+        "addressLine2": "Suite 568",
+        "city": "New Lucilechester",
+        "county": "Montana",
+        "postcode": "79157-3746"
+    },
+    "shippingAddress": {
+        "id": 1397,
+        "addressLine1": "746 Gusikowski Ferry",
+        "addressLine2": "Suite 867",
+        "city": "East Kathryneburgh",
+        "county": "Tennessee",
+        "postcode": "01262-4034"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 141,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 905
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"389-DbFDp5vNmuPhEHCigMJih49z3jI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::254mq-1765661088680-4ffe84fa8d16
+
+{
+    "id": 887,
+    "customerId": 378,
+    "billingAddressId": 1396,
+    "shippingAddressId": 1397,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:24:49.249Z",
+    "billingAddress": {
+        "id": 1396,
+        "addressLine1": "19265 Daron Shores",
+        "addressLine2": "Suite 568",
+        "city": "New Lucilechester",
+        "county": "Montana",
+        "postcode": "79157-3746"
+    },
+    "shippingAddress": {
+        "id": 1397,
+        "addressLine1": "746 Gusikowski Ferry",
+        "addressLine2": "Suite 867",
+        "city": "East Kathryneburgh",
+        "county": "Tennessee",
+        "postcode": "01262-4034"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 141,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 905
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:49 GMT
+Etag: W/"389-DbFDp5vNmuPhEHCigMJih49z3jI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::254mq-1765661088680-4ffe84fa8d16
+
+{
+    "id": 887,
+    "customerId": 378,
+    "billingAddressId": 1396,
+    "shippingAddressId": 1397,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:24:49.249Z",
+    "billingAddress": {
+        "id": 1396,
+        "addressLine1": "19265 Daron Shores",
+        "addressLine2": "Suite 568",
+        "city": "New Lucilechester",
+        "county": "Montana",
+        "postcode": "79157-3746"
+    },
+    "shippingAddress": {
+        "id": 1397,
+        "addressLine1": "746 Gusikowski Ferry",
+        "addressLine2": "Suite 867",
+        "city": "East Kathryneburgh",
+        "county": "Tennessee",
+        "postcode": "01262-4034"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 141,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}

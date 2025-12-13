@@ -1,0 +1,75 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 869
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:37 GMT
+Etag: W/"365-+cBur/eGqgTkAr7tcwP3EF0tPwY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tpnpq-1765660836067-63721da67fea
+
+{
+    "id": 835,
+    "customerId": 364,
+    "billingAddressId": 1268,
+    "shippingAddressId": 1269,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:20:36.671Z",
+    "billingAddress": {
+        "id": 1268,
+        "addressLine1": "587 Kay Isle",
+        "addressLine2": "Apt. 571",
+        "city": "Markfort",
+        "county": "Montana",
+        "postcode": "52315"
+    },
+    "shippingAddress": {
+        "id": 1269,
+        "addressLine1": "19537 Jesus Road",
+        "addressLine2": "Suite 772",
+        "city": "Koepptown",
+        "county": "Indiana",
+        "postcode": "38474-8795"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 188,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 70
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:37 GMT
+Etag: W/"46-n1CvvvM3MVENOsmiBLzfA8p82Ls"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765660837031-98e653d5140e
+
+{
+    "error": {
+        "status": 404,
+        "info": "Product with id 1000 does not exist."
+    }
+}

@@ -1,0 +1,50 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:38 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AoHhCl_4kYaNT0A62czWryZ3CzJ-KFw3N.A8VXDR8zbSzAWGuZyO%2F49E3ZVQfJlmr3W5BrGwzbV1I; Path=/; Expires=Mon, 12 Jan 2026 21:20:38 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::h896v-1765660838082-ef4b430374dc
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:38 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AAqYlvHsAtpfiDRK9HiDpfckrToV0ixnK.2je4CF%2BPjiVI8wvCbNTS9S5NjaYXrKU7nte0uw%2F9H4E; Path=/; Expires=Mon, 12 Jan 2026 21:20:38 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5trh2-1765660838516-42f692425f16
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}

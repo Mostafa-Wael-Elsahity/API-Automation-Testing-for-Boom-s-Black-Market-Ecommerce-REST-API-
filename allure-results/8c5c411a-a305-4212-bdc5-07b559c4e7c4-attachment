@@ -1,0 +1,26 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ALvbxySZ52tb5Cd7U-x7QWB0jJLVaYtJR.HeJjp9qgGxReSPMzXghhMW1n5wDceZga8sEIiAKm2xs;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:14 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 328,
+    "productId": 11,
+    "orderId": 765,
+    "title": "Harum doloremque officia.",
+    "body": "Et laborum deleniti est atque. Expedita est non et maxime id tempora. Sit dolorem magni velit architecto aperiam libero.",
+    "recommend": true,
+    "rating": 1,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

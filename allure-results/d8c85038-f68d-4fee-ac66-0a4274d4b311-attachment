@@ -1,0 +1,136 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:41 GMT
+Etag: W/"f2-OoEhOkkwq80g7jK6bmG2qvUeoec"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ALEJ3jyXL-iIiS2rbwG7ZRIrElSHoSD7D.fDaYSwoOZYxYHpKwvQojYi%2F%2BHgOSAckW9QovWnnyUwI; Path=/; Expires=Mon, 12 Jan 2026 21:17:41 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::cgmb7-1765660660769-1343a34e8e1d
+
+{
+    "customer": {
+        "id": 346,
+        "name": "Darcie Deckow",
+        "username": "alexnes",
+        "email": "quentin.mayert@hotmail.com",
+        "joinDate": "2025-12-13T21:17:39.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:41 GMT
+Etag: W/"f2-OoEhOkkwq80g7jK6bmG2qvUeoec"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ax6WCg5YUUS3czbhLYeJzEya6fP8mX5e3.s9Ouk1jL7CU1TfUyyS52tmNHp0e%2B525ISLm0NoPtZH8; Path=/; Expires=Mon, 12 Jan 2026 21:17:41 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dt2wh-1765660660836-68fa0e1052f1
+
+{
+    "customer": {
+        "id": 346,
+        "name": "Darcie Deckow",
+        "username": "alexnes",
+        "email": "quentin.mayert@hotmail.com",
+        "joinDate": "2025-12-13T21:17:39.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:41 GMT
+Etag: W/"f2-OoEhOkkwq80g7jK6bmG2qvUeoec"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A8rrbuCkQrqdOwy5X2fLmGkKD6nZEqXBm.Z%2FoCWWvhiYPCDfd1kXRHA1HtPSN%2FY73Omp9mbHS4tIc; Path=/; Expires=Mon, 12 Jan 2026 21:17:41 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765660660874-8631942de470
+
+{
+    "customer": {
+        "id": 346,
+        "name": "Darcie Deckow",
+        "username": "alexnes",
+        "email": "quentin.mayert@hotmail.com",
+        "joinDate": "2025-12-13T21:17:39.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:41 GMT
+Etag: W/"f2-OoEhOkkwq80g7jK6bmG2qvUeoec"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AzodwiaiLL8t7XuH-83NGIPa9Fxuiw488.%2Fz4r6BQMVRXBU5iQ4S%2FeWii%2Bu6w%2Bc2XzolnMGLhemvg; Path=/; Expires=Mon, 12 Jan 2026 21:17:41 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wmsmp-1765660660889-52e1e7098853
+
+{
+    "customer": {
+        "id": 346,
+        "name": "Darcie Deckow",
+        "username": "alexnes",
+        "email": "quentin.mayert@hotmail.com",
+        "joinDate": "2025-12-13T21:17:39.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:42 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::s49kh-1765660662801-a7f76c0e1d8f
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

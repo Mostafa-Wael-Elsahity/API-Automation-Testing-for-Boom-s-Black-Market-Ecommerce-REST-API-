@@ -1,0 +1,430 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 756
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:41 GMT
+Etag: W/"2f4-rBQwtF5cFM+gcV5we8GxMFv7xrI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8nc9h-1765661320788-36d264ae7175
+
+{
+    "newAddress": {
+        "id": 1543,
+        "addressLine1": "0158 McGlynn Island",
+        "addressLine2": "Suite 625",
+        "city": "West Jesicafort",
+        "county": "New Mexico",
+        "postcode": "91259"
+    },
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "password": "$2b$10$OgmFeXgZo6zbRZnOvjXA5utW6SAF5CIfUfHsVEaFeleR3XneyUIge",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": 1542,
+        "shippingAddressId": 1543,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1542,
+            "addressLine1": "0570 Tomiko Summit",
+            "addressLine2": "Apt. 043",
+            "city": "North Shasta",
+            "county": "Maryland",
+            "postcode": "57218-8415"
+        },
+        "shippingAddress": {
+            "id": 1543,
+            "addressLine1": "0158 McGlynn Island",
+            "addressLine2": "Suite 625",
+            "city": "West Jesicafort",
+            "county": "New Mexico",
+            "postcode": "91259"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 756
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:41 GMT
+Etag: W/"2f4-rBQwtF5cFM+gcV5we8GxMFv7xrI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8nc9h-1765661320788-36d264ae7175
+
+{
+    "newAddress": {
+        "id": 1543,
+        "addressLine1": "0158 McGlynn Island",
+        "addressLine2": "Suite 625",
+        "city": "West Jesicafort",
+        "county": "New Mexico",
+        "postcode": "91259"
+    },
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "password": "$2b$10$OgmFeXgZo6zbRZnOvjXA5utW6SAF5CIfUfHsVEaFeleR3XneyUIge",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": 1542,
+        "shippingAddressId": 1543,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1542,
+            "addressLine1": "0570 Tomiko Summit",
+            "addressLine2": "Apt. 043",
+            "city": "North Shasta",
+            "county": "Maryland",
+            "postcode": "57218-8415"
+        },
+        "shippingAddress": {
+            "id": 1543,
+            "addressLine1": "0158 McGlynn Island",
+            "addressLine2": "Suite 625",
+            "city": "West Jesicafort",
+            "county": "New Mexico",
+            "postcode": "91259"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 886
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:41 GMT
+Etag: W/"376-/dPtnTt4pyLKGjCXoo/eWdhjegY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::trqbj-1765661320912-02e10d518781
+
+{
+    "id": 944,
+    "customerId": 397,
+    "billingAddressId": 1545,
+    "shippingAddressId": 1547,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:28:41.454Z",
+    "billingAddress": {
+        "id": 1545,
+        "addressLine1": "609 VonRueden Squares",
+        "addressLine2": "Suite 672",
+        "city": "Port Gregg",
+        "county": "Maine",
+        "postcode": "25719"
+    },
+    "shippingAddress": {
+        "id": 1547,
+        "addressLine1": "36891 Tonja Street",
+        "addressLine2": "Suite 354",
+        "city": "Johnathanburgh",
+        "county": "Nebraska",
+        "postcode": "79544-3524"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 88,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 886
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:41 GMT
+Etag: W/"376-/dPtnTt4pyLKGjCXoo/eWdhjegY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::trqbj-1765661320912-02e10d518781
+
+{
+    "id": 944,
+    "customerId": 397,
+    "billingAddressId": 1545,
+    "shippingAddressId": 1547,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:28:41.454Z",
+    "billingAddress": {
+        "id": 1545,
+        "addressLine1": "609 VonRueden Squares",
+        "addressLine2": "Suite 672",
+        "city": "Port Gregg",
+        "county": "Maine",
+        "postcode": "25719"
+    },
+    "shippingAddress": {
+        "id": 1547,
+        "addressLine1": "36891 Tonja Street",
+        "addressLine2": "Suite 354",
+        "city": "Johnathanburgh",
+        "county": "Nebraska",
+        "postcode": "79544-3524"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 88,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 893
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:42 GMT
+Etag: W/"37d-vH0IPrbibIZkGho2yHugr4ofAhk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z7zsg-1765661320899-b05b9b0ba711
+
+{
+    "id": 945,
+    "customerId": 397,
+    "billingAddressId": 1544,
+    "shippingAddressId": 1546,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:28:41.468Z",
+    "billingAddress": {
+        "id": 1544,
+        "addressLine1": "08467 Baumbach Neck",
+        "addressLine2": "Suite 755",
+        "city": "South Saulland",
+        "county": "Hawaii",
+        "postcode": "29105"
+    },
+    "shippingAddress": {
+        "id": 1546,
+        "addressLine1": "1607 Pfannerstill Hill",
+        "addressLine2": "Apt. 539",
+        "city": "Lake Timothyton",
+        "county": "Colorado",
+        "postcode": "78497-9757"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 88,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 893
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:42 GMT
+Etag: W/"37d-vH0IPrbibIZkGho2yHugr4ofAhk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z7zsg-1765661320899-b05b9b0ba711
+
+{
+    "id": 945,
+    "customerId": 397,
+    "billingAddressId": 1544,
+    "shippingAddressId": 1546,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:28:41.468Z",
+    "billingAddress": {
+        "id": 1544,
+        "addressLine1": "08467 Baumbach Neck",
+        "addressLine2": "Suite 755",
+        "city": "South Saulland",
+        "county": "Hawaii",
+        "postcode": "29105"
+    },
+    "shippingAddress": {
+        "id": 1546,
+        "addressLine1": "1607 Pfannerstill Hill",
+        "addressLine2": "Apt. 539",
+        "city": "Lake Timothyton",
+        "county": "Colorado",
+        "postcode": "78497-9757"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 88,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:42 GMT
+Etag: W/"ea-t9vjINUkKxko0XzKv601VKIrSLc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AhwelNFtCMR5n6foX6NdDkNbQYIXoJVxW.zmCGg92gK%2BjDbdtrzb4sOj4GkrEooAVDpWTHg6pkv2Q; Path=/; Expires=Mon, 12 Jan 2026 21:28:42 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hwmc4-1765661321861-5aaa2131b5df
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": 1542,
+        "shippingAddressId": 1543,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:42 GMT
+Etag: W/"ea-t9vjINUkKxko0XzKv601VKIrSLc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AhwelNFtCMR5n6foX6NdDkNbQYIXoJVxW.zmCGg92gK%2BjDbdtrzb4sOj4GkrEooAVDpWTHg6pkv2Q; Path=/; Expires=Mon, 12 Jan 2026 21:28:42 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hwmc4-1765661321861-5aaa2131b5df
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": 1542,
+        "shippingAddressId": 1543,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 158
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:42 GMT
+Etag: W/"9e-lGM/RnNZhYCejWbLdeYlCYrDaTE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::mxkmh-1765661321891-412c628e8e00
+
+{
+    "deletedAddress": {
+        "id": 1542,
+        "addressLine1": "0570 Tomiko Summit",
+        "addressLine2": "Apt. 043",
+        "city": "North Shasta",
+        "county": "Maryland",
+        "postcode": "57218-8415"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 158
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:42 GMT
+Etag: W/"9e-lGM/RnNZhYCejWbLdeYlCYrDaTE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::mxkmh-1765661321891-412c628e8e00
+
+{
+    "deletedAddress": {
+        "id": 1542,
+        "addressLine1": "0570 Tomiko Summit",
+        "addressLine2": "Apt. 043",
+        "city": "North Shasta",
+        "county": "Maryland",
+        "postcode": "57218-8415"
+    }
+}

@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/322/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;480 Wiza Ville&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 838&quot;,
+        &quot;city&quot;: &quot;New Shellaburgh&quot;,
+        &quot;county&quot;: &quot;Indiana&quot;,
+        &quot;postcode&quot;: &quot;19815&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;2565 Rath Mill&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 547&quot;,
+        &quot;city&quot;: &quot;Champlinchester&quot;,
+        &quot;county&quot;: &quot;Oklahoma&quot;,
+        &quot;postcode&quot;: &quot;87951-2562&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 9,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A2KsSFTtvhl3t5AYCTrzucZ0BcnfINN3Y.ebhfROtxUEZ8WZK9JUY75B76DKZt2hHjFE%2FWW6d4%2B5I</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/322/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A2KsSFTtvhl3t5AYCTrzucZ0BcnfINN3Y.ebhfROtxUEZ8WZK9JUY75B76DKZt2hHjFE%2FWW6d4%2B5I&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;480 Wiza Ville&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 838&quot;,
+        &quot;city&quot;: &quot;New Shellaburgh&quot;,
+        &quot;county&quot;: &quot;Indiana&quot;,
+        &quot;postcode&quot;: &quot;19815&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;2565 Rath Mill&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 547&quot;,
+        &quot;city&quot;: &quot;Champlinchester&quot;,
+        &quot;county&quot;: &quot;Oklahoma&quot;,
+        &quot;postcode&quot;: &quot;87951-2562&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 9,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

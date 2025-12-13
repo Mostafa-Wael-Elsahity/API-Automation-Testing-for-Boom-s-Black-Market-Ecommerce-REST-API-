@@ -1,0 +1,87 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:45 GMT
+Etag: W/"f5-KbFqKCO1fS+8ALkyB5ldsGZp0KM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AZhrzhtL0uGL-qUuJ4A9u5WxLsiVZoUy8.SM7GQUJXhqYZRYucFf0J2tIWZy8CeUMNXv%2F9fHf5Ox0; Path=/; Expires=Mon, 12 Jan 2026 21:26:45 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::l2f2s-1765661205301-9cfbc7e56da4
+
+{
+    "customer": {
+        "id": 388,
+        "name": "Mr. Tatyana Carter",
+        "username": "alexnes",
+        "email": "royce.donnelly@gmail.com",
+        "joinDate": "2025-12-13T21:26:45.495Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:45 GMT
+Etag: W/"f5-KbFqKCO1fS+8ALkyB5ldsGZp0KM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AZhrzhtL0uGL-qUuJ4A9u5WxLsiVZoUy8.SM7GQUJXhqYZRYucFf0J2tIWZy8CeUMNXv%2F9fHf5Ox0; Path=/; Expires=Mon, 12 Jan 2026 21:26:45 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::l2f2s-1765661205301-9cfbc7e56da4
+
+{
+    "customer": {
+        "id": 388,
+        "name": "Mr. Tatyana Carter",
+        "username": "alexnes",
+        "email": "royce.donnelly@gmail.com",
+        "joinDate": "2025-12-13T21:26:45.495Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:45 GMT
+Etag: W/"f5-KbFqKCO1fS+8ALkyB5ldsGZp0KM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AZhrzhtL0uGL-qUuJ4A9u5WxLsiVZoUy8.SM7GQUJXhqYZRYucFf0J2tIWZy8CeUMNXv%2F9fHf5Ox0; Path=/; Expires=Mon, 12 Jan 2026 21:26:45 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::l2f2s-1765661205301-9cfbc7e56da4
+
+{
+    "customer": {
+        "id": 388,
+        "name": "Mr. Tatyana Carter",
+        "username": "alexnes",
+        "email": "royce.donnelly@gmail.com",
+        "joinDate": "2025-12-13T21:26:45.495Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

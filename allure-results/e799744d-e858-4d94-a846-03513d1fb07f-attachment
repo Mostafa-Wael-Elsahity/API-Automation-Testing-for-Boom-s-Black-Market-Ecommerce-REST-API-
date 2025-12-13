@@ -1,0 +1,207 @@
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:00 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AAHYIfdFc2BGXSq9nSWUM6IxnDY6BIPbk.3qIZJjlS%2FAOmoo9kKixRdRnWIUFLZvwOvrQ2Dm7dqpI; Path=/; Expires=Mon, 12 Jan 2026 21:12:00 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dspp2-1765660320906-e372740ae57b
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:00 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AAHYIfdFc2BGXSq9nSWUM6IxnDY6BIPbk.3qIZJjlS%2FAOmoo9kKixRdRnWIUFLZvwOvrQ2Dm7dqpI; Path=/; Expires=Mon, 12 Jan 2026 21:12:00 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dspp2-1765660320906-e372740ae57b
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:00 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AAHYIfdFc2BGXSq9nSWUM6IxnDY6BIPbk.3qIZJjlS%2FAOmoo9kKixRdRnWIUFLZvwOvrQ2Dm7dqpI; Path=/; Expires=Mon, 12 Jan 2026 21:12:00 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dspp2-1765660320906-e372740ae57b
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:01 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ar7lImlEdoHqn4BU1me47M7GSmci_mXBO.hHs92pIPWA%2FnWWZQ0zs9o8kRXOYvgnMg7989Hap8LQU; Path=/; Expires=Mon, 12 Jan 2026 21:12:01 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5s5c9-1765660320970-cf22624fd677
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:01 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ar7lImlEdoHqn4BU1me47M7GSmci_mXBO.hHs92pIPWA%2FnWWZQ0zs9o8kRXOYvgnMg7989Hap8LQU; Path=/; Expires=Mon, 12 Jan 2026 21:12:01 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5s5c9-1765660320970-cf22624fd677
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:01 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ar7lImlEdoHqn4BU1me47M7GSmci_mXBO.hHs92pIPWA%2FnWWZQ0zs9o8kRXOYvgnMg7989Hap8LQU; Path=/; Expires=Mon, 12 Jan 2026 21:12:01 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5s5c9-1765660320970-cf22624fd677
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 340
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:01 GMT
+Etag: W/"154-iAckSCQHH3aDV2KL7ImKa/AKbSk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::5trh2-1765660321141-1825ff26a7d1
+
+{
+    "id": 1,
+    "name": "20 kilovolt powercell (pack of 2)",
+    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "Ferrous Corp",
+    "thumbnail": "20.png",
+    "averageRating": "3.2",
+    "totalRatings": 9,
+    "numOfTimesOrdered": 20
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 340
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:01 GMT
+Etag: W/"154-iAckSCQHH3aDV2KL7ImKa/AKbSk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::5trh2-1765660321141-1825ff26a7d1
+
+{
+    "id": 1,
+    "name": "20 kilovolt powercell (pack of 2)",
+    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "Ferrous Corp",
+    "thumbnail": "20.png",
+    "averageRating": "3.2",
+    "totalRatings": 9,
+    "numOfTimesOrdered": 20
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 340
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:01 GMT
+Etag: W/"154-iAckSCQHH3aDV2KL7ImKa/AKbSk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::5trh2-1765660321141-1825ff26a7d1
+
+{
+    "id": 1,
+    "name": "20 kilovolt powercell (pack of 2)",
+    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "Ferrous Corp",
+    "thumbnail": "20.png",
+    "averageRating": "3.2",
+    "totalRatings": 9,
+    "numOfTimesOrdered": 20
+}

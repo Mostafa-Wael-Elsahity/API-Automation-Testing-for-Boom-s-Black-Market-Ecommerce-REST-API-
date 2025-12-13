@@ -1,0 +1,69 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 66
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:24 GMT
+Etag: W/"42-A/czgOEWlIz/0xX3MZwtsBntO6U"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765660523931-616060fe96ef
+
+{
+    "page": 1,
+    "count": 0,
+    "totalResults": 0,
+    "customer": null,
+    "reviews": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 66
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:24 GMT
+Etag: W/"42-A/czgOEWlIz/0xX3MZwtsBntO6U"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765660523931-616060fe96ef
+
+{
+    "page": 1,
+    "count": 0,
+    "totalResults": 0,
+    "customer": null,
+    "reviews": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 66
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:24 GMT
+Etag: W/"42-A/czgOEWlIz/0xX3MZwtsBntO6U"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::fgjg6-1765660523931-616060fe96ef
+
+{
+    "page": 1,
+    "count": 0,
+    "totalResults": 0,
+    "customer": null,
+    "reviews": [
+        
+    ]
+}

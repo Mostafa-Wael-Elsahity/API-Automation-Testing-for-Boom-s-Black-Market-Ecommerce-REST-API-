@@ -1,0 +1,110 @@
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:39 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A3RNXhoSLtsOcgIUkx4nTsJ6gNPyxWLzD.Y6NyWAxEBWGIZfwIrl6D9CJNpNdtp8lrDanNXMYRoKU; Path=/; Expires=Mon, 12 Jan 2026 21:17:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nz52l-1765660658963-07832e27870f
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 340
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:39 GMT
+Etag: W/"154-iAckSCQHH3aDV2KL7ImKa/AKbSk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::b8hln-1765660659549-e98adf337689
+
+{
+    "id": 1,
+    "name": "20 kilovolt powercell (pack of 2)",
+    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "Ferrous Corp",
+    "thumbnail": "20.png",
+    "averageRating": "3.2",
+    "totalRatings": 9,
+    "numOfTimesOrdered": 20
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:39 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AHDMP5zY_U24xA5ct6Kinb6aCvkHtSdTu.E8UqomIJkPgsABWTnh5%2Bm6b%2BH6dD2Au%2B96VCwnYGRrM; Path=/; Expires=Mon, 12 Jan 2026 21:17:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xsqkt-1765660659495-95a495c9e1d0
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 65
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:39 GMT
+Etag: W/"41-1lXC3Rs4zYRKITeyJ9NXqyM/dqs"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nd6fz-1765660659507-9784846819c8
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is already taken."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:39 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AxGMomnn7zwbkDxhkUIOSyvmADnEdERYL.KJlOUgeGeSJe2XwZBNcgkznXv2Oz1Shjtz18fDWP8UQ; Path=/; Expires=Mon, 12 Jan 2026 21:17:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6bdsm-1765660659494-b9cf03e1d1a4
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}

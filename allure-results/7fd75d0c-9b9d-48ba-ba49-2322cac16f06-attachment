@@ -1,0 +1,178 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:39 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AwK-YNvoeWqdK5PJRbdI17DxakEgSbj7B.2mhdfrkVI9VFxPUmDIHFM1wbNgtqMyzwBqH4NLpD8TA; Path=/; Expires=Mon, 12 Jan 2026 21:20:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5kltc-1765660839060-db761d676441
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 875
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:39 GMT
+Etag: W/"36b-ksqe6aBlxdiTQMZlfyXW7Uj/3Gc"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::j6ltj-1765660839209-695ea2bb474f
+
+{
+    "deletedReview": {
+        "id": 1183,
+        "customerId": 364,
+        "productId": 13,
+        "orderId": 837,
+        "title": "Voluptate at repudiandae quis quia explicabo.",
+        "body": "Consequuntur blanditiis voluptatem quia rerum non at. Vel ipsa dolore aut voluptas dolores. Dignissimos fuga veritatis cupiditate eum et. Perferendis tenetur quaerat consequatur est ad possimus. Esse vel porro suscipit perspiciatis illum tempore.",
+        "recommend": true,
+        "rating": 3,
+        "createdAt": "2025-12-13T21:20:38.635Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 184,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:39 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AANMFBEdKewWWi15FxSATGj2LpAzttZY-.WeYLVlpaIIKJTGgFQ%2B81Pnp%2F7ze9mvQEYZm7bXc6bcs; Path=/; Expires=Mon, 12 Jan 2026 21:20:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::n9mjk-1765660839115-148e20f93c06
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:39 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A8Om4zIg660e76MEn2-bPHOHStQiIR5F3.R5I%2FR4wQ7PjKwTVy%2FCk7NUNjAWJyVInNp2JbwwyPu6g; Path=/; Expires=Mon, 12 Jan 2026 21:20:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pbqrh-1765660839233-5aeab4fbdb82
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:39 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A6iZHg0zp1x0Gwmf2tTc-swzPKWyZQzqz.vdTaDU17HiHJf7u3%2B1nQSRyZakpaQ%2BkSXp%2BeNwIbxZU; Path=/; Expires=Mon, 12 Jan 2026 21:20:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kjpgx-1765660839243-7b6561215093
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 53
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:39 GMT
+Etag: W/"35-bWlzBAjQyT+pWOuCxDw+a2RST44"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A9_NRPHIIJCJDpL5GFkAv3QzHy98YRY-l.RCQv5Hr%2FyCyc2DAWdhxsiY7SBjnARpO%2F%2F2hW8q%2BNAiI; Path=/; Expires=Mon, 12 Jan 2026 21:20:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::cxwcq-1765660839819-0ab7e49cacb6
+
+{
+    "error": {
+        "status": 401,
+        "info": "Missing credentials"
+    }
+}

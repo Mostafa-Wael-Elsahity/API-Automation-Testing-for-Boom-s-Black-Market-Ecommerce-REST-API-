@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/402/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;31358 Caridad Drives&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 676&quot;,
+        &quot;city&quot;: &quot;Port Tobyview&quot;,
+        &quot;county&quot;: &quot;South Carolina&quot;,
+        &quot;postcode&quot;: &quot;75411&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;9967 Kasey Common&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 287&quot;,
+        &quot;city&quot;: &quot;East Bennyview&quot;,
+        &quot;county&quot;: &quot;Montana&quot;,
+        &quot;postcode&quot;: &quot;41858&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AJ_uJ4q4hbeZRpWt3MoQYd763uc_AwKeL.aT24mFMsJVzcTqhk3aq%2FSHzaxa6gCLPSdVSG%2B5mZMt4</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/402/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AJ_uJ4q4hbeZRpWt3MoQYd763uc_AwKeL.aT24mFMsJVzcTqhk3aq%2FSHzaxa6gCLPSdVSG%2B5mZMt4&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;31358 Caridad Drives&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 676&quot;,
+        &quot;city&quot;: &quot;Port Tobyview&quot;,
+        &quot;county&quot;: &quot;South Carolina&quot;,
+        &quot;postcode&quot;: &quot;75411&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;9967 Kasey Common&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 287&quot;,
+        &quot;city&quot;: &quot;East Bennyview&quot;,
+        &quot;county&quot;: &quot;Montana&quot;,
+        &quot;postcode&quot;: &quot;41858&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

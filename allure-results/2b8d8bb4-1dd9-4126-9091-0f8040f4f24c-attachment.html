@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/364/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;528 Maurice Alley&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 820&quot;,
+        &quot;city&quot;: &quot;Veumton&quot;,
+        &quot;county&quot;: &quot;Connecticut&quot;,
+        &quot;postcode&quot;: &quot;17732-4197&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;99427 Grant Cape&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 252&quot;,
+        &quot;city&quot;: &quot;Borermouth&quot;,
+        &quot;county&quot;: &quot;Idaho&quot;,
+        &quot;postcode&quot;: &quot;70961&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AJHc9fi9a4wHZtr9DzwrBxILau1LlsGla.vyMl8huPTgj7xb7yr7diYhD8JX%2ByU0lTX6z%2Fxi8JWDY</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/364/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AJHc9fi9a4wHZtr9DzwrBxILau1LlsGla.vyMl8huPTgj7xb7yr7diYhD8JX%2ByU0lTX6z%2Fxi8JWDY&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;528 Maurice Alley&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 820&quot;,
+        &quot;city&quot;: &quot;Veumton&quot;,
+        &quot;county&quot;: &quot;Connecticut&quot;,
+        &quot;postcode&quot;: &quot;17732-4197&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;99427 Grant Cape&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 252&quot;,
+        &quot;city&quot;: &quot;Borermouth&quot;,
+        &quot;county&quot;: &quot;Idaho&quot;,
+        &quot;postcode&quot;: &quot;70961&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

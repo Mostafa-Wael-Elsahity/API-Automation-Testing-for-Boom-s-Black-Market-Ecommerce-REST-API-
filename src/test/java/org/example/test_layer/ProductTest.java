@@ -1,7 +1,6 @@
 package org.example.test_layer;
 
-import io.qameta.allure.Description;
-import io.qameta.allure.Story;
+import io.qameta.allure.*;
 import io.restassured.response.Response;
 import org.apache.http.HttpStatus;
 import org.example.POJOs.error.ErrorResponse;
@@ -16,17 +15,16 @@ import java.util.List;
 import java.util.Map;
 
 import static io.restassured.module.jsv.JsonSchemaValidator.matchesJsonSchemaInClasspath;
-import static org.hamcrest.MatcherAssert.assertThat;
-import static org.hamcrest.Matchers.*;
+import static org.assertj.core.api.Assertions.assertThat;
 
+@Epic("E-commerce")
+@Feature("Product")
 public class ProductTest {
 
-    public int getInStockProductId(){
+    public int getInStockProductId() {
         Response response = new ProductClient().getProducts();
         response
                 .then()
-                .log()
-                .all()
                 .statusCode(HttpStatus.SC_OK)
                 .body(matchesJsonSchemaInClasspath("schemas/products-schema.json"));
 
@@ -43,24 +41,25 @@ public class ProductTest {
     // happy path
     @Story("Get All Products")
     @Description("Should be able to get all products successfully")
-    @Test
+    @Severity(SeverityLevel.CRITICAL)
+    @Test(priority = 1, groups = {"smoke", "regression"})
     public void shouldBeAbleToGetAllProductsSuccessfully() {
         Response response = new ProductClient().getProducts();
         response.then()
-                .log()
-                .all()
                 .statusCode(HttpStatus.SC_OK)
                 .body(matchesJsonSchemaInClasspath("schemas/products-schema.json"));
 
         GetAllProductsResponse getAllProductsResponse = response.as(GetAllProductsResponse.class);
-        List<Product> products = getAllProductsResponse.getProducts();
 
-        assertThat("Response page number should be 1.", getAllProductsResponse.getPage(), equalTo(1));
+        assertThat(getAllProductsResponse.getPage())
+                .as("Response page number should be 1.")
+                .isEqualTo(1);
     }
 
     @Story("Get All Products")
     @Description("Should be able to filter products successfully with a data provider")
-    @Test(dataProvider = "productData", dataProviderClass = ProductDataProvider.class)
+    @Severity(SeverityLevel.NORMAL)
+    @Test(priority = 2, groups = {"sanity", "regression"}, dataProvider = "productData", dataProviderClass = ProductDataProvider.class)
     public void shouldBeAbleToFilterProductsWithDataProvider(int page, int limit, String category, String supplier, double minPrice, double maxPrice, String orderBy, String order, boolean hideOutOfStock) {
         ProductClient productClient = new ProductClient();
 
@@ -76,8 +75,6 @@ public class ProductTest {
 
         Response response = productClient.getProducts(filters);
         response.then()
-                .log()
-                .all()
                 .statusCode(HttpStatus.SC_OK)
                 .body(matchesJsonSchemaInClasspath("schemas/products-schema.json"));
 
@@ -85,10 +82,14 @@ public class ProductTest {
         List<Product> products = getAllProductsResponse.getProducts();
 
         if (filters.containsKey("page")) {
-            assertThat("Response page number should match the requested page.", getAllProductsResponse.getPage(), equalTo(page));
+            assertThat(getAllProductsResponse.getPage())
+                    .as("Response page number should match the requested page.")
+                    .isEqualTo(page);
         }
         if (filters.containsKey("limit")) {
-            assertThat("Number of products returned should be less than or equal to the limit.", products.size(), lessThanOrEqualTo(limit));
+            assertThat(products.size())
+                    .as("Number of products returned should be less than or equal to the limit.")
+                    .isLessThanOrEqualTo(limit);
         }
 
         FilterUtil.checkFilters(products, filters);
@@ -96,34 +97,40 @@ public class ProductTest {
 
     @Story("Get Product")
     @Description("Should be able to get product by ID")
-    @Test(dataProvider = "existProductIds", dataProviderClass = ProductDataProvider.class)
-    public void shouldBeAbleToGetProductById(int productId){
+    @Severity(SeverityLevel.CRITICAL)
+    @Test(priority = 3, groups = {"smoke", "regression"}, dataProvider = "existProductIds", dataProviderClass = ProductDataProvider.class)
+    public void shouldBeAbleToGetProductById(int productId) {
         Response response = new ProductClient().getProductById(productId);
         response.then()
-                .log()
-                .all()
                 .statusCode(HttpStatus.SC_OK)
                 .body(matchesJsonSchemaInClasspath("schemas/product-schema.json"));
 
         Product product = response.as(Product.class);
-        assertThat("Product ID should match the requested ID.", product.getId(), equalTo(productId));
-        assertThat("Product name should not be null.", product.getName(), notNullValue());
-        assertThat("Product description should not be null.", product.getDescription(), notNullValue());
-        assertThat("Product price should not be null.", product.getPrice(), notNullValue());
-        assertThat("Product stock should not be null.", product.getStock(), notNullValue());
-        assertThat("Product category name should not be null.", product.getCategoryName(), notNullValue());
-        assertThat("Product supplier name should not be null.", product.getSupplierName(), notNullValue());
-        assertThat("Product thumbnail should not be null.", product.getThumbnail(), notNullValue());
+        assertThat(product.getId())
+                .as("Product ID should match the requested ID.")
+                .isEqualTo(productId);
+        assertThat(product.getName()).as("Product name should not be null.").isNotNull();
+        assertThat(product.getDescription()).as("Product description should not be null.").isNotNull();
+        assertThat(product.getPrice()).as("Product price should not be null.").isNotNull();
+        assertThat(product.getStock()).as("Product stock should not be null.").isNotNull();
+        assertThat(product.getCategoryName()).as("Product category name should not be null.").isNotNull();
+        assertThat(product.getSupplierName()).as("Product supplier name should not be null.").isNotNull();
+        assertThat(product.getThumbnail()).as("Product thumbnail should not be null.").isNotNull();
     }
 
     // sad path
     @Story("Get Product")
     @Description("Should not be able to get product with non-existent ID")
-    @Test(dataProvider = "nonExistProductIds", dataProviderClass = ProductDataProvider.class)
+    @Severity(SeverityLevel.MINOR)
+    @Test(priority = 4, groups = {"regression"}, dataProvider = "nonExistProductIds", dataProviderClass = ProductDataProvider.class)
     public void shouldNotBeAbleToGetProductWithNonExistentID(int productId) {
         Response response = new ProductClient().getProductById(productId);
+        response.then()
+                .statusCode(HttpStatus.SC_NOT_FOUND);
+
         ErrorResponse errorResponse = response.as(ErrorResponse.class);
-        assertThat("Status code should be 404 Not Found for a non-existent product.", response.getStatusCode(), equalTo(HttpStatus.SC_NOT_FOUND));
-        assertThat("Error message should indicate that the product was not found.", errorResponse.getError().getInfo(), equalTo("Not found."));
+        assertThat(errorResponse.getError().getInfo())
+                .as("Error message should indicate that the product was not found.")
+                .isEqualTo("Not found.");
     }
 }

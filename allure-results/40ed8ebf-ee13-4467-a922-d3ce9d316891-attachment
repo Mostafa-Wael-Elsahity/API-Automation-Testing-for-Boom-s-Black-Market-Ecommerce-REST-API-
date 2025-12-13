@@ -1,0 +1,106 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:50 GMT
+Etag: W/"f1-n1LasV/ZEhykLilK/2y+FhjqfDs"
+Server: Vercel
+Set-Cookie: connect.sid=s%3As8UdE7n7syhhlN-TNUIkuAlqfowLO6wI.%2BqpPX%2BiXdXbkgh9vRjQeqPxyG%2BJWsXpOxPpr1EuqgM0; Path=/; Expires=Mon, 12 Jan 2026 20:57:50 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hrt2f-1765659470394-3178c8741cab
+
+{
+    "customer": {
+        "id": 306,
+        "name": "Gabrielle Hansen",
+        "username": "alexnes",
+        "email": "casie.rempel@gmail.com",
+        "joinDate": "2025-12-13T20:57:49.175Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:50 GMT
+Etag: W/"f1-n1LasV/ZEhykLilK/2y+FhjqfDs"
+Server: Vercel
+Set-Cookie: connect.sid=s%3As8UdE7n7syhhlN-TNUIkuAlqfowLO6wI.%2BqpPX%2BiXdXbkgh9vRjQeqPxyG%2BJWsXpOxPpr1EuqgM0; Path=/; Expires=Mon, 12 Jan 2026 20:57:50 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hrt2f-1765659470394-3178c8741cab
+
+{
+    "customer": {
+        "id": 306,
+        "name": "Gabrielle Hansen",
+        "username": "alexnes",
+        "email": "casie.rempel@gmail.com",
+        "joinDate": "2025-12-13T20:57:49.175Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 145
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:51 GMT
+Etag: W/"91-0Fa3RQJSi2Odeilq/6Raw290rAM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AQHrB8jHfLBRk7GXRXH-iN-109jR9u9Kd.gOKqDjgXJ4KF%2F4MgFB%2BWe7CWi3%2F103%2FobP40ufEC7BA; Path=/; Expires=Mon, 12 Jan 2026 20:57:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::2d4wp-1765659470413-e0b8eb757b4a
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 306,
+        "name": "Gabrielle Hansen",
+        "username": "alexnes",
+        "email": "casie.rempel@gmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 145
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:51 GMT
+Etag: W/"91-0Fa3RQJSi2Odeilq/6Raw290rAM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AQHrB8jHfLBRk7GXRXH-iN-109jR9u9Kd.gOKqDjgXJ4KF%2F4MgFB%2BWe7CWi3%2F103%2FobP40ufEC7BA; Path=/; Expires=Mon, 12 Jan 2026 20:57:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::2d4wp-1765659470413-e0b8eb757b4a
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 306,
+        "name": "Gabrielle Hansen",
+        "username": "alexnes",
+        "email": "casie.rempel@gmail.com"
+    }
+}

@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/407/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;7317 Colby Mountain&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 686&quot;,
+        &quot;city&quot;: &quot;Millsport&quot;,
+        &quot;county&quot;: &quot;Ohio&quot;,
+        &quot;postcode&quot;: &quot;07619-8144&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;50986 Dickinson Road&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 847&quot;,
+        &quot;city&quot;: &quot;Freemanberg&quot;,
+        &quot;county&quot;: &quot;Tennessee&quot;,
+        &quot;postcode&quot;: &quot;95335-0359&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A_W6mIcQsFmB4mC5Vh71kpR0ZOxlogaI2.9o8CrKPjysOipB8lcTZh%2ByUA19SVn8r2FOxVkXrrNas</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/407/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A_W6mIcQsFmB4mC5Vh71kpR0ZOxlogaI2.9o8CrKPjysOipB8lcTZh%2ByUA19SVn8r2FOxVkXrrNas&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;7317 Colby Mountain&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 686&quot;,
+        &quot;city&quot;: &quot;Millsport&quot;,
+        &quot;county&quot;: &quot;Ohio&quot;,
+        &quot;postcode&quot;: &quot;07619-8144&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;50986 Dickinson Road&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 847&quot;,
+        &quot;city&quot;: &quot;Freemanberg&quot;,
+        &quot;county&quot;: &quot;Tennessee&quot;,
+        &quot;postcode&quot;: &quot;95335-0359&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

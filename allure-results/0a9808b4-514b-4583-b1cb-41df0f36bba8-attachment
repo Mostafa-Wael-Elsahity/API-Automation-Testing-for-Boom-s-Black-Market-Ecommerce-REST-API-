@@ -1,0 +1,270 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 833
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:12 GMT
+Etag: W/"341-TAs1MW/cVSqKatv65JxiXydxpdE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::46x96-1765660511645-646baebf4e0b
+
+{
+    "id": 771,
+    "customerId": 332,
+    "billingAddressId": 1095,
+    "shippingAddressId": 1096,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:12.167Z",
+    "billingAddress": {
+        "id": 1095,
+        "addressLine1": "0980 Melodee Ville",
+        "addressLine2": "Apt. 890",
+        "city": "North Ronshire",
+        "county": "Minnesota",
+        "postcode": "18552-2804"
+    },
+    "shippingAddress": {
+        "id": 1096,
+        "addressLine1": "87007 Alisa Ports",
+        "addressLine2": "Apt. 163",
+        "city": "Schowalterton",
+        "county": "Arizona",
+        "postcode": "82245-7167"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 12,
+                "name": "Replica type-3 VRG incendiary payload",
+                "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                "price": "44.13",
+                "stock": 10,
+                "categoryName": "Replicas",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "57.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 833
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:12 GMT
+Etag: W/"341-TAs1MW/cVSqKatv65JxiXydxpdE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::46x96-1765660511645-646baebf4e0b
+
+{
+    "id": 771,
+    "customerId": 332,
+    "billingAddressId": 1095,
+    "shippingAddressId": 1096,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:12.167Z",
+    "billingAddress": {
+        "id": 1095,
+        "addressLine1": "0980 Melodee Ville",
+        "addressLine2": "Apt. 890",
+        "city": "North Ronshire",
+        "county": "Minnesota",
+        "postcode": "18552-2804"
+    },
+    "shippingAddress": {
+        "id": 1096,
+        "addressLine1": "87007 Alisa Ports",
+        "addressLine2": "Apt. 163",
+        "city": "Schowalterton",
+        "county": "Arizona",
+        "postcode": "82245-7167"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 12,
+                "name": "Replica type-3 VRG incendiary payload",
+                "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                "price": "44.13",
+                "stock": 10,
+                "categoryName": "Replicas",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "57.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 647
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:13 GMT
+Etag: W/"287-sHHg4SQiLkzebmXaZne2SHRpXpM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nvvjv-1765660513133-2f9cc6b78a94
+
+{
+    "newReview": {
+        "id": 1174,
+        "customerId": 332,
+        "productId": 12,
+        "orderId": 771,
+        "title": "Totam expedita aliquid illum tempora consequatur omnis.",
+        "body": "Voluptatibus sit est et. Qui qui qui. Modi at dolores omnis est et quo.",
+        "recommend": true,
+        "rating": 3,
+        "createdAt": "2025-12-13T21:15:13.352Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 12,
+            "name": "Replica type-3 VRG incendiary payload",
+            "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+            "price": "44.13",
+            "stock": 10,
+            "categoryName": "Replicas",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "57.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 647
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:13 GMT
+Etag: W/"287-sHHg4SQiLkzebmXaZne2SHRpXpM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nvvjv-1765660513133-2f9cc6b78a94
+
+{
+    "newReview": {
+        "id": 1174,
+        "customerId": 332,
+        "productId": 12,
+        "orderId": 771,
+        "title": "Totam expedita aliquid illum tempora consequatur omnis.",
+        "body": "Voluptatibus sit est et. Qui qui qui. Modi at dolores omnis est et quo.",
+        "recommend": true,
+        "rating": 3,
+        "createdAt": "2025-12-13T21:15:13.352Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 12,
+            "name": "Replica type-3 VRG incendiary payload",
+            "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+            "price": "44.13",
+            "stock": 10,
+            "categoryName": "Replicas",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "57.png"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 633
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:14 GMT
+Etag: W/"279-V25Yr3AtV3NHR/Mvh+irxdXWJmI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::fxzxf-1765660513937-7f630886f193
+
+{
+    "id": 1174,
+    "customerId": 332,
+    "productId": 12,
+    "orderId": 771,
+    "title": "Totam expedita aliquid illum tempora consequatur omnis.",
+    "body": "Voluptatibus sit est et. Qui qui qui. Modi at dolores omnis est et quo.",
+    "recommend": true,
+    "rating": 3,
+    "createdAt": "2025-12-13T21:15:13.352Z",
+    "customer": {
+        "username": "alexnes",
+        "avatar": null
+    },
+    "product": {
+        "id": 12,
+        "name": "Replica type-3 VRG incendiary payload",
+        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+        "price": "44.13",
+        "stock": 10,
+        "categoryName": "Replicas",
+        "supplierName": "Mikkei Combine",
+        "thumbnail": "57.png"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 633
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:14 GMT
+Etag: W/"279-V25Yr3AtV3NHR/Mvh+irxdXWJmI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::fxzxf-1765660513937-7f630886f193
+
+{
+    "id": 1174,
+    "customerId": 332,
+    "productId": 12,
+    "orderId": 771,
+    "title": "Totam expedita aliquid illum tempora consequatur omnis.",
+    "body": "Voluptatibus sit est et. Qui qui qui. Modi at dolores omnis est et quo.",
+    "recommend": true,
+    "rating": 3,
+    "createdAt": "2025-12-13T21:15:13.352Z",
+    "customer": {
+        "username": "alexnes",
+        "avatar": null
+    },
+    "product": {
+        "id": 12,
+        "name": "Replica type-3 VRG incendiary payload",
+        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+        "price": "44.13",
+        "stock": 10,
+        "categoryName": "Replicas",
+        "supplierName": "Mikkei Combine",
+        "thumbnail": "57.png"
+    }
+}

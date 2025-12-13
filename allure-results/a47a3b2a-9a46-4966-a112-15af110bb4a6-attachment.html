@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/376/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;1159 Brett Haven&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 257&quot;,
+        &quot;city&quot;: &quot;East Royalmouth&quot;,
+        &quot;county&quot;: &quot;Vermont&quot;,
+        &quot;postcode&quot;: &quot;59828-6370&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;283 Keith Squares&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 884&quot;,
+        &quot;city&quot;: &quot;Port Rosetta&quot;,
+        &quot;county&quot;: &quot;Oklahoma&quot;,
+        &quot;postcode&quot;: &quot;10370&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A6Ss4f4crGqGXkX4__0-UOYLscaisB0iv.5Gh%2FUXD6T1tRRvnnjZ5B65dnb4NTxlh6dSwcL9mtj0w</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/376/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A6Ss4f4crGqGXkX4__0-UOYLscaisB0iv.5Gh%2FUXD6T1tRRvnnjZ5B65dnb4NTxlh6dSwcL9mtj0w&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;1159 Brett Haven&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 257&quot;,
+        &quot;city&quot;: &quot;East Royalmouth&quot;,
+        &quot;county&quot;: &quot;Vermont&quot;,
+        &quot;postcode&quot;: &quot;59828-6370&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;283 Keith Squares&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 884&quot;,
+        &quot;city&quot;: &quot;Port Rosetta&quot;,
+        &quot;county&quot;: &quot;Oklahoma&quot;,
+        &quot;postcode&quot;: &quot;10370&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

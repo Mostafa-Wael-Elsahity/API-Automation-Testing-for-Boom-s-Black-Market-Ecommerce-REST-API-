@@ -1,0 +1,56 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 301
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:30 GMT
+Etag: W/"12d-kmIh6fbZ7bs2S2sko8nw8uIdTwA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ht22b-1765661310069-f8bc9e1dbbc9
+
+{
+    "id": 392,
+    "name": "Dorian Reichert",
+    "username": "merrill.mcglynn",
+    "password": "**********",
+    "email": "kourtney.graham@hotmail.com",
+    "joinDate": "2025-12-13T21:28:28.234Z",
+    "phone": "932-575-0825 x8581",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 301
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:30 GMT
+Etag: W/"12d-kmIh6fbZ7bs2S2sko8nw8uIdTwA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ht22b-1765661310069-f8bc9e1dbbc9
+
+{
+    "id": 392,
+    "name": "Dorian Reichert",
+    "username": "merrill.mcglynn",
+    "password": "**********",
+    "email": "kourtney.graham@hotmail.com",
+    "joinDate": "2025-12-13T21:28:28.234Z",
+    "phone": "932-575-0825 x8581",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null
+}

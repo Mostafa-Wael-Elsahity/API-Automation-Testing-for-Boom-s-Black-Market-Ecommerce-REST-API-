@@ -1,0 +1,68 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products/3
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	productId=3
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/346/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=346
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AklhuMseJTWn6_TcKNVs1qa4xMMny10DS.AmBkTpM9ZQoK3AHkBYWp1uqW9g6vL5uAPO3apJxAMRg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "7298 Darcel Crest",
+        "addressLine2": "Suite 906",
+        "city": "Batzside",
+        "county": "Vermont",
+        "postcode": "85296"
+    }
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/346/wishlist
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=346
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+[
+    {
+        "productId": 1,
+        "customerId": 346
+    }
+]
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/346
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=346
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AyylPdub3o7_ZroyuSWIpYqpuLNjT3lbi.WORxs7yYKelr3fagNfgz74hfiG65njGrDLsbNxs%2BblI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

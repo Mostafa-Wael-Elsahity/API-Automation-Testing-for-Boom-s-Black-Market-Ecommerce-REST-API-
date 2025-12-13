@@ -1,0 +1,79 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:49 GMT
+Etag: W/"f4-ECtHcTesUwR2mSvc39NZ+w/NCYo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AhNgLUqmn66IA2rOexDb0lVsvXBgicOrG.H3BBCYyU3nXZ%2BYRqV6yxTkdSsM2frZeLW2sSqHOw6RE; Path=/; Expires=Mon, 12 Jan 2026 21:17:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::crl2q-1765660669198-ffe7a9580c57
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:49 GMT
+Etag: W/"33-v5ErfQ0x07MTCaIy9miMnCzBLdU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AIXGoPL_UGOGSXqT7DFpY4bwy5MqC7f7Z.TeRdG73TZvyUvpzLR7BVKJgJN49sSL0rbraTxL4%2B5qY; Path=/; Expires=Mon, 12 Jan 2026 21:17:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d5vxc-1765660669563-67ca16fd6f9a
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid password."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:49 GMT
+Etag: W/"f4-ECtHcTesUwR2mSvc39NZ+w/NCYo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ad-zH4wvbEczDyS9oQdiQxT87z6ayOeur.ZFp79BTmApk0l6kUHj9XK4Qu2X8kC5DMUvMfot26BWc; Path=/; Expires=Mon, 12 Jan 2026 21:17:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wj4r9-1765660669271-f06f37bd6eb3
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/349/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;812 Oren Court&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 482&quot;,
+        &quot;city&quot;: &quot;Littlemouth&quot;,
+        &quot;county&quot;: &quot;New York&quot;,
+        &quot;postcode&quot;: &quot;02696&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;4923 Blossom Overpass&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 653&quot;,
+        &quot;city&quot;: &quot;Carymouth&quot;,
+        &quot;county&quot;: &quot;Missouri&quot;,
+        &quot;postcode&quot;: &quot;91270-8646&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AMcR3zXeprlngvowxkFZlS71Hm0Rd6N4l.rHQ%2F3d7BTQ2UPATlU03I15VH5g5ncX7calrmd88p6Ik</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/349/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AMcR3zXeprlngvowxkFZlS71Hm0Rd6N4l.rHQ%2F3d7BTQ2UPATlU03I15VH5g5ncX7calrmd88p6Ik&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;812 Oren Court&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 482&quot;,
+        &quot;city&quot;: &quot;Littlemouth&quot;,
+        &quot;county&quot;: &quot;New York&quot;,
+        &quot;postcode&quot;: &quot;02696&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;4923 Blossom Overpass&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 653&quot;,
+        &quot;city&quot;: &quot;Carymouth&quot;,
+        &quot;county&quot;: &quot;Missouri&quot;,
+        &quot;postcode&quot;: &quot;91270-8646&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

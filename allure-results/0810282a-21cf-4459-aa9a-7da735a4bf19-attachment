@@ -1,0 +1,56 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 295
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:36 GMT
+Etag: W/"127-LyT6AGOWrPwhPPnS3+EuF+kmRM8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::c6mfm-1765660296126-8f60beca2187
+
+{
+    "id": 316,
+    "name": "Mercedez Streich",
+    "username": "dorcas.bayer",
+    "password": "**********",
+    "email": "roman.torp@yahoo.com",
+    "joinDate": "2025-12-13T21:11:29.920Z",
+    "phone": "(047) 341-0437 x44965",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 295
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:36 GMT
+Etag: W/"127-LyT6AGOWrPwhPPnS3+EuF+kmRM8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::c6mfm-1765660296126-8f60beca2187
+
+{
+    "id": 316,
+    "name": "Mercedez Streich",
+    "username": "dorcas.bayer",
+    "password": "**********",
+    "email": "roman.torp@yahoo.com",
+    "joinDate": "2025-12-13T21:11:29.920Z",
+    "phone": "(047) 341-0437 x44965",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null
+}

@@ -1,0 +1,98 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 860
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:55 GMT
+Etag: W/"35c-Rz3chu2U5NhBQtfUn8h31baLF4g"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::q788z-1765660494774-7ec0829a831c
+
+{
+    "page": 1,
+    "count": 2,
+    "totalResults": 2,
+    "products": [
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 119,
+            "name": "Double-Bulleit Frontier Bourbon",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 3,
+            "numOfReviews": 1,
+            "averageRating": "0",
+            "description": "Original Kentucky bourbon whiskey with high-rye content, distinctive oaky aroma, spicy notes, subtle toffee flavour and an ultra smooth finish.",
+            "price": "32",
+            "stock": 572,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "bottle_01.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 860
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:55 GMT
+Etag: W/"35c-Rz3chu2U5NhBQtfUn8h31baLF4g"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::q788z-1765660494774-7ec0829a831c
+
+{
+    "page": 1,
+    "count": 2,
+    "totalResults": 2,
+    "products": [
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 119,
+            "name": "Double-Bulleit Frontier Bourbon",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 3,
+            "numOfReviews": 1,
+            "averageRating": "0",
+            "description": "Original Kentucky bourbon whiskey with high-rye content, distinctive oaky aroma, spicy notes, subtle toffee flavour and an ultra smooth finish.",
+            "price": "32",
+            "stock": 572,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "bottle_01.png"
+        }
+    ]
+}

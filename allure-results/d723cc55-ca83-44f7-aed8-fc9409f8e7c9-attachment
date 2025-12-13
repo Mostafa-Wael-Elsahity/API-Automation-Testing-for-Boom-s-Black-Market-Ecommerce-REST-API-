@@ -1,0 +1,252 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0dm0UrrgLC41Un7R70nL8sSExCw6G1p3.ZDz%2Bsqjuc8C3o4Co00Py1AijXWL0r8fPGRH2pMMP7qY; Path=/; Expires=Mon, 12 Jan 2026 21:24:40 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nm4pv-1765661079551-cd9717731236
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0dm0UrrgLC41Un7R70nL8sSExCw6G1p3.ZDz%2Bsqjuc8C3o4Co00Py1AijXWL0r8fPGRH2pMMP7qY; Path=/; Expires=Mon, 12 Jan 2026 21:24:40 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nm4pv-1765661079551-cd9717731236
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0dm0UrrgLC41Un7R70nL8sSExCw6G1p3.ZDz%2Bsqjuc8C3o4Co00Py1AijXWL0r8fPGRH2pMMP7qY; Path=/; Expires=Mon, 12 Jan 2026 21:24:40 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::nm4pv-1765661079551-cd9717731236
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 875
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"36b-wx2qPhk2WvVJoe89haQ542n8hfg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::lqc66-1765661079601-93d5f724e325
+
+{
+    "id": 874,
+    "customerId": 378,
+    "billingAddressId": 1366,
+    "shippingAddressId": 1368,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:24:36.724Z",
+    "billingAddress": {
+        "id": 1366,
+        "addressLine1": "9453 Vito Land",
+        "addressLine2": "Suite 415",
+        "city": "West Byron",
+        "county": "Texas",
+        "postcode": "36806"
+    },
+    "shippingAddress": {
+        "id": 1368,
+        "addressLine1": "7977 Mueller Estate",
+        "addressLine2": "Suite 449",
+        "city": "Port Hans",
+        "county": "North Dakota",
+        "postcode": "57126"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 154,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 875
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"36b-wx2qPhk2WvVJoe89haQ542n8hfg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::lqc66-1765661079601-93d5f724e325
+
+{
+    "id": 874,
+    "customerId": 378,
+    "billingAddressId": 1366,
+    "shippingAddressId": 1368,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:24:36.724Z",
+    "billingAddress": {
+        "id": 1366,
+        "addressLine1": "9453 Vito Land",
+        "addressLine2": "Suite 415",
+        "city": "West Byron",
+        "county": "Texas",
+        "postcode": "36806"
+    },
+    "shippingAddress": {
+        "id": 1368,
+        "addressLine1": "7977 Mueller Estate",
+        "addressLine2": "Suite 449",
+        "city": "Port Hans",
+        "county": "North Dakota",
+        "postcode": "57126"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 154,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 875
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"36b-wx2qPhk2WvVJoe89haQ542n8hfg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::lqc66-1765661079601-93d5f724e325
+
+{
+    "id": 874,
+    "customerId": 378,
+    "billingAddressId": 1366,
+    "shippingAddressId": 1368,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:24:36.724Z",
+    "billingAddress": {
+        "id": 1366,
+        "addressLine1": "9453 Vito Land",
+        "addressLine2": "Suite 415",
+        "city": "West Byron",
+        "county": "Texas",
+        "postcode": "36806"
+    },
+    "shippingAddress": {
+        "id": 1368,
+        "addressLine1": "7977 Mueller Estate",
+        "addressLine2": "Suite 449",
+        "city": "Port Hans",
+        "county": "North Dakota",
+        "postcode": "57126"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 154,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}

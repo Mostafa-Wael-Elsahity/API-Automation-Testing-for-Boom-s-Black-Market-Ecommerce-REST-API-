@@ -1,0 +1,52 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products/700
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	productId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/363/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=363
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AjsMs3vuiuTqpVxFGysd7VMD6ovzZaH8e.NxP3sfGyhy4pz3DuaHltQzYSky0tjtBmkK%2BcL6aW6MY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6583 Timmy Hills",
+        "addressLine2": "Suite 853",
+        "city": "North Donte",
+        "county": "Virginia",
+        "postcode": "18087-4808"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "189 Mechelle Plains",
+        "addressLine2": "Apt. 072",
+        "city": "Murrayshire",
+        "county": "Maine",
+        "postcode": "40435"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

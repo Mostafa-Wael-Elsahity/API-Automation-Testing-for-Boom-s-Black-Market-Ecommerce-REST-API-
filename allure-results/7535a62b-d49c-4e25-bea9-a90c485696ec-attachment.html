@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/316/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;6593 Tillman Island&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 452&quot;,
+        &quot;city&quot;: &quot;Joshuaton&quot;,
+        &quot;county&quot;: &quot;Tennessee&quot;,
+        &quot;postcode&quot;: &quot;77305-5875&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;96314 Padberg Field&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 344&quot;,
+        &quot;city&quot;: &quot;Lake Dawn&quot;,
+        &quot;county&quot;: &quot;Maryland&quot;,
+        &quot;postcode&quot;: &quot;56793&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 8,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AWKZoLmAVW0wviG-0cyIaahJXaPdcTr1s.ZStbuSP8TraYjD6GjKSE3JyV2n3I14uEwJ4Bep5uNRg</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/316/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AWKZoLmAVW0wviG-0cyIaahJXaPdcTr1s.ZStbuSP8TraYjD6GjKSE3JyV2n3I14uEwJ4Bep5uNRg&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;6593 Tillman Island&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 452&quot;,
+        &quot;city&quot;: &quot;Joshuaton&quot;,
+        &quot;county&quot;: &quot;Tennessee&quot;,
+        &quot;postcode&quot;: &quot;77305-5875&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;96314 Padberg Field&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 344&quot;,
+        &quot;city&quot;: &quot;Lake Dawn&quot;,
+        &quot;county&quot;: &quot;Maryland&quot;,
+        &quot;postcode&quot;: &quot;56793&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 8,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/315/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;3240 Argentina Greens&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 533&quot;,
+        &quot;city&quot;: &quot;Lake Isaacton&quot;,
+        &quot;county&quot;: &quot;California&quot;,
+        &quot;postcode&quot;: &quot;02411-3480&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;1300 Batz Via&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 850&quot;,
+        &quot;city&quot;: &quot;Deliashire&quot;,
+        &quot;county&quot;: &quot;Utah&quot;,
+        &quot;postcode&quot;: &quot;81000-0532&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 8,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AxG-QArsrMlPVOKVsvic-gPqJ_u3OqdDn.g39r23Akx1R1wmDJoD7mf9IlmmW1YI47H1ge4lqqaks</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/315/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AxG-QArsrMlPVOKVsvic-gPqJ_u3OqdDn.g39r23Akx1R1wmDJoD7mf9IlmmW1YI47H1ge4lqqaks&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;3240 Argentina Greens&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 533&quot;,
+        &quot;city&quot;: &quot;Lake Isaacton&quot;,
+        &quot;county&quot;: &quot;California&quot;,
+        &quot;postcode&quot;: &quot;02411-3480&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;1300 Batz Via&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 850&quot;,
+        &quot;city&quot;: &quot;Deliashire&quot;,
+        &quot;county&quot;: &quot;Utah&quot;,
+        &quot;postcode&quot;: &quot;81000-0532&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 8,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

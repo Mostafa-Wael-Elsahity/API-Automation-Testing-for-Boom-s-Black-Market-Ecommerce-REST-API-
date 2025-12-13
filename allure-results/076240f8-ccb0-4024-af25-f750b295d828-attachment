@@ -1,0 +1,49 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:19:05 GMT
+Etag: W/"f2-Z5sw5zdiB5Z1VHh/L3XBlP8ulMI"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AuAC2QjlsvUIuw24Jvfku9dSrlqXIwpXW.SS5Yvqb4DXP8PfImOOYlEpHnSifL0IFtyhtZwrXeDrU; Path=/; Expires=Mon, 12 Jan 2026 21:19:05 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gdrml-1765660744661-4d3edc697a03
+
+{
+    "customer": {
+        "id": 354,
+        "name": "Colin Frami III",
+        "username": "alexnes",
+        "email": "walker.gutmann@yahoo.com",
+        "joinDate": "2025-12-13T21:19:04.868Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:19:05 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dj8z8-1765660745437-ce03413c4181
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}

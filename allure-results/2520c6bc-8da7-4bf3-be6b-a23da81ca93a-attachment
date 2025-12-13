@@ -1,0 +1,269 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/360
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=360
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ASGRU6cW5HZljycXMX326drhK1I9eX0-e.06Aj8MJzFxnB4znvDdBP0JyP5vbUwht80QHErgWDyXg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Gavin Graham",
+    "username": "audrey.tromp",
+    "email": "patricia.kub@gmail.com",
+    "joinDate": null,
+    "phone": "1-319-223-3821 x266",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/360/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=360
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AMNRI2eBqfBe09pvy2lK3YIYK8BcjEjKo.6vNDEAQfd7Ancd4Tkl3xlHbQlcGNSJrSf%2Bvwqt0uXdI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "69417 Blanda Meadows",
+        "addressLine2": "Suite 617",
+        "city": "Lake Garth",
+        "county": "Utah",
+        "postcode": "21044"
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/360/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=360
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AkOlH_jPuFYp795Vg6NxNes5vvSAX5ZVw.SRPcfinwoogE%2F9bRoXqG2obyxocu4sQPxKTf1RcAgJk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "77700 Genna Pine",
+        "addressLine2": "Suite 997",
+        "city": "Warnerland",
+        "county": "Louisiana",
+        "postcode": "61520-6072"
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/360
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=360
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A3gzE-QoTxelEfaNA4l3DL4EgmfvKGJ2E.q0pI1xD1ONzVQzDllDTj48IuX1KBWJjqkD0wOyIztBs;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/360/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=360
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AKJU3im5UHvXIhqGFboL6bdsJkhGuzcPu.iGaTFFEnI%2FA9MEzbi5sAZU8yBebg5zxp9gWt096X2j8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "022 Hauck Harbor",
+        "addressLine2": "Apt. 280",
+        "city": "Schultzburgh",
+        "county": "Illinois",
+        "postcode": "20059-6497"
+    }
+}
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/360
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=360
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ANaIbFDjFE_8BaRNCMEA22xnH8fxEt2UQ.BhtXPtk2PvBXWNBPUazSqXC8%2BnaNSQESuJyuPTslNzk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/360/wishlist
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=360
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A34XJgoMgPrPuZmel-3OK9mag_0uZB2RX.W4Pi91M%2Fc%2BdbXZ06okldIcyTcVanB88B7VS%2BUueRZMU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/360/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=360
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AM6YG7C_4C1tsQxe_d6BecNKf3L9sVYny.EiuVNUG10ny%2BjrDsTYYhNMf%2Bm2SBeDQni5uI6D9EtLY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "5177 Arlie Road",
+        "addressLine2": "Apt. 210",
+        "city": "West Genevieve",
+        "county": "Georgia",
+        "postcode": "89020-1672"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "7600 Huey Estates",
+        "addressLine2": "Suite 404",
+        "city": "West Perryshire",
+        "county": "Maryland",
+        "postcode": "43549"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/360/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=360
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A34sqFMHGKwaI0fyTgnKyXhxmSA0UUXww.QsjYURL0eJp%2FGDEoF0iy5y%2Bkw5g9DzAYxLS%2FsYbDMxM;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "160 Scott Meadows",
+        "addressLine2": "Suite 140",
+        "city": "Port Annette",
+        "county": "Louisiana",
+        "postcode": "26865-1641"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "64572 Sanjuana Green",
+        "addressLine2": "Suite 302",
+        "city": "Hoppemouth",
+        "county": "South Dakota",
+        "postcode": "74205"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

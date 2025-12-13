@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/285/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;715 Jay Station&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 010&quot;,
+        &quot;city&quot;: &quot;West Doreathaport&quot;,
+        &quot;county&quot;: &quot;Louisiana&quot;,
+        &quot;postcode&quot;: &quot;45918-1760&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;6115 Josephine Shore&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 304&quot;,
+        &quot;city&quot;: &quot;New Bobette&quot;,
+        &quot;county&quot;: &quot;Kansas&quot;,
+        &quot;postcode&quot;: &quot;18795-6585&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AqjTPoJN7LY9-oPLdtX0GBLP54BL01Ksn.V9EXjDTOwt5hasXmBeQXQwGlip3I3Fq03vJRdYw%2FngM</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/285/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AqjTPoJN7LY9-oPLdtX0GBLP54BL01Ksn.V9EXjDTOwt5hasXmBeQXQwGlip3I3Fq03vJRdYw%2FngM&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;715 Jay Station&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 010&quot;,
+        &quot;city&quot;: &quot;West Doreathaport&quot;,
+        &quot;county&quot;: &quot;Louisiana&quot;,
+        &quot;postcode&quot;: &quot;45918-1760&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;6115 Josephine Shore&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 304&quot;,
+        &quot;city&quot;: &quot;New Bobette&quot;,
+        &quot;county&quot;: &quot;Kansas&quot;,
+        &quot;postcode&quot;: &quot;18795-6585&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

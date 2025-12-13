@@ -1,0 +1,78 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/328/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=328
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AZA_q_oHzCsIQ3ckTwH7LPZweMptZ7qAh.h46k9LvJXHxNqQNaJ1LXmiasXwu12sr9GzqxcM54Yb8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:14 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "75176 Carlos Squares",
+        "addressLine2": "Apt. 932",
+        "city": "Eddaborough",
+        "county": "Utah",
+        "postcode": "28151-7380"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "793 Cassi Radial",
+        "addressLine2": "Suite 102",
+        "city": "Lake Dionnetown",
+        "county": "Utah",
+        "postcode": "96145"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/328/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=328
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ALvbxySZ52tb5Cd7U-x7QWB0jJLVaYtJR.HeJjp9qgGxReSPMzXghhMW1n5wDceZga8sEIiAKm2xs;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:14 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "04952 Mendy Flat",
+        "addressLine2": "Apt. 659",
+        "city": "Osinskifurt",
+        "county": "Delaware",
+        "postcode": "02942-5255"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "905 Lindsey Islands",
+        "addressLine2": "Suite 578",
+        "city": "South Lavona",
+        "county": "Rhode Island",
+        "postcode": "10665"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

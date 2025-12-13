@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/292/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;94333 Strosin Harbors&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 379&quot;,
+        &quot;city&quot;: &quot;Kuhnchester&quot;,
+        &quot;county&quot;: &quot;Iowa&quot;,
+        &quot;postcode&quot;: &quot;98792-0081&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;624 Detra Knoll&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 400&quot;,
+        &quot;city&quot;: &quot;East Cleora&quot;,
+        &quot;county&quot;: &quot;Alabama&quot;,
+        &quot;postcode&quot;: &quot;92940&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AZ5r9KwleBejvyyI1jXJcMAZ8gta3ytPu.m2RGhIjjMyGjd8aggy6i5gRJqFyvCOfbR7lCKpS5yPs</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/292/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AZ5r9KwleBejvyyI1jXJcMAZ8gta3ytPu.m2RGhIjjMyGjd8aggy6i5gRJqFyvCOfbR7lCKpS5yPs&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;94333 Strosin Harbors&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 379&quot;,
+        &quot;city&quot;: &quot;Kuhnchester&quot;,
+        &quot;county&quot;: &quot;Iowa&quot;,
+        &quot;postcode&quot;: &quot;98792-0081&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;624 Detra Knoll&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 400&quot;,
+        &quot;city&quot;: &quot;East Cleora&quot;,
+        &quot;county&quot;: &quot;Alabama&quot;,
+        &quot;postcode&quot;: &quot;92940&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

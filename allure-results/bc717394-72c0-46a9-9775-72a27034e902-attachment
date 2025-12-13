@@ -1,0 +1,87 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 253
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:01 GMT
+Etag: W/"fd-gunSIZ7vjlZNW0JBR9UVSNasdmc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ANIxcMcgp2U0p3KV0zs0r5p7FpwvOd7zL.4lTCOQMzWQDCZB2NPzdeuI%2FLtrJHocGiBbG8CJo9zfE; Path=/; Expires=Mon, 12 Jan 2026 21:12:01 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765660321004-389375f0da0c
+
+{
+    "customer": {
+        "id": 322,
+        "name": "Ms. Brandon O'Keefe",
+        "username": "alexnes",
+        "email": "yolando.breitenberg@hotmail.com",
+        "joinDate": "2025-12-13T21:12:01.214Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 253
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:01 GMT
+Etag: W/"fd-gunSIZ7vjlZNW0JBR9UVSNasdmc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ANIxcMcgp2U0p3KV0zs0r5p7FpwvOd7zL.4lTCOQMzWQDCZB2NPzdeuI%2FLtrJHocGiBbG8CJo9zfE; Path=/; Expires=Mon, 12 Jan 2026 21:12:01 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765660321004-389375f0da0c
+
+{
+    "customer": {
+        "id": 322,
+        "name": "Ms. Brandon O'Keefe",
+        "username": "alexnes",
+        "email": "yolando.breitenberg@hotmail.com",
+        "joinDate": "2025-12-13T21:12:01.214Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 253
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:01 GMT
+Etag: W/"fd-gunSIZ7vjlZNW0JBR9UVSNasdmc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ANIxcMcgp2U0p3KV0zs0r5p7FpwvOd7zL.4lTCOQMzWQDCZB2NPzdeuI%2FLtrJHocGiBbG8CJo9zfE; Path=/; Expires=Mon, 12 Jan 2026 21:12:01 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765660321004-389375f0da0c
+
+{
+    "customer": {
+        "id": 322,
+        "name": "Ms. Brandon O'Keefe",
+        "username": "alexnes",
+        "email": "yolando.breitenberg@hotmail.com",
+        "joinDate": "2025-12-13T21:12:01.214Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

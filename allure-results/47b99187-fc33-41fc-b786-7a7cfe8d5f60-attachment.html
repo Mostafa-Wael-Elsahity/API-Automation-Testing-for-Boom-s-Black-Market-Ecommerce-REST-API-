@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/328/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;75176 Carlos Squares&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 932&quot;,
+        &quot;city&quot;: &quot;Eddaborough&quot;,
+        &quot;county&quot;: &quot;Utah&quot;,
+        &quot;postcode&quot;: &quot;28151-7380&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;793 Cassi Radial&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 102&quot;,
+        &quot;city&quot;: &quot;Lake Dionnetown&quot;,
+        &quot;county&quot;: &quot;Utah&quot;,
+        &quot;postcode&quot;: &quot;96145&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 11,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AZA_q_oHzCsIQ3ckTwH7LPZweMptZ7qAh.h46k9LvJXHxNqQNaJ1LXmiasXwu12sr9GzqxcM54Yb8</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/328/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AZA_q_oHzCsIQ3ckTwH7LPZweMptZ7qAh.h46k9LvJXHxNqQNaJ1LXmiasXwu12sr9GzqxcM54Yb8&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;75176 Carlos Squares&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 932&quot;,
+        &quot;city&quot;: &quot;Eddaborough&quot;,
+        &quot;county&quot;: &quot;Utah&quot;,
+        &quot;postcode&quot;: &quot;28151-7380&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;793 Cassi Radial&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 102&quot;,
+        &quot;city&quot;: &quot;Lake Dionnetown&quot;,
+        &quot;county&quot;: &quot;Utah&quot;,
+        &quot;postcode&quot;: &quot;96145&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 11,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

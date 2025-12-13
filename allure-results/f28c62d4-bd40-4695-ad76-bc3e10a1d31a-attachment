@@ -1,0 +1,159 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:36 GMT
+Etag: W/"f5-xpUTpvuHMzNObXHOgLWSPtadoks"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A46iPGs93WCtnOI7AzIynWm7ohXvG91Ln.WnUxRDxYUWZveqdOTh%2F%2F%2F48I%2Bbiz8lqNvmNvt9qy93Y; Path=/; Expires=Mon, 12 Jan 2026 21:24:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8klj9-1765661076269-e92f5d7f8d04
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": 1362,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:36 GMT
+Etag: W/"f5-xpUTpvuHMzNObXHOgLWSPtadoks"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A46iPGs93WCtnOI7AzIynWm7ohXvG91Ln.WnUxRDxYUWZveqdOTh%2F%2F%2F48I%2Bbiz8lqNvmNvt9qy93Y; Path=/; Expires=Mon, 12 Jan 2026 21:24:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8klj9-1765661076269-e92f5d7f8d04
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": 1362,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:36 GMT
+Etag: W/"f5-xpUTpvuHMzNObXHOgLWSPtadoks"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A46iPGs93WCtnOI7AzIynWm7ohXvG91Ln.WnUxRDxYUWZveqdOTh%2F%2F%2F48I%2Bbiz8lqNvmNvt9qy93Y; Path=/; Expires=Mon, 12 Jan 2026 21:24:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8klj9-1765661076269-e92f5d7f8d04
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": 1362,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 157
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:36 GMT
+Etag: W/"9d-pXccl3xpq42LlrUxhQNXrSkPyJA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7zsqm-1765661076271-6049e5ae7196
+
+{
+    "deletedAddress": {
+        "id": 1361,
+        "addressLine1": "589 Lorenzo Club",
+        "addressLine2": "Apt. 888",
+        "city": "Jolandaborough",
+        "county": "North Dakota",
+        "postcode": "98137"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 157
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:36 GMT
+Etag: W/"9d-pXccl3xpq42LlrUxhQNXrSkPyJA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7zsqm-1765661076271-6049e5ae7196
+
+{
+    "deletedAddress": {
+        "id": 1361,
+        "addressLine1": "589 Lorenzo Club",
+        "addressLine2": "Apt. 888",
+        "city": "Jolandaborough",
+        "county": "North Dakota",
+        "postcode": "98137"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 157
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:36 GMT
+Etag: W/"9d-pXccl3xpq42LlrUxhQNXrSkPyJA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7zsqm-1765661076271-6049e5ae7196
+
+{
+    "deletedAddress": {
+        "id": 1361,
+        "addressLine1": "589 Lorenzo Club",
+        "addressLine2": "Apt. 888",
+        "city": "Jolandaborough",
+        "county": "North Dakota",
+        "postcode": "98137"
+    }
+}

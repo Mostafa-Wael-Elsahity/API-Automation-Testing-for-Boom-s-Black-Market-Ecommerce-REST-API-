@@ -1,0 +1,204 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:47 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AFzORxGZ6OzSNYsP8Yn_Pz_pnJZmjScoK.3rqY1eBZWjvK9Yx4x90nRh1%2F24otQ2yOkgd8w2OaKdA; Path=/; Expires=Mon, 12 Jan 2026 21:20:47 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::2kl4n-1765660847385-a56e3a0b5e0e
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 621
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:47 GMT
+Etag: W/"26d-U0OvUU80f/GOWL5mX/DDhoVd468"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::2kl4n-1765660847452-6041e7ce3ca5
+
+{
+    "newAddress": {
+        "id": 1301,
+        "addressLine1": "60864 Morissette Isle",
+        "addressLine2": "Suite 908",
+        "city": "Port Booker",
+        "county": "Nebraska",
+        "postcode": "05297"
+    },
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "password": "$2b$10$VG9CHS2TOafriIiOJGE17.vwEvdECRMG2AHw58RfZRyr.z645skFS",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1301,
+        "avatar": null,
+        "billingAddress": null,
+        "shippingAddress": {
+            "id": 1301,
+            "addressLine1": "60864 Morissette Isle",
+            "addressLine2": "Suite 908",
+            "city": "Port Booker",
+            "county": "Nebraska",
+            "postcode": "05297"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 881
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:48 GMT
+Etag: W/"371-CDpZWFEpwM7M6iglaQVqQp7K5Yc"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gzrkx-1765660847024-5dcd73852b21
+
+{
+    "id": 848,
+    "customerId": 364,
+    "billingAddressId": 1297,
+    "shippingAddressId": 1298,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:20:47.553Z",
+    "billingAddress": {
+        "id": 1297,
+        "addressLine1": "75856 Barton Grove",
+        "addressLine2": "Apt. 262",
+        "city": "New Bradfordfort",
+        "county": "Florida",
+        "postcode": "93322"
+    },
+    "shippingAddress": {
+        "id": 1298,
+        "addressLine1": "8139 Parker Dale",
+        "addressLine2": "Apt. 179",
+        "city": "Maisieport",
+        "county": "Washington",
+        "postcode": "93490"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 175,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 886
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:48 GMT
+Etag: W/"376-Qj9CK+8VZjFEX1JFaC1BosgzVEw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kjpgx-1765660847155-9785f5689dc8
+
+{
+    "id": 849,
+    "customerId": 364,
+    "billingAddressId": 1299,
+    "shippingAddressId": 1300,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:20:47.743Z",
+    "billingAddress": {
+        "id": 1299,
+        "addressLine1": "843 Anthony Forks",
+        "addressLine2": "Suite 117",
+        "city": "Yanirastad",
+        "county": "Utah",
+        "postcode": "85151-4582"
+    },
+    "shippingAddress": {
+        "id": 1300,
+        "addressLine1": "6937 Leandro Summit",
+        "addressLine2": "Suite 406",
+        "city": "Yostton",
+        "county": "New Hampshire",
+        "postcode": "41264-8402"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 174,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:48 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::t6zvd-1765660848158-160e4ef21571
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

@@ -1,0 +1,552 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 875
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:37 GMT
+Etag: W/"36b-LbRs/woITyRmUodAC4kM+75cNMA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::cbv5k-1765660536093-ce18f5d19b67
+
+{
+    "id": 789,
+    "customerId": 342,
+    "billingAddressId": 1146,
+    "shippingAddressId": 1147,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:36.657Z",
+    "billingAddress": {
+        "id": 1146,
+        "addressLine1": "0125 Royal Common",
+        "addressLine2": "Apt. 800",
+        "city": "South Emerystad",
+        "county": "Hawaii",
+        "postcode": "50317"
+    },
+    "shippingAddress": {
+        "id": 1147,
+        "addressLine1": "117 Hermann Mall",
+        "addressLine2": "Apt. 560",
+        "city": "Kutchfort",
+        "county": "Maryland",
+        "postcode": "90320"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 229,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 875
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:37 GMT
+Etag: W/"36b-LbRs/woITyRmUodAC4kM+75cNMA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::cbv5k-1765660536093-ce18f5d19b67
+
+{
+    "id": 789,
+    "customerId": 342,
+    "billingAddressId": 1146,
+    "shippingAddressId": 1147,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:36.657Z",
+    "billingAddress": {
+        "id": 1146,
+        "addressLine1": "0125 Royal Common",
+        "addressLine2": "Apt. 800",
+        "city": "South Emerystad",
+        "county": "Hawaii",
+        "postcode": "50317"
+    },
+    "shippingAddress": {
+        "id": 1147,
+        "addressLine1": "117 Hermann Mall",
+        "addressLine2": "Apt. 560",
+        "city": "Kutchfort",
+        "county": "Maryland",
+        "postcode": "90320"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 229,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 875
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:37 GMT
+Etag: W/"36b-LbRs/woITyRmUodAC4kM+75cNMA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::cbv5k-1765660536093-ce18f5d19b67
+
+{
+    "id": 789,
+    "customerId": 342,
+    "billingAddressId": 1146,
+    "shippingAddressId": 1147,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:36.657Z",
+    "billingAddress": {
+        "id": 1146,
+        "addressLine1": "0125 Royal Common",
+        "addressLine2": "Apt. 800",
+        "city": "South Emerystad",
+        "county": "Hawaii",
+        "postcode": "50317"
+    },
+    "shippingAddress": {
+        "id": 1147,
+        "addressLine1": "117 Hermann Mall",
+        "addressLine2": "Apt. 560",
+        "city": "Kutchfort",
+        "county": "Maryland",
+        "postcode": "90320"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 229,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 616
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:37 GMT
+Etag: W/"268-6SVwP80/zABWBzb3GP9Jp0XehtY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ssc8s-1765660536787-6d064fc4f9f1
+
+{
+    "newAddress": {
+        "id": 1148,
+        "addressLine1": "1957 Maribeth Estate",
+        "addressLine2": "Apt. 872",
+        "city": "Port Suzie",
+        "county": "Texas",
+        "postcode": "70644-1274"
+    },
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "password": "$2b$10$BFaKIPpOetr8tRSQZJq9YuVwAXKjJ0QXWkWRW0LBS6DpBbLb92ke2",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1148,
+        "avatar": null,
+        "billingAddress": null,
+        "shippingAddress": {
+            "id": 1148,
+            "addressLine1": "1957 Maribeth Estate",
+            "addressLine2": "Apt. 872",
+            "city": "Port Suzie",
+            "county": "Texas",
+            "postcode": "70644-1274"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 616
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:37 GMT
+Etag: W/"268-6SVwP80/zABWBzb3GP9Jp0XehtY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ssc8s-1765660536787-6d064fc4f9f1
+
+{
+    "newAddress": {
+        "id": 1148,
+        "addressLine1": "1957 Maribeth Estate",
+        "addressLine2": "Apt. 872",
+        "city": "Port Suzie",
+        "county": "Texas",
+        "postcode": "70644-1274"
+    },
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "password": "$2b$10$BFaKIPpOetr8tRSQZJq9YuVwAXKjJ0QXWkWRW0LBS6DpBbLb92ke2",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1148,
+        "avatar": null,
+        "billingAddress": null,
+        "shippingAddress": {
+            "id": 1148,
+            "addressLine1": "1957 Maribeth Estate",
+            "addressLine2": "Apt. 872",
+            "city": "Port Suzie",
+            "county": "Texas",
+            "postcode": "70644-1274"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 616
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:37 GMT
+Etag: W/"268-6SVwP80/zABWBzb3GP9Jp0XehtY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ssc8s-1765660536787-6d064fc4f9f1
+
+{
+    "newAddress": {
+        "id": 1148,
+        "addressLine1": "1957 Maribeth Estate",
+        "addressLine2": "Apt. 872",
+        "city": "Port Suzie",
+        "county": "Texas",
+        "postcode": "70644-1274"
+    },
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "password": "$2b$10$BFaKIPpOetr8tRSQZJq9YuVwAXKjJ0QXWkWRW0LBS6DpBbLb92ke2",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1148,
+        "avatar": null,
+        "billingAddress": null,
+        "shippingAddress": {
+            "id": 1148,
+            "addressLine1": "1957 Maribeth Estate",
+            "addressLine2": "Apt. 872",
+            "city": "Port Suzie",
+            "county": "Texas",
+            "postcode": "70644-1274"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:37 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A384rhi1DDkyvzmpOwHFMN6iBCQi2fblA.x09NcR39hY017R40Wt9KtbyJzt7KIFTXQWvKKebekbc; Path=/; Expires=Mon, 12 Jan 2026 21:15:37 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvpld-1765660536964-cb79b70f7c4a
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:37 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A384rhi1DDkyvzmpOwHFMN6iBCQi2fblA.x09NcR39hY017R40Wt9KtbyJzt7KIFTXQWvKKebekbc; Path=/; Expires=Mon, 12 Jan 2026 21:15:37 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvpld-1765660536964-cb79b70f7c4a
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:37 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A384rhi1DDkyvzmpOwHFMN6iBCQi2fblA.x09NcR39hY017R40Wt9KtbyJzt7KIFTXQWvKKebekbc; Path=/; Expires=Mon, 12 Jan 2026 21:15:37 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvpld-1765660536964-cb79b70f7c4a
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 875
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:37 GMT
+Etag: W/"36b-hXNKYrZznldMPkC1xNG3IUxcAY8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765660537558-ec31b1c5bfbd
+
+{
+    "id": 789,
+    "customerId": 342,
+    "billingAddressId": 1146,
+    "shippingAddressId": 1147,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:36.657Z",
+    "billingAddress": {
+        "id": 1146,
+        "addressLine1": "0125 Royal Common",
+        "addressLine2": "Apt. 800",
+        "city": "South Emerystad",
+        "county": "Hawaii",
+        "postcode": "50317"
+    },
+    "shippingAddress": {
+        "id": 1147,
+        "addressLine1": "117 Hermann Mall",
+        "addressLine2": "Apt. 560",
+        "city": "Kutchfort",
+        "county": "Maryland",
+        "postcode": "90320"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 227,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 875
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:37 GMT
+Etag: W/"36b-hXNKYrZznldMPkC1xNG3IUxcAY8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765660537558-ec31b1c5bfbd
+
+{
+    "id": 789,
+    "customerId": 342,
+    "billingAddressId": 1146,
+    "shippingAddressId": 1147,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:36.657Z",
+    "billingAddress": {
+        "id": 1146,
+        "addressLine1": "0125 Royal Common",
+        "addressLine2": "Apt. 800",
+        "city": "South Emerystad",
+        "county": "Hawaii",
+        "postcode": "50317"
+    },
+    "shippingAddress": {
+        "id": 1147,
+        "addressLine1": "117 Hermann Mall",
+        "addressLine2": "Apt. 560",
+        "city": "Kutchfort",
+        "county": "Maryland",
+        "postcode": "90320"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 227,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 875
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:37 GMT
+Etag: W/"36b-hXNKYrZznldMPkC1xNG3IUxcAY8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765660537558-ec31b1c5bfbd
+
+{
+    "id": 789,
+    "customerId": 342,
+    "billingAddressId": 1146,
+    "shippingAddressId": 1147,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:36.657Z",
+    "billingAddress": {
+        "id": 1146,
+        "addressLine1": "0125 Royal Common",
+        "addressLine2": "Apt. 800",
+        "city": "South Emerystad",
+        "county": "Hawaii",
+        "postcode": "50317"
+    },
+    "shippingAddress": {
+        "id": 1147,
+        "addressLine1": "117 Hermann Mall",
+        "addressLine2": "Apt. 560",
+        "city": "Kutchfort",
+        "county": "Maryland",
+        "postcode": "90320"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 227,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}

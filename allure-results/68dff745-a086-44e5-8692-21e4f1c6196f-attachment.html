@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/389/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;244 Kub Trail&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 715&quot;,
+        &quot;city&quot;: &quot;Lake Tiffanieland&quot;,
+        &quot;county&quot;: &quot;Colorado&quot;,
+        &quot;postcode&quot;: &quot;85429-7193&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;452 Nevada Canyon&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 456&quot;,
+        &quot;city&quot;: &quot;New Shanna&quot;,
+        &quot;county&quot;: &quot;West Virginia&quot;,
+        &quot;postcode&quot;: &quot;10884-1867&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AOVngvnlpSOsuQTDsyGL9SayV-rseKneH.Z8nsJ9i%2BvP4aySgQ0oFy7dfaMF3FKAjzT7N8%2Frtx2TI</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/389/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AOVngvnlpSOsuQTDsyGL9SayV-rseKneH.Z8nsJ9i%2BvP4aySgQ0oFy7dfaMF3FKAjzT7N8%2Frtx2TI&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;244 Kub Trail&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 715&quot;,
+        &quot;city&quot;: &quot;Lake Tiffanieland&quot;,
+        &quot;county&quot;: &quot;Colorado&quot;,
+        &quot;postcode&quot;: &quot;85429-7193&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;452 Nevada Canyon&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 456&quot;,
+        &quot;city&quot;: &quot;New Shanna&quot;,
+        &quot;county&quot;: &quot;West Virginia&quot;,
+        &quot;postcode&quot;: &quot;10884-1867&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

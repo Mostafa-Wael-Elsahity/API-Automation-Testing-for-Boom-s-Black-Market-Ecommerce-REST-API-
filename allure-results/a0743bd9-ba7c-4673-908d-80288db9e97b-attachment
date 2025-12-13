@@ -1,0 +1,231 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 900
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"384-I1fpa3TjuykkcSLWEDOzqWwFjyk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k6qmn-1765661079611-940b1905dc1c
+
+{
+    "deletedOrder": {
+        "id": 873,
+        "customerId": 378,
+        "billingAddressId": 1365,
+        "shippingAddressId": 1367,
+        "status": "completed",
+        "paymentMethod": "Card",
+        "total": "10",
+        "createdAt": "2025-12-13T21:24:36.711Z",
+        "billingAddress": {
+            "id": 1365,
+            "addressLine1": "802 Lashaunda Lakes",
+            "addressLine2": "Suite 575",
+            "city": "O'Reillyfort",
+            "county": "Wisconsin",
+            "postcode": "48846"
+        },
+        "shippingAddress": {
+            "id": 1367,
+            "addressLine1": "360 Doyle Road",
+            "addressLine2": "Apt. 448",
+            "city": "Lake Michal",
+            "county": "Missouri",
+            "postcode": "00946-4016"
+        },
+        "orderItems": [
+            {
+                "quantity": 1,
+                "product": {
+                    "id": 13,
+                    "name": "Liquid neodymium suspension, 300ml",
+                    "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                    "price": "2.76",
+                    "stock": 154,
+                    "categoryName": "Consumables",
+                    "supplierName": "G & B Supplies",
+                    "thumbnail": "61.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 900
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"384-I1fpa3TjuykkcSLWEDOzqWwFjyk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k6qmn-1765661079611-940b1905dc1c
+
+{
+    "deletedOrder": {
+        "id": 873,
+        "customerId": 378,
+        "billingAddressId": 1365,
+        "shippingAddressId": 1367,
+        "status": "completed",
+        "paymentMethod": "Card",
+        "total": "10",
+        "createdAt": "2025-12-13T21:24:36.711Z",
+        "billingAddress": {
+            "id": 1365,
+            "addressLine1": "802 Lashaunda Lakes",
+            "addressLine2": "Suite 575",
+            "city": "O'Reillyfort",
+            "county": "Wisconsin",
+            "postcode": "48846"
+        },
+        "shippingAddress": {
+            "id": 1367,
+            "addressLine1": "360 Doyle Road",
+            "addressLine2": "Apt. 448",
+            "city": "Lake Michal",
+            "county": "Missouri",
+            "postcode": "00946-4016"
+        },
+        "orderItems": [
+            {
+                "quantity": 1,
+                "product": {
+                    "id": 13,
+                    "name": "Liquid neodymium suspension, 300ml",
+                    "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                    "price": "2.76",
+                    "stock": 154,
+                    "categoryName": "Consumables",
+                    "supplierName": "G & B Supplies",
+                    "thumbnail": "61.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 900
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"384-I1fpa3TjuykkcSLWEDOzqWwFjyk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k6qmn-1765661079611-940b1905dc1c
+
+{
+    "deletedOrder": {
+        "id": 873,
+        "customerId": 378,
+        "billingAddressId": 1365,
+        "shippingAddressId": 1367,
+        "status": "completed",
+        "paymentMethod": "Card",
+        "total": "10",
+        "createdAt": "2025-12-13T21:24:36.711Z",
+        "billingAddress": {
+            "id": 1365,
+            "addressLine1": "802 Lashaunda Lakes",
+            "addressLine2": "Suite 575",
+            "city": "O'Reillyfort",
+            "county": "Wisconsin",
+            "postcode": "48846"
+        },
+        "shippingAddress": {
+            "id": 1367,
+            "addressLine1": "360 Doyle Road",
+            "addressLine2": "Apt. 448",
+            "city": "Lake Michal",
+            "county": "Missouri",
+            "postcode": "00946-4016"
+        },
+        "orderItems": [
+            {
+                "quantity": 1,
+                "product": {
+                    "id": 13,
+                    "name": "Liquid neodymium suspension, 300ml",
+                    "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                    "price": "2.76",
+                    "stock": 154,
+                    "categoryName": "Consumables",
+                    "supplierName": "G & B Supplies",
+                    "thumbnail": "61.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lg5kv-1765661080170-cb72a18184f4
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lg5kv-1765661080170-cb72a18184f4
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:40 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lg5kv-1765661080170-cb72a18184f4
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

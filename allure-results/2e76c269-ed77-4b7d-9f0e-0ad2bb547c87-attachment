@@ -1,0 +1,59 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/360/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=360
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A-rMytk4jo2FWUCYWZkQm3TcOYb4z369g.n7jjcg50CIhnHbVObr9Gt0mlP%2BVL%2BO5SQKCMko%2BVOZs;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "56706 Reginald Road",
+        "addressLine2": "Apt. 562",
+        "city": "Gerardohaven",
+        "county": "Idaho",
+        "postcode": "46727-2556"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "33206 Gerry Land",
+        "addressLine2": "Apt. 719",
+        "city": "Reingerport",
+        "county": "Arkansas",
+        "postcode": "30788-6760"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Jacque Purdy",
+    "email": "joaquin.pfeffer@gmail.com",
+    "phone": "1-384-303-3538 x55064"
+}

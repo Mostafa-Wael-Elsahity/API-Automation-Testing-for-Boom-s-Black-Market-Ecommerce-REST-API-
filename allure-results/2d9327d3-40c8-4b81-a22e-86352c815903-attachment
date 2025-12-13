@@ -1,0 +1,534 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 150
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:36 GMT
+Etag: W/"96-FP6ZyB2+nic04ipqd7CeM6b30lE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9c49k-1765661076275-13feabdf7b3a
+
+{
+    "deletedAddress": {
+        "id": 1362,
+        "addressLine1": "6807 Hugh Drives",
+        "addressLine2": "Apt. 887",
+        "city": "North Latonia",
+        "county": "Kansas",
+        "postcode": "48058"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:37 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ANO9ZK_0_TVNbnykcNifgoQvw8CLUaQvy.3VayEgLj4vJ6r72Ob%2FkxxXM5QBxeF7rYgdrgky1B%2B0U; Path=/; Expires=Mon, 12 Jan 2026 21:24:37 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::zzc9v-1765661076809-52593d41ee01
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 150
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:36 GMT
+Etag: W/"96-FP6ZyB2+nic04ipqd7CeM6b30lE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9c49k-1765661076275-13feabdf7b3a
+
+{
+    "deletedAddress": {
+        "id": 1362,
+        "addressLine1": "6807 Hugh Drives",
+        "addressLine2": "Apt. 887",
+        "city": "North Latonia",
+        "county": "Kansas",
+        "postcode": "48058"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 150
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:36 GMT
+Etag: W/"96-FP6ZyB2+nic04ipqd7CeM6b30lE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9c49k-1765661076275-13feabdf7b3a
+
+{
+    "deletedAddress": {
+        "id": 1362,
+        "addressLine1": "6807 Hugh Drives",
+        "addressLine2": "Apt. 887",
+        "city": "North Latonia",
+        "county": "Kansas",
+        "postcode": "48058"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:37 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ANO9ZK_0_TVNbnykcNifgoQvw8CLUaQvy.3VayEgLj4vJ6r72Ob%2FkxxXM5QBxeF7rYgdrgky1B%2B0U; Path=/; Expires=Mon, 12 Jan 2026 21:24:37 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::zzc9v-1765661076809-52593d41ee01
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:37 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ANO9ZK_0_TVNbnykcNifgoQvw8CLUaQvy.3VayEgLj4vJ6r72Ob%2FkxxXM5QBxeF7rYgdrgky1B%2B0U; Path=/; Expires=Mon, 12 Jan 2026 21:24:37 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::zzc9v-1765661076809-52593d41ee01
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 737
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:37 GMT
+Etag: W/"2e1-creZAYuBHfKEleKdjYgAkjexC9Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ppc7f-1765661076766-bc71e86a4c42
+
+{
+    "newReview": {
+        "id": 1188,
+        "customerId": 378,
+        "productId": 13,
+        "orderId": 872,
+        "title": "Perferendis aliquam fugiat quaerat.",
+        "body": "Architecto illum tempore impedit perferendis a possimus. Sed doloribus vel. Optio voluptas delectus quasi et provident ut.",
+        "recommend": true,
+        "rating": 3,
+        "createdAt": "2025-12-13T21:24:37.000Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 154,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 737
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:37 GMT
+Etag: W/"2e1-creZAYuBHfKEleKdjYgAkjexC9Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ppc7f-1765661076766-bc71e86a4c42
+
+{
+    "newReview": {
+        "id": 1188,
+        "customerId": 378,
+        "productId": 13,
+        "orderId": 872,
+        "title": "Perferendis aliquam fugiat quaerat.",
+        "body": "Architecto illum tempore impedit perferendis a possimus. Sed doloribus vel. Optio voluptas delectus quasi et provident ut.",
+        "recommend": true,
+        "rating": 3,
+        "createdAt": "2025-12-13T21:24:37.000Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 154,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 737
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:37 GMT
+Etag: W/"2e1-creZAYuBHfKEleKdjYgAkjexC9Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ppc7f-1765661076766-bc71e86a4c42
+
+{
+    "newReview": {
+        "id": 1188,
+        "customerId": 378,
+        "productId": 13,
+        "orderId": 872,
+        "title": "Perferendis aliquam fugiat quaerat.",
+        "body": "Architecto illum tempore impedit perferendis a possimus. Sed doloribus vel. Optio voluptas delectus quasi et provident ut.",
+        "recommend": true,
+        "rating": 3,
+        "createdAt": "2025-12-13T21:24:37.000Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 154,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:37 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AirDMmS0LYmfOf3NlhO22EvHYHCS0udut.dDoY7nflaYaOzip8S3lQiyrS2eXOBl4Rf%2FaZdZRIuXw; Path=/; Expires=Mon, 12 Jan 2026 21:24:37 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wp2t6-1765661076846-6df4ada1e9be
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 883
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:37 GMT
+Etag: W/"373-Lh+vQbguVa5g2po5+lBOZVlPI2Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tnf5x-1765661076135-99ccfb71ec36
+
+{
+    "id": 873,
+    "customerId": 378,
+    "billingAddressId": 1365,
+    "shippingAddressId": 1367,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:24:36.711Z",
+    "billingAddress": {
+        "id": 1365,
+        "addressLine1": "802 Lashaunda Lakes",
+        "addressLine2": "Suite 575",
+        "city": "O'Reillyfort",
+        "county": "Wisconsin",
+        "postcode": "48846"
+    },
+    "shippingAddress": {
+        "id": 1367,
+        "addressLine1": "360 Doyle Road",
+        "addressLine2": "Apt. 448",
+        "city": "Lake Michal",
+        "county": "Missouri",
+        "postcode": "00946-4016"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 154,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:37 GMT
+Etag: W/"f5-xpUTpvuHMzNObXHOgLWSPtadoks"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A86YBKdqVuSU9UiIz9abA7bfbqkp01O1w.OYV9U0bvp8NU%2FsWWOzXiHvabRz%2BoXkqA4ZbBRorJHTw; Path=/; Expires=Mon, 12 Jan 2026 21:24:37 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8cc26-1765661076566-93f6d354d1d1
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": 1362,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:37 GMT
+Etag: W/"f5-pp3Q1hUhRPlkyoqI0H+PVqZzIz0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AirDMmS0LYmfOf3NlhO22EvHYHCS0udut.dDoY7nflaYaOzip8S3lQiyrS2eXOBl4Rf%2FaZdZRIuXw; Path=/; Expires=Mon, 12 Jan 2026 21:24:37 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wp2t6-1765661076846-6df4ada1e9be
+
+{
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 883
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:37 GMT
+Etag: W/"373-Lh+vQbguVa5g2po5+lBOZVlPI2Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tnf5x-1765661076135-99ccfb71ec36
+
+{
+    "id": 873,
+    "customerId": 378,
+    "billingAddressId": 1365,
+    "shippingAddressId": 1367,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:24:36.711Z",
+    "billingAddress": {
+        "id": 1365,
+        "addressLine1": "802 Lashaunda Lakes",
+        "addressLine2": "Suite 575",
+        "city": "O'Reillyfort",
+        "county": "Wisconsin",
+        "postcode": "48846"
+    },
+    "shippingAddress": {
+        "id": 1367,
+        "addressLine1": "360 Doyle Road",
+        "addressLine2": "Apt. 448",
+        "city": "Lake Michal",
+        "county": "Missouri",
+        "postcode": "00946-4016"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 154,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 875
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:37 GMT
+Etag: W/"36b-wx2qPhk2WvVJoe89haQ542n8hfg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lqc66-1765661076133-da3d4e0bc501
+
+{
+    "id": 874,
+    "customerId": 378,
+    "billingAddressId": 1366,
+    "shippingAddressId": 1368,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:24:36.724Z",
+    "billingAddress": {
+        "id": 1366,
+        "addressLine1": "9453 Vito Land",
+        "addressLine2": "Suite 415",
+        "city": "West Byron",
+        "county": "Texas",
+        "postcode": "36806"
+    },
+    "shippingAddress": {
+        "id": 1368,
+        "addressLine1": "7977 Mueller Estate",
+        "addressLine2": "Suite 449",
+        "city": "Port Hans",
+        "county": "North Dakota",
+        "postcode": "57126"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 154,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}

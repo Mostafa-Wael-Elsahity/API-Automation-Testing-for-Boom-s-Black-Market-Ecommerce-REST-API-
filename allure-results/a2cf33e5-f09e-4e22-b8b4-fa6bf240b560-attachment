@@ -1,0 +1,219 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:24 GMT
+Etag: W/"a73-btERo7Ja7sYTu4IPGlvXU1aAQTg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::nbhhd-1765661064115-971ebe5b2dde
+Transfer-Encoding: chunked
+
+{
+    "suppliers": [
+        {
+            "id": 1,
+            "name": "Novina",
+            "description": "With patents in exotic prototypes, cutting-edge biotech and bold designs, Novina are at the forefront of pioneering technological advancements, with important political and economic ties across Styx Theta and Rygel Cluster.",
+            "location": "Rygel-9",
+            "establishYear": 2125,
+            "thumbnail": "1",
+            "products": 30
+        },
+        {
+            "id": 2,
+            "name": "Mikkei Combine",
+            "description": "Mikkei's militarised R&D division is responsible for some of the most influential cybernetic tech of the second half of the 23rd century, with a handful of large subsidiaries overseeing research in nanoinformatics and biotics.",
+            "location": "Reunion",
+            "establishYear": 2946,
+            "thumbnail": "2",
+            "products": 27
+        },
+        {
+            "id": 3,
+            "name": "Sirta Foundation",
+            "description": "Specialising in medical and general provisions, Sirta Foundation was first created as a non-profit civilian group tasked with conducting research into genetic engineering on behalf of some of the biggest names in the field. Sirta have since expanded their efforts and now oversee research in many areas related to interspecies genetics, xenobiology and pathogen containment.",
+            "location": "Noveria",
+            "establishYear": 3003,
+            "thumbnail": "3",
+            "products": 32
+        },
+        {
+            "id": 4,
+            "name": "Ferrous Corp",
+            "description": "Ferrous Corp (previously Ferrous Mercantile) was founded as a collective of separate research divisions which eventually combined their efforts and now oversee research and production in electronics, omni-tools, high grade armour and advanced communication tools. Ferrous Corp also owns several exclusive contracts in weapons design and manufacture.",
+            "location": "Novina Sector",
+            "establishYear": 2541,
+            "thumbnail": "4",
+            "products": 36
+        },
+        {
+            "id": 5,
+            "name": "Volkov-Rusi",
+            "description": "Headquartered in the Taliphus system of the Minos Nebula, Volkov-Rusi specialises in mid-range tech, electornics, drones and engineering components. They recently won several bids to become the main electronics suppliers for industrial contracts in Artemis Tau, but they also do a lot of business in the consumer markets of their local star cluster.",
+            "location": "Taliphus-8",
+            "establishYear": 2127,
+            "thumbnail": "5",
+            "products": 31
+        },
+        {
+            "id": 6,
+            "name": "G & B Supplies",
+            "description": "Cheap generic supplies and popular provisions and the mainstay of G&B's business, though they are also involved in many big asteroid mining and gas hauling operations in the Krogan demilitarised zone. G&B was recently commissioned by the Outer Planets Alliance to distribute rations, supplies and engineering supplies to various colonies near Hades Nexus where most of the company's business is located.",
+            "location": "Kryden System",
+            "establishYear": 2319,
+            "thumbnail": "6",
+            "products": 53
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:24 GMT
+Etag: W/"a73-btERo7Ja7sYTu4IPGlvXU1aAQTg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::nbhhd-1765661064115-971ebe5b2dde
+Transfer-Encoding: chunked
+
+{
+    "suppliers": [
+        {
+            "id": 1,
+            "name": "Novina",
+            "description": "With patents in exotic prototypes, cutting-edge biotech and bold designs, Novina are at the forefront of pioneering technological advancements, with important political and economic ties across Styx Theta and Rygel Cluster.",
+            "location": "Rygel-9",
+            "establishYear": 2125,
+            "thumbnail": "1",
+            "products": 30
+        },
+        {
+            "id": 2,
+            "name": "Mikkei Combine",
+            "description": "Mikkei's militarised R&D division is responsible for some of the most influential cybernetic tech of the second half of the 23rd century, with a handful of large subsidiaries overseeing research in nanoinformatics and biotics.",
+            "location": "Reunion",
+            "establishYear": 2946,
+            "thumbnail": "2",
+            "products": 27
+        },
+        {
+            "id": 3,
+            "name": "Sirta Foundation",
+            "description": "Specialising in medical and general provisions, Sirta Foundation was first created as a non-profit civilian group tasked with conducting research into genetic engineering on behalf of some of the biggest names in the field. Sirta have since expanded their efforts and now oversee research in many areas related to interspecies genetics, xenobiology and pathogen containment.",
+            "location": "Noveria",
+            "establishYear": 3003,
+            "thumbnail": "3",
+            "products": 32
+        },
+        {
+            "id": 4,
+            "name": "Ferrous Corp",
+            "description": "Ferrous Corp (previously Ferrous Mercantile) was founded as a collective of separate research divisions which eventually combined their efforts and now oversee research and production in electronics, omni-tools, high grade armour and advanced communication tools. Ferrous Corp also owns several exclusive contracts in weapons design and manufacture.",
+            "location": "Novina Sector",
+            "establishYear": 2541,
+            "thumbnail": "4",
+            "products": 36
+        },
+        {
+            "id": 5,
+            "name": "Volkov-Rusi",
+            "description": "Headquartered in the Taliphus system of the Minos Nebula, Volkov-Rusi specialises in mid-range tech, electornics, drones and engineering components. They recently won several bids to become the main electronics suppliers for industrial contracts in Artemis Tau, but they also do a lot of business in the consumer markets of their local star cluster.",
+            "location": "Taliphus-8",
+            "establishYear": 2127,
+            "thumbnail": "5",
+            "products": 31
+        },
+        {
+            "id": 6,
+            "name": "G & B Supplies",
+            "description": "Cheap generic supplies and popular provisions and the mainstay of G&B's business, though they are also involved in many big asteroid mining and gas hauling operations in the Krogan demilitarised zone. G&B was recently commissioned by the Outer Planets Alliance to distribute rations, supplies and engineering supplies to various colonies near Hades Nexus where most of the company's business is located.",
+            "location": "Kryden System",
+            "establishYear": 2319,
+            "thumbnail": "6",
+            "products": 53
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:24 GMT
+Etag: W/"a73-btERo7Ja7sYTu4IPGlvXU1aAQTg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::nbhhd-1765661064115-971ebe5b2dde
+Transfer-Encoding: chunked
+
+{
+    "suppliers": [
+        {
+            "id": 1,
+            "name": "Novina",
+            "description": "With patents in exotic prototypes, cutting-edge biotech and bold designs, Novina are at the forefront of pioneering technological advancements, with important political and economic ties across Styx Theta and Rygel Cluster.",
+            "location": "Rygel-9",
+            "establishYear": 2125,
+            "thumbnail": "1",
+            "products": 30
+        },
+        {
+            "id": 2,
+            "name": "Mikkei Combine",
+            "description": "Mikkei's militarised R&D division is responsible for some of the most influential cybernetic tech of the second half of the 23rd century, with a handful of large subsidiaries overseeing research in nanoinformatics and biotics.",
+            "location": "Reunion",
+            "establishYear": 2946,
+            "thumbnail": "2",
+            "products": 27
+        },
+        {
+            "id": 3,
+            "name": "Sirta Foundation",
+            "description": "Specialising in medical and general provisions, Sirta Foundation was first created as a non-profit civilian group tasked with conducting research into genetic engineering on behalf of some of the biggest names in the field. Sirta have since expanded their efforts and now oversee research in many areas related to interspecies genetics, xenobiology and pathogen containment.",
+            "location": "Noveria",
+            "establishYear": 3003,
+            "thumbnail": "3",
+            "products": 32
+        },
+        {
+            "id": 4,
+            "name": "Ferrous Corp",
+            "description": "Ferrous Corp (previously Ferrous Mercantile) was founded as a collective of separate research divisions which eventually combined their efforts and now oversee research and production in electronics, omni-tools, high grade armour and advanced communication tools. Ferrous Corp also owns several exclusive contracts in weapons design and manufacture.",
+            "location": "Novina Sector",
+            "establishYear": 2541,
+            "thumbnail": "4",
+            "products": 36
+        },
+        {
+            "id": 5,
+            "name": "Volkov-Rusi",
+            "description": "Headquartered in the Taliphus system of the Minos Nebula, Volkov-Rusi specialises in mid-range tech, electornics, drones and engineering components. They recently won several bids to become the main electronics suppliers for industrial contracts in Artemis Tau, but they also do a lot of business in the consumer markets of their local star cluster.",
+            "location": "Taliphus-8",
+            "establishYear": 2127,
+            "thumbnail": "5",
+            "products": 31
+        },
+        {
+            "id": 6,
+            "name": "G & B Supplies",
+            "description": "Cheap generic supplies and popular provisions and the mainstay of G&B's business, though they are also involved in many big asteroid mining and gas hauling operations in the Krogan demilitarised zone. G&B was recently commissioned by the Outer Planets Alliance to distribute rations, supplies and engineering supplies to various colonies near Hades Nexus where most of the company's business is located.",
+            "location": "Kryden System",
+            "establishYear": 2319,
+            "thumbnail": "6",
+            "products": 53
+        }
+    ]
+}

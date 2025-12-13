@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/389/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;89540 Denae Circle&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 978&quot;,
+        &quot;city&quot;: &quot;Lake Hayley&quot;,
+        &quot;county&quot;: &quot;New York&quot;,
+        &quot;postcode&quot;: &quot;45637&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;99394 Bode Camp&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 929&quot;,
+        &quot;city&quot;: &quot;Boganton&quot;,
+        &quot;county&quot;: &quot;Hawaii&quot;,
+        &quot;postcode&quot;: &quot;87391&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A0bz2k2cR2KCns47N7mX7QYxLXyEdf6YI.SL9CwrYhY%2ByMRtGM4gwnpRBgCptjJkI8%2FIFTmhyqC%2Bc</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/389/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A0bz2k2cR2KCns47N7mX7QYxLXyEdf6YI.SL9CwrYhY%2ByMRtGM4gwnpRBgCptjJkI8%2FIFTmhyqC%2Bc&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;89540 Denae Circle&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 978&quot;,
+        &quot;city&quot;: &quot;Lake Hayley&quot;,
+        &quot;county&quot;: &quot;New York&quot;,
+        &quot;postcode&quot;: &quot;45637&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;99394 Bode Camp&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 929&quot;,
+        &quot;city&quot;: &quot;Boganton&quot;,
+        &quot;county&quot;: &quot;Hawaii&quot;,
+        &quot;postcode&quot;: &quot;87391&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

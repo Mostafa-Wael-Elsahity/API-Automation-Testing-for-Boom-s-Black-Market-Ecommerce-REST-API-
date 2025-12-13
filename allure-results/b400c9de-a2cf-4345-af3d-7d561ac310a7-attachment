@@ -1,0 +1,72 @@
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:36 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ANjNu67dzSPGwoQD_szv4ZbFDg8yJvKe3.BWRvdLwT6dAVgxZUVovxQ6y84JunRR0S2IppNviQ3y0; Path=/; Expires=Mon, 12 Jan 2026 20:57:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q8ptc-1765659455979-c8f98c925057
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 149
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:36 GMT
+Etag: W/"95-vm40MW7zfmrAbThJUoGIBmHMl6s"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A1zYa-LAUSvq2DGkWXMsGlBWlok_zkA0e.xMoL7ORca5YZemPY0AQ%2FkvZ8NELxU%2FxN8f%2F5Jp7krts; Path=/; Expires=Mon, 12 Jan 2026 20:57:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tqgx9-1765659455693-d3e8060bf32f
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 301,
+        "name": "Dr. Chin Dietrich",
+        "username": "alexnes",
+        "email": "ammie.aufderhar@gmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 378
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:36 GMT
+Etag: W/"17a-r59Zv4yZS58dWIFUMNpAGo92tC4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::c4brw-1765659456377-edb0bd580906
+
+{
+    "id": 2,
+    "name": "Short-range thermal sensors",
+    "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "G & B Supplies",
+    "thumbnail": "28.png",
+    "averageRating": "3.5",
+    "totalRatings": 6,
+    "numOfTimesOrdered": 24
+}

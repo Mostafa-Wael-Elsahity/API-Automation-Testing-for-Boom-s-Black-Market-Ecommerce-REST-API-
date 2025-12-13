@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/338/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5258 Jean Bypass&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 661&quot;,
+        &quot;city&quot;: &quot;Port Marcus&quot;,
+        &quot;county&quot;: &quot;Pennsylvania&quot;,
+        &quot;postcode&quot;: &quot;82767&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;2052 McCullough Road&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 931&quot;,
+        &quot;city&quot;: &quot;New Jenastad&quot;,
+        &quot;county&quot;: &quot;New Mexico&quot;,
+        &quot;postcode&quot;: &quot;89984&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 12,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3ApJfkIfD_aoQdbhlPAMGhIieUcRNgMp52.v9VDcr%2FJALkNHnCs22dlhuik9qb42YZJnx4kpQvIW18</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/338/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3ApJfkIfD_aoQdbhlPAMGhIieUcRNgMp52.v9VDcr%2FJALkNHnCs22dlhuik9qb42YZJnx4kpQvIW18&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5258 Jean Bypass&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 661&quot;,
+        &quot;city&quot;: &quot;Port Marcus&quot;,
+        &quot;county&quot;: &quot;Pennsylvania&quot;,
+        &quot;postcode&quot;: &quot;82767&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;2052 McCullough Road&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 931&quot;,
+        &quot;city&quot;: &quot;New Jenastad&quot;,
+        &quot;county&quot;: &quot;New Mexico&quot;,
+        &quot;postcode&quot;: &quot;89984&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 12,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

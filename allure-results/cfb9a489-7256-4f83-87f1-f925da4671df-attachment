@@ -1,0 +1,106 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/307/orders/689
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=307
+				orderId=689
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AUykZcJcTbmv7SrnYG9sv2CbYrFTqH582.JvhFGRAmqN4NkinphQZutt%2FdY7GvfD%2BXUtE4dwZhey8;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/307/orders/689
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=307
+				orderId=689
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AUykZcJcTbmv7SrnYG9sv2CbYrFTqH582.JvhFGRAmqN4NkinphQZutt%2FdY7GvfD%2BXUtE4dwZhey8;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/307/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=307
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AEYwCtI-sp-02w2BZ8cWnGE5gcugd0pAI.2aPvYHQc1XeFH2YXoiD4YHwiPyH7opuWUmcsorLeaNw;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "1800 Ledner Roads",
+        "addressLine2": "Apt. 512",
+        "city": "Coleport",
+        "county": "Texas",
+        "postcode": "50685-9809"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0526 Altenwerth Walk",
+        "addressLine2": "Suite 052",
+        "city": "North Toraberg",
+        "county": "Delaware",
+        "postcode": "44921-0447"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/307/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=307
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AEYwCtI-sp-02w2BZ8cWnGE5gcugd0pAI.2aPvYHQc1XeFH2YXoiD4YHwiPyH7opuWUmcsorLeaNw;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "1800 Ledner Roads",
+        "addressLine2": "Apt. 512",
+        "city": "Coleport",
+        "county": "Texas",
+        "postcode": "50685-9809"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0526 Altenwerth Walk",
+        "addressLine2": "Suite 052",
+        "city": "North Toraberg",
+        "county": "Delaware",
+        "postcode": "44921-0447"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/389/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;122 Lemke Port&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 406&quot;,
+        &quot;city&quot;: &quot;North Vickey&quot;,
+        &quot;county&quot;: &quot;Montana&quot;,
+        &quot;postcode&quot;: &quot;70954&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;32012 Walsh Viaduct&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 580&quot;,
+        &quot;city&quot;: &quot;Pourosfort&quot;,
+        &quot;county&quot;: &quot;California&quot;,
+        &quot;postcode&quot;: &quot;04356-6082&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AVIEsdP5GRWmzWZeB9MhJB3Eiqo7-YCt5.JwMxwZnGpmxmRpHW7kb4aWhAKhlT6VUv0ZmajSnlocA</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/389/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AVIEsdP5GRWmzWZeB9MhJB3Eiqo7-YCt5.JwMxwZnGpmxmRpHW7kb4aWhAKhlT6VUv0ZmajSnlocA&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;122 Lemke Port&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 406&quot;,
+        &quot;city&quot;: &quot;North Vickey&quot;,
+        &quot;county&quot;: &quot;Montana&quot;,
+        &quot;postcode&quot;: &quot;70954&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;32012 Walsh Viaduct&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 580&quot;,
+        &quot;city&quot;: &quot;Pourosfort&quot;,
+        &quot;county&quot;: &quot;California&quot;,
+        &quot;postcode&quot;: &quot;04356-6082&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

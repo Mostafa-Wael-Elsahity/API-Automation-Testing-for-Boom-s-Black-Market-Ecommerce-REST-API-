@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/351/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;246 Hyo Circle&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 471&quot;,
+        &quot;city&quot;: &quot;North Anisha&quot;,
+        &quot;county&quot;: &quot;Washington&quot;,
+        &quot;postcode&quot;: &quot;59721-1723&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;4934 Willa Alley&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 928&quot;,
+        &quot;city&quot;: &quot;Daltonport&quot;,
+        &quot;county&quot;: &quot;Wyoming&quot;,
+        &quot;postcode&quot;: &quot;40912-6059&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A4M5QRsE5eP7FzoaZmZ6WeUYqmdAPUV16.b1ilP2LD3Gc0NGCeu%2BgiAemTyIekLu313nLfawBYdIA</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/351/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A4M5QRsE5eP7FzoaZmZ6WeUYqmdAPUV16.b1ilP2LD3Gc0NGCeu%2BgiAemTyIekLu313nLfawBYdIA&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;246 Hyo Circle&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 471&quot;,
+        &quot;city&quot;: &quot;North Anisha&quot;,
+        &quot;county&quot;: &quot;Washington&quot;,
+        &quot;postcode&quot;: &quot;59721-1723&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;4934 Willa Alley&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 928&quot;,
+        &quot;city&quot;: &quot;Daltonport&quot;,
+        &quot;county&quot;: &quot;Wyoming&quot;,
+        &quot;postcode&quot;: &quot;40912-6059&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

@@ -1,0 +1,312 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/700/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/700/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/700/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AJ_uJ4q4hbeZRpWt3MoQYd763uc_AwKeL.aT24mFMsJVzcTqhk3aq%2FSHzaxa6gCLPSdVSG%2B5mZMt4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "31358 Caridad Drives",
+        "addressLine2": "Apt. 676",
+        "city": "Port Tobyview",
+        "county": "South Carolina",
+        "postcode": "75411"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "9967 Kasey Common",
+        "addressLine2": "Apt. 287",
+        "city": "East Bennyview",
+        "county": "Montana",
+        "postcode": "41858"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AJ_uJ4q4hbeZRpWt3MoQYd763uc_AwKeL.aT24mFMsJVzcTqhk3aq%2FSHzaxa6gCLPSdVSG%2B5mZMt4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "31358 Caridad Drives",
+        "addressLine2": "Apt. 676",
+        "city": "Port Tobyview",
+        "county": "South Carolina",
+        "postcode": "75411"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "9967 Kasey Common",
+        "addressLine2": "Apt. 287",
+        "city": "East Bennyview",
+        "county": "Montana",
+        "postcode": "41858"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AJ_uJ4q4hbeZRpWt3MoQYd763uc_AwKeL.aT24mFMsJVzcTqhk3aq%2FSHzaxa6gCLPSdVSG%2B5mZMt4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "31358 Caridad Drives",
+        "addressLine2": "Apt. 676",
+        "city": "Port Tobyview",
+        "county": "South Carolina",
+        "postcode": "75411"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "9967 Kasey Common",
+        "addressLine2": "Apt. 287",
+        "city": "East Bennyview",
+        "county": "Montana",
+        "postcode": "41858"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AO871V8YXkadWsQABux_AL7JohF-a_SWQ.FT7%2BkgLdjhmxwTNd8FyXqrDl2QMGZ3LrFmWlBmdzTm0;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "94249 Alfonzo Valleys",
+        "addressLine2": "Suite 606",
+        "city": "Williamsonmouth",
+        "county": "Tennessee",
+        "postcode": "80326"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "06539 Santo Fork",
+        "addressLine2": "Apt. 761",
+        "city": "Lake Marshall",
+        "county": "New Mexico",
+        "postcode": "24388-3961"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AO871V8YXkadWsQABux_AL7JohF-a_SWQ.FT7%2BkgLdjhmxwTNd8FyXqrDl2QMGZ3LrFmWlBmdzTm0;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "94249 Alfonzo Valleys",
+        "addressLine2": "Suite 606",
+        "city": "Williamsonmouth",
+        "county": "Tennessee",
+        "postcode": "80326"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "06539 Santo Fork",
+        "addressLine2": "Apt. 761",
+        "city": "Lake Marshall",
+        "county": "New Mexico",
+        "postcode": "24388-3961"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AO871V8YXkadWsQABux_AL7JohF-a_SWQ.FT7%2BkgLdjhmxwTNd8FyXqrDl2QMGZ3LrFmWlBmdzTm0;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "94249 Alfonzo Valleys",
+        "addressLine2": "Suite 606",
+        "city": "Williamsonmouth",
+        "county": "Tennessee",
+        "postcode": "80326"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "06539 Santo Fork",
+        "addressLine2": "Apt. 761",
+        "city": "Lake Marshall",
+        "county": "New Mexico",
+        "postcode": "24388-3961"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

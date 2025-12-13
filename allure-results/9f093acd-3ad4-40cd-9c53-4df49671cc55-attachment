@@ -1,0 +1,354 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/332/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Au7kBC-dYk4MArZjQHM0OuK6eYOrkapTV.NFLty%2FsxU7TZeUoq%2BBlKDIXo3ZCOBiVuwwrf9xBrGgQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/332/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Au7kBC-dYk4MArZjQHM0OuK6eYOrkapTV.NFLty%2FsxU7TZeUoq%2BBlKDIXo3ZCOBiVuwwrf9xBrGgQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/332/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Au7kBC-dYk4MArZjQHM0OuK6eYOrkapTV.NFLty%2FsxU7TZeUoq%2BBlKDIXo3ZCOBiVuwwrf9xBrGgQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/332/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AU_FObq-5osl8EXKt_vtx27gZAnZrQaXA.m7S%2BBV8KWKjMNY87Mwhx5kiV%2FN14XYs79tyBMDECiTc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "64717 Swift Drive",
+        "addressLine2": "Suite 844",
+        "city": "East Hientown",
+        "county": "Wyoming",
+        "postcode": "84189"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/332/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AU_FObq-5osl8EXKt_vtx27gZAnZrQaXA.m7S%2BBV8KWKjMNY87Mwhx5kiV%2FN14XYs79tyBMDECiTc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "64717 Swift Drive",
+        "addressLine2": "Suite 844",
+        "city": "East Hientown",
+        "county": "Wyoming",
+        "postcode": "84189"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/332/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AU_FObq-5osl8EXKt_vtx27gZAnZrQaXA.m7S%2BBV8KWKjMNY87Mwhx5kiV%2FN14XYs79tyBMDECiTc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "64717 Swift Drive",
+        "addressLine2": "Suite 844",
+        "city": "East Hientown",
+        "county": "Wyoming",
+        "postcode": "84189"
+    }
+}
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/332
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AbPyBj1QemnPNR_2u0DE5veqODdlE_tTG.jp18RqnQpqeahxqXQxvfu28zvDarWz4tsxMC1PRDTNY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/332
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AbPyBj1QemnPNR_2u0DE5veqODdlE_tTG.jp18RqnQpqeahxqXQxvfu28zvDarWz4tsxMC1PRDTNY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/332
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AbPyBj1QemnPNR_2u0DE5veqODdlE_tTG.jp18RqnQpqeahxqXQxvfu28zvDarWz4tsxMC1PRDTNY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/332/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Aj-7ul6vB_d9YJAoiOy3ccgGRwQV3Lqev.UKVkUIKZaHdzZqqOGVDCH6zrtuBJnNP8oqWIGUVH7PU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "78393 Blanda Extensions",
+        "addressLine2": "Apt. 613",
+        "city": "East Bertborough",
+        "county": "Tennessee",
+        "postcode": "75198-7914"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "79131 Elicia Parkways",
+        "addressLine2": "Apt. 404",
+        "city": "South Christianmouth",
+        "county": "Arizona",
+        "postcode": "13655-6408"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 12,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/332/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Aj-7ul6vB_d9YJAoiOy3ccgGRwQV3Lqev.UKVkUIKZaHdzZqqOGVDCH6zrtuBJnNP8oqWIGUVH7PU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "78393 Blanda Extensions",
+        "addressLine2": "Apt. 613",
+        "city": "East Bertborough",
+        "county": "Tennessee",
+        "postcode": "75198-7914"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "79131 Elicia Parkways",
+        "addressLine2": "Apt. 404",
+        "city": "South Christianmouth",
+        "county": "Arizona",
+        "postcode": "13655-6408"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 12,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/332/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Aj-7ul6vB_d9YJAoiOy3ccgGRwQV3Lqev.UKVkUIKZaHdzZqqOGVDCH6zrtuBJnNP8oqWIGUVH7PU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "78393 Blanda Extensions",
+        "addressLine2": "Apt. 613",
+        "city": "East Bertborough",
+        "county": "Tennessee",
+        "postcode": "75198-7914"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "79131 Elicia Parkways",
+        "addressLine2": "Apt. 404",
+        "city": "South Christianmouth",
+        "county": "Arizona",
+        "postcode": "13655-6408"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 12,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/332/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=332
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AkWRi0oyN8Ldb-qQ-0LGuEmWYKgI5fh_7.XlxqvegVxR1Z7bFLnY1PAw%2Fx%2BngnGIJEYFM57f0IVII;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "16651 Madlyn Village",
+        "addressLine2": "Apt. 840",
+        "city": "Schoenhaven",
+        "county": "Texas",
+        "postcode": "26193"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "3121 Dickens Hollow",
+        "addressLine2": "Suite 225",
+        "city": "South Esteban",
+        "county": "Oklahoma",
+        "postcode": "88916"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 12,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

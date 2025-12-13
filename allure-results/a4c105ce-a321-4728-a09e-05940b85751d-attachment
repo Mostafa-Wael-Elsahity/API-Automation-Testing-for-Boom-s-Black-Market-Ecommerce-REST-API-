@@ -1,0 +1,124 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/364/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=364
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ATi2BhMaHE8c_1jJvPAwP4MGaEB6kMWRS.Bs%2FQ7ljy77ra4lWTIYvPDFxZ2KbVmjvB95UvnUInEA8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:23 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "63667 Neville Throughway",
+        "addressLine2": "Apt. 785",
+        "city": "New Christopher",
+        "county": "Massachusetts",
+        "postcode": "43743"
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/364/wishlist
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=364
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A_6ximMI3hLGapZ4a_6Jftok5mPoBlLKb.UbXrACxmUxwxcMLvXokNoxQwqdyexnOSrVofPnKdruU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:23 PM;SameSite=None
+Multiparts:		<none>
+Body:
+[
+    {
+        "productId": 1,
+        "customerId": 364
+    }
+]
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/364/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=364
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A9c2Pj0jxYFIBcyNCEkmzI3xlf_Xi2iVd.DyJDDQ15XrypAWFv6EGjQIiyV3X3ydUgLeumJ4%2BQsUE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:23 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "1378 Weber Manors",
+        "addressLine2": "Suite 448",
+        "city": "South Bertram",
+        "county": "Nevada",
+        "postcode": "41298-8701"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "88672 Fairy Overpass",
+        "addressLine2": "Suite 282",
+        "city": "Jedshire",
+        "county": "West Virginia",
+        "postcode": "63615-6574"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/364
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=364
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Akee_R--SopszkVPmn8Ohg33OzGeECuIz.xzqJYMLesXD%2Fx9GwKlbIXMqarCFBbOdaLbc6BVN9kzU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:23 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

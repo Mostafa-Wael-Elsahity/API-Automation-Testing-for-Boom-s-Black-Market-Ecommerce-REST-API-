@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/301/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;855 Klara Greens&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 677&quot;,
+        &quot;city&quot;: &quot;Lynwoodburgh&quot;,
+        &quot;county&quot;: &quot;Idaho&quot;,
+        &quot;postcode&quot;: &quot;33975&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;7586 Cartwright Bypass&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 202&quot;,
+        &quot;city&quot;: &quot;Rogahnview&quot;,
+        &quot;county&quot;: &quot;Wyoming&quot;,
+        &quot;postcode&quot;: &quot;64185-5186&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AMrBtSihWbNdWZ6rZ1c6gxo4j7ajap7t6.KnTdLI9wT%2BMrVMnXYqLKrTndpCNQwf6KnwhBHKZJhpY</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/301/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AMrBtSihWbNdWZ6rZ1c6gxo4j7ajap7t6.KnTdLI9wT%2BMrVMnXYqLKrTndpCNQwf6KnwhBHKZJhpY&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;855 Klara Greens&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 677&quot;,
+        &quot;city&quot;: &quot;Lynwoodburgh&quot;,
+        &quot;county&quot;: &quot;Idaho&quot;,
+        &quot;postcode&quot;: &quot;33975&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;7586 Cartwright Bypass&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 202&quot;,
+        &quot;city&quot;: &quot;Rogahnview&quot;,
+        &quot;county&quot;: &quot;Wyoming&quot;,
+        &quot;postcode&quot;: &quot;64185-5186&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

@@ -1,0 +1,430 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Maegan Ondricka",
+    "email": "mariko.wolff@gmail.com",
+    "phone": "613.287.6154 x310"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Maegan Ondricka",
+    "email": "mariko.wolff@gmail.com",
+    "phone": "613.287.6154 x310"
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/700
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/700
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/700
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/311/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=311
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AqDl9UuKsll98v9naNPOP2PTZ-5zAsdXU.IGPsngwDomw3UCOKc72w4B5PmvaXqc3gUE0i2lgc1JU;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "7103 Denita Estates",
+        "addressLine2": "Apt. 489",
+        "city": "Lake Mammiebury",
+        "county": "Florida",
+        "postcode": "29332"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0127 Marilou Station",
+        "addressLine2": "Suite 305",
+        "city": "Partheniaton",
+        "county": "Maryland",
+        "postcode": "81874"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/311/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=311
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AqDl9UuKsll98v9naNPOP2PTZ-5zAsdXU.IGPsngwDomw3UCOKc72w4B5PmvaXqc3gUE0i2lgc1JU;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "7103 Denita Estates",
+        "addressLine2": "Apt. 489",
+        "city": "Lake Mammiebury",
+        "county": "Florida",
+        "postcode": "29332"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0127 Marilou Station",
+        "addressLine2": "Suite 305",
+        "city": "Partheniaton",
+        "county": "Maryland",
+        "postcode": "81874"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/311/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=311
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AqDl9UuKsll98v9naNPOP2PTZ-5zAsdXU.IGPsngwDomw3UCOKc72w4B5PmvaXqc3gUE0i2lgc1JU;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "7103 Denita Estates",
+        "addressLine2": "Apt. 489",
+        "city": "Lake Mammiebury",
+        "county": "Florida",
+        "postcode": "29332"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0127 Marilou Station",
+        "addressLine2": "Suite 305",
+        "city": "Partheniaton",
+        "county": "Maryland",
+        "postcode": "81874"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/311/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=311
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ArISHiqDSXOEfN0m7WnmNk7ppSy9zeKF0.FeEtYBdouB%2BcWxiAX20a8ROamCCcz%2FTS5Fhck%2BVocO4;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "8647 Loree Plaza",
+        "addressLine2": "Suite 232",
+        "city": "East Odessa",
+        "county": "New York",
+        "postcode": "36595"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "45712 Haley Avenue",
+        "addressLine2": "Apt. 125",
+        "city": "East Jeremyland",
+        "county": "Rhode Island",
+        "postcode": "15230"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/311/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=311
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AoXJsM9euHUVWL1-ziluL7YGMPA8IW3H7.ecuEaEgiq1HlAaE4PfK%2ByKa66sum3SgdcFS3ioWg%2FkQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2466 Mayer River",
+        "addressLine2": "Suite 362",
+        "city": "East Sanfordberg",
+        "county": "Kansas",
+        "postcode": "42507"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "4916 Moen Field",
+        "addressLine2": "Apt. 617",
+        "city": "Port Wally",
+        "county": "West Virginia",
+        "postcode": "50187"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/311/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=311
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ArISHiqDSXOEfN0m7WnmNk7ppSy9zeKF0.FeEtYBdouB%2BcWxiAX20a8ROamCCcz%2FTS5Fhck%2BVocO4;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "8647 Loree Plaza",
+        "addressLine2": "Suite 232",
+        "city": "East Odessa",
+        "county": "New York",
+        "postcode": "36595"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "45712 Haley Avenue",
+        "addressLine2": "Apt. 125",
+        "city": "East Jeremyland",
+        "county": "Rhode Island",
+        "postcode": "15230"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/311/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=311
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AoXJsM9euHUVWL1-ziluL7YGMPA8IW3H7.ecuEaEgiq1HlAaE4PfK%2ByKa66sum3SgdcFS3ioWg%2FkQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2466 Mayer River",
+        "addressLine2": "Suite 362",
+        "city": "East Sanfordberg",
+        "county": "Kansas",
+        "postcode": "42507"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "4916 Moen Field",
+        "addressLine2": "Apt. 617",
+        "city": "Port Wally",
+        "county": "West Virginia",
+        "postcode": "50187"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/311/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=311
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ArISHiqDSXOEfN0m7WnmNk7ppSy9zeKF0.FeEtYBdouB%2BcWxiAX20a8ROamCCcz%2FTS5Fhck%2BVocO4;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "8647 Loree Plaza",
+        "addressLine2": "Suite 232",
+        "city": "East Odessa",
+        "county": "New York",
+        "postcode": "36595"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "45712 Haley Avenue",
+        "addressLine2": "Apt. 125",
+        "city": "East Jeremyland",
+        "county": "Rhode Island",
+        "postcode": "15230"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/311/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=311
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AoXJsM9euHUVWL1-ziluL7YGMPA8IW3H7.ecuEaEgiq1HlAaE4PfK%2ByKa66sum3SgdcFS3ioWg%2FkQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2466 Mayer River",
+        "addressLine2": "Suite 362",
+        "city": "East Sanfordberg",
+        "county": "Kansas",
+        "postcode": "42507"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "4916 Moen Field",
+        "addressLine2": "Apt. 617",
+        "city": "Port Wally",
+        "county": "West Virginia",
+        "postcode": "50187"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

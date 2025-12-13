@@ -1,0 +1,106 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 237
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:12 GMT
+Etag: W/"ed-iS8074knUF/WdlGJaExlwxNOxWU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AE4gB9DATinK7BMKANxJmRgGsung9YUKW.qyMfo%2BtwBzuPpRjL00lHyhi%2FlB60bZpTuWY%2Fou6HaHc; Path=/; Expires=Mon, 12 Jan 2026 21:24:12 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jphjz-1765661051930-00ee612a7adc
+
+{
+    "customer": {
+        "id": 374,
+        "name": "Damion Sauer",
+        "username": "alexnes",
+        "email": "judson.nolan@gmail.com",
+        "joinDate": "2025-12-13T21:24:08.961Z",
+        "phone": null,
+        "billingAddressId": 1340,
+        "shippingAddressId": 1339,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 237
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:12 GMT
+Etag: W/"ed-iS8074knUF/WdlGJaExlwxNOxWU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AE4gB9DATinK7BMKANxJmRgGsung9YUKW.qyMfo%2BtwBzuPpRjL00lHyhi%2FlB60bZpTuWY%2Fou6HaHc; Path=/; Expires=Mon, 12 Jan 2026 21:24:12 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jphjz-1765661051930-00ee612a7adc
+
+{
+    "customer": {
+        "id": 374,
+        "name": "Damion Sauer",
+        "username": "alexnes",
+        "email": "judson.nolan@gmail.com",
+        "joinDate": "2025-12-13T21:24:08.961Z",
+        "phone": null,
+        "billingAddressId": 1340,
+        "shippingAddressId": 1339,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:12 GMT
+Etag: W/"9c-V41CABjUL4bPvtVhRE+L4Z6JImg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::g6wf8-1765661051931-465e1b0da570
+
+{
+    "deletedAddress": {
+        "id": 1339,
+        "addressLine1": "569 Schoen Lane",
+        "addressLine2": "Suite 727",
+        "city": "Brunildaberg",
+        "county": "New York",
+        "postcode": "62779-5626"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:12 GMT
+Etag: W/"9c-V41CABjUL4bPvtVhRE+L4Z6JImg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::g6wf8-1765661051931-465e1b0da570
+
+{
+    "deletedAddress": {
+        "id": 1339,
+        "addressLine1": "569 Schoen Lane",
+        "addressLine2": "Suite 727",
+        "city": "Brunildaberg",
+        "county": "New York",
+        "postcode": "62779-5626"
+    }
+}

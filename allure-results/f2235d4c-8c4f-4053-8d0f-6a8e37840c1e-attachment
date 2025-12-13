@@ -1,0 +1,34 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 341
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:47 GMT
+Etag: W/"155-TVqlJaOE8FrQmN0/+Ay4HJSJzq0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::tvr9m-1765660667277-2096b6b02eab
+
+{
+    "page": 1,
+    "count": 0,
+    "totalResults": 0,
+    "customer": {
+        "id": 349,
+        "name": "Wade Huel DVM",
+        "username": "alexnes",
+        "password": "$2b$10$duAhBZDgOI.Ev.xnWu2wrOL4E9WeK.bgEC1YK1yH/jWe6c1qT1Jm.",
+        "email": "wilma.schaefer@hotmail.com",
+        "joinDate": "2025-12-13T21:17:44.486Z",
+        "phone": null,
+        "billingAddressId": 1171,
+        "shippingAddressId": null,
+        "avatar": null
+    },
+    "reviews": [
+        
+    ]
+}

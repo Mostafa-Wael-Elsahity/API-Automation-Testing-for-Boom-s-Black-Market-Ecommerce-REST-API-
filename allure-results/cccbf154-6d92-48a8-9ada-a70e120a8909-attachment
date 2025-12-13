@@ -1,0 +1,26 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/389/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Awi4f355Lzv1SqYhREaQ-w3dy6YLulGLJ.Q3PFbPkpglhj1ab1zv3CAK1LmWu7YJdoTWrNYh0WjtA;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/389
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A2juOHWj_NsgOqy4VyamxYoobrF9Srl6S.H3DX3Ku82f4u2QWq%2FwhIpitDk9Wu3xbvkeMwnSauxo4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

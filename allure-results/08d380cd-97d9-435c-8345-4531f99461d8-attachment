@@ -1,0 +1,58 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 251
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:06 GMT
+Etag: W/"fb-X9LWHuQs0JKLm6PeBNUDD6T7srs"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AUblWQ7kR5PUmzYfwLmlhkwymCBOM_CTR.LdCnHDewMZfQ8p2Lk%2FwWikiVvxd1HVKSwoXV01%2FaHxE; Path=/; Expires=Mon, 12 Jan 2026 21:24:06 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::l5n5z-1765661045609-da2ebe66d506
+
+{
+    "customer": {
+        "id": 372,
+        "name": "Mr. Miranda Dietrich",
+        "username": "alexnes",
+        "email": "betty.schowalter@hotmail.com",
+        "joinDate": "2025-12-13T21:24:05.819Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 251
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:06 GMT
+Etag: W/"fb-X9LWHuQs0JKLm6PeBNUDD6T7srs"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AUblWQ7kR5PUmzYfwLmlhkwymCBOM_CTR.LdCnHDewMZfQ8p2Lk%2FwWikiVvxd1HVKSwoXV01%2FaHxE; Path=/; Expires=Mon, 12 Jan 2026 21:24:06 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::l5n5z-1765661045609-da2ebe66d506
+
+{
+    "customer": {
+        "id": 372,
+        "name": "Mr. Miranda Dietrich",
+        "username": "alexnes",
+        "email": "betty.schowalter@hotmail.com",
+        "joinDate": "2025-12-13T21:24:05.819Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

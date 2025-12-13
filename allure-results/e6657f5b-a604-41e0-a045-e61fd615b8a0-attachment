@@ -1,0 +1,144 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "invalid_username",
+    "password": "password"
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/349/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=349
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A7sWx1Y4KfQVsNspbdlTPkkv21JmoNZd8.yp1d5ovR1HlUuEfs4CCnzxtj1T5%2F0Gl5E50YdOu7aOA;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "931 Maynard Ridge",
+        "addressLine2": "Apt. 948",
+        "city": "Hesselfort",
+        "county": "Rhode Island",
+        "postcode": "76423"
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/349/wishlist
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=349
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/349/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=349
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AkKxeIkuUPxMXpHwcJHp1r040Ej5I-Z0U.KN2o6uqnC6FFPXi0sdw7YCfT%2Faamlri40YligqzXz%2F4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "272 Kuphal Corner",
+        "addressLine2": "Apt. 269",
+        "city": "South Bridgettshire",
+        "county": "Maryland",
+        "postcode": "09925"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "17595 Olen Cliffs",
+        "addressLine2": "Apt. 257",
+        "city": "North Margaritaton",
+        "county": "Montana",
+        "postcode": "44350"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/349/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=349
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ApFLvaIyliTDyvPz3C1788OdEGDWc-mOc.eA5D%2FtAmEPhbbFS8zz6jhglFb37EM22ki%2BfPnJczLWw;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "98337 Luettgen Flat",
+        "addressLine2": "Apt. 174",
+        "city": "Allanfort",
+        "county": "Vermont",
+        "postcode": "64584"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "396 Whitney Place",
+        "addressLine2": "Suite 674",
+        "city": "New Arthur",
+        "county": "Texas",
+        "postcode": "63488"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

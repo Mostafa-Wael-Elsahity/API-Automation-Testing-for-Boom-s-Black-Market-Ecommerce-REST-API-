@@ -1,0 +1,82 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:51 GMT
+Etag: W/"f4-I4dDptuMJdEDGFvB2Bi0KdWexmo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AeCLxMUqLjnNzA3TvWiRo40R1QGXqAIUn.TR6N7PDu6fVM2zTmYXdF%2F9XPBgsbTjdRSAqwy5mfHws; Path=/; Expires=Mon, 12 Jan 2026 21:17:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6pmcm-1765660671442-751252766abc
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1172,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:52 GMT
+Etag: W/"f4-I4dDptuMJdEDGFvB2Bi0KdWexmo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ArJFmLWzwsG2p22AAOIwuQKvE1LGJmDYK.ZAxwHu1E%2FqkSHSJ0IJsZ%2FpDO0PB2PUHhvsIQm0Ff0RA; Path=/; Expires=Mon, 12 Jan 2026 21:17:52 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6pmcm-1765660671554-fcb224c3e24d
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1172,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 155
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:52 GMT
+Etag: W/"9b-QT5OQF81L+J0nUifaSZao4dXYk4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::mg6nj-1765660671630-db8867154448
+
+{
+    "deletedAddress": {
+        "id": 1172,
+        "addressLine1": "8078 Dalton Row",
+        "addressLine2": "Suite 967",
+        "city": "Barrowsstad",
+        "county": "Delaware",
+        "postcode": "68312-2806"
+    }
+}

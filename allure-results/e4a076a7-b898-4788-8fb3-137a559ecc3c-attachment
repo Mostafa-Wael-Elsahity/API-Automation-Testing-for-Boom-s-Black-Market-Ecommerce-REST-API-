@@ -1,0 +1,234 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A02hcoALjUyNz7NKHei_xoz3XDgqclWlp.z%2BAz%2BcRBUwXOCO0wiQAoqJXCBVoISVephf3agmv2v8Q;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "3901 Lehner Lodge",
+        "addressLine2": "Suite 526",
+        "city": "New Booker",
+        "county": "Hawaii",
+        "postcode": "84420"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "67663 Donnie Roads",
+        "addressLine2": "Apt. 354",
+        "city": "Catrinatown",
+        "county": "Nevada",
+        "postcode": "51971-1174"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A02hcoALjUyNz7NKHei_xoz3XDgqclWlp.z%2BAz%2BcRBUwXOCO0wiQAoqJXCBVoISVephf3agmv2v8Q;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "3901 Lehner Lodge",
+        "addressLine2": "Suite 526",
+        "city": "New Booker",
+        "county": "Hawaii",
+        "postcode": "84420"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "67663 Donnie Roads",
+        "addressLine2": "Apt. 354",
+        "city": "Catrinatown",
+        "county": "Nevada",
+        "postcode": "51971-1174"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A02hcoALjUyNz7NKHei_xoz3XDgqclWlp.z%2BAz%2BcRBUwXOCO0wiQAoqJXCBVoISVephf3agmv2v8Q;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "3901 Lehner Lodge",
+        "addressLine2": "Suite 526",
+        "city": "New Booker",
+        "county": "Hawaii",
+        "postcode": "84420"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "67663 Donnie Roads",
+        "addressLine2": "Apt. 354",
+        "city": "Catrinatown",
+        "county": "Nevada",
+        "postcode": "51971-1174"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A02hcoALjUyNz7NKHei_xoz3XDgqclWlp.z%2BAz%2BcRBUwXOCO0wiQAoqJXCBVoISVephf3agmv2v8Q;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 402,
+    "productId": 13,
+    "orderId": 979,
+    "title": "Sunt repudiandae illum deleniti magnam maiores enim sunt.",
+    "body": "Fugiat nobis dolores. Voluptas quibusdam fugit illo vitae officiis et aut. Et odio et voluptatibus accusamus non.",
+    "recommend": false,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A02hcoALjUyNz7NKHei_xoz3XDgqclWlp.z%2BAz%2BcRBUwXOCO0wiQAoqJXCBVoISVephf3agmv2v8Q;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 402,
+    "productId": 13,
+    "orderId": 979,
+    "title": "Sunt repudiandae illum deleniti magnam maiores enim sunt.",
+    "body": "Fugiat nobis dolores. Voluptas quibusdam fugit illo vitae officiis et aut. Et odio et voluptatibus accusamus non.",
+    "recommend": false,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A02hcoALjUyNz7NKHei_xoz3XDgqclWlp.z%2BAz%2BcRBUwXOCO0wiQAoqJXCBVoISVephf3agmv2v8Q;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 402,
+    "productId": 13,
+    "orderId": 979,
+    "title": "Sunt repudiandae illum deleniti magnam maiores enim sunt.",
+    "body": "Fugiat nobis dolores. Voluptas quibusdam fugit illo vitae officiis et aut. Et odio et voluptatibus accusamus non.",
+    "recommend": false,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

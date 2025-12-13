@@ -1,0 +1,192 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:56 GMT
+Etag: W/"f1-VnbO1nnJ0LETI/ri7GIYjh9gfQg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0pRW64qky0RVcZpINT8Ph3DJYM7FoXDN.1Q9Ya08%2FpeTJ0oOAKmU34GbZhvooOjjPsRvM9fv94Eo; Path=/; Expires=Mon, 12 Jan 2026 21:11:56 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765660315911-8bcc25892482
+
+{
+    "customer": {
+        "id": 319,
+        "name": "Leslie Schaden",
+        "username": "alexnes",
+        "email": "kenyetta.fahey@yahoo.com",
+        "joinDate": "2025-12-13T21:11:43.197Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:56 GMT
+Etag: W/"f1-VnbO1nnJ0LETI/ri7GIYjh9gfQg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0pRW64qky0RVcZpINT8Ph3DJYM7FoXDN.1Q9Ya08%2FpeTJ0oOAKmU34GbZhvooOjjPsRvM9fv94Eo; Path=/; Expires=Mon, 12 Jan 2026 21:11:56 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765660315911-8bcc25892482
+
+{
+    "customer": {
+        "id": 319,
+        "name": "Leslie Schaden",
+        "username": "alexnes",
+        "email": "kenyetta.fahey@yahoo.com",
+        "joinDate": "2025-12-13T21:11:43.197Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:56 GMT
+Etag: W/"f1-VnbO1nnJ0LETI/ri7GIYjh9gfQg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0pRW64qky0RVcZpINT8Ph3DJYM7FoXDN.1Q9Ya08%2FpeTJ0oOAKmU34GbZhvooOjjPsRvM9fv94Eo; Path=/; Expires=Mon, 12 Jan 2026 21:11:56 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765660315911-8bcc25892482
+
+{
+    "customer": {
+        "id": 319,
+        "name": "Leslie Schaden",
+        "username": "alexnes",
+        "email": "kenyetta.fahey@yahoo.com",
+        "joinDate": "2025-12-13T21:11:43.197Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 377
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:56 GMT
+Etag: W/"179-Ba37zeY82muVMcsY8aDvRiyDoiU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z57t2-1765660316087-0f3b6e8cc98a
+
+{
+    "wishlist": {
+        "id": 319,
+        "name": "Leslie Schaden",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 377
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:56 GMT
+Etag: W/"179-Ba37zeY82muVMcsY8aDvRiyDoiU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z57t2-1765660316087-0f3b6e8cc98a
+
+{
+    "wishlist": {
+        "id": 319,
+        "name": "Leslie Schaden",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 377
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:56 GMT
+Etag: W/"179-Ba37zeY82muVMcsY8aDvRiyDoiU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z57t2-1765660316087-0f3b6e8cc98a
+
+{
+    "wishlist": {
+        "id": 319,
+        "name": "Leslie Schaden",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}

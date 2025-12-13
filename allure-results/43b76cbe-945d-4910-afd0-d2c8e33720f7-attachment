@@ -1,0 +1,285 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "invalid_password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "invalid_password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "invalid_password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A-3MpAGdtMvETIyUZiPQuFDsRhfGWqSao.%2BKS7VZJO42bpYJXMAOZJc6FSRGNCLyd4E%2FuuSlsGHOk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "140 Joye Stravenue",
+        "addressLine2": "Apt. 807",
+        "city": "Port Michele",
+        "county": "South Dakota",
+        "postcode": "91859-1470"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "83113 Brekke Village",
+        "addressLine2": "Apt. 465",
+        "city": "Lake Claude",
+        "county": "California",
+        "postcode": "70986-7581"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AHAnQux8gwhzvnmxrhEOnwbHNXzNbHfi-.a1iIcAQMFlh3Yc%2F5STIetErYz3yumLe%2BakXcf4EQqlg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "8461 Shauna Turnpike",
+        "addressLine2": "Apt. 450",
+        "city": "Natalyahaven",
+        "county": "Wisconsin",
+        "postcode": "72993"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "1959 Bartell Gardens",
+        "addressLine2": "Suite 641",
+        "city": "Fritschport",
+        "county": "Massachusetts",
+        "postcode": "42237-9115"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AHAnQux8gwhzvnmxrhEOnwbHNXzNbHfi-.a1iIcAQMFlh3Yc%2F5STIetErYz3yumLe%2BakXcf4EQqlg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "8461 Shauna Turnpike",
+        "addressLine2": "Apt. 450",
+        "city": "Natalyahaven",
+        "county": "Wisconsin",
+        "postcode": "72993"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "1959 Bartell Gardens",
+        "addressLine2": "Suite 641",
+        "city": "Fritschport",
+        "county": "Massachusetts",
+        "postcode": "42237-9115"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A-3MpAGdtMvETIyUZiPQuFDsRhfGWqSao.%2BKS7VZJO42bpYJXMAOZJc6FSRGNCLyd4E%2FuuSlsGHOk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "140 Joye Stravenue",
+        "addressLine2": "Apt. 807",
+        "city": "Port Michele",
+        "county": "South Dakota",
+        "postcode": "91859-1470"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "83113 Brekke Village",
+        "addressLine2": "Apt. 465",
+        "city": "Lake Claude",
+        "county": "California",
+        "postcode": "70986-7581"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AHAnQux8gwhzvnmxrhEOnwbHNXzNbHfi-.a1iIcAQMFlh3Yc%2F5STIetErYz3yumLe%2BakXcf4EQqlg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "8461 Shauna Turnpike",
+        "addressLine2": "Apt. 450",
+        "city": "Natalyahaven",
+        "county": "Wisconsin",
+        "postcode": "72993"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "1959 Bartell Gardens",
+        "addressLine2": "Suite 641",
+        "city": "Fritschport",
+        "county": "Massachusetts",
+        "postcode": "42237-9115"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A-3MpAGdtMvETIyUZiPQuFDsRhfGWqSao.%2BKS7VZJO42bpYJXMAOZJc6FSRGNCLyd4E%2FuuSlsGHOk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "140 Joye Stravenue",
+        "addressLine2": "Apt. 807",
+        "city": "Port Michele",
+        "county": "South Dakota",
+        "postcode": "91859-1470"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "83113 Brekke Village",
+        "addressLine2": "Apt. 465",
+        "city": "Lake Claude",
+        "county": "California",
+        "postcode": "70986-7581"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

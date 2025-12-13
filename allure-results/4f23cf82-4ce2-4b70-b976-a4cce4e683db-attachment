@@ -1,0 +1,41 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 147
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:27 GMT
+Etag: W/"93-vF5hRamScYfvxiZvxctQyhSesJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ApQUyQsGv7IES22APX7Q63tFxFgutdxZk.f4bpYAhnjJo0YqLuT0yUrBxw28%2B9gZDOBHrZwp1ec0w; Path=/; Expires=Mon, 12 Jan 2026 21:28:27 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6kj46-1765661306997-295f64c352b0
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 390,
+        "name": "Nanette Gerhold",
+        "username": "alexnes",
+        "email": "jacqulyn.hamill@gmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 34
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:27 GMT
+Etag: W/"22-E6XhR+ix4+jaeA+r8SETKWmmqy8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vcxzc-1765661307496-5a0c84a83a2c
+
+{
+    "msg": "Successfully logged out."
+}

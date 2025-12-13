@@ -1,0 +1,256 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 760
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:46 GMT
+Etag: W/"2f8-EJ2aLECk24xG3WUUC1D6ywdVdWE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::trqbj-1765659465496-cd2a796a25d7
+
+{
+    "newAddress": {
+        "id": 856,
+        "addressLine1": "060 Boyer Landing",
+        "addressLine2": "Suite 183",
+        "city": "Brentville",
+        "county": "Alaska",
+        "postcode": "28977"
+    },
+    "customer": {
+        "id": 304,
+        "name": "Bethany Jaskolski DDS",
+        "username": "arnulfo.price",
+        "password": "$2b$10$KjNZ6l58yI6xpI8vVcwJme13n9udRyIl.9bZ8UJ.1ELrSsVvRZki6",
+        "email": "marylouise.abshire@yahoo.com",
+        "joinDate": "2025-12-13T20:57:39.314Z",
+        "phone": "1-060-388-1334",
+        "billingAddressId": 853,
+        "shippingAddressId": 856,
+        "avatar": null,
+        "billingAddress": {
+            "id": 853,
+            "addressLine1": "57256 Ivory Row",
+            "addressLine2": "Suite 865",
+            "city": "West Kiana",
+            "county": "Alabama",
+            "postcode": "96030-0295"
+        },
+        "shippingAddress": {
+            "id": 856,
+            "addressLine1": "060 Boyer Landing",
+            "addressLine2": "Suite 183",
+            "city": "Brentville",
+            "county": "Alaska",
+            "postcode": "28977"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 760
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:46 GMT
+Etag: W/"2f8-EJ2aLECk24xG3WUUC1D6ywdVdWE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::trqbj-1765659465496-cd2a796a25d7
+
+{
+    "newAddress": {
+        "id": 856,
+        "addressLine1": "060 Boyer Landing",
+        "addressLine2": "Suite 183",
+        "city": "Brentville",
+        "county": "Alaska",
+        "postcode": "28977"
+    },
+    "customer": {
+        "id": 304,
+        "name": "Bethany Jaskolski DDS",
+        "username": "arnulfo.price",
+        "password": "$2b$10$KjNZ6l58yI6xpI8vVcwJme13n9udRyIl.9bZ8UJ.1ELrSsVvRZki6",
+        "email": "marylouise.abshire@yahoo.com",
+        "joinDate": "2025-12-13T20:57:39.314Z",
+        "phone": "1-060-388-1334",
+        "billingAddressId": 853,
+        "shippingAddressId": 856,
+        "avatar": null,
+        "billingAddress": {
+            "id": 853,
+            "addressLine1": "57256 Ivory Row",
+            "addressLine2": "Suite 865",
+            "city": "West Kiana",
+            "county": "Alabama",
+            "postcode": "96030-0295"
+        },
+        "shippingAddress": {
+            "id": 856,
+            "addressLine1": "060 Boyer Landing",
+            "addressLine2": "Suite 183",
+            "city": "Brentville",
+            "county": "Alaska",
+            "postcode": "28977"
+        }
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:46 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A5XaBCBF6elKNVngrSg6vHD1Nlr3Qhh-0.62IOtYtenSgUZcWW16FVkSVt%2FRgRw0YxQIj5Y6CfHbA; Path=/; Expires=Mon, 12 Jan 2026 20:57:46 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q8ptc-1765659466256-d3cdbfa1bb52
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:46 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A5XaBCBF6elKNVngrSg6vHD1Nlr3Qhh-0.62IOtYtenSgUZcWW16FVkSVt%2FRgRw0YxQIj5Y6CfHbA; Path=/; Expires=Mon, 12 Jan 2026 20:57:46 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q8ptc-1765659466256-d3cdbfa1bb52
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 887
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:46 GMT
+Etag: W/"377-CN0XVpt8qlLatDXT2sXc5yB0kKQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xp7tj-1765659465088-467461d01a5c
+
+{
+    "id": 686,
+    "customerId": 304,
+    "billingAddressId": 854,
+    "shippingAddressId": 855,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:57:45.681Z",
+    "billingAddress": {
+        "id": 854,
+        "addressLine1": "891 Jerde Square",
+        "addressLine2": "Apt. 043",
+        "city": "Jenkinsfurt",
+        "county": "Rhode Island",
+        "postcode": "46507-7044"
+    },
+    "shippingAddress": {
+        "id": 855,
+        "addressLine1": "30801 Ziemann Villages",
+        "addressLine2": "Apt. 568",
+        "city": "North Candra",
+        "county": "Montana",
+        "postcode": "96794"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": 30,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 887
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:46 GMT
+Etag: W/"377-CN0XVpt8qlLatDXT2sXc5yB0kKQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xp7tj-1765659465088-467461d01a5c
+
+{
+    "id": 686,
+    "customerId": 304,
+    "billingAddressId": 854,
+    "shippingAddressId": 855,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:57:45.681Z",
+    "billingAddress": {
+        "id": 854,
+        "addressLine1": "891 Jerde Square",
+        "addressLine2": "Apt. 043",
+        "city": "Jenkinsfurt",
+        "county": "Rhode Island",
+        "postcode": "46507-7044"
+    },
+    "shippingAddress": {
+        "id": 855,
+        "addressLine1": "30801 Ziemann Villages",
+        "addressLine2": "Apt. 568",
+        "city": "North Candra",
+        "county": "Montana",
+        "postcode": "96794"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": 30,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        }
+    ]
+}

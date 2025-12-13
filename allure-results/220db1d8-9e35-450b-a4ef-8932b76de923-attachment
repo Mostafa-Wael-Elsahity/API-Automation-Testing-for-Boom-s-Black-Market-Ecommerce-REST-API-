@@ -1,0 +1,21 @@
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:34 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AWs_PnktcVe5EpjqotGR4rYQ9eJc1pCSO.nFS%2B0LZY50kT3t0pGeGN8FaSWQVjLzm5twrpYWLrFWg; Path=/; Expires=Mon, 12 Jan 2026 21:20:34 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::btj6f-1765660834360-4781356e5f48
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}

@@ -1,0 +1,492 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 808
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:31 GMT
+Etag: W/"328-dLUpKWKZakiZ34HLWWeNlpRy7YA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qfp7f-1765659510987-0d2c4fb43595
+
+{
+    "id": 723,
+    "customerId": 312,
+    "billingAddressId": 948,
+    "shippingAddressId": 949,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:31.507Z",
+    "billingAddress": {
+        "id": 948,
+        "addressLine1": "5628 Stroman Roads",
+        "addressLine2": "Apt. 153",
+        "city": "Shalandamouth",
+        "county": "Florida",
+        "postcode": "72705"
+    },
+    "shippingAddress": {
+        "id": 949,
+        "addressLine1": "5853 Hane Estates",
+        "addressLine2": "Apt. 044",
+        "city": "Ferrymouth",
+        "county": "Kansas",
+        "postcode": "82288"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 8,
+                "name": "Cryo rounds",
+                "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "24.87",
+                "stock": 3,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 808
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:31 GMT
+Etag: W/"328-dLUpKWKZakiZ34HLWWeNlpRy7YA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qfp7f-1765659510987-0d2c4fb43595
+
+{
+    "id": 723,
+    "customerId": 312,
+    "billingAddressId": 948,
+    "shippingAddressId": 949,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:31.507Z",
+    "billingAddress": {
+        "id": 948,
+        "addressLine1": "5628 Stroman Roads",
+        "addressLine2": "Apt. 153",
+        "city": "Shalandamouth",
+        "county": "Florida",
+        "postcode": "72705"
+    },
+    "shippingAddress": {
+        "id": 949,
+        "addressLine1": "5853 Hane Estates",
+        "addressLine2": "Apt. 044",
+        "city": "Ferrymouth",
+        "county": "Kansas",
+        "postcode": "82288"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 8,
+                "name": "Cryo rounds",
+                "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "24.87",
+                "stock": 3,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 808
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:31 GMT
+Etag: W/"328-dLUpKWKZakiZ34HLWWeNlpRy7YA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qfp7f-1765659510987-0d2c4fb43595
+
+{
+    "id": 723,
+    "customerId": 312,
+    "billingAddressId": 948,
+    "shippingAddressId": 949,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:31.507Z",
+    "billingAddress": {
+        "id": 948,
+        "addressLine1": "5628 Stroman Roads",
+        "addressLine2": "Apt. 153",
+        "city": "Shalandamouth",
+        "county": "Florida",
+        "postcode": "72705"
+    },
+    "shippingAddress": {
+        "id": 949,
+        "addressLine1": "5853 Hane Estates",
+        "addressLine2": "Apt. 044",
+        "city": "Ferrymouth",
+        "county": "Kansas",
+        "postcode": "82288"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 8,
+                "name": "Cryo rounds",
+                "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "24.87",
+                "stock": 3,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:32 GMT
+Etag: W/"f0-h/B8ZBinbDP/7cIWEN2hPaMlks4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ali0tFYLyPjwRk2U_X9NynBdBmazKlrfO.9dsbXoQZbkBz%2FHcvMAKInEz8AwZHGHkTdgknVVZ8Q1I; Path=/; Expires=Mon, 12 Jan 2026 20:58:32 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d852p-1765659512226-a180b41b57f9
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:32 GMT
+Etag: W/"f0-h/B8ZBinbDP/7cIWEN2hPaMlks4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ali0tFYLyPjwRk2U_X9NynBdBmazKlrfO.9dsbXoQZbkBz%2FHcvMAKInEz8AwZHGHkTdgknVVZ8Q1I; Path=/; Expires=Mon, 12 Jan 2026 20:58:32 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d852p-1765659512226-a180b41b57f9
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:32 GMT
+Etag: W/"f0-h/B8ZBinbDP/7cIWEN2hPaMlks4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ali0tFYLyPjwRk2U_X9NynBdBmazKlrfO.9dsbXoQZbkBz%2FHcvMAKInEz8AwZHGHkTdgknVVZ8Q1I; Path=/; Expires=Mon, 12 Jan 2026 20:58:32 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d852p-1765659512226-a180b41b57f9
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 727
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:32 GMT
+Etag: W/"2d7-+4e74kY3efl0zQSJbx6Lw4Skg54"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5vqg9-1765659512423-6919ae0e0971
+
+{
+    "newReview": {
+        "id": 1162,
+        "customerId": 312,
+        "productId": 8,
+        "orderId": 723,
+        "title": "Eum esse molestias totam dolorum est.",
+        "body": "Nostrum ullam quo eos consequatur alias modi. Fuga voluptates consectetur. Ullam odit temporibus. Eaque fuga et enim beatae ex. Provident rerum debitis ut sed labore eos hic.",
+        "recommend": null,
+        "rating": 2,
+        "createdAt": "2025-12-13T20:58:32.645Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 8,
+            "name": "Cryo rounds",
+            "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "24.87",
+            "stock": 3,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 727
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:32 GMT
+Etag: W/"2d7-+4e74kY3efl0zQSJbx6Lw4Skg54"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5vqg9-1765659512423-6919ae0e0971
+
+{
+    "newReview": {
+        "id": 1162,
+        "customerId": 312,
+        "productId": 8,
+        "orderId": 723,
+        "title": "Eum esse molestias totam dolorum est.",
+        "body": "Nostrum ullam quo eos consequatur alias modi. Fuga voluptates consectetur. Ullam odit temporibus. Eaque fuga et enim beatae ex. Provident rerum debitis ut sed labore eos hic.",
+        "recommend": null,
+        "rating": 2,
+        "createdAt": "2025-12-13T20:58:32.645Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 8,
+            "name": "Cryo rounds",
+            "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "24.87",
+            "stock": 3,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 727
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:32 GMT
+Etag: W/"2d7-+4e74kY3efl0zQSJbx6Lw4Skg54"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5vqg9-1765659512423-6919ae0e0971
+
+{
+    "newReview": {
+        "id": 1162,
+        "customerId": 312,
+        "productId": 8,
+        "orderId": 723,
+        "title": "Eum esse molestias totam dolorum est.",
+        "body": "Nostrum ullam quo eos consequatur alias modi. Fuga voluptates consectetur. Ullam odit temporibus. Eaque fuga et enim beatae ex. Provident rerum debitis ut sed labore eos hic.",
+        "recommend": null,
+        "rating": 2,
+        "createdAt": "2025-12-13T20:58:32.645Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 8,
+            "name": "Cryo rounds",
+            "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "24.87",
+            "stock": 3,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40.png"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 713
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:33 GMT
+Etag: W/"2c9-tLoY3Rr44x5tGBJbtKaYu5PvwjQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::rhqzk-1765659513187-ae1fa6e8bb1b
+
+{
+    "id": 1162,
+    "customerId": 312,
+    "productId": 8,
+    "orderId": 723,
+    "title": "Eum esse molestias totam dolorum est.",
+    "body": "Nostrum ullam quo eos consequatur alias modi. Fuga voluptates consectetur. Ullam odit temporibus. Eaque fuga et enim beatae ex. Provident rerum debitis ut sed labore eos hic.",
+    "recommend": null,
+    "rating": 2,
+    "createdAt": "2025-12-13T20:58:32.645Z",
+    "customer": {
+        "username": "alexnes",
+        "avatar": null
+    },
+    "product": {
+        "id": 8,
+        "name": "Cryo rounds",
+        "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+        "price": "24.87",
+        "stock": 3,
+        "categoryName": "Consumables",
+        "supplierName": "Novina",
+        "thumbnail": "40.png"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 713
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:33 GMT
+Etag: W/"2c9-tLoY3Rr44x5tGBJbtKaYu5PvwjQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::rhqzk-1765659513187-ae1fa6e8bb1b
+
+{
+    "id": 1162,
+    "customerId": 312,
+    "productId": 8,
+    "orderId": 723,
+    "title": "Eum esse molestias totam dolorum est.",
+    "body": "Nostrum ullam quo eos consequatur alias modi. Fuga voluptates consectetur. Ullam odit temporibus. Eaque fuga et enim beatae ex. Provident rerum debitis ut sed labore eos hic.",
+    "recommend": null,
+    "rating": 2,
+    "createdAt": "2025-12-13T20:58:32.645Z",
+    "customer": {
+        "username": "alexnes",
+        "avatar": null
+    },
+    "product": {
+        "id": 8,
+        "name": "Cryo rounds",
+        "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+        "price": "24.87",
+        "stock": 3,
+        "categoryName": "Consumables",
+        "supplierName": "Novina",
+        "thumbnail": "40.png"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 713
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:33 GMT
+Etag: W/"2c9-tLoY3Rr44x5tGBJbtKaYu5PvwjQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::rhqzk-1765659513187-ae1fa6e8bb1b
+
+{
+    "id": 1162,
+    "customerId": 312,
+    "productId": 8,
+    "orderId": 723,
+    "title": "Eum esse molestias totam dolorum est.",
+    "body": "Nostrum ullam quo eos consequatur alias modi. Fuga voluptates consectetur. Ullam odit temporibus. Eaque fuga et enim beatae ex. Provident rerum debitis ut sed labore eos hic.",
+    "recommend": null,
+    "rating": 2,
+    "createdAt": "2025-12-13T20:58:32.645Z",
+    "customer": {
+        "username": "alexnes",
+        "avatar": null
+    },
+    "product": {
+        "id": 8,
+        "name": "Cryo rounds",
+        "description": "Auto rounds. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+        "price": "24.87",
+        "stock": 3,
+        "categoryName": "Consumables",
+        "supplierName": "Novina",
+        "thumbnail": "40.png"
+    }
+}

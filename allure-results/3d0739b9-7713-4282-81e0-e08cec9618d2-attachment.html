@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/312/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;3262 Rath Forks&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 015&quot;,
+        &quot;city&quot;: &quot;Lefflerview&quot;,
+        &quot;county&quot;: &quot;New York&quot;,
+        &quot;postcode&quot;: &quot;86368&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;9114 Royce Rue&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 458&quot;,
+        &quot;city&quot;: &quot;South Les&quot;,
+        &quot;county&quot;: &quot;Maryland&quot;,
+        &quot;postcode&quot;: &quot;05997&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3Aoyc6w69f47rcdCiDlMWzkb2FBOBxp3-s.4BqYznQWvLrRTYZ5Kajl%2B2l9SVbQroYe5zZAS9Q%2B2BY</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/312/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3Aoyc6w69f47rcdCiDlMWzkb2FBOBxp3-s.4BqYznQWvLrRTYZ5Kajl%2B2l9SVbQroYe5zZAS9Q%2B2BY&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;3262 Rath Forks&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 015&quot;,
+        &quot;city&quot;: &quot;Lefflerview&quot;,
+        &quot;county&quot;: &quot;New York&quot;,
+        &quot;postcode&quot;: &quot;86368&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;9114 Royce Rue&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 458&quot;,
+        &quot;city&quot;: &quot;South Les&quot;,
+        &quot;county&quot;: &quot;Maryland&quot;,
+        &quot;postcode&quot;: &quot;05997&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

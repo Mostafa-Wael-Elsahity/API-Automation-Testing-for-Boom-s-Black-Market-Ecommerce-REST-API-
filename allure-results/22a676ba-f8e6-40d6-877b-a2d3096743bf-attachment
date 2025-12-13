@@ -1,0 +1,119 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/351/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=351
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AtX8nopONDF45HLtacYmwTOAoJsplfSuc.3BuRJ8hyejTJnkXW33BLvXeDFxfDlVEPMUA4xD4u3Pw;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:18 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "8041 Kuhlman Summit",
+        "addressLine2": "Suite 067",
+        "city": "South Ashantitown",
+        "county": "South Carolina",
+        "postcode": "48945-1141"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A2TtXW73mp3shRFuFMjRoB_0qubwaIqKG.dkIY75NYEQO%2BMmjPO0Rr0vzfGJV7hUzNTkvHSoi2hvM;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:18 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 351,
+    "productId": 13,
+    "orderId": 824,
+    "title": "Inventore molestiae dolor odio placeat voluptas.",
+    "body": "Enim voluptatibus temporibus. Sed fuga ea assumenda maiores quia. Consequatur corrupti temporibus voluptatum repudiandae doloremque et eius. Iure sit aut voluptatem assumenda aperiam.",
+    "recommend": true,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/353/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=353
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ATZTk7sSa3HZhKj9qwAfQXdegrexEzz39.zdX0aid3RHIoii%2FpamerYVowntXKBYDyjxC529F6X6w;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:19 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "427 Borer Pine",
+        "addressLine2": "Apt. 212",
+        "city": "East Brandetown",
+        "county": "Washington",
+        "postcode": "00464"
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/353/wishlist
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=353
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AVWq7MIeDKDJN-B2lMyBGSKGZbk-_ACQY.Tfo2wxNSRqQx0%2FZ8pAXO3dVQ3No5VB3c8qCj4UvrWjw;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:19 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

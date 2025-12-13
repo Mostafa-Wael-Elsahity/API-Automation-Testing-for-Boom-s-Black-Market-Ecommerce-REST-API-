@@ -1,0 +1,38 @@
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/378/wishlist
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+[
+    {
+        "productId": 1,
+        "customerId": 378
+    }
+]
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/378/wishlist
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+[
+    {
+        "productId": 1,
+        "customerId": 378
+    }
+]

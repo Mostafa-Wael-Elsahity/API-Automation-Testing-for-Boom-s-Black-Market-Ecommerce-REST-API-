@@ -1,0 +1,609 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AEkf7aDg9GNfxQAV7-Ohz5UuIYnSetJoi.4dFGS4UKareXwALAxqtAevvcIgoOdfEINQ9u4q6atfM; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::2j56r-1765661331344-aa648c92ad55
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AEkf7aDg9GNfxQAV7-Ohz5UuIYnSetJoi.4dFGS4UKareXwALAxqtAevvcIgoOdfEINQ9u4q6atfM; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::2j56r-1765661331344-aa648c92ad55
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AEkf7aDg9GNfxQAV7-Ohz5UuIYnSetJoi.4dFGS4UKareXwALAxqtAevvcIgoOdfEINQ9u4q6atfM; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::2j56r-1765661331344-aa648c92ad55
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A7oKeg9QFY2rD-f38qYTM7bnTWSBhNvtk.%2FQTFE%2F3Gcui%2FlIjDWEDRLKhDqRM7EddSqIuCdWPDJ%2BI; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::47wrs-1765661331346-8338d81c7e43
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A7oKeg9QFY2rD-f38qYTM7bnTWSBhNvtk.%2FQTFE%2F3Gcui%2FlIjDWEDRLKhDqRM7EddSqIuCdWPDJ%2BI; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::47wrs-1765661331346-8338d81c7e43
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A7oKeg9QFY2rD-f38qYTM7bnTWSBhNvtk.%2FQTFE%2F3Gcui%2FlIjDWEDRLKhDqRM7EddSqIuCdWPDJ%2BI; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::47wrs-1765661331346-8338d81c7e43
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AzbJXHYde7NMR0BT7V41ihDt5lKLW9K8j.wCoI4usK42iMgWnehPCVN3MqcSeRe%2FWomXmFvkeRsqE; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gdrml-1765661331348-d6145bc1926a
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AzbJXHYde7NMR0BT7V41ihDt5lKLW9K8j.wCoI4usK42iMgWnehPCVN3MqcSeRe%2FWomXmFvkeRsqE; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gdrml-1765661331348-d6145bc1926a
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AzbJXHYde7NMR0BT7V41ihDt5lKLW9K8j.wCoI4usK42iMgWnehPCVN3MqcSeRe%2FWomXmFvkeRsqE; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gdrml-1765661331348-d6145bc1926a
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AEstYE7cRvdonjS1tljHe5F8dUm1XBq9L.TgzcZDmvVOi3SOWrToZuB9vw89WfbGbHRnAbZzVigU8; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4hvrb-1765661331346-f98adba86fce
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AEstYE7cRvdonjS1tljHe5F8dUm1XBq9L.TgzcZDmvVOi3SOWrToZuB9vw89WfbGbHRnAbZzVigU8; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4hvrb-1765661331346-f98adba86fce
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AEstYE7cRvdonjS1tljHe5F8dUm1XBq9L.TgzcZDmvVOi3SOWrToZuB9vw89WfbGbHRnAbZzVigU8; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4hvrb-1765661331346-f98adba86fce
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AajSbnpKPXXlAclF_gEZw8tRfZJ_zIGAb.fAJ%2FJcz9sQFzlz93W4vvCoXMWdXT8Kbvb0xUl2Lbui0; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::mwnkb-1765661331347-99dd0386973b
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AajSbnpKPXXlAclF_gEZw8tRfZJ_zIGAb.fAJ%2FJcz9sQFzlz93W4vvCoXMWdXT8Kbvb0xUl2Lbui0; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::mwnkb-1765661331347-99dd0386973b
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AajSbnpKPXXlAclF_gEZw8tRfZJ_zIGAb.fAJ%2FJcz9sQFzlz93W4vvCoXMWdXT8Kbvb0xUl2Lbui0; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::mwnkb-1765661331347-99dd0386973b
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AJx2x38A6k4_oeGlOVpXiMHOu42ovFl7f.z3CzE%2B7RuUblhMCFvytDXWqZN7SWA3EejMczcSGFP9c; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::w9w2c-1765661331350-9537689807b3
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AJx2x38A6k4_oeGlOVpXiMHOu42ovFl7f.z3CzE%2B7RuUblhMCFvytDXWqZN7SWA3EejMczcSGFP9c; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::w9w2c-1765661331350-9537689807b3
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AJx2x38A6k4_oeGlOVpXiMHOu42ovFl7f.z3CzE%2B7RuUblhMCFvytDXWqZN7SWA3EejMczcSGFP9c; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::w9w2c-1765661331350-9537689807b3
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ANzel534TN1RJCS3sn56_Y9Mo6HaRASUr.cJHuxtQsZRYJbsRTSPe1lDgDzm5uqmALTERgbeAyWdA; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::btj6f-1765661331351-390044eec3b8
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ANzel534TN1RJCS3sn56_Y9Mo6HaRASUr.cJHuxtQsZRYJbsRTSPe1lDgDzm5uqmALTERgbeAyWdA; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::btj6f-1765661331351-390044eec3b8
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 234
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:51 GMT
+Etag: W/"ea-munyhwBHO55RnSbwd1+v1/0uvqc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ANzel534TN1RJCS3sn56_Y9Mo6HaRASUr.cJHuxtQsZRYJbsRTSPe1lDgDzm5uqmALTERgbeAyWdA; Path=/; Expires=Mon, 12 Jan 2026 21:28:51 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::btj6f-1765661331351-390044eec3b8
+
+{
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

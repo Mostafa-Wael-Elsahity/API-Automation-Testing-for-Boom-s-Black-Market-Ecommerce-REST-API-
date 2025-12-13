@@ -1,0 +1,78 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AhwelNFtCMR5n6foX6NdDkNbQYIXoJVxW.zmCGg92gK%2BjDbdtrzb4sOj4GkrEooAVDpWTHg6pkv2Q;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "1514 Claretha Prairie",
+        "addressLine2": "Suite 730",
+        "city": "Lake Doug",
+        "county": "North Carolina",
+        "postcode": "54182-7904"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "52192 Merri Vista",
+        "addressLine2": "Apt. 760",
+        "city": "East Gloria",
+        "county": "West Virginia",
+        "postcode": "54886-5443"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AhwelNFtCMR5n6foX6NdDkNbQYIXoJVxW.zmCGg92gK%2BjDbdtrzb4sOj4GkrEooAVDpWTHg6pkv2Q;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "1514 Claretha Prairie",
+        "addressLine2": "Suite 730",
+        "city": "Lake Doug",
+        "county": "North Carolina",
+        "postcode": "54182-7904"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "52192 Merri Vista",
+        "addressLine2": "Apt. 760",
+        "city": "East Gloria",
+        "county": "West Virginia",
+        "postcode": "54886-5443"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

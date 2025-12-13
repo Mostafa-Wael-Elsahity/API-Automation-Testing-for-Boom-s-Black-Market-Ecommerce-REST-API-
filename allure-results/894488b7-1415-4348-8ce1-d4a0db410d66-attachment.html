@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/285/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;55500 Dominique Route&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 385&quot;,
+        &quot;city&quot;: &quot;New Avril&quot;,
+        &quot;county&quot;: &quot;West Virginia&quot;,
+        &quot;postcode&quot;: &quot;60652-0071&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;025 Pfeffer Land&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 935&quot;,
+        &quot;city&quot;: &quot;Schimmelborough&quot;,
+        &quot;county&quot;: &quot;Missouri&quot;,
+        &quot;postcode&quot;: &quot;00676-2634&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A7IjtBQ3wxfmQ0b37RqDDe8YBEmNNRg0_.GTetJc7EC2YM5OatagoBCi%2BW1cVHUIktI3FPzU2aKrw</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/285/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A7IjtBQ3wxfmQ0b37RqDDe8YBEmNNRg0_.GTetJc7EC2YM5OatagoBCi%2BW1cVHUIktI3FPzU2aKrw&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;55500 Dominique Route&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 385&quot;,
+        &quot;city&quot;: &quot;New Avril&quot;,
+        &quot;county&quot;: &quot;West Virginia&quot;,
+        &quot;postcode&quot;: &quot;60652-0071&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;025 Pfeffer Land&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 935&quot;,
+        &quot;city&quot;: &quot;Schimmelborough&quot;,
+        &quot;county&quot;: &quot;Missouri&quot;,
+        &quot;postcode&quot;: &quot;00676-2634&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

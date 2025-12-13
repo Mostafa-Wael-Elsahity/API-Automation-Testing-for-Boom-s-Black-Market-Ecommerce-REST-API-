@@ -1,0 +1,467 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/700/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/700/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/700/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/376/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=376
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A-kaDuq729vw7OoBBuGAXB4mPec3BOcmI.0tQm4nYcd1UWjJWnKH84GKcv0sc4YOqtxwhNqP49OzM;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "509 Hills Tunnel",
+        "addressLine2": "Apt. 169",
+        "city": "New Ardithborough",
+        "county": "Colorado",
+        "postcode": "32593-7630"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0122 McGlynn Trail",
+        "addressLine2": "Apt. 766",
+        "city": "North Deidra",
+        "county": "California",
+        "postcode": "23194-5088"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/376/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=376
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A-kaDuq729vw7OoBBuGAXB4mPec3BOcmI.0tQm4nYcd1UWjJWnKH84GKcv0sc4YOqtxwhNqP49OzM;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "509 Hills Tunnel",
+        "addressLine2": "Apt. 169",
+        "city": "New Ardithborough",
+        "county": "Colorado",
+        "postcode": "32593-7630"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0122 McGlynn Trail",
+        "addressLine2": "Apt. 766",
+        "city": "North Deidra",
+        "county": "California",
+        "postcode": "23194-5088"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/376/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=376
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A-kaDuq729vw7OoBBuGAXB4mPec3BOcmI.0tQm4nYcd1UWjJWnKH84GKcv0sc4YOqtxwhNqP49OzM;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "509 Hills Tunnel",
+        "addressLine2": "Apt. 169",
+        "city": "New Ardithborough",
+        "county": "Colorado",
+        "postcode": "32593-7630"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "0122 McGlynn Trail",
+        "addressLine2": "Apt. 766",
+        "city": "North Deidra",
+        "county": "California",
+        "postcode": "23194-5088"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Edwardo Gleichner",
+    "email": "shalonda.veum@yahoo.com",
+    "phone": "(032) 964-6421 x84616"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Edwardo Gleichner",
+    "email": "shalonda.veum@yahoo.com",
+    "phone": "(032) 964-6421 x84616"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Edwardo Gleichner",
+    "email": "shalonda.veum@yahoo.com",
+    "phone": "(032) 964-6421 x84616"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/376/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=376
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3At3ccUvapwmREh6nIRrv9RIBrw46q6_jD.yYzNUEs8zI98qU5qAJpLgtnLBOC%2BahKVXJXnWBOMEHY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "120 Johns Trail",
+        "addressLine2": "Suite 472",
+        "city": "New Earthaview",
+        "county": "Oklahoma",
+        "postcode": "02336-8771"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "91814 Borer Wells",
+        "addressLine2": "Apt. 736",
+        "city": "Julesberg",
+        "county": "Idaho",
+        "postcode": "43042"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/376/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=376
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3At3ccUvapwmREh6nIRrv9RIBrw46q6_jD.yYzNUEs8zI98qU5qAJpLgtnLBOC%2BahKVXJXnWBOMEHY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "120 Johns Trail",
+        "addressLine2": "Suite 472",
+        "city": "New Earthaview",
+        "county": "Oklahoma",
+        "postcode": "02336-8771"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "91814 Borer Wells",
+        "addressLine2": "Apt. 736",
+        "city": "Julesberg",
+        "county": "Idaho",
+        "postcode": "43042"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/376/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=376
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3At3ccUvapwmREh6nIRrv9RIBrw46q6_jD.yYzNUEs8zI98qU5qAJpLgtnLBOC%2BahKVXJXnWBOMEHY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "120 Johns Trail",
+        "addressLine2": "Suite 472",
+        "city": "New Earthaview",
+        "county": "Oklahoma",
+        "postcode": "02336-8771"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "91814 Borer Wells",
+        "addressLine2": "Apt. 736",
+        "city": "Julesberg",
+        "county": "Idaho",
+        "postcode": "43042"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/376/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=376
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AsLaqWkOzRo2eRqP533duLTzAvh0uw_op.F7%2FkLWDk4mFKQRFhUPnvgT%2FRCnD%2B%2BjtbTamQQiYFbXs;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "523 Luke Mountain",
+        "addressLine2": "Suite 781",
+        "city": "North Brant",
+        "county": "New York",
+        "postcode": "38027-4377"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "432 Daniel Plain",
+        "addressLine2": "Apt. 308",
+        "city": "Lake Jose",
+        "county": "South Dakota",
+        "postcode": "13227-3927"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/376/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=376
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AsLaqWkOzRo2eRqP533duLTzAvh0uw_op.F7%2FkLWDk4mFKQRFhUPnvgT%2FRCnD%2B%2BjtbTamQQiYFbXs;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "523 Luke Mountain",
+        "addressLine2": "Suite 781",
+        "city": "North Brant",
+        "county": "New York",
+        "postcode": "38027-4377"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "432 Daniel Plain",
+        "addressLine2": "Apt. 308",
+        "city": "Lake Jose",
+        "county": "South Dakota",
+        "postcode": "13227-3927"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/376/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=376
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AsLaqWkOzRo2eRqP533duLTzAvh0uw_op.F7%2FkLWDk4mFKQRFhUPnvgT%2FRCnD%2B%2BjtbTamQQiYFbXs;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "523 Luke Mountain",
+        "addressLine2": "Suite 781",
+        "city": "North Brant",
+        "county": "New York",
+        "postcode": "38027-4377"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "432 Daniel Plain",
+        "addressLine2": "Apt. 308",
+        "city": "Lake Jose",
+        "county": "South Dakota",
+        "postcode": "13227-3927"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

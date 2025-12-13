@@ -2,28 +2,20 @@ package org.example.listeners;
 
 import io.qameta.allure.Attachment;
 import io.restassured.RestAssured;
-import io.restassured.filter.log.LogDetail;
-import io.restassured.filter.log.RequestLoggingFilter;
-import io.restassured.filter.log.ResponseLoggingFilter;
 import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
 
 import java.io.ByteArrayOutputStream;
-import java.io.PrintStream;
 
 public class TestListener implements ITestListener {
 
-    private ByteArrayOutputStream request = new ByteArrayOutputStream();
-    private ByteArrayOutputStream response = new ByteArrayOutputStream();
-
-    private PrintStream requestVar = new PrintStream(request, true);
-    private PrintStream responseVar = new PrintStream(response, true);
+    private final ByteArrayOutputStream request = new ByteArrayOutputStream();
+    private final ByteArrayOutputStream response = new ByteArrayOutputStream();
 
     @Override
     public void onStart(ITestContext iTestContext) {
-        RestAssured.filters(new RequestLoggingFilter(LogDetail.ALL, requestVar),
-                new ResponseLoggingFilter(LogDetail.ALL, responseVar));
+        RestAssured.filters(new CustomLogFilter());
     }
 
     @Override

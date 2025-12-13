@@ -1,0 +1,55 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 883
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:39 GMT
+Etag: W/"373-ajoTidyL0fiAFRa2YlkwioFr/PA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::fzmwf-1765660838691-26ee7c92cf95
+
+{
+    "id": 839,
+    "customerId": 364,
+    "billingAddressId": 1276,
+    "shippingAddressId": 1277,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:20:39.207Z",
+    "billingAddress": {
+        "id": 1276,
+        "addressLine1": "51980 Paucek Plain",
+        "addressLine2": "Apt. 004",
+        "city": "Halborough",
+        "county": "Delaware",
+        "postcode": "87723"
+    },
+    "shippingAddress": {
+        "id": 1277,
+        "addressLine1": "3571 Bambi Streets",
+        "addressLine2": "Apt. 404",
+        "city": "Port Everette",
+        "county": "North Dakota",
+        "postcode": "88546"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 184,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}

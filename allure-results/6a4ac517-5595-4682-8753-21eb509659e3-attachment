@@ -1,0 +1,60 @@
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 62
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:03 GMT
+Etag: W/"3e-HiBjUImp9cc1u3RzV2bUIB1eFrw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765660322872-d11b59d5074e
+
+{
+    "error": {
+        "status": 400,
+        "info": "Error querying the database."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 62
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:03 GMT
+Etag: W/"3e-HiBjUImp9cc1u3RzV2bUIB1eFrw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765660322872-d11b59d5074e
+
+{
+    "error": {
+        "status": 400,
+        "info": "Error querying the database."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 62
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:03 GMT
+Etag: W/"3e-HiBjUImp9cc1u3RzV2bUIB1eFrw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765660322872-d11b59d5074e
+
+{
+    "error": {
+        "status": 400,
+        "info": "Error querying the database."
+    }
+}

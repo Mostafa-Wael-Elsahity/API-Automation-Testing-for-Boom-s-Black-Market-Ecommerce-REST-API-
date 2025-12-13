@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/351/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;99441 Keebler Way&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 041&quot;,
+        &quot;city&quot;: &quot;Joaquinshire&quot;,
+        &quot;county&quot;: &quot;Florida&quot;,
+        &quot;postcode&quot;: &quot;08693&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;300 Hedwig Bypass&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 213&quot;,
+        &quot;city&quot;: &quot;Tammerachester&quot;,
+        &quot;county&quot;: &quot;California&quot;,
+        &quot;postcode&quot;: &quot;38752-8551&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AhNgLUqmn66IA2rOexDb0lVsvXBgicOrG.H3BBCYyU3nXZ%2BYRqV6yxTkdSsM2frZeLW2sSqHOw6RE</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/351/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AhNgLUqmn66IA2rOexDb0lVsvXBgicOrG.H3BBCYyU3nXZ%2BYRqV6yxTkdSsM2frZeLW2sSqHOw6RE&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;99441 Keebler Way&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 041&quot;,
+        &quot;city&quot;: &quot;Joaquinshire&quot;,
+        &quot;county&quot;: &quot;Florida&quot;,
+        &quot;postcode&quot;: &quot;08693&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;300 Hedwig Bypass&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 213&quot;,
+        &quot;city&quot;: &quot;Tammerachester&quot;,
+        &quot;county&quot;: &quot;California&quot;,
+        &quot;postcode&quot;: &quot;38752-8551&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

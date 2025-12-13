@@ -1,0 +1,102 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 343
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:01 GMT
+Etag: W/"157-yAxLPi0ldkghvJTX/beJtiSoajg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::5s5c9-1765661341638-2350887b067d
+
+{
+    "page": 1,
+    "count": 0,
+    "totalResults": 0,
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "password": "$2b$10$y0A759/gXr0oYHn9oSkoBOyHWMdZ2uhqeLlG9byTX.6gHt.PdqC5G",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null
+    },
+    "reviews": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 343
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:01 GMT
+Etag: W/"157-yAxLPi0ldkghvJTX/beJtiSoajg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::5s5c9-1765661341638-2350887b067d
+
+{
+    "page": 1,
+    "count": 0,
+    "totalResults": 0,
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "password": "$2b$10$y0A759/gXr0oYHn9oSkoBOyHWMdZ2uhqeLlG9byTX.6gHt.PdqC5G",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null
+    },
+    "reviews": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 343
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:01 GMT
+Etag: W/"157-yAxLPi0ldkghvJTX/beJtiSoajg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::5s5c9-1765661341638-2350887b067d
+
+{
+    "page": 1,
+    "count": 0,
+    "totalResults": 0,
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "password": "$2b$10$y0A759/gXr0oYHn9oSkoBOyHWMdZ2uhqeLlG9byTX.6gHt.PdqC5G",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null
+    },
+    "reviews": [
+        
+    ]
+}

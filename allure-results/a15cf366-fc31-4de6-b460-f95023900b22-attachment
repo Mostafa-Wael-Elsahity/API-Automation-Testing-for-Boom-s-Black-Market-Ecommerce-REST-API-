@@ -1,0 +1,252 @@
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders/864
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+				orderId=864
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AAX1eJ0cmN4bFqgcOh5BLps1IYtj95cPe.HPUKHM6mKdBCaqjwbKoCJH%2BKFL%2BZHfLcV1bem%2F275ME;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders/864
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+				orderId=864
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AAX1eJ0cmN4bFqgcOh5BLps1IYtj95cPe.HPUKHM6mKdBCaqjwbKoCJH%2BKFL%2BZHfLcV1bem%2F275ME;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders/865
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+				orderId=865
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Au27OPNtCCxUz2dM6AIy-qDhNNx16FGjz.V2bssEl9NSg0vwF7DCYexagxkq57OfTbHBlKYKQgXJ8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AE4gB9DATinK7BMKANxJmRgGsung9YUKW.qyMfo%2BtwBzuPpRjL00lHyhi%2FlB60bZpTuWY%2Fou6HaHc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "5173 Swift Inlet",
+        "addressLine2": "Apt. 562",
+        "city": "Derekfort",
+        "county": "Ohio",
+        "postcode": "85264"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "78716 Herschel Circles",
+        "addressLine2": "Apt. 166",
+        "city": "New Elbertmouth",
+        "county": "Alaska",
+        "postcode": "70563-0468"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders/865
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+				orderId=865
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Au27OPNtCCxUz2dM6AIy-qDhNNx16FGjz.V2bssEl9NSg0vwF7DCYexagxkq57OfTbHBlKYKQgXJ8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AE4gB9DATinK7BMKANxJmRgGsung9YUKW.qyMfo%2BtwBzuPpRjL00lHyhi%2FlB60bZpTuWY%2Fou6HaHc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "5173 Swift Inlet",
+        "addressLine2": "Apt. 562",
+        "city": "Derekfort",
+        "county": "Ohio",
+        "postcode": "85264"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "78716 Herschel Circles",
+        "addressLine2": "Apt. 166",
+        "city": "New Elbertmouth",
+        "county": "Alaska",
+        "postcode": "70563-0468"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ADgZgbrJ9zgXmmHB9X4ALsgxjrMgyB1RS.C6D2NG1yJJiWs8VfhWjEh5ue4zrIKByTl2j0K6KmuFM;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "891 Galina Trafficway",
+        "addressLine2": "Apt. 170",
+        "city": "Nienowton",
+        "county": "Oregon",
+        "postcode": "12403"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "806 Dion Flat",
+        "addressLine2": "Apt. 628",
+        "city": "Reneaburgh",
+        "county": "Iowa",
+        "postcode": "31293"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ADgZgbrJ9zgXmmHB9X4ALsgxjrMgyB1RS.C6D2NG1yJJiWs8VfhWjEh5ue4zrIKByTl2j0K6KmuFM;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "891 Galina Trafficway",
+        "addressLine2": "Apt. 170",
+        "city": "Nienowton",
+        "county": "Oregon",
+        "postcode": "12403"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "806 Dion Flat",
+        "addressLine2": "Apt. 628",
+        "city": "Reneaburgh",
+        "county": "Iowa",
+        "postcode": "31293"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders/864
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+				orderId=864
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AAX1eJ0cmN4bFqgcOh5BLps1IYtj95cPe.HPUKHM6mKdBCaqjwbKoCJH%2BKFL%2BZHfLcV1bem%2F275ME;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

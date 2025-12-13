@@ -1,0 +1,507 @@
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:03 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ArXFCC_sThxzvQ_gPQ2jWZT_mRDgFCD9n.UGv3DwYkW3l5KalJTaUEKBQFekM7OPnDIclNkm0DrVs; Path=/; Expires=Mon, 12 Jan 2026 21:12:03 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q5m8t-1765660323229-2d6b7e065b5e
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:03 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ArXFCC_sThxzvQ_gPQ2jWZT_mRDgFCD9n.UGv3DwYkW3l5KalJTaUEKBQFekM7OPnDIclNkm0DrVs; Path=/; Expires=Mon, 12 Jan 2026 21:12:03 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q5m8t-1765660323229-2d6b7e065b5e
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:03 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ArXFCC_sThxzvQ_gPQ2jWZT_mRDgFCD9n.UGv3DwYkW3l5KalJTaUEKBQFekM7OPnDIclNkm0DrVs; Path=/; Expires=Mon, 12 Jan 2026 21:12:03 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q5m8t-1765660323229-2d6b7e065b5e
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 157
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:03 GMT
+Etag: W/"9d-umXnQnSX/XYdHqneyVa9EEv7hX8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ad9WvncC0CyABpVjg2flN013hGVWo7pPi.g5gd%2FTW%2F0QenaBpMLr4Tc2ZGPCrDDPEC3nMFDLpLzec; Path=/; Expires=Mon, 12 Jan 2026 21:12:03 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7lpt2-1765660322874-7720594e5d60
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 322,
+        "name": "Ms. Brandon O'Keefe",
+        "username": "alexnes",
+        "email": "yolando.breitenberg@hotmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 157
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:03 GMT
+Etag: W/"9d-umXnQnSX/XYdHqneyVa9EEv7hX8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ad9WvncC0CyABpVjg2flN013hGVWo7pPi.g5gd%2FTW%2F0QenaBpMLr4Tc2ZGPCrDDPEC3nMFDLpLzec; Path=/; Expires=Mon, 12 Jan 2026 21:12:03 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7lpt2-1765660322874-7720594e5d60
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 322,
+        "name": "Ms. Brandon O'Keefe",
+        "username": "alexnes",
+        "email": "yolando.breitenberg@hotmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 157
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:03 GMT
+Etag: W/"9d-umXnQnSX/XYdHqneyVa9EEv7hX8"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ad9WvncC0CyABpVjg2flN013hGVWo7pPi.g5gd%2FTW%2F0QenaBpMLr4Tc2ZGPCrDDPEC3nMFDLpLzec; Path=/; Expires=Mon, 12 Jan 2026 21:12:03 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7lpt2-1765660322874-7720594e5d60
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 322,
+        "name": "Ms. Brandon O'Keefe",
+        "username": "alexnes",
+        "email": "yolando.breitenberg@hotmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:03 GMT
+Etag: W/"2ab6-zS69fTkeQxPIv3UeT77yqMliXp4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::ldl5x-1765660323224-35ddaa4dea22
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 25,
+    "totalResults": 207,
+    "products": [
+        {
+            "id": 1,
+            "name": "20 kilovolt powercell (pack of 2)",
+            "numOfTimesOrdered": 20,
+            "totalUnitsOrdered": 54,
+            "numOfReviews": 9,
+            "averageRating": "3.22",
+            "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "20.png"
+        },
+        {
+            "id": 2,
+            "name": "Short-range thermal sensors",
+            "numOfTimesOrdered": 24,
+            "totalUnitsOrdered": 41,
+            "numOfReviews": 6,
+            "averageRating": "3.5",
+            "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "28.png"
+        },
+        {
+            "id": 3,
+            "name": "CX-28 peripheral connector (mark IV)",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 6,
+            "averageRating": "3.67",
+            "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+            "price": "236",
+            "stock": 0,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "29.png"
+        },
+        {
+            "id": 4,
+            "name": "G & B overcharged capacitor",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "With integrated 6-pole fused circuitry, this capacitor module boosts recharge speed of various types of cybernetic implants while keeping power usage within safe limits. Designed to integrate with mainframe components.",
+            "price": "46.56",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "30.png"
+        },
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 7,
+            "name": "Perception enhancer module",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 46,
+            "numOfReviews": 8,
+            "averageRating": "1.88",
+            "description": "Intended to be used with an existing circuit that supports sensory upgrades. Boosts noradrenaline levels and enhances fight-or-flight reflexes for a short duration.",
+            "price": "24.87",
+            "stock": 0,
+            "categoryName": "Cybernetics",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "39.png"
+        },
+        {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 5,
+            "averageRating": "2.4",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 5,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        },
+        {
+            "id": 10,
+            "name": "SFT5 nanite injector",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 32,
+            "numOfReviews": 7,
+            "averageRating": "2.86",
+            "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+            "price": "14.87",
+            "stock": 12,
+            "categoryName": "Consumables",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "43.png"
+        },
+        {
+            "id": 11,
+            "name": "Nailgun rounds",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 18,
+            "numOfReviews": 5,
+            "averageRating": "4.6",
+            "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+            "price": "14.87",
+            "stock": 12,
+            "categoryName": "Consumables",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "45.png"
+        },
+        {
+            "id": 12,
+            "name": "Replica type-3 VRG incendiary payload",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2",
+            "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+            "price": "44.13",
+            "stock": 11,
+            "categoryName": "Replicas",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "57.png"
+        },
+        {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 11,
+            "numOfReviews": 3,
+            "averageRating": "3.67",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 232,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        },
+        {
+            "id": 14,
+            "name": "Replica ballista missile",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 23,
+            "numOfReviews": 2,
+            "averageRating": "4",
+            "description": "A replica model of the supersonic ballista ordnance created by Vladof for wide area of effect impact.",
+            "price": "43.19",
+            "stock": 89,
+            "categoryName": "Replicas",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "91.png"
+        },
+        {
+            "id": 15,
+            "name": "X-62 hydraulic assembly connector",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 15,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Can be added to different types of hydraulic assemblies for cybernetic limbs, modified powertools and even some small vehicles.",
+            "price": "43.19",
+            "stock": 107,
+            "categoryName": "Components",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "92.png"
+        },
+        {
+            "id": 16,
+            "name": "Tachyon emitter",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 5,
+            "numOfReviews": 1,
+            "averageRating": "3",
+            "description": "Part of a quantum entanglement communication assembly used for trasmitting pulsed tachyon signals across temporal boundaries. Pre-calibrated for backwards compatibility with quantum interfacers that do not rely on polarised photon streams.",
+            "price": "72.77",
+            "stock": 287,
+            "categoryName": "Components",
+            "supplierName": "Novina",
+            "thumbnail": "93.png"
+        },
+        {
+            "id": 17,
+            "name": "Kinetic round",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 17,
+            "numOfReviews": 6,
+            "averageRating": "1.67",
+            "description": "Low-tech, fast imapct projectile inspired by early 22nd century vacuum ballistics reserach. No longer in production but highly sought after by collectors and enthusiasts.",
+            "price": "122.06",
+            "stock": 259,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "99.png"
+        },
+        {
+            "id": 18,
+            "name": "Replica nanobot corruptor missile",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 6,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "A replica of the nanobot corruptor orignally designed by Victor Forsa in 2115 to target nanobot-powered devices. The original missile worked by emitting a long-range, variable-wavelength signal that completely disabled affected annobots, including their ability to self-repair.",
+            "price": "65.78",
+            "stock": 64,
+            "categoryName": "Replicas",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "100.png"
+        },
+        {
+            "id": 19,
+            "name": "Viridium-infused chest plate",
+            "numOfTimesOrdered": 9,
+            "totalUnitsOrdered": 39,
+            "numOfReviews": 8,
+            "averageRating": "1.63",
+            "description": "Exoskeleton chest armour forged from superheated viridum alloy, completed with a frictionless lining and embedded nanocircuitry for monitoring the wearer's vitals. Suitable for extreme applications.",
+            "price": "420",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "24.png"
+        },
+        {
+            "id": 20,
+            "name": "Mark II Charrid bone exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 9,
+            "numOfReviews": 3,
+            "averageRating": "2.67",
+            "description": "Second generation exoskeleton made of synthetic materials resembling Charrad bone in appearance and density. Not the most reliable choice for combat, but handy for most basic and non-critical applications.",
+            "price": "29",
+            "stock": 241,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "46.png"
+        },
+        {
+            "id": 21,
+            "name": "XTRU combat exoskeleton",
+            "numOfTimesOrdered": 8,
+            "totalUnitsOrdered": 34,
+            "numOfReviews": 8,
+            "averageRating": "1.75",
+            "description": "Modelled after the Spartan programme's armour, the XTRU exoskeleton is lightweight, tough and able to be connected to a secondary power source to provide increased movement speed and power generation. Also comes equipped with hidden internal pouches for tactical equipment.",
+            "price": "162",
+            "stock": 243,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "47.png"
+        },
+        {
+            "id": 22,
+            "name": "Salarian STG recon exoskeleton",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.6",
+            "description": "Used by the Salarian STG during the Rachni encounters, this design contains high-tech parts built with a patented specification. Integrates effectively with electronic assistive technology and other STG gear.",
+            "price": "142",
+            "stock": 212,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "48.png"
+        },
+        {
+            "id": 23,
+            "name": "Workman's exoshell",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 7,
+            "numOfReviews": 1,
+            "averageRating": "2",
+            "description": "Low tech universal work gear for professional labour applications. Single size fits all. It's not upgradeable, but it can take a hell of a beating.",
+            "price": "67",
+            "stock": 413,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "49.png"
+        },
+        {
+            "id": 24,
+            "name": "Ceryllium alloy exosuit (VTG-12 Enhanced Edition)",
+            "numOfTimesOrdered": 4,
+            "totalUnitsOrdered": 10,
+            "numOfReviews": 3,
+            "averageRating": "2.33",
+            "description": "Ultra rare prototype built by Cerberus to integrate with specific ship modules, allowing pilots to interface directly with ship systems via neural link. Equipped with an advanced onboard computer specialised in monitoring ship systems and providing diagnostics to the user via a holographic display.",
+            "price": "220",
+            "stock": 56,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Novina",
+            "thumbnail": "62.png"
+        },
+        {
+            "id": 25,
+            "name": "Mark IV vanadium demolishionist armour",
+            "numOfTimesOrdered": 5,
+            "totalUnitsOrdered": 20,
+            "numOfReviews": 5,
+            "averageRating": "2.4",
+            "description": "Hardened against medium-impact blasts, providing good protection in high-risk environments. Popular in construction applications but has also been known to be used by Cerberus infantry in the past.",
+            "price": "127",
+            "stock": 247,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "64.png"
+        },
+        {
+            "id": 26,
+            "name": "Electronull exoskeleton",
+            "numOfTimesOrdered": 3,
+            "totalUnitsOrdered": 13,
+            "numOfReviews": 3,
+            "averageRating": "4.33",
+            "description": "Low density insulator exoskeleton, excelling in protecting against electrical hazrads. This is the exoskeleton of choice for many engineers working on ship electircal systems or performing EVA in the midst of an electrical storm.",
+            "price": "89",
+            "stock": 387,
+            "categoryName": "Exoskeletons",
+            "supplierName": "Volkov-Rusi",
+            "thumbnail": "66.png"
+        },
+        {
+            "id": 27,
+            "name": "Reinforced titanium plates",
+            "numOfTimesOrdered": 7,
+            "totalUnitsOrdered": 27,
+            "numOfReviews": 7,
+            "averageRating": "2.71",
+            "description": "Moldable, transverse titanium plates which can be affixed to most types of exoskeletons to enhance impact strength and defence capabilities. Comes with the tools necessary to attach each plate to your existing exoskeleton.",
+            "price": "34",
+            "stock": 864,
+            "categoryName": "Exoskeletons",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "69.png"
+        }
+    ]
+}

@@ -1,0 +1,252 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:30 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A5HR-euOL0x4EcW00jUdzyedX5n3AnUyt.oJRiLG4tj%2BtRtpCBhXzRM2mnIrIlkz04P%2Brj9WI5X64; Path=/; Expires=Mon, 12 Jan 2026 21:15:30 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wj4r9-1765660530332-4218dc89a85b
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:30 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A5HR-euOL0x4EcW00jUdzyedX5n3AnUyt.oJRiLG4tj%2BtRtpCBhXzRM2mnIrIlkz04P%2Brj9WI5X64; Path=/; Expires=Mon, 12 Jan 2026 21:15:30 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wj4r9-1765660530332-4218dc89a85b
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:30 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A5HR-euOL0x4EcW00jUdzyedX5n3AnUyt.oJRiLG4tj%2BtRtpCBhXzRM2mnIrIlkz04P%2Brj9WI5X64; Path=/; Expires=Mon, 12 Jan 2026 21:15:30 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wj4r9-1765660530332-4218dc89a85b
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 804
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:31 GMT
+Etag: W/"324-1qNEXFIyRiQncg/UsRCKzzj0PtI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvpld-1765660530219-af2677e06e13
+
+{
+    "id": 780,
+    "customerId": 342,
+    "billingAddressId": 1122,
+    "shippingAddressId": 1124,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:30.738Z",
+    "billingAddress": {
+        "id": 1122,
+        "addressLine1": "3282 Skiles Pine",
+        "addressLine2": "Suite 871",
+        "city": "Rickietown",
+        "county": "Ohio",
+        "postcode": "06857"
+    },
+    "shippingAddress": {
+        "id": 1124,
+        "addressLine1": "304 Dare Isle",
+        "addressLine2": "Apt. 854",
+        "city": "Joyceland",
+        "county": "Indiana",
+        "postcode": "90986"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 12,
+                "name": "Replica type-3 VRG incendiary payload",
+                "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                "price": "44.13",
+                "stock": 4,
+                "categoryName": "Replicas",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "57.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 804
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:31 GMT
+Etag: W/"324-1qNEXFIyRiQncg/UsRCKzzj0PtI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvpld-1765660530219-af2677e06e13
+
+{
+    "id": 780,
+    "customerId": 342,
+    "billingAddressId": 1122,
+    "shippingAddressId": 1124,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:30.738Z",
+    "billingAddress": {
+        "id": 1122,
+        "addressLine1": "3282 Skiles Pine",
+        "addressLine2": "Suite 871",
+        "city": "Rickietown",
+        "county": "Ohio",
+        "postcode": "06857"
+    },
+    "shippingAddress": {
+        "id": 1124,
+        "addressLine1": "304 Dare Isle",
+        "addressLine2": "Apt. 854",
+        "city": "Joyceland",
+        "county": "Indiana",
+        "postcode": "90986"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 12,
+                "name": "Replica type-3 VRG incendiary payload",
+                "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                "price": "44.13",
+                "stock": 4,
+                "categoryName": "Replicas",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "57.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 804
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:31 GMT
+Etag: W/"324-1qNEXFIyRiQncg/UsRCKzzj0PtI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvpld-1765660530219-af2677e06e13
+
+{
+    "id": 780,
+    "customerId": 342,
+    "billingAddressId": 1122,
+    "shippingAddressId": 1124,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:30.738Z",
+    "billingAddress": {
+        "id": 1122,
+        "addressLine1": "3282 Skiles Pine",
+        "addressLine2": "Suite 871",
+        "city": "Rickietown",
+        "county": "Ohio",
+        "postcode": "06857"
+    },
+    "shippingAddress": {
+        "id": 1124,
+        "addressLine1": "304 Dare Isle",
+        "addressLine2": "Apt. 854",
+        "city": "Joyceland",
+        "county": "Indiana",
+        "postcode": "90986"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 12,
+                "name": "Replica type-3 VRG incendiary payload",
+                "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                "price": "44.13",
+                "stock": 4,
+                "categoryName": "Replicas",
+                "supplierName": "Mikkei Combine",
+                "thumbnail": "57.png"
+            }
+        }
+    ]
+}

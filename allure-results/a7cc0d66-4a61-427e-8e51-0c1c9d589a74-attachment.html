@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/316/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;928 Alex Lane&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 571&quot;,
+        &quot;city&quot;: &quot;Port Sharilyn&quot;,
+        &quot;county&quot;: &quot;Vermont&quot;,
+        &quot;postcode&quot;: &quot;22852-5741&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;441 Jerde Loop&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 836&quot;,
+        &quot;city&quot;: &quot;Melvinamouth&quot;,
+        &quot;county&quot;: &quot;Iowa&quot;,
+        &quot;postcode&quot;: &quot;01983-5956&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 9,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AkXFl_L7Ww0oRTvyTXiriSLgHtAcjl3HT.LIzZuukEKuFdGgoQ3XyFcUX1QzdeuIi3Kx9Gse6ESNc</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/316/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AkXFl_L7Ww0oRTvyTXiriSLgHtAcjl3HT.LIzZuukEKuFdGgoQ3XyFcUX1QzdeuIi3Kx9Gse6ESNc&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;928 Alex Lane&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 571&quot;,
+        &quot;city&quot;: &quot;Port Sharilyn&quot;,
+        &quot;county&quot;: &quot;Vermont&quot;,
+        &quot;postcode&quot;: &quot;22852-5741&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;441 Jerde Loop&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 836&quot;,
+        &quot;city&quot;: &quot;Melvinamouth&quot;,
+        &quot;county&quot;: &quot;Iowa&quot;,
+        &quot;postcode&quot;: &quot;01983-5956&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 9,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

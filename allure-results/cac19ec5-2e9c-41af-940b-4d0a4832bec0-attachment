@@ -1,0 +1,29 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 245
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:39 GMT
+Etag: W/"f5-OAW/6t1jMUdRZvcPmrPSIfbPaWA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ArkJowg3B76xOG3BPCklayG_d4zCVgQLe.smv6aVa5A75DK6qX9r4NHC2vVgzbFJ22bCXDLcJM6qA; Path=/; Expires=Mon, 12 Jan 2026 20:57:39 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wng64-1765659459081-e21b4ffd3903
+
+{
+    "customer": {
+        "id": 304,
+        "name": "Carson Hettinger",
+        "username": "alexnes",
+        "email": "louie.anderson@hotmail.com",
+        "joinDate": "2025-12-13T20:57:39.314Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

@@ -1,0 +1,143 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/364/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=364
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AeNnFUiwnyOn5z7c3wfrQ5eoAbRpYEQ5V.ky8W3xxMeyM%2FStBzkwNaXFQLkut%2BnLuu4PQHvkp50Zo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "711 Dooley Valley",
+        "addressLine2": "Suite 409",
+        "city": "Felicidadview",
+        "county": "Maryland",
+        "postcode": "40087"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "01918 Smith Corners",
+        "addressLine2": "Suite 357",
+        "city": "South Garlandborough",
+        "county": "Kansas",
+        "postcode": "82019-2847"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/364/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=364
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AxqghIVlRMM2dUep_SUyBonM9hikU__Za.6Ay4ei4KM5maWTcQDcxNsU%2BcJWm1SiTMXH5EiXMT%2FuY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "733 Daugherty Ramp",
+        "addressLine2": "Apt. 484",
+        "city": "East Steveburgh",
+        "county": "Ohio",
+        "postcode": "63135-2081"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "5158 Lesch Meadows",
+        "addressLine2": "Apt. 856",
+        "city": "Shieldsbury",
+        "county": "Idaho",
+        "postcode": "22862-0682"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AeNnFUiwnyOn5z7c3wfrQ5eoAbRpYEQ5V.ky8W3xxMeyM%2FStBzkwNaXFQLkut%2BnLuu4PQHvkp50Zo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 364,
+    "productId": 13,
+    "orderId": 856,
+    "title": "Culpa doloremque quidem consequatur amet provident adipisci.",
+    "body": "Eaque pariatur omnis eligendi amet quod cum vel. Illo molestiae harum quo vitae eum est. Amet cumque ut aperiam non adipisci dolor. Voluptatibus ducimus rerum. Omnis aut iste architecto perspiciatis praesentium.",
+    "recommend": true,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AxqghIVlRMM2dUep_SUyBonM9hikU__Za.6Ay4ei4KM5maWTcQDcxNsU%2BcJWm1SiTMXH5EiXMT%2FuY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 364,
+    "productId": 13,
+    "orderId": 857,
+    "title": "Quia aliquam autem sint nihil illo incidunt architecto.",
+    "body": "Aut optio rerum. Quam voluptatum eos ex. Reiciendis doloribus occaecati possimus. Nemo laboriosam voluptatibus voluptate eligendi non qui ullam.",
+    "recommend": true,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

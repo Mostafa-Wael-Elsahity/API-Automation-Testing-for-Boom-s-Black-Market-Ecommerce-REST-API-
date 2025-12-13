@@ -1,0 +1,138 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products?supplier=Ferrous%20Corp&limit=10&orderBy=id&page=1&maxPrice=10000.0&category=Consumables&order=asc
+Proxy:			<none>
+Request params:	<none>
+Query params:	supplier=Ferrous Corp
+				limit=10
+				orderBy=id
+				page=1
+				maxPrice=10000.0
+				category=Consumables
+				order=asc
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products?supplier=Ferrous%20Corp&limit=10&orderBy=id&page=1&maxPrice=10000.0&category=Consumables&order=asc
+Proxy:			<none>
+Request params:	<none>
+Query params:	supplier=Ferrous Corp
+				limit=10
+				orderBy=id
+				page=1
+				maxPrice=10000.0
+				category=Consumables
+				order=asc
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products?supplier=Ferrous%20Corp&limit=10&orderBy=id&page=1&maxPrice=10000.0&category=Consumables&order=asc
+Proxy:			<none>
+Request params:	<none>
+Query params:	supplier=Ferrous Corp
+				limit=10
+				orderBy=id
+				page=1
+				maxPrice=10000.0
+				category=Consumables
+				order=asc
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/307
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=307
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ANhPyNwb0gnp2_s-DrH_ZdyYhkOAM7p0W.WpjXQb%2Bl5CJhCz%2FZIjRUmIZiiyJ5f5%2BK%2B7YkE7vGxtU;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Daryl O'Hara",
+    "username": "hollis.weissnat",
+    "email": "stephan.shields@yahoo.com",
+    "joinDate": null,
+    "phone": "009-447-5896 x538",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/307
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=307
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ANhPyNwb0gnp2_s-DrH_ZdyYhkOAM7p0W.WpjXQb%2Bl5CJhCz%2FZIjRUmIZiiyJ5f5%2BK%2B7YkE7vGxtU;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Daryl O'Hara",
+    "username": "hollis.weissnat",
+    "email": "stephan.shields@yahoo.com",
+    "joinDate": null,
+    "phone": "009-447-5896 x538",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/307
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=307
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ANhPyNwb0gnp2_s-DrH_ZdyYhkOAM7p0W.WpjXQb%2Bl5CJhCz%2FZIjRUmIZiiyJ5f5%2BK%2B7YkE7vGxtU;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Daryl O'Hara",
+    "username": "hollis.weissnat",
+    "email": "stephan.shields@yahoo.com",
+    "joinDate": null,
+    "phone": "009-447-5896 x538",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}

@@ -1,0 +1,60 @@
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 71
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:59 GMT
+Etag: W/"47-fe3R+7+Ig+r5xboAiUsFdWMrXqw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7g57q-1765661219007-45fd77d26ead
+
+{
+    "error": {
+        "status": 400,
+        "info": "Argument `postcode` must not be null."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 71
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:59 GMT
+Etag: W/"47-fe3R+7+Ig+r5xboAiUsFdWMrXqw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7g57q-1765661219007-45fd77d26ead
+
+{
+    "error": {
+        "status": 400,
+        "info": "Argument `postcode` must not be null."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 71
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:59 GMT
+Etag: W/"47-fe3R+7+Ig+r5xboAiUsFdWMrXqw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7g57q-1765661219007-45fd77d26ead
+
+{
+    "error": {
+        "status": 400,
+        "info": "Argument `postcode` must not be null."
+    }
+}

@@ -1,0 +1,273 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/342/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=342
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AIDfgzr6g6_3pYfY8p5jvS_rezT-ckEpj.jk3wYBwXqmF6ragHyqZ4f2QprJ9YdypLRalhz1znTog;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "70762 Magaly Extensions",
+        "addressLine2": "Suite 187",
+        "city": "West Ashliborough",
+        "county": "Nebraska",
+        "postcode": "24034"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "98315 Denesik Brooks",
+        "addressLine2": "Suite 418",
+        "city": "Gorczanyhaven",
+        "county": "Rhode Island",
+        "postcode": "95418"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/342/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=342
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AIDfgzr6g6_3pYfY8p5jvS_rezT-ckEpj.jk3wYBwXqmF6ragHyqZ4f2QprJ9YdypLRalhz1znTog;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "70762 Magaly Extensions",
+        "addressLine2": "Suite 187",
+        "city": "West Ashliborough",
+        "county": "Nebraska",
+        "postcode": "24034"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "98315 Denesik Brooks",
+        "addressLine2": "Suite 418",
+        "city": "Gorczanyhaven",
+        "county": "Rhode Island",
+        "postcode": "95418"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/342/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=342
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AIDfgzr6g6_3pYfY8p5jvS_rezT-ckEpj.jk3wYBwXqmF6ragHyqZ4f2QprJ9YdypLRalhz1znTog;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "70762 Magaly Extensions",
+        "addressLine2": "Suite 187",
+        "city": "West Ashliborough",
+        "county": "Nebraska",
+        "postcode": "24034"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "98315 Denesik Brooks",
+        "addressLine2": "Suite 418",
+        "city": "Gorczanyhaven",
+        "county": "Rhode Island",
+        "postcode": "95418"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Arp7vqB5CEvLWylKwYRjyRZGhscZpxdiF.1ueTUcJRR1jtP1ln0cFmj%2BjtWAuZ240q4wzl%2Bzqtrcc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 342,
+    "productId": 13,
+    "orderId": 794,
+    "title": "Sit eos illo.",
+    "body": "Modi eos officia rerum est pariatur. Perferendis quisquam culpa quo rem ut animi explicabo. Nulla eligendi esse quis alias vero. Veritatis est natus hic sint magnam.",
+    "recommend": false,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Arp7vqB5CEvLWylKwYRjyRZGhscZpxdiF.1ueTUcJRR1jtP1ln0cFmj%2BjtWAuZ240q4wzl%2Bzqtrcc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 342,
+    "productId": 13,
+    "orderId": 794,
+    "title": "Sit eos illo.",
+    "body": "Modi eos officia rerum est pariatur. Perferendis quisquam culpa quo rem ut animi explicabo. Nulla eligendi esse quis alias vero. Veritatis est natus hic sint magnam.",
+    "recommend": false,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Arp7vqB5CEvLWylKwYRjyRZGhscZpxdiF.1ueTUcJRR1jtP1ln0cFmj%2BjtWAuZ240q4wzl%2Bzqtrcc;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 342,
+    "productId": 13,
+    "orderId": 794,
+    "title": "Sit eos illo.",
+    "body": "Modi eos officia rerum est pariatur. Perferendis quisquam culpa quo rem ut animi explicabo. Nulla eligendi esse quis alias vero. Veritatis est natus hic sint magnam.",
+    "recommend": false,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AIDfgzr6g6_3pYfY8p5jvS_rezT-ckEpj.jk3wYBwXqmF6ragHyqZ4f2QprJ9YdypLRalhz1znTog;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 342,
+    "productId": 13,
+    "orderId": 795,
+    "title": "Neque quae ut autem dolores.",
+    "body": "Veritatis odit qui ipsum. Numquam illum quas architecto optio ab. Dolor sit saepe temporibus sunt deleniti vel voluptas. In nulla excepturi quisquam quo. Ut aliquid culpa doloremque.",
+    "recommend": true,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AIDfgzr6g6_3pYfY8p5jvS_rezT-ckEpj.jk3wYBwXqmF6ragHyqZ4f2QprJ9YdypLRalhz1znTog;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 342,
+    "productId": 13,
+    "orderId": 795,
+    "title": "Neque quae ut autem dolores.",
+    "body": "Veritatis odit qui ipsum. Numquam illum quas architecto optio ab. Dolor sit saepe temporibus sunt deleniti vel voluptas. In nulla excepturi quisquam quo. Ut aliquid culpa doloremque.",
+    "recommend": true,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AIDfgzr6g6_3pYfY8p5jvS_rezT-ckEpj.jk3wYBwXqmF6ragHyqZ4f2QprJ9YdypLRalhz1znTog;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 342,
+    "productId": 13,
+    "orderId": 795,
+    "title": "Neque quae ut autem dolores.",
+    "body": "Veritatis odit qui ipsum. Numquam illum quas architecto optio ab. Dolor sit saepe temporibus sunt deleniti vel voluptas. In nulla excepturi quisquam quo. Ut aliquid culpa doloremque.",
+    "recommend": true,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

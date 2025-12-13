@@ -1,0 +1,198 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/342/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=342
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ax1M87buSGK4lgJZTfCE8DB5JcS8k07Lp.YmYphKXYf5ncO1tKpXkVE2pJZcQazcY5OyTmrm3P1qU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "any",
+        "addressLine2": "any",
+        "city": null,
+        "county": "any",
+        "postcode": "any"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/342/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=342
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ax1M87buSGK4lgJZTfCE8DB5JcS8k07Lp.YmYphKXYf5ncO1tKpXkVE2pJZcQazcY5OyTmrm3P1qU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "any",
+        "addressLine2": "any",
+        "city": null,
+        "county": "any",
+        "postcode": "any"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/342/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=342
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ax1M87buSGK4lgJZTfCE8DB5JcS8k07Lp.YmYphKXYf5ncO1tKpXkVE2pJZcQazcY5OyTmrm3P1qU;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "any",
+        "addressLine2": "any",
+        "city": null,
+        "county": "any",
+        "postcode": "any"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AortfWyXZP3HnsSSf3j_DyofeXziAuO5X.Dj6TFtbNcY7m059Y0HdzUtW%2F694q1s0WVMGJs%2BRh1x8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 342,
+    "productId": 12,
+    "orderId": 777,
+    "title": "Explicabo eius ea.",
+    "body": "Ea autem a error repudiandae culpa saepe. Tempore cum enim velit architecto. Quo delectus voluptas delectus dolore numquam animi sit.",
+    "recommend": true,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AortfWyXZP3HnsSSf3j_DyofeXziAuO5X.Dj6TFtbNcY7m059Y0HdzUtW%2F694q1s0WVMGJs%2BRh1x8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 342,
+    "productId": 12,
+    "orderId": 777,
+    "title": "Explicabo eius ea.",
+    "body": "Ea autem a error repudiandae culpa saepe. Tempore cum enim velit architecto. Quo delectus voluptas delectus dolore numquam animi sit.",
+    "recommend": true,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AortfWyXZP3HnsSSf3j_DyofeXziAuO5X.Dj6TFtbNcY7m059Y0HdzUtW%2F694q1s0WVMGJs%2BRh1x8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:15 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 342,
+    "productId": 12,
+    "orderId": 777,
+    "title": "Explicabo eius ea.",
+    "body": "Ea autem a error repudiandae culpa saepe. Tempore cum enim velit architecto. Quo delectus voluptas delectus dolore numquam animi sit.",
+    "recommend": true,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

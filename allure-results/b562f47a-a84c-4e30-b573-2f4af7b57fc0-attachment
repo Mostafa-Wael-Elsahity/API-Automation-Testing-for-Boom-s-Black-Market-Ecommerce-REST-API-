@@ -1,0 +1,55 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 886
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:35 GMT
+Etag: W/"376-JnZVRDvp/fQ2f9QpJuSydZ0BrUY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::n9mjk-1765659454339-be8150c09775
+
+{
+    "id": 683,
+    "customerId": 301,
+    "billingAddressId": 846,
+    "shippingAddressId": 847,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:57:34.901Z",
+    "billingAddress": {
+        "id": 846,
+        "addressLine1": "97369 Cronin Land",
+        "addressLine2": "Suite 306",
+        "city": "West Mariluhaven",
+        "county": "North Dakota",
+        "postcode": "15717-6059"
+    },
+    "shippingAddress": {
+        "id": 847,
+        "addressLine1": "01406 Lane Well",
+        "addressLine2": "Suite 149",
+        "city": "Allieside",
+        "county": "Missouri",
+        "postcode": "78073"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": 32,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        }
+    ]
+}

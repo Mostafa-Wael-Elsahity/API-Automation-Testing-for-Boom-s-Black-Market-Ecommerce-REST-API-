@@ -1,0 +1,76 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Caryl Abshire",
+    "email": "jacqualine.barton@hotmail.com",
+    "phone": "1-517-989-7981"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/344/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=344
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AbHJSlDK-WVFbCaKK8lNigiumGH9pUqov.5bnMo0BGG6QUqT0wkAHTCJBhmdrp2t%2FJ6zmaKUtO1G4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "511 Eduardo Inlet",
+        "addressLine2": "Suite 337",
+        "city": "Soltown",
+        "county": "Indiana",
+        "postcode": "88369"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "2904 Dania Crescent",
+        "addressLine2": "Suite 521",
+        "city": "Lake Vannessa",
+        "county": "Michigan",
+        "postcode": "27451-4227"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

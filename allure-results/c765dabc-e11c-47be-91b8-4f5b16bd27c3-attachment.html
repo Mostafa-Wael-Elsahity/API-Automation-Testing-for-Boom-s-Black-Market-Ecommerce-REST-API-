@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/338/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;300 Dooley Rapids&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 199&quot;,
+        &quot;city&quot;: &quot;Cassinbury&quot;,
+        &quot;county&quot;: &quot;Massachusetts&quot;,
+        &quot;postcode&quot;: &quot;09803-5118&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;43006 Joseph Harbors&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 815&quot;,
+        &quot;city&quot;: &quot;West Eboniefurt&quot;,
+        &quot;county&quot;: &quot;New Hampshire&quot;,
+        &quot;postcode&quot;: &quot;25515-0719&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 12,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AMR3xYbFHSlHAgIchrqY3jSBVZUsjdhWl.ZyOOOfYL6DT5M8FeJVuEOQC6i0x3IBROSJLE2%2F9IRVs</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/338/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AMR3xYbFHSlHAgIchrqY3jSBVZUsjdhWl.ZyOOOfYL6DT5M8FeJVuEOQC6i0x3IBROSJLE2%2F9IRVs&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;300 Dooley Rapids&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 199&quot;,
+        &quot;city&quot;: &quot;Cassinbury&quot;,
+        &quot;county&quot;: &quot;Massachusetts&quot;,
+        &quot;postcode&quot;: &quot;09803-5118&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;43006 Joseph Harbors&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 815&quot;,
+        &quot;city&quot;: &quot;West Eboniefurt&quot;,
+        &quot;county&quot;: &quot;New Hampshire&quot;,
+        &quot;postcode&quot;: &quot;25515-0719&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 12,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

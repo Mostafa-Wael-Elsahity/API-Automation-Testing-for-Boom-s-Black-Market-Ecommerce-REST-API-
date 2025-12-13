@@ -1,7 +1,6 @@
 package org.example.test_layer;
 
-import io.qameta.allure.Description;
-import io.qameta.allure.Story;
+import io.qameta.allure.*;
 import io.restassured.module.jsv.JsonSchemaValidator;
 import io.restassured.response.Response;
 import org.apache.http.HttpStatus;
@@ -11,21 +10,28 @@ import org.testng.annotations.Test;
 
 import java.io.InputStream;
 
-import static org.hamcrest.Matchers.equalTo;
+import static org.assertj.core.api.Assertions.assertThat;
 
+@Epic("E-commerce")
+@Feature("Category")
 public class CategoryTest extends BaseTest {
 
     @Story("Get All Categories")
     @Description("Should be able to get all categories successfully")
-    @Test
+    @Severity(SeverityLevel.CRITICAL)
+    @Test(priority = 1, groups = {"smoke", "regression"})
     public void shouldBeAbleToGetAllCategoriesSuccessfully() {
         CategoriesClient categoriesClient = new CategoriesClient();
         InputStream schema = getClass().getClassLoader().getResourceAsStream("schemas/categories-schema.json");
+        assertThat(schema).as("Categories JSON schema should not be null").isNotNull();
 
         Response response = categoriesClient.getAllCategories();
-        response.then().log().all()
+        response.then()
                 .statusCode(HttpStatus.SC_OK)
-                .body(JsonSchemaValidator.matchesJsonSchema(schema))
-                .body("categories[0].name", equalTo("Consumables"));
+                .body(JsonSchemaValidator.matchesJsonSchema(schema));
+
+        assertThat(response.jsonPath().getString("categories[0].name"))
+                .as("First category name should be 'Consumables'")
+                .isEqualTo("Consumables");
     }
 }

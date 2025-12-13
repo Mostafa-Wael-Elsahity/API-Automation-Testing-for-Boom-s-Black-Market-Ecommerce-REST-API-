@@ -1,0 +1,63 @@
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 53
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:09 GMT
+Etag: W/"35-bWlzBAjQyT+pWOuCxDw+a2RST44"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ax7mNiAJzlncfWWTaRF-cnefJFo7JGjFQ.jcRdCT2AZpFVjR3aTdW6OwRsx2JVQ2J9W2u8Uod6o5k; Path=/; Expires=Mon, 12 Jan 2026 21:12:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kls5n-1765660329541-fc154d218493
+
+{
+    "error": {
+        "status": 401,
+        "info": "Missing credentials"
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 53
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:09 GMT
+Etag: W/"35-bWlzBAjQyT+pWOuCxDw+a2RST44"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ax7mNiAJzlncfWWTaRF-cnefJFo7JGjFQ.jcRdCT2AZpFVjR3aTdW6OwRsx2JVQ2J9W2u8Uod6o5k; Path=/; Expires=Mon, 12 Jan 2026 21:12:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kls5n-1765660329541-fc154d218493
+
+{
+    "error": {
+        "status": 401,
+        "info": "Missing credentials"
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 53
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:09 GMT
+Etag: W/"35-bWlzBAjQyT+pWOuCxDw+a2RST44"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Ax7mNiAJzlncfWWTaRF-cnefJFo7JGjFQ.jcRdCT2AZpFVjR3aTdW6OwRsx2JVQ2J9W2u8Uod6o5k; Path=/; Expires=Mon, 12 Jan 2026 21:12:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kls5n-1765660329541-fc154d218493
+
+{
+    "error": {
+        "status": 401,
+        "info": "Missing credentials"
+    }
+}

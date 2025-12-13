@@ -1,0 +1,447 @@
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hnc5f-1765661339872-b500297e2bf2
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ppxx4-1765661339733-958ba554ba93
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hnc5f-1765661339872-b500297e2bf2
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ppxx4-1765661339733-958ba554ba93
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hnc5f-1765661339872-b500297e2bf2
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ppxx4-1765661339733-958ba554ba93
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AlR3a7ikDp4qa_2FHgaxqZ-mt53BRtInt.8bruA%2FPv5ZdmbEqKwX01jQuvlVSCM%2FdbSpMzMr2SGkA; Path=/; Expires=Mon, 12 Jan 2026 21:28:59 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661339267-6eb80e0d823a
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AlR3a7ikDp4qa_2FHgaxqZ-mt53BRtInt.8bruA%2FPv5ZdmbEqKwX01jQuvlVSCM%2FdbSpMzMr2SGkA; Path=/; Expires=Mon, 12 Jan 2026 21:28:59 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661339267-6eb80e0d823a
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"f4-4YeByAGvnNge2bd9UBdnyfGjKRg"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AlR3a7ikDp4qa_2FHgaxqZ-mt53BRtInt.8bruA%2FPv5ZdmbEqKwX01jQuvlVSCM%2FdbSpMzMr2SGkA; Path=/; Expires=Mon, 12 Jan 2026 21:28:59 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661339267-6eb80e0d823a
+
+{
+    "customer": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "email": "laverna.keebler@hotmail.com",
+        "joinDate": "2025-12-13T21:28:59.479Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ssc8s-1765661339733-8d639399c60a
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ssc8s-1765661339733-8d639399c60a
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::qm9dq-1765661339706-f31b2a8c4aa8
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ssc8s-1765661339733-8d639399c60a
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::qm9dq-1765661339706-f31b2a8c4aa8
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::qm9dq-1765661339706-f31b2a8c4aa8
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765661339870-f28ef17681ae
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765661339870-f28ef17681ae
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765661339870-f28ef17681ae
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pbxv8-1765661339872-07de16e7b279
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pbxv8-1765661339872-07de16e7b279
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 57
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:59 GMT
+Etag: W/"39-WB3F5TkTxsezp+2xXyFFmwi/DFo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pbxv8-1765661339872-07de16e7b279
+
+{
+    "error": {
+        "status": 400,
+        "info": "That username is taken."
+    }
+}

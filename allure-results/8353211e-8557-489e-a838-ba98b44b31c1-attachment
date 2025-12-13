@@ -1,0 +1,29 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:18 GMT
+Etag: W/"f0-CtvrJUHWRB5sptflhd8K+GfU4z4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AxlAfPZ_dR4Ibzrq-FnhrDSqI4y8oXEdL.XgmvDlNltb5t4XsUDpCQ25mCyT1V8ZBrf4X4HUaSoyg; Path=/; Expires=Mon, 12 Jan 2026 21:20:18 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::75snn-1765660818079-6ff0e82f8937
+
+{
+    "customer": {
+        "id": 363,
+        "name": "Jacque Purdy",
+        "username": "alexnes",
+        "email": "joaquin.pfeffer@gmail.com",
+        "joinDate": "2025-12-13T21:20:18.294Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

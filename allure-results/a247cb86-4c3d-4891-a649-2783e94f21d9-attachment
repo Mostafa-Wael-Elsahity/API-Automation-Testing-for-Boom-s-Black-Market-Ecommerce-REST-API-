@@ -1,0 +1,207 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 619
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:16 GMT
+Etag: W/"26b-Aw1avpQce+P5oP2qzS7j03AAW+Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jcg4x-1765660515673-c33f754e26b9
+
+{
+    "newAddress": {
+        "id": 1097,
+        "addressLine1": "055 Janina Lake",
+        "addressLine2": "Apt. 161",
+        "city": "Wolffborough",
+        "county": "Michigan",
+        "postcode": "84574-2002"
+    },
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "password": "$2b$10$s3ZWAwm6.zZGtXs4Ci5jSuxFNyyfzwbhBuuN54MuHt.c7.0fd2fyO",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": 1097,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1097,
+            "addressLine1": "055 Janina Lake",
+            "addressLine2": "Apt. 161",
+            "city": "Wolffborough",
+            "county": "Michigan",
+            "postcode": "84574-2002"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 619
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:16 GMT
+Etag: W/"26b-Aw1avpQce+P5oP2qzS7j03AAW+Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jcg4x-1765660515673-c33f754e26b9
+
+{
+    "newAddress": {
+        "id": 1097,
+        "addressLine1": "055 Janina Lake",
+        "addressLine2": "Apt. 161",
+        "city": "Wolffborough",
+        "county": "Michigan",
+        "postcode": "84574-2002"
+    },
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "password": "$2b$10$s3ZWAwm6.zZGtXs4Ci5jSuxFNyyfzwbhBuuN54MuHt.c7.0fd2fyO",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": 1097,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1097,
+            "addressLine1": "055 Janina Lake",
+            "addressLine2": "Apt. 161",
+            "city": "Wolffborough",
+            "county": "Michigan",
+            "postcode": "84574-2002"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 82
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:16 GMT
+Etag: W/"52-wgiYkW7JRZnCLHbsy65MZ1V1oXU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::djl89-1765660515833-4ec1e183aff9
+
+{
+    "cart": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "cartItems": [
+            
+        ]
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 619
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:16 GMT
+Etag: W/"26b-Aw1avpQce+P5oP2qzS7j03AAW+Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jcg4x-1765660515673-c33f754e26b9
+
+{
+    "newAddress": {
+        "id": 1097,
+        "addressLine1": "055 Janina Lake",
+        "addressLine2": "Apt. 161",
+        "city": "Wolffborough",
+        "county": "Michigan",
+        "postcode": "84574-2002"
+    },
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "password": "$2b$10$s3ZWAwm6.zZGtXs4Ci5jSuxFNyyfzwbhBuuN54MuHt.c7.0fd2fyO",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": 1097,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1097,
+            "addressLine1": "055 Janina Lake",
+            "addressLine2": "Apt. 161",
+            "city": "Wolffborough",
+            "county": "Michigan",
+            "postcode": "84574-2002"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 82
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:16 GMT
+Etag: W/"52-wgiYkW7JRZnCLHbsy65MZ1V1oXU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::djl89-1765660515833-4ec1e183aff9
+
+{
+    "cart": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "cartItems": [
+            
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 82
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:16 GMT
+Etag: W/"52-wgiYkW7JRZnCLHbsy65MZ1V1oXU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::djl89-1765660515833-4ec1e183aff9
+
+{
+    "cart": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "cartItems": [
+            
+        ]
+    }
+}

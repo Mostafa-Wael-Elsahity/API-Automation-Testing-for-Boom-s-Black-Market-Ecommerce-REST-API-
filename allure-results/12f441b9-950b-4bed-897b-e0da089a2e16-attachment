@@ -1,0 +1,201 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/397
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AEl0l_wnAiCKbJL4cZrHQfqdxWobPlgEt.ACfdo6rQ3VSo91nxPLx16VAcJD3nwkoJx%2F1eBzuRYGo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Hugo Graham I",
+    "username": "angel.volkman",
+    "email": "colby.mueller@gmail.com",
+    "joinDate": null,
+    "phone": "087-736-7439 x98199",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/397
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AEl0l_wnAiCKbJL4cZrHQfqdxWobPlgEt.ACfdo6rQ3VSo91nxPLx16VAcJD3nwkoJx%2F1eBzuRYGo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Hugo Graham I",
+    "username": "angel.volkman",
+    "email": "colby.mueller@gmail.com",
+    "joinDate": null,
+    "phone": "087-736-7439 x98199",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/397
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AEl0l_wnAiCKbJL4cZrHQfqdxWobPlgEt.ACfdo6rQ3VSo91nxPLx16VAcJD3nwkoJx%2F1eBzuRYGo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Hugo Graham I",
+    "username": "angel.volkman",
+    "email": "colby.mueller@gmail.com",
+    "joinDate": null,
+    "phone": "087-736-7439 x98199",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AeEOxFKZjBvjXs2XvJ0tM9f8pVPY-COPe.72D6B70tm%2FWPnCuJeiyiAD8eP47sw6Izh5sYTo5eZhs;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "23025 Luciana Brook",
+        "addressLine2": "Suite 238",
+        "city": "West Sharita",
+        "county": "Indiana",
+        "postcode": "40994"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AeEOxFKZjBvjXs2XvJ0tM9f8pVPY-COPe.72D6B70tm%2FWPnCuJeiyiAD8eP47sw6Izh5sYTo5eZhs;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "23025 Luciana Brook",
+        "addressLine2": "Suite 238",
+        "city": "West Sharita",
+        "county": "Indiana",
+        "postcode": "40994"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/397/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=397
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AeEOxFKZjBvjXs2XvJ0tM9f8pVPY-COPe.72D6B70tm%2FWPnCuJeiyiAD8eP47sw6Izh5sYTo5eZhs;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:28 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "23025 Luciana Brook",
+        "addressLine2": "Suite 238",
+        "city": "West Sharita",
+        "county": "Indiana",
+        "postcode": "40994"
+    }
+}

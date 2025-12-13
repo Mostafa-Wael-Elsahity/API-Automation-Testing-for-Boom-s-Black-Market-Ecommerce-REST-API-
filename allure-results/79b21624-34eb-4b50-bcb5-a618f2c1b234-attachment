@@ -1,0 +1,315 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "221 Greenholt Inlet",
+        "addressLine2": "Apt. 353",
+        "city": "Towneview",
+        "county": "Delaware",
+        "postcode": "90104-8907"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "3172 Otis Springs",
+        "addressLine2": "Suite 065",
+        "city": "New Karlytown",
+        "county": "Montana",
+        "postcode": "13750"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "221 Greenholt Inlet",
+        "addressLine2": "Apt. 353",
+        "city": "Towneview",
+        "county": "Delaware",
+        "postcode": "90104-8907"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "3172 Otis Springs",
+        "addressLine2": "Suite 065",
+        "city": "New Karlytown",
+        "county": "Montana",
+        "postcode": "13750"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "221 Greenholt Inlet",
+        "addressLine2": "Apt. 353",
+        "city": "Towneview",
+        "county": "Delaware",
+        "postcode": "90104-8907"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "3172 Otis Springs",
+        "addressLine2": "Suite 065",
+        "city": "New Karlytown",
+        "county": "Montana",
+        "postcode": "13750"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AqT9DhgO4FbLyIj2H6dJsT-LKbdnIOfXn.WTQ1mt35KchYuqDS5qoCwKqVHNsohU2rR6674t47eM4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "4149 Jerrod Corners",
+        "addressLine2": "Apt. 873",
+        "city": "Lake Aubrey",
+        "county": "Nebraska",
+        "postcode": "18879"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AqT9DhgO4FbLyIj2H6dJsT-LKbdnIOfXn.WTQ1mt35KchYuqDS5qoCwKqVHNsohU2rR6674t47eM4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "4149 Jerrod Corners",
+        "addressLine2": "Apt. 873",
+        "city": "Lake Aubrey",
+        "county": "Nebraska",
+        "postcode": "18879"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AqT9DhgO4FbLyIj2H6dJsT-LKbdnIOfXn.WTQ1mt35KchYuqDS5qoCwKqVHNsohU2rR6674t47eM4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:27 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "4149 Jerrod Corners",
+        "addressLine2": "Apt. 873",
+        "city": "Lake Aubrey",
+        "county": "Nebraska",
+        "postcode": "18879"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/389/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=389
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AYVDD5tVQgK5xr_TV-EgABiOR4qbADbuo.dttlY5A1zJ9ULRfvqbavXwGDGo6Ojl91qOVmSJ37iDk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "1852 Littel Street",
+        "addressLine2": "Apt. 866",
+        "city": "Leonside",
+        "county": "Connecticut",
+        "postcode": "91172-0992"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "09501 Koelpin Corner",
+        "addressLine2": "Suite 401",
+        "city": "Lake Reynaland",
+        "county": "Wyoming",
+        "postcode": "29233"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

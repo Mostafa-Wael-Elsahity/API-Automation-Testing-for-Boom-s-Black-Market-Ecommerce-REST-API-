@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/292/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;294 Nelda Roads&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 383&quot;,
+        &quot;city&quot;: &quot;West Edgardoburgh&quot;,
+        &quot;county&quot;: &quot;Illinois&quot;,
+        &quot;postcode&quot;: &quot;36336-3730&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;221 Shirely Knolls&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 216&quot;,
+        &quot;city&quot;: &quot;Romagueraside&quot;,
+        &quot;county&quot;: &quot;Rhode Island&quot;,
+        &quot;postcode&quot;: &quot;42203&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AwQQrI9RQ8Xgdsoeomgnl2C2ZRogvpo7J.aPy3WsHfO9GyCWdEnLRy%2Bm0isAxXxTGfcM%2FoLrG8OXc</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/292/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AwQQrI9RQ8Xgdsoeomgnl2C2ZRogvpo7J.aPy3WsHfO9GyCWdEnLRy%2Bm0isAxXxTGfcM%2FoLrG8OXc&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;294 Nelda Roads&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 383&quot;,
+        &quot;city&quot;: &quot;West Edgardoburgh&quot;,
+        &quot;county&quot;: &quot;Illinois&quot;,
+        &quot;postcode&quot;: &quot;36336-3730&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;221 Shirely Knolls&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 216&quot;,
+        &quot;city&quot;: &quot;Romagueraside&quot;,
+        &quot;county&quot;: &quot;Rhode Island&quot;,
+        &quot;postcode&quot;: &quot;42203&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

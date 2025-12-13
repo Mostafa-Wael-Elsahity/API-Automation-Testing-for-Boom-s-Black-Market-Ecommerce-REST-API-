@@ -1,0 +1,48 @@
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/355
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=355
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Asu7FptCp8AWGh8JWbuvwPRcFd8Gchf9o.jZ8o%2F3gRsvjsPIzj8l%2BkbCpfV329eqqTfZIcLmMsiDE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/355/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=355
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ANhFWZ4UbwRqiwJ1jkHvAmsNWlEIPnAEF.VPIMme3arhlxTwbrQFeHq0n%2BblmY2dcH40drGPoh%2FuI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+[
+    
+]
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products?supplier=Ferrous%20Corp&limit=10&orderBy=id&page=1&maxPrice=10000.0&category=Consumables&order=asc
+Proxy:			<none>
+Request params:	<none>
+Query params:	supplier=Ferrous Corp
+				limit=10
+				orderBy=id
+				page=1
+				maxPrice=10000.0
+				category=Consumables
+				order=asc
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>

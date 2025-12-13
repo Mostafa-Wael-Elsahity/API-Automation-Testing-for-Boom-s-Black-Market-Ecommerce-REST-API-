@@ -1,0 +1,52 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/301/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=301
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AZhZ9BC6lfd3YuWVWyNxq3Hg-o6PyAs_e.Xi2mxeh1qGP%2Fq2sGnsJfkoROHYZIx%2BcHgoJs%2Fw852Ww;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "01406 Lane Well",
+        "addressLine2": "Suite 149",
+        "city": "Allieside",
+        "county": "Missouri",
+        "postcode": "78073"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "97369 Cronin Land",
+        "addressLine2": "Suite 306",
+        "city": "West Mariluhaven",
+        "county": "North Dakota",
+        "postcode": "15717-6059"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/suppliers
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>

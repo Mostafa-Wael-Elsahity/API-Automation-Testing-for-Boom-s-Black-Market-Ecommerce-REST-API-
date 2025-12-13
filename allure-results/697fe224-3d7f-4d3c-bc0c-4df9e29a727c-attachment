@@ -1,0 +1,150 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 618
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:19:10 GMT
+Etag: W/"26a-xYbENjN5Yzt2lQ7KRqC50LjWgYM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::n9mjk-1765660750415-1692b873798a
+
+{
+    "newAddress": {
+        "id": 1237,
+        "addressLine1": "36632 Sandy Estate",
+        "addressLine2": "Suite 642",
+        "city": "Port Joshuaport",
+        "county": "Vermont",
+        "postcode": "00606"
+    },
+    "customer": {
+        "id": 355,
+        "name": "Nelida Kuhlman",
+        "username": "alexnes",
+        "password": "$2b$10$bgsqE.Rj4h87cbc/PTJ39.ql/aDYtWMqlpgV7xRH49.OQ831Bbq3m",
+        "email": "milo.goodwin@gmail.com",
+        "joinDate": "2025-12-13T21:19:09.081Z",
+        "phone": null,
+        "billingAddressId": 1237,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1237,
+            "addressLine1": "36632 Sandy Estate",
+            "addressLine2": "Suite 642",
+            "city": "Port Joshuaport",
+            "county": "Vermont",
+            "postcode": "00606"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 749
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:19:11 GMT
+Etag: W/"2ed-80F6xYNQ8f3obvFYM5mbl2Xh1LI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gnnmk-1765660750726-0f3629692e91
+
+{
+    "newAddress": {
+        "id": 1238,
+        "addressLine1": "609 Feeney Prairie",
+        "addressLine2": "Apt. 089",
+        "city": "Mosheburgh",
+        "county": "Vermont",
+        "postcode": "38256-2802"
+    },
+    "customer": {
+        "id": 355,
+        "name": "Nelida Kuhlman",
+        "username": "alexnes",
+        "password": "$2b$10$bgsqE.Rj4h87cbc/PTJ39.ql/aDYtWMqlpgV7xRH49.OQ831Bbq3m",
+        "email": "milo.goodwin@gmail.com",
+        "joinDate": "2025-12-13T21:19:09.081Z",
+        "phone": null,
+        "billingAddressId": 1237,
+        "shippingAddressId": 1238,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1237,
+            "addressLine1": "36632 Sandy Estate",
+            "addressLine2": "Suite 642",
+            "city": "Port Joshuaport",
+            "county": "Vermont",
+            "postcode": "00606"
+        },
+        "shippingAddress": {
+            "id": 1238,
+            "addressLine1": "609 Feeney Prairie",
+            "addressLine2": "Apt. 089",
+            "city": "Mosheburgh",
+            "county": "Vermont",
+            "postcode": "38256-2802"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:19:11 GMT
+Etag: W/"ef-7QZoQIoeVNcsDXm7OSwHkoEOVqI"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AXjHj0C36gvpkyAk3V4tYkISrR1WjXxrS.7XLRzFmj%2Bq77yrgJC0t1UP9FHAvHmJ9y4bNJN369ubY; Path=/; Expires=Mon, 12 Jan 2026 21:19:11 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8nc9h-1765660751159-bde35b72f349
+
+{
+    "customer": {
+        "id": 355,
+        "name": "Nelida Kuhlman",
+        "username": "alexnes",
+        "email": "milo.goodwin@gmail.com",
+        "joinDate": "2025-12-13T21:19:09.081Z",
+        "phone": null,
+        "billingAddressId": 1237,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:19:11 GMT
+Etag: W/"9c-AhKtb4qIs6biyoquENlJccvykiY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d852p-1765660751356-964474466379
+
+{
+    "deletedAddress": {
+        "id": 1237,
+        "addressLine1": "36632 Sandy Estate",
+        "addressLine2": "Suite 642",
+        "city": "Port Joshuaport",
+        "county": "Vermont",
+        "postcode": "00606"
+    }
+}

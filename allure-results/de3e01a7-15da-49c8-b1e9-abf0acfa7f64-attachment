@@ -1,0 +1,36 @@
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/700
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/351/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=351
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ArJFmLWzwsG2p22AAOIwuQKvE1LGJmDYK.ZAxwHu1E%2FqkSHSJ0IJsZ%2FpDO0PB2PUHhvsIQm0Ff0RA;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "any",
+        "addressLine2": "any",
+        "city": null,
+        "county": "any",
+        "postcode": "any"
+    }
+}

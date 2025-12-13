@@ -1,0 +1,52 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products/1
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	productId=1
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/364/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=364
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AJHc9fi9a4wHZtr9DzwrBxILau1LlsGla.vyMl8huPTgj7xb7yr7diYhD8JX%2ByU0lTX6z%2Fxi8JWDY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:23 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "528 Maurice Alley",
+        "addressLine2": "Apt. 820",
+        "city": "Veumton",
+        "county": "Connecticut",
+        "postcode": "17732-4197"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "99427 Grant Cape",
+        "addressLine2": "Suite 252",
+        "city": "Borermouth",
+        "county": "Idaho",
+        "postcode": "70961"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

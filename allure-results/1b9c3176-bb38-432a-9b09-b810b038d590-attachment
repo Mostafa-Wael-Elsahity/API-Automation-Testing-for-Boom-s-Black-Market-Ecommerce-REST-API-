@@ -1,0 +1,44 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 146
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:43 GMT
+Etag: W/"92-dGT4RgLnHuw3CyTtmOiuH9NxM1I"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AmdSv3yLL4WwSI_4_45RvfhZgKeeOcp0J.ycqFYXAN4VADm5fsXcfyM32m35RAlzT%2FAppvX6aCMIA; Path=/; Expires=Mon, 12 Jan 2026 21:17:43 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::mg6nj-1765660662873-9e1a23d4362a
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 346,
+        "name": "Darcie Deckow",
+        "username": "alexnes",
+        "email": "quentin.mayert@hotmail.com"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:43 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lg5kv-1765660663422-c540111560f9
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

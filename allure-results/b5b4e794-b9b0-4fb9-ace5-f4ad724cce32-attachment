@@ -1,0 +1,240 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 615
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:52 GMT
+Etag: W/"267-73kf038ezbo8/xDuN5S5i3UjJVY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gnnmk-1765661332292-574206035051
+
+{
+    "newAddress": {
+        "id": 1554,
+        "addressLine1": "147 Jacobson Drives",
+        "addressLine2": "Apt. 263",
+        "city": "Blockshire",
+        "county": "Arkansas",
+        "postcode": "92305-9552"
+    },
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "password": "$2b$10$OgmFeXgZo6zbRZnOvjXA5utW6SAF5CIfUfHsVEaFeleR3XneyUIge",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": 1554,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1554,
+            "addressLine1": "147 Jacobson Drives",
+            "addressLine2": "Apt. 263",
+            "city": "Blockshire",
+            "county": "Arkansas",
+            "postcode": "92305-9552"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 615
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:52 GMT
+Etag: W/"267-73kf038ezbo8/xDuN5S5i3UjJVY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gnnmk-1765661332292-574206035051
+
+{
+    "newAddress": {
+        "id": 1554,
+        "addressLine1": "147 Jacobson Drives",
+        "addressLine2": "Apt. 263",
+        "city": "Blockshire",
+        "county": "Arkansas",
+        "postcode": "92305-9552"
+    },
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "password": "$2b$10$OgmFeXgZo6zbRZnOvjXA5utW6SAF5CIfUfHsVEaFeleR3XneyUIge",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": 1554,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1554,
+            "addressLine1": "147 Jacobson Drives",
+            "addressLine2": "Apt. 263",
+            "city": "Blockshire",
+            "county": "Arkansas",
+            "postcode": "92305-9552"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 615
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:52 GMT
+Etag: W/"267-73kf038ezbo8/xDuN5S5i3UjJVY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gnnmk-1765661332292-574206035051
+
+{
+    "newAddress": {
+        "id": 1554,
+        "addressLine1": "147 Jacobson Drives",
+        "addressLine2": "Apt. 263",
+        "city": "Blockshire",
+        "county": "Arkansas",
+        "postcode": "92305-9552"
+    },
+    "customer": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "password": "$2b$10$OgmFeXgZo6zbRZnOvjXA5utW6SAF5CIfUfHsVEaFeleR3XneyUIge",
+        "email": "vida.fahey@gmail.com",
+        "joinDate": "2025-12-13T21:28:38.878Z",
+        "phone": null,
+        "billingAddressId": 1554,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1554,
+            "addressLine1": "147 Jacobson Drives",
+            "addressLine2": "Apt. 263",
+            "city": "Blockshire",
+            "county": "Arkansas",
+            "postcode": "92305-9552"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 374
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:52 GMT
+Etag: W/"176-dTD+kzSEMo7hJAjZBhRgbRgxkpo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dt2wh-1765661332270-9e09b1aaaa70
+
+{
+    "wishlist": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 374
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:52 GMT
+Etag: W/"176-dTD+kzSEMo7hJAjZBhRgbRgxkpo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dt2wh-1765661332270-9e09b1aaaa70
+
+{
+    "wishlist": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 374
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:52 GMT
+Etag: W/"176-dTD+kzSEMo7hJAjZBhRgbRgxkpo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dt2wh-1765661332270-9e09b1aaaa70
+
+{
+    "wishlist": {
+        "id": 397,
+        "name": "Janay Grant",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}

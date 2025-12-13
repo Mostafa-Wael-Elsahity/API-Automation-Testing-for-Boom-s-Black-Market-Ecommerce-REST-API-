@@ -1,0 +1,60 @@
+HTTP/1.1 500 Internal Server Error
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 86
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:21 GMT
+Etag: W/"56-MDlvNN30OmUpvYi110mRZV/6a0I"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765659501871-d70266359c7a
+
+{
+    "error": {
+        "status": 500,
+        "info": "Cannot read properties of undefined (reading 'user')"
+    }
+}
+HTTP/1.1 500 Internal Server Error
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 86
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:21 GMT
+Etag: W/"56-MDlvNN30OmUpvYi110mRZV/6a0I"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765659501871-d70266359c7a
+
+{
+    "error": {
+        "status": 500,
+        "info": "Cannot read properties of undefined (reading 'user')"
+    }
+}
+HTTP/1.1 500 Internal Server Error
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 86
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:21 GMT
+Etag: W/"56-MDlvNN30OmUpvYi110mRZV/6a0I"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765659501871-d70266359c7a
+
+{
+    "error": {
+        "status": 500,
+        "info": "Cannot read properties of undefined (reading 'user')"
+    }
+}

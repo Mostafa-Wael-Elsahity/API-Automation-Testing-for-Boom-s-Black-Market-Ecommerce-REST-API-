@@ -1,0 +1,102 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 344
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:35 GMT
+Etag: W/"158-/WPlFYSMydCL5l2h6o+wGc4c0L4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::5vqg9-1765661075114-621437b6115f
+
+{
+    "page": 1,
+    "count": 0,
+    "totalResults": 0,
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "password": "$2b$10$luGVWasY1A6.aenAtvqk7..cuvKR9ls4uQqPvqLCvsvK089YtfdfS",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": null,
+        "avatar": null
+    },
+    "reviews": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 344
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:35 GMT
+Etag: W/"158-/WPlFYSMydCL5l2h6o+wGc4c0L4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::5vqg9-1765661075114-621437b6115f
+
+{
+    "page": 1,
+    "count": 0,
+    "totalResults": 0,
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "password": "$2b$10$luGVWasY1A6.aenAtvqk7..cuvKR9ls4uQqPvqLCvsvK089YtfdfS",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": null,
+        "avatar": null
+    },
+    "reviews": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 344
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:35 GMT
+Etag: W/"158-/WPlFYSMydCL5l2h6o+wGc4c0L4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::5vqg9-1765661075114-621437b6115f
+
+{
+    "page": 1,
+    "count": 0,
+    "totalResults": 0,
+    "customer": {
+        "id": 378,
+        "name": "Sonny Gutmann I",
+        "username": "alexnes",
+        "password": "$2b$10$luGVWasY1A6.aenAtvqk7..cuvKR9ls4uQqPvqLCvsvK089YtfdfS",
+        "email": "brandie.hettinger@yahoo.com",
+        "joinDate": "2025-12-13T21:24:32.526Z",
+        "phone": null,
+        "billingAddressId": 1361,
+        "shippingAddressId": null,
+        "avatar": null
+    },
+    "reviews": [
+        
+    ]
+}

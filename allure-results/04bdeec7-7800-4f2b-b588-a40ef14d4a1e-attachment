@@ -1,0 +1,20 @@
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 75
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:38 GMT
+Etag: W/"4b-eTmnBWlbbsLfKXziJ1lhzaU/0Eg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ldl5x-1765660838436-e14324726353
+
+{
+    "error": {
+        "status": 400,
+        "info": "Argument `addressLine1` must not be null."
+    }
+}

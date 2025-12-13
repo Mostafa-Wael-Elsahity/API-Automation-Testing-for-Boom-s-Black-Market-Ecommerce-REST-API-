@@ -1,0 +1,410 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 621
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:06 GMT
+Etag: W/"26d-VQe5WwU/BWMAY9lBhNSSx5XAD2Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::c6mfm-1765660505979-5e1c0322c144
+
+{
+    "newAddress": {
+        "id": 1085,
+        "addressLine1": "841 Runte Port",
+        "addressLine2": "Suite 539",
+        "city": "Alenemouth",
+        "county": "Mississippi",
+        "postcode": "53792-1047"
+    },
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "password": "$2b$10$s3ZWAwm6.zZGtXs4Ci5jSuxFNyyfzwbhBuuN54MuHt.c7.0fd2fyO",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1085,
+        "avatar": null,
+        "billingAddress": null,
+        "shippingAddress": {
+            "id": 1085,
+            "addressLine1": "841 Runte Port",
+            "addressLine2": "Suite 539",
+            "city": "Alenemouth",
+            "county": "Mississippi",
+            "postcode": "53792-1047"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 621
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:06 GMT
+Etag: W/"26d-VQe5WwU/BWMAY9lBhNSSx5XAD2Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::c6mfm-1765660505979-5e1c0322c144
+
+{
+    "newAddress": {
+        "id": 1085,
+        "addressLine1": "841 Runte Port",
+        "addressLine2": "Suite 539",
+        "city": "Alenemouth",
+        "county": "Mississippi",
+        "postcode": "53792-1047"
+    },
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "password": "$2b$10$s3ZWAwm6.zZGtXs4Ci5jSuxFNyyfzwbhBuuN54MuHt.c7.0fd2fyO",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1085,
+        "avatar": null,
+        "billingAddress": null,
+        "shippingAddress": {
+            "id": 1085,
+            "addressLine1": "841 Runte Port",
+            "addressLine2": "Suite 539",
+            "city": "Alenemouth",
+            "county": "Mississippi",
+            "postcode": "53792-1047"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 740
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:06 GMT
+Etag: W/"2e4-cZHF4GeyUscZ4jHgdbKsrD7NjDI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gkq8m-1765660506101-5267068374d9
+
+{
+    "newAddress": {
+        "id": 1086,
+        "addressLine1": "8089 Eleonora Pine",
+        "addressLine2": "Apt. 261",
+        "city": "New Kesha",
+        "county": "Indiana",
+        "postcode": "95285"
+    },
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "password": "$2b$10$s3ZWAwm6.zZGtXs4Ci5jSuxFNyyfzwbhBuuN54MuHt.c7.0fd2fyO",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": 1086,
+        "shippingAddressId": 1085,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1086,
+            "addressLine1": "8089 Eleonora Pine",
+            "addressLine2": "Apt. 261",
+            "city": "New Kesha",
+            "county": "Indiana",
+            "postcode": "95285"
+        },
+        "shippingAddress": {
+            "id": 1085,
+            "addressLine1": "841 Runte Port",
+            "addressLine2": "Suite 539",
+            "city": "Alenemouth",
+            "county": "Mississippi",
+            "postcode": "53792-1047"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 740
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:06 GMT
+Etag: W/"2e4-cZHF4GeyUscZ4jHgdbKsrD7NjDI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gkq8m-1765660506101-5267068374d9
+
+{
+    "newAddress": {
+        "id": 1086,
+        "addressLine1": "8089 Eleonora Pine",
+        "addressLine2": "Apt. 261",
+        "city": "New Kesha",
+        "county": "Indiana",
+        "postcode": "95285"
+    },
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "password": "$2b$10$s3ZWAwm6.zZGtXs4Ci5jSuxFNyyfzwbhBuuN54MuHt.c7.0fd2fyO",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": 1086,
+        "shippingAddressId": 1085,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1086,
+            "addressLine1": "8089 Eleonora Pine",
+            "addressLine2": "Apt. 261",
+            "city": "New Kesha",
+            "county": "Indiana",
+            "postcode": "95285"
+        },
+        "shippingAddress": {
+            "id": 1085,
+            "addressLine1": "841 Runte Port",
+            "addressLine2": "Suite 539",
+            "city": "Alenemouth",
+            "county": "Mississippi",
+            "postcode": "53792-1047"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:07 GMT
+Etag: W/"f2-hmYWvHye3uu1KcBcSy3L+L1aK5U"
+Server: Vercel
+Set-Cookie: connect.sid=s%3An0Nwbr3mTG9nQ_3cYyLEPXQLY6CctLFv.YqDzPRIuEeuaC3XzknBBaF4U%2B7WhUxyZPi8i0d13%2Bps; Path=/; Expires=Mon, 12 Jan 2026 21:15:07 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xp7tj-1765660506698-a78622447d80
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": 1086,
+        "shippingAddressId": 1085,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:07 GMT
+Etag: W/"f2-hmYWvHye3uu1KcBcSy3L+L1aK5U"
+Server: Vercel
+Set-Cookie: connect.sid=s%3An0Nwbr3mTG9nQ_3cYyLEPXQLY6CctLFv.YqDzPRIuEeuaC3XzknBBaF4U%2B7WhUxyZPi8i0d13%2Bps; Path=/; Expires=Mon, 12 Jan 2026 21:15:07 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xp7tj-1765660506698-a78622447d80
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": 1086,
+        "shippingAddressId": 1085,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 763
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:07 GMT
+Etag: W/"2fb-VRAIpRJYJ8X3vwbT3YBD68BSGyM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ktwlq-1765660506198-9c86fa941f05
+
+{
+    "id": 768,
+    "customerId": 332,
+    "billingAddressId": 1087,
+    "shippingAddressId": 1088,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:06.731Z",
+    "billingAddress": {
+        "id": 1087,
+        "addressLine1": "3423 Rowe Square",
+        "addressLine2": "Apt. 491",
+        "city": "Port Loydville",
+        "county": "Washington",
+        "postcode": "09812"
+    },
+    "shippingAddress": {
+        "id": 1088,
+        "addressLine1": "13135 Pfannerstill Falls",
+        "addressLine2": "Apt. 443",
+        "city": "Bergnaumchester",
+        "county": "South Carolina",
+        "postcode": "91808"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 11,
+                "name": "Nailgun rounds",
+                "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                "price": "14.87",
+                "stock": 2,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "45.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 763
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:07 GMT
+Etag: W/"2fb-VRAIpRJYJ8X3vwbT3YBD68BSGyM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ktwlq-1765660506198-9c86fa941f05
+
+{
+    "id": 768,
+    "customerId": 332,
+    "billingAddressId": 1087,
+    "shippingAddressId": 1088,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:06.731Z",
+    "billingAddress": {
+        "id": 1087,
+        "addressLine1": "3423 Rowe Square",
+        "addressLine2": "Apt. 491",
+        "city": "Port Loydville",
+        "county": "Washington",
+        "postcode": "09812"
+    },
+    "shippingAddress": {
+        "id": 1088,
+        "addressLine1": "13135 Pfannerstill Falls",
+        "addressLine2": "Apt. 443",
+        "city": "Bergnaumchester",
+        "county": "South Carolina",
+        "postcode": "91808"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 11,
+                "name": "Nailgun rounds",
+                "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                "price": "14.87",
+                "stock": 2,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "45.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:07 GMT
+Etag: W/"9c-BfxlGCcIVumxTUvUJvSbW8VtbJM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tmrvb-1765660506886-6f888975cb01
+
+{
+    "deletedAddress": {
+        "id": 1085,
+        "addressLine1": "841 Runte Port",
+        "addressLine2": "Suite 539",
+        "city": "Alenemouth",
+        "county": "Mississippi",
+        "postcode": "53792-1047"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:07 GMT
+Etag: W/"9c-BfxlGCcIVumxTUvUJvSbW8VtbJM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tmrvb-1765660506886-6f888975cb01
+
+{
+    "deletedAddress": {
+        "id": 1085,
+        "addressLine1": "841 Runte Port",
+        "addressLine2": "Suite 539",
+        "city": "Alenemouth",
+        "county": "Mississippi",
+        "postcode": "53792-1047"
+    }
+}

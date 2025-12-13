@@ -1,0 +1,456 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders/954
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+				orderId=954
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AHAnQux8gwhzvnmxrhEOnwbHNXzNbHfi-.a1iIcAQMFlh3Yc%2F5STIetErYz3yumLe%2BakXcf4EQqlg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders/954
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+				orderId=954
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AHAnQux8gwhzvnmxrhEOnwbHNXzNbHfi-.a1iIcAQMFlh3Yc%2F5STIetErYz3yumLe%2BakXcf4EQqlg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	DELETE
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders/954
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+				orderId=954
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AHAnQux8gwhzvnmxrhEOnwbHNXzNbHfi-.a1iIcAQMFlh3Yc%2F5STIetErYz3yumLe%2BakXcf4EQqlg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A-3MpAGdtMvETIyUZiPQuFDsRhfGWqSao.%2BKS7VZJO42bpYJXMAOZJc6FSRGNCLyd4E%2FuuSlsGHOk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 402,
+    "productId": 13,
+    "orderId": 953,
+    "title": "Est adipisci sunt ipsa error.",
+    "body": "Sit in temporibus omnis voluptatem et. Repellendus illum omnis dolores minus qui. Neque ex voluptas accusamus blanditiis. Voluptatem sint odio repudiandae voluptatem. Dolor non expedita.",
+    "recommend": false,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A-3MpAGdtMvETIyUZiPQuFDsRhfGWqSao.%2BKS7VZJO42bpYJXMAOZJc6FSRGNCLyd4E%2FuuSlsGHOk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 402,
+    "productId": 13,
+    "orderId": 953,
+    "title": "Est adipisci sunt ipsa error.",
+    "body": "Sit in temporibus omnis voluptatem et. Repellendus illum omnis dolores minus qui. Neque ex voluptas accusamus blanditiis. Voluptatem sint odio repudiandae voluptatem. Dolor non expedita.",
+    "recommend": false,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A-3MpAGdtMvETIyUZiPQuFDsRhfGWqSao.%2BKS7VZJO42bpYJXMAOZJc6FSRGNCLyd4E%2FuuSlsGHOk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 402,
+    "productId": 13,
+    "orderId": 953,
+    "title": "Est adipisci sunt ipsa error.",
+    "body": "Sit in temporibus omnis voluptatem et. Repellendus illum omnis dolores minus qui. Neque ex voluptas accusamus blanditiis. Voluptatem sint odio repudiandae voluptatem. Dolor non expedita.",
+    "recommend": false,
+    "rating": 2,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "7411 Elbert Shoal",
+        "addressLine2": "Suite 353",
+        "city": "Dannaland",
+        "county": "Washington",
+        "postcode": "40371"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "64898 Boyer Valleys",
+        "addressLine2": "Suite 062",
+        "city": "Lednerville",
+        "county": "Tennessee",
+        "postcode": "68656"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "7411 Elbert Shoal",
+        "addressLine2": "Suite 353",
+        "city": "Dannaland",
+        "county": "Washington",
+        "postcode": "40371"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "64898 Boyer Valleys",
+        "addressLine2": "Suite 062",
+        "city": "Lednerville",
+        "county": "Tennessee",
+        "postcode": "68656"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "7411 Elbert Shoal",
+        "addressLine2": "Suite 353",
+        "city": "Dannaland",
+        "county": "Washington",
+        "postcode": "40371"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "64898 Boyer Valleys",
+        "addressLine2": "Suite 062",
+        "city": "Lednerville",
+        "county": "Tennessee",
+        "postcode": "68656"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A09zeLkiLuzxkbYB_hwnu4d808LmQHo-g.oswu54epatfc0Ys%2BOr97Y%2BBbTXsLonKiZpblgJHUgyk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "230 Sharyl Camp",
+        "addressLine2": "Apt. 552",
+        "city": "Donmouth",
+        "county": "Nevada",
+        "postcode": "67953-2739"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "2772 Weston Stream",
+        "addressLine2": "Apt. 863",
+        "city": "Jimmybury",
+        "county": "Colorado",
+        "postcode": "88745"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A09zeLkiLuzxkbYB_hwnu4d808LmQHo-g.oswu54epatfc0Ys%2BOr97Y%2BBbTXsLonKiZpblgJHUgyk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "230 Sharyl Camp",
+        "addressLine2": "Apt. 552",
+        "city": "Donmouth",
+        "county": "Nevada",
+        "postcode": "67953-2739"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "2772 Weston Stream",
+        "addressLine2": "Apt. 863",
+        "city": "Jimmybury",
+        "county": "Colorado",
+        "postcode": "88745"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/402/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=402
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A09zeLkiLuzxkbYB_hwnu4d808LmQHo-g.oswu54epatfc0Ys%2BOr97Y%2BBbTXsLonKiZpblgJHUgyk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:29 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "230 Sharyl Camp",
+        "addressLine2": "Apt. 552",
+        "city": "Donmouth",
+        "county": "Nevada",
+        "postcode": "67953-2739"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "2772 Weston Stream",
+        "addressLine2": "Apt. 863",
+        "city": "Jimmybury",
+        "county": "Colorado",
+        "postcode": "88745"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

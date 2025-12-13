@@ -1,0 +1,495 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A2_cP5UkmTVlBFzVD2o7FO7s8qB-Exq5Z.SEz78gn5%2BPZSQtOMLLV9Wk3Jd1V1iCcwzTp1fDFY3uc; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dspp2-1765659490077-8547de27598a
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A2_cP5UkmTVlBFzVD2o7FO7s8qB-Exq5Z.SEz78gn5%2BPZSQtOMLLV9Wk3Jd1V1iCcwzTp1fDFY3uc; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dspp2-1765659490077-8547de27598a
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A2_cP5UkmTVlBFzVD2o7FO7s8qB-Exq5Z.SEz78gn5%2BPZSQtOMLLV9Wk3Jd1V1iCcwzTp1fDFY3uc; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dspp2-1765659490077-8547de27598a
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AW-9r6O1zeJkP_KAWC3F8O7YF1So96qmR.OmjBDuXoIdAXeFpKJxOD1IkMTwknl1EqMVUXt814wy8; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8klj9-1765659490156-ad0b6006f8f6
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AW-9r6O1zeJkP_KAWC3F8O7YF1So96qmR.OmjBDuXoIdAXeFpKJxOD1IkMTwknl1EqMVUXt814wy8; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8klj9-1765659490156-ad0b6006f8f6
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AW-9r6O1zeJkP_KAWC3F8O7YF1So96qmR.OmjBDuXoIdAXeFpKJxOD1IkMTwknl1EqMVUXt814wy8; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8klj9-1765659490156-ad0b6006f8f6
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AfBhQ0MdB8GrUwGOmTpI4umdCZEG4Hz7o.BfYdYn%2BEyJm85FBq4JKSFVR%2F3hCWEZ6W%2FTt8uvmcToc; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m9vwx-1765659490183-1cccdbf5c5fa
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AfBhQ0MdB8GrUwGOmTpI4umdCZEG4Hz7o.BfYdYn%2BEyJm85FBq4JKSFVR%2F3hCWEZ6W%2FTt8uvmcToc; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m9vwx-1765659490183-1cccdbf5c5fa
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AfBhQ0MdB8GrUwGOmTpI4umdCZEG4Hz7o.BfYdYn%2BEyJm85FBq4JKSFVR%2F3hCWEZ6W%2FTt8uvmcToc; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m9vwx-1765659490183-1cccdbf5c5fa
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AqDl9UuKsll98v9naNPOP2PTZ-5zAsdXU.IGPsngwDomw3UCOKc72w4B5PmvaXqc3gUE0i2lgc1JU; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7zsqm-1765659490241-730038271f7a
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AqDl9UuKsll98v9naNPOP2PTZ-5zAsdXU.IGPsngwDomw3UCOKc72w4B5PmvaXqc3gUE0i2lgc1JU; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7zsqm-1765659490241-730038271f7a
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AqDl9UuKsll98v9naNPOP2PTZ-5zAsdXU.IGPsngwDomw3UCOKc72w4B5PmvaXqc3gUE0i2lgc1JU; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7zsqm-1765659490241-730038271f7a
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:11 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765659490940-c465992b7924
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:11 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765659490940-c465992b7924
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:11 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765659490940-c465992b7924
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ArISHiqDSXOEfN0m7WnmNk7ppSy9zeKF0.FeEtYBdouB%2BcWxiAX20a8ROamCCcz%2FTS5Fhck%2BVocO4; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7b9qx-1765659490379-8f6730598390
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ArISHiqDSXOEfN0m7WnmNk7ppSy9zeKF0.FeEtYBdouB%2BcWxiAX20a8ROamCCcz%2FTS5Fhck%2BVocO4; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7b9qx-1765659490379-8f6730598390
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:10 GMT
+Etag: W/"f4-jFwmiB4IXlURxXWPYqPyQIVJgp0"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ArISHiqDSXOEfN0m7WnmNk7ppSy9zeKF0.FeEtYBdouB%2BcWxiAX20a8ROamCCcz%2FTS5Fhck%2BVocO4; Path=/; Expires=Mon, 12 Jan 2026 20:58:10 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7b9qx-1765659490379-8f6730598390
+
+{
+    "customer": {
+        "id": 311,
+        "name": "Pablo Gulgowski",
+        "username": "alexnes",
+        "email": "jacques.kassulke@yahoo.com",
+        "joinDate": "2025-12-13T20:58:09.609Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

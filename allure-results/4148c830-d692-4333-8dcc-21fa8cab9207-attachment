@@ -1,0 +1,122 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:35 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AlwqHmp75H1ESuTYs8w6HMcLVV3Nc707N.vpbP4BxS2l2m6YSkQXmek9PrvFb33KW%2F3ghNf3oHTu0; Path=/; Expires=Mon, 12 Jan 2026 21:17:35 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::254mq-1765660654563-c45a6e4b6871
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:35 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AZkmFFuzXWtVav9U3dK5s1asVTbYH7-Mf.aCXVB71txNKOuS1V3RQk%2BlrfF6ePqlXt%2FKgUhgmaPF8; Path=/; Expires=Mon, 12 Jan 2026 21:17:35 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5dlnh-1765660654559-aef8ca68b448
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:35 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3All5ZDq3DnNt0R-TaO1OaEUWbbQYC7N04.bT%2Biy7iCXGAjPEhjoR6ND3P1ofXnypjckKIBYsZZrG8; Path=/; Expires=Mon, 12 Jan 2026 21:17:35 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qtrzw-1765660654578-2b4d9d97e8a1
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 376
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:35 GMT
+Etag: W/"178-DxHSui4t8IBJoOFmXs8Dykani14"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765660654559-7878ab7e4103
+
+{
+    "wishlist": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}

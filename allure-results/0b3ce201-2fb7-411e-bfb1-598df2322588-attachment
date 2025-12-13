@@ -1,0 +1,48 @@
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:25 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AhcJP3j0XWHggFmbLRRefj3HpC319qiz_.Ms4aeRs5th3an%2FGAgwBYp8opPbL14wnSDzZu%2BUxBnNY; Path=/; Expires=Mon, 12 Jan 2026 21:28:25 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vjfn6-1765661305060-3d9049ffc63f
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 378
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:25 GMT
+Etag: W/"17a-r59Zv4yZS58dWIFUMNpAGo92tC4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::ktwlq-1765661305170-eb9ef9bbe25f
+
+{
+    "id": 2,
+    "name": "Short-range thermal sensors",
+    "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "G & B Supplies",
+    "thumbnail": "28.png",
+    "averageRating": "3.5",
+    "totalRatings": 6,
+    "numOfTimesOrdered": 24
+}

@@ -1,0 +1,234 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Alz7wuZI9XS_tozlsqyW6eQyVXCtHprkx.D%2FGDF3mNHx6YX9uZ0N%2Fv03%2F8wU16BO%2BQJ54cxDkAnGE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "081 Burt Streets",
+        "addressLine2": "Suite 679",
+        "city": "Logantown",
+        "county": "New Jersey",
+        "postcode": "71714"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "091 Orlando Road",
+        "addressLine2": "Suite 808",
+        "city": "North Winford",
+        "county": "Rhode Island",
+        "postcode": "87464"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Alz7wuZI9XS_tozlsqyW6eQyVXCtHprkx.D%2FGDF3mNHx6YX9uZ0N%2Fv03%2F8wU16BO%2BQJ54cxDkAnGE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "081 Burt Streets",
+        "addressLine2": "Suite 679",
+        "city": "Logantown",
+        "county": "New Jersey",
+        "postcode": "71714"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "091 Orlando Road",
+        "addressLine2": "Suite 808",
+        "city": "North Winford",
+        "county": "Rhode Island",
+        "postcode": "87464"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/324/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=324
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Alz7wuZI9XS_tozlsqyW6eQyVXCtHprkx.D%2FGDF3mNHx6YX9uZ0N%2Fv03%2F8wU16BO%2BQJ54cxDkAnGE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "081 Burt Streets",
+        "addressLine2": "Suite 679",
+        "city": "Logantown",
+        "county": "New Jersey",
+        "postcode": "71714"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "091 Orlando Road",
+        "addressLine2": "Suite 808",
+        "city": "North Winford",
+        "county": "Rhode Island",
+        "postcode": "87464"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 11,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Alz7wuZI9XS_tozlsqyW6eQyVXCtHprkx.D%2FGDF3mNHx6YX9uZ0N%2Fv03%2F8wU16BO%2BQJ54cxDkAnGE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 324,
+    "productId": 11,
+    "orderId": 762,
+    "title": "Saepe sunt ex.",
+    "body": "Cumque optio accusantium ut earum illo. Ad doloremque porro dolore quisquam. Assumenda facere dolorum commodi ad ex sunt itaque. Quasi facere a aut voluptate.",
+    "recommend": false,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Alz7wuZI9XS_tozlsqyW6eQyVXCtHprkx.D%2FGDF3mNHx6YX9uZ0N%2Fv03%2F8wU16BO%2BQJ54cxDkAnGE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 324,
+    "productId": 11,
+    "orderId": 762,
+    "title": "Saepe sunt ex.",
+    "body": "Cumque optio accusantium ut earum illo. Ad doloremque porro dolore quisquam. Assumenda facere dolorum commodi ad ex sunt itaque. Quasi facere a aut voluptate.",
+    "recommend": false,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Alz7wuZI9XS_tozlsqyW6eQyVXCtHprkx.D%2FGDF3mNHx6YX9uZ0N%2Fv03%2F8wU16BO%2BQJ54cxDkAnGE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:12 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 324,
+    "productId": 11,
+    "orderId": 762,
+    "title": "Saepe sunt ex.",
+    "body": "Cumque optio accusantium ut earum illo. Ad doloremque porro dolore quisquam. Assumenda facere dolorum commodi ad ex sunt itaque. Quasi facere a aut voluptate.",
+    "recommend": false,
+    "rating": 4,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

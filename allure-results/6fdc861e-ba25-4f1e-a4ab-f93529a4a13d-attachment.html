@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/301/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;4344 McCullough Land&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 709&quot;,
+        &quot;city&quot;: &quot;Port Seth&quot;,
+        &quot;county&quot;: &quot;Alabama&quot;,
+        &quot;postcode&quot;: &quot;88056&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;597 Erich Manor&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 909&quot;,
+        &quot;city&quot;: &quot;Danyelhaven&quot;,
+        &quot;county&quot;: &quot;Oklahoma&quot;,
+        &quot;postcode&quot;: &quot;18202-8970&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AB42rH6tcXhlE0_GEJr77atB-m4NcmI6Q.TuzYlPUJ1Syk4Qqjlb1Oyx3SBpT1%2FI7hGs6Eg8lCsEE</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/301/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AB42rH6tcXhlE0_GEJr77atB-m4NcmI6Q.TuzYlPUJ1Syk4Qqjlb1Oyx3SBpT1%2FI7hGs6Eg8lCsEE&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;4344 McCullough Land&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 709&quot;,
+        &quot;city&quot;: &quot;Port Seth&quot;,
+        &quot;county&quot;: &quot;Alabama&quot;,
+        &quot;postcode&quot;: &quot;88056&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;597 Erich Manor&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 909&quot;,
+        &quot;city&quot;: &quot;Danyelhaven&quot;,
+        &quot;county&quot;: &quot;Oklahoma&quot;,
+        &quot;postcode&quot;: &quot;18202-8970&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

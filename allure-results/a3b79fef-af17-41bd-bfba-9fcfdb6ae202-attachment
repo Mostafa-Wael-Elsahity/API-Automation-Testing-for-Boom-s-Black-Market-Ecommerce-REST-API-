@@ -1,0 +1,130 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:28 GMT
+Etag: W/"ef-rFOvRBMlXmHI6pLzpmvI/S9e7ow"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A4W8xn5f3I7BiJ4ZP55Uzl1R86zbJDiND.4VMX0Y%2Bu6ne9wFgFGk9Ur6A%2FSbFblAHloLb4pMSx%2Bls; Path=/; Expires=Mon, 12 Jan 2026 20:58:28 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wng64-1765659507613-782f79bc7e92
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 935,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:28 GMT
+Etag: W/"ef-rFOvRBMlXmHI6pLzpmvI/S9e7ow"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A4W8xn5f3I7BiJ4ZP55Uzl1R86zbJDiND.4VMX0Y%2Bu6ne9wFgFGk9Ur6A%2FSbFblAHloLb4pMSx%2Bls; Path=/; Expires=Mon, 12 Jan 2026 20:58:28 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::wng64-1765659507613-782f79bc7e92
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 935,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 163
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:28 GMT
+Etag: W/"a3-h/icZdFTWQL6erlYEw7MISG6zdw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::b9lf4-1765659508072-62313960c0ec
+
+{
+    "deletedAddress": {
+        "id": 935,
+        "addressLine1": "3060 Wilkinson Flat",
+        "addressLine2": "Suite 260",
+        "city": "West Temekaburgh",
+        "county": "Kentucky",
+        "postcode": "81410-3163"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 163
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:28 GMT
+Etag: W/"a3-h/icZdFTWQL6erlYEw7MISG6zdw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::b9lf4-1765659508072-62313960c0ec
+
+{
+    "deletedAddress": {
+        "id": 935,
+        "addressLine1": "3060 Wilkinson Flat",
+        "addressLine2": "Suite 260",
+        "city": "West Temekaburgh",
+        "county": "Kentucky",
+        "postcode": "81410-3163"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 163
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:28 GMT
+Etag: W/"a3-h/icZdFTWQL6erlYEw7MISG6zdw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::b9lf4-1765659508072-62313960c0ec
+
+{
+    "deletedAddress": {
+        "id": 935,
+        "addressLine1": "3060 Wilkinson Flat",
+        "addressLine2": "Suite 260",
+        "city": "West Temekaburgh",
+        "county": "Kentucky",
+        "postcode": "81410-3163"
+    }
+}

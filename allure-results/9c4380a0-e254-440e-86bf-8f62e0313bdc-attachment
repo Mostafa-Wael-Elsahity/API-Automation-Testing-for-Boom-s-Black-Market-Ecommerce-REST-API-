@@ -1,0 +1,75 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/logout
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/351/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=351
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Aqir8FE-5mgSbtA016fr-2FNfRdMh7qwK.7JFvsWvYLYjuF3e3hS4Yq2ddYyq8C37D0uJvcPg1%2BF4;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": null,
+        "addressLine2": "any",
+        "city": "any",
+        "county": "any",
+        "postcode": "any"
+    }
+}
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/351/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=351
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+[
+    
+]
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/351/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=351
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3APA8LdBPpaF62PmErSU83sjC9FeKi0NSW.FqTsyqEAUApgAsi0iB1HUXcmZvvNSappqWsYBshySBM;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:17 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "8078 Dalton Row",
+        "addressLine2": "Suite 967",
+        "city": "Barrowsstad",
+        "county": "Delaware",
+        "postcode": "68312-2806"
+    }
+}

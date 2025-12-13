@@ -1,0 +1,75 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 893
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:18:08 GMT
+Etag: W/"37d-yXD8PU8RvLxOOohp1bf2STt3dxg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tbf7g-1765660687740-a935cfb0ffff
+
+{
+    "id": 822,
+    "customerId": 351,
+    "billingAddressId": 1225,
+    "shippingAddressId": 1226,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:18:08.301Z",
+    "billingAddress": {
+        "id": 1225,
+        "addressLine1": "9637 Beer Road",
+        "addressLine2": "Apt. 168",
+        "city": "Lake Darleentown",
+        "county": "Arkansas",
+        "postcode": "07440-5699"
+    },
+    "shippingAddress": {
+        "id": 1226,
+        "addressLine1": "5204 Schimmel Ville",
+        "addressLine2": "Apt. 840",
+        "city": "West Simona",
+        "county": "Connecticut",
+        "postcode": "13852-5466"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 198,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:18:09 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::x2h7s-1765660689269-fa0225bfc0df
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}

@@ -1,0 +1,609 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AuhJvZG-KYlA31jOGvqXsgyJyZXM4Ge1w.zXUsX9%2Bsr5h7XlANc%2FdFn7JuXk62r9TB5oaAhWuPA6s; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765661196333-8a501e5ab011
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AuhJvZG-KYlA31jOGvqXsgyJyZXM4Ge1w.zXUsX9%2Bsr5h7XlANc%2FdFn7JuXk62r9TB5oaAhWuPA6s; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765661196333-8a501e5ab011
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AuhJvZG-KYlA31jOGvqXsgyJyZXM4Ge1w.zXUsX9%2Bsr5h7XlANc%2FdFn7JuXk62r9TB5oaAhWuPA6s; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765661196333-8a501e5ab011
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Aw6ZdtNcUUhpDYX6VyupT-dThDBg8TtWY.rGBOgK345vzFSxfB4ZKxvJzbUurRn5E5CSJsmKsNzlo; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765661196334-6ed87f6e67b3
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Aw6ZdtNcUUhpDYX6VyupT-dThDBg8TtWY.rGBOgK345vzFSxfB4ZKxvJzbUurRn5E5CSJsmKsNzlo; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765661196334-6ed87f6e67b3
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Aw6ZdtNcUUhpDYX6VyupT-dThDBg8TtWY.rGBOgK345vzFSxfB4ZKxvJzbUurRn5E5CSJsmKsNzlo; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765661196334-6ed87f6e67b3
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A3PQNrwzR4hbGFDLFjzmsEAjHU6mmpDUu.oc5Pns%2BpEh0Mv%2F9V7H5uwHFWbrlCnioG9rlSeoqP8xM; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r6f8x-1765661196335-4057bb5db52f
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A3PQNrwzR4hbGFDLFjzmsEAjHU6mmpDUu.oc5Pns%2BpEh0Mv%2F9V7H5uwHFWbrlCnioG9rlSeoqP8xM; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r6f8x-1765661196335-4057bb5db52f
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AEodBhGCpUsYPXhnPXQcSIhhcZPmgXAxs.5Q6llAECBY7YgCenQbJRM6iVUPAlLT8TPhMHxZrxWmI; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gnnmk-1765661196335-a909838d2dc7
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A3PQNrwzR4hbGFDLFjzmsEAjHU6mmpDUu.oc5Pns%2BpEh0Mv%2F9V7H5uwHFWbrlCnioG9rlSeoqP8xM; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r6f8x-1765661196335-4057bb5db52f
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AEodBhGCpUsYPXhnPXQcSIhhcZPmgXAxs.5Q6llAECBY7YgCenQbJRM6iVUPAlLT8TPhMHxZrxWmI; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gnnmk-1765661196335-a909838d2dc7
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AEodBhGCpUsYPXhnPXQcSIhhcZPmgXAxs.5Q6llAECBY7YgCenQbJRM6iVUPAlLT8TPhMHxZrxWmI; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gnnmk-1765661196335-a909838d2dc7
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AmtOP6AIvgiqC1G7P-RBCu7YANfu1KEo3.kFX%2FI62tZAXgKaY3%2Bka5oR%2Fs%2BK0W6iNN0ly5h4o54Ik; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z2g7j-1765661196331-c25d434f9da1
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AmtOP6AIvgiqC1G7P-RBCu7YANfu1KEo3.kFX%2FI62tZAXgKaY3%2Bka5oR%2Fs%2BK0W6iNN0ly5h4o54Ik; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z2g7j-1765661196331-c25d434f9da1
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AmtOP6AIvgiqC1G7P-RBCu7YANfu1KEo3.kFX%2FI62tZAXgKaY3%2Bka5oR%2Fs%2BK0W6iNN0ly5h4o54Ik; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z2g7j-1765661196331-c25d434f9da1
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A5xbuTug2Ipa-wlrPcjIJSGgA1j5LD-Pp.nJ5D6t8nf5Vi2mTNMNu5SnqXyGMq0LnM2MfmEcrj43E; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765661196333-50c80d3367ed
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A5xbuTug2Ipa-wlrPcjIJSGgA1j5LD-Pp.nJ5D6t8nf5Vi2mTNMNu5SnqXyGMq0LnM2MfmEcrj43E; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765661196333-50c80d3367ed
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A5xbuTug2Ipa-wlrPcjIJSGgA1j5LD-Pp.nJ5D6t8nf5Vi2mTNMNu5SnqXyGMq0LnM2MfmEcrj43E; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dvxxk-1765661196333-50c80d3367ed
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AL2LKFw6jdNjs8RU1dy3BRkqDLMmmN1si.0uTtPDBnATvqWLKIxRrnTMkVQGx2YYOU863oBWcipMI; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9q7wh-1765661196333-59bfec795bed
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AL2LKFw6jdNjs8RU1dy3BRkqDLMmmN1si.0uTtPDBnATvqWLKIxRrnTMkVQGx2YYOU863oBWcipMI; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9q7wh-1765661196333-59bfec795bed
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:36 GMT
+Etag: W/"f4-n6UKMwV13wX+qI/odC4NzLvVIj4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AL2LKFw6jdNjs8RU1dy3BRkqDLMmmN1si.0uTtPDBnATvqWLKIxRrnTMkVQGx2YYOU863oBWcipMI; Path=/; Expires=Mon, 12 Jan 2026 21:26:36 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9q7wh-1765661196333-59bfec795bed
+
+{
+    "customer": {
+        "id": 384,
+        "name": "Ms. Coy Douglas",
+        "username": "alexnes",
+        "email": "cherry.schroeder@gmail.com",
+        "joinDate": "2025-12-13T21:26:17.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

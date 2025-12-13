@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/392/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;08967 Brock Manor&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 937&quot;,
+        &quot;city&quot;: &quot;Pfannerstillshire&quot;,
+        &quot;county&quot;: &quot;South Carolina&quot;,
+        &quot;postcode&quot;: &quot;04874-1974&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;19605 Huel Port&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 865&quot;,
+        &quot;city&quot;: &quot;McDermottton&quot;,
+        &quot;county&quot;: &quot;Connecticut&quot;,
+        &quot;postcode&quot;: &quot;48005-5472&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AnT4Slh9-ZtAKMswB068M_rPiwuXYHLl9.m8VqtGOPoONBvEIqnMFNbrpCdc3ETnp3qGpWnYyt%2FPc</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/392/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AnT4Slh9-ZtAKMswB068M_rPiwuXYHLl9.m8VqtGOPoONBvEIqnMFNbrpCdc3ETnp3qGpWnYyt%2FPc&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;08967 Brock Manor&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 937&quot;,
+        &quot;city&quot;: &quot;Pfannerstillshire&quot;,
+        &quot;county&quot;: &quot;South Carolina&quot;,
+        &quot;postcode&quot;: &quot;04874-1974&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;19605 Huel Port&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 865&quot;,
+        &quot;city&quot;: &quot;McDermottton&quot;,
+        &quot;county&quot;: &quot;Connecticut&quot;,
+        &quot;postcode&quot;: &quot;48005-5472&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

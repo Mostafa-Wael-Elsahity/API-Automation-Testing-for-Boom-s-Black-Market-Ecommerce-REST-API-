@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/372/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;9024 Rippin Dale&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 315&quot;,
+        &quot;city&quot;: &quot;Krisfort&quot;,
+        &quot;county&quot;: &quot;Wisconsin&quot;,
+        &quot;postcode&quot;: &quot;42726-8061&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;94773 O&#39;Keefe Village&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 060&quot;,
+        &quot;city&quot;: &quot;Eurahaven&quot;,
+        &quot;county&quot;: &quot;Nevada&quot;,
+        &quot;postcode&quot;: &quot;57783-6810&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AsbyrtRrdP-0p3jukBJ7sTN-2jvuXWP5H.u8OPrwNrRVg1a1C%2B%2FII9Yegz0nY9VpipsegRAcXq%2BlY</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/372/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AsbyrtRrdP-0p3jukBJ7sTN-2jvuXWP5H.u8OPrwNrRVg1a1C%2B%2FII9Yegz0nY9VpipsegRAcXq%2BlY&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;9024 Rippin Dale&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 315&quot;,
+        &quot;city&quot;: &quot;Krisfort&quot;,
+        &quot;county&quot;: &quot;Wisconsin&quot;,
+        &quot;postcode&quot;: &quot;42726-8061&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;94773 O&#39;Keefe Village&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 060&quot;,
+        &quot;city&quot;: &quot;Eurahaven&quot;,
+        &quot;county&quot;: &quot;Nevada&quot;,
+        &quot;postcode&quot;: &quot;57783-6810&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

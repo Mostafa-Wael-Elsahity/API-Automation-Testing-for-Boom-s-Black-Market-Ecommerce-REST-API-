@@ -1,0 +1,78 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/381/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=381
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3A_DKf18sEbba3L6UGW1cUMohuEANO4Lbq.5saZYaNtGdhScAXRWpg2BoMTzJn0AjSxk8eS4BDLGtE;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "4056 Kuvalis Points",
+        "addressLine2": "Suite 074",
+        "city": "West Leotamouth",
+        "county": "Idaho",
+        "postcode": "03061"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "8473 Marks Rue",
+        "addressLine2": "Apt. 434",
+        "city": "Ornbury",
+        "county": "South Dakota",
+        "postcode": "78131-5765"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/381/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=381
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ayctk2B7yNcEUljT_N87kYN-k_x48Ze5F.A8PLZv8VtueHrZ%2BTBMJ6lIG%2FlHY3mh44HOzEYqPE82Y;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "54870 Little Coves",
+        "addressLine2": "Apt. 300",
+        "city": "Lake Helga",
+        "county": "Nevada",
+        "postcode": "30493-6388"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "614 Bergstrom Spur",
+        "addressLine2": "Suite 455",
+        "city": "Lake Thersa",
+        "county": "New Jersey",
+        "postcode": "84695-1335"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

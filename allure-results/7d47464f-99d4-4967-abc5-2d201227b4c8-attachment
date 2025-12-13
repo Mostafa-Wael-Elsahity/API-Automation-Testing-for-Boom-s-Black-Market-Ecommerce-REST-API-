@@ -1,0 +1,48 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 159
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:22 GMT
+Etag: W/"9f-0H/Nchkb4yXtjx1TrCROfqBB+lg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xsqkt-1765661181634-000ce15d1b80
+
+{
+    "deletedAddress": {
+        "id": 1431,
+        "addressLine1": "5601 Macejkovic Mount",
+        "addressLine2": "Suite 064",
+        "city": "New Ardell",
+        "county": "Florida",
+        "postcode": "24529-8948"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 159
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:22 GMT
+Etag: W/"9f-0H/Nchkb4yXtjx1TrCROfqBB+lg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xsqkt-1765661181634-000ce15d1b80
+
+{
+    "deletedAddress": {
+        "id": 1431,
+        "addressLine1": "5601 Macejkovic Mount",
+        "addressLine2": "Suite 064",
+        "city": "New Ardell",
+        "county": "Florida",
+        "postcode": "24529-8948"
+    }
+}

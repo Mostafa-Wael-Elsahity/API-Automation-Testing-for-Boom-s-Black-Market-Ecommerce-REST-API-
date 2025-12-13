@@ -4,7 +4,6 @@ import com.github.javafaker.Faker;
 import org.example.clients.*;
 import org.example.context.TestContext;
 import org.testng.annotations.AfterMethod;
-import org.testng.annotations.BeforeMethod;
 
 /**
  * The base class for all test classes in the framework.
@@ -29,6 +28,8 @@ public class BaseTest {
     protected WishlistClient wishlistClient = ThreadSafeStore.wishlistClient();
     protected Faker faker = new Faker();
 
-
-
+    @AfterMethod(alwaysRun = true)
+    public void tearDown() {
+        TestContext.clear();
+    }
 }

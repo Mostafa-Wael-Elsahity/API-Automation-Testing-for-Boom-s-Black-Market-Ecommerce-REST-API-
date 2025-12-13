@@ -1,0 +1,225 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 868
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:20 GMT
+Etag: W/"364-XIfXlwNCzJpNnnb4qTaQTQ8YmIg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kn725-1765659499897-81905dea8878
+
+{
+    "id": 703,
+    "customerId": 312,
+    "billingAddressId": 903,
+    "shippingAddressId": 904,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:20.459Z",
+    "billingAddress": {
+        "id": 903,
+        "addressLine1": "9114 Royce Rue",
+        "addressLine2": "Suite 458",
+        "city": "South Les",
+        "county": "Maryland",
+        "postcode": "05997"
+    },
+    "shippingAddress": {
+        "id": 904,
+        "addressLine1": "3262 Rath Forks",
+        "addressLine2": "Apt. 015",
+        "city": "Lefflerview",
+        "county": "New York",
+        "postcode": "86368"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": 15,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 868
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:20 GMT
+Etag: W/"364-XIfXlwNCzJpNnnb4qTaQTQ8YmIg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kn725-1765659499897-81905dea8878
+
+{
+    "id": 703,
+    "customerId": 312,
+    "billingAddressId": 903,
+    "shippingAddressId": 904,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:20.459Z",
+    "billingAddress": {
+        "id": 903,
+        "addressLine1": "9114 Royce Rue",
+        "addressLine2": "Suite 458",
+        "city": "South Les",
+        "county": "Maryland",
+        "postcode": "05997"
+    },
+    "shippingAddress": {
+        "id": 904,
+        "addressLine1": "3262 Rath Forks",
+        "addressLine2": "Apt. 015",
+        "city": "Lefflerview",
+        "county": "New York",
+        "postcode": "86368"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": 15,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 868
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:20 GMT
+Etag: W/"364-XIfXlwNCzJpNnnb4qTaQTQ8YmIg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kn725-1765659499897-81905dea8878
+
+{
+    "id": 703,
+    "customerId": 312,
+    "billingAddressId": 903,
+    "shippingAddressId": 904,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:20.459Z",
+    "billingAddress": {
+        "id": 903,
+        "addressLine1": "9114 Royce Rue",
+        "addressLine2": "Suite 458",
+        "city": "South Les",
+        "county": "Maryland",
+        "postcode": "05997"
+    },
+    "shippingAddress": {
+        "id": 904,
+        "addressLine1": "3262 Rath Forks",
+        "addressLine2": "Apt. 015",
+        "city": "Lefflerview",
+        "county": "New York",
+        "postcode": "86368"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": 15,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 71
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:20 GMT
+Etag: W/"47-fe3R+7+Ig+r5xboAiUsFdWMrXqw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::47wrs-1765659500755-8e72aec7eced
+
+{
+    "error": {
+        "status": 400,
+        "info": "Argument `postcode` must not be null."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 71
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:20 GMT
+Etag: W/"47-fe3R+7+Ig+r5xboAiUsFdWMrXqw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::47wrs-1765659500755-8e72aec7eced
+
+{
+    "error": {
+        "status": 400,
+        "info": "Argument `postcode` must not be null."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 71
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:20 GMT
+Etag: W/"47-fe3R+7+Ig+r5xboAiUsFdWMrXqw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::47wrs-1765659500755-8e72aec7eced
+
+{
+    "error": {
+        "status": 400,
+        "info": "Argument `postcode` must not be null."
+    }
+}

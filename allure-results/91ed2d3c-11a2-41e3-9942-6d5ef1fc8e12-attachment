@@ -1,0 +1,78 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:53 GMT
+Etag: W/"f4-ECtHcTesUwR2mSvc39NZ+w/NCYo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AgyybLMe54ehY2lffKQdsoA-D22NpPUJj.vvIE1oqeIBb34L1b80hIFq%2FdFQaya%2FQweC4XMD19Fro; Path=/; Expires=Mon, 12 Jan 2026 21:17:53 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6whwx-1765660673419-084452b05248
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:54 GMT
+Etag: W/"f4-ECtHcTesUwR2mSvc39NZ+w/NCYo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AZXbtwTHq0TkBGG1gAH4RfxE1YZjnISVQ.RPiW0qwvggkb8aq1F8zeQxjmMiGKyPTYisVjSOERUo0; Path=/; Expires=Mon, 12 Jan 2026 21:17:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vwbc7-1765660673805-77ba846c0f5d
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:54 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6pmcm-1765660674398-27bc4fb9021f
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}

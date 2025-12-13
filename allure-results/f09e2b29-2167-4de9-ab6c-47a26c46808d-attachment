@@ -1,0 +1,132 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 148
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:09 GMT
+Etag: W/"94-BApIZOVd6gzAiXVcxSUrTvFyOf4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A4ZGsASln5Xlw8h74FzOTBtdUrlWPvJZf.rkpgFye3Yp16GUJhmhg%2B04i4cljgaSmOLsB%2FQsltQxk; Path=/; Expires=Mon, 12 Jan 2026 20:58:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::49fpd-1765659488401-128c178acceb
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 309,
+        "name": "Lenard Hills",
+        "username": "alexnes",
+        "email": "talia.satterfield@hotmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 148
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:09 GMT
+Etag: W/"94-BApIZOVd6gzAiXVcxSUrTvFyOf4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A4ZGsASln5Xlw8h74FzOTBtdUrlWPvJZf.rkpgFye3Yp16GUJhmhg%2B04i4cljgaSmOLsB%2FQsltQxk; Path=/; Expires=Mon, 12 Jan 2026 20:58:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::49fpd-1765659488401-128c178acceb
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 309,
+        "name": "Lenard Hills",
+        "username": "alexnes",
+        "email": "talia.satterfield@hotmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 148
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:09 GMT
+Etag: W/"94-BApIZOVd6gzAiXVcxSUrTvFyOf4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A4ZGsASln5Xlw8h74FzOTBtdUrlWPvJZf.rkpgFye3Yp16GUJhmhg%2B04i4cljgaSmOLsB%2FQsltQxk; Path=/; Expires=Mon, 12 Jan 2026 20:58:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::49fpd-1765659488401-128c178acceb
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 309,
+        "name": "Lenard Hills",
+        "username": "alexnes",
+        "email": "talia.satterfield@hotmail.com"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:09 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::547zh-1765659488853-bec38e97f1d6
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:09 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::547zh-1765659488853-bec38e97f1d6
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:09 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::547zh-1765659488853-bec38e97f1d6
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

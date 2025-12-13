@@ -1,0 +1,376 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 158
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:43 GMT
+Etag: W/"9e-15srdN+5W424Tvu0HZs0hzRM3uE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tnf5x-1765660843492-227e856caa1c
+
+{
+    "deletedAddress": {
+        "id": 1280,
+        "addressLine1": "30126 Troy Stream",
+        "addressLine2": "Apt. 442",
+        "city": "Raymundoburgh",
+        "county": "Kentucky",
+        "postcode": "92921-4811"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:43 GMT
+Etag: W/"1d01-h9vC+NeW6ybqL3vN9k0s1IeQG98"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::s49kh-1765660843488-9a76dc0c231e
+Transfer-Encoding: chunked
+
+{
+    "id": 364,
+    "name": "Dian Nikolaus",
+    "username": "alexnes",
+    "orders": [
+        {
+            "id": 844,
+            "customerId": 364,
+            "billingAddressId": 1287,
+            "shippingAddressId": 1288,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:20:43.563Z",
+            "shippingAddress": {
+                "id": 1288,
+                "addressLine1": "86193 Mayert Summit",
+                "addressLine2": "Suite 115",
+                "city": "Willardberg",
+                "county": "Massachusetts",
+                "postcode": "37901"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 180,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 843,
+            "customerId": 364,
+            "billingAddressId": 1283,
+            "shippingAddressId": 1286,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:20:41.319Z",
+            "shippingAddress": {
+                "id": 1286,
+                "addressLine1": "42290 Marya Branch",
+                "addressLine2": "Apt. 219",
+                "city": "East Brantshire",
+                "county": "Vermont",
+                "postcode": "78451-5233"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 180,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 842,
+            "customerId": 364,
+            "billingAddressId": 1281,
+            "shippingAddressId": 1285,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:20:41.305Z",
+            "shippingAddress": {
+                "id": 1285,
+                "addressLine1": "217 Latasha Mountains",
+                "addressLine2": "Suite 829",
+                "city": "Lake Marcellus",
+                "county": "Indiana",
+                "postcode": "65557"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 180,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 841,
+            "customerId": 364,
+            "billingAddressId": 1282,
+            "shippingAddressId": 1284,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:20:41.292Z",
+            "shippingAddress": {
+                "id": 1284,
+                "addressLine1": "70899 Emard Knoll",
+                "addressLine2": "Apt. 545",
+                "city": "West Shawneetown",
+                "county": "Michigan",
+                "postcode": "79359-0273"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 180,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 840,
+            "customerId": 364,
+            "billingAddressId": 1278,
+            "shippingAddressId": 1279,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:20:40.320Z",
+            "shippingAddress": {
+                "id": 1279,
+                "addressLine1": "19290 Kate Parks",
+                "addressLine2": "Suite 578",
+                "city": "Port Todd",
+                "county": "Massachusetts",
+                "postcode": "64689-7817"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 180,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 839,
+            "customerId": 364,
+            "billingAddressId": 1276,
+            "shippingAddressId": 1277,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:20:39.207Z",
+            "shippingAddress": {
+                "id": 1277,
+                "addressLine1": "3571 Bambi Streets",
+                "addressLine2": "Apt. 404",
+                "city": "Port Everette",
+                "county": "North Dakota",
+                "postcode": "88546"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 180,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 838,
+            "customerId": 364,
+            "billingAddressId": 1273,
+            "shippingAddressId": 1275,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:20:37.588Z",
+            "shippingAddress": {
+                "id": 1275,
+                "addressLine1": "6766 Dominique Alley",
+                "addressLine2": "Suite 351",
+                "city": "Eugeniaburgh",
+                "county": "Colorado",
+                "postcode": "65302-6861"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 180,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 837,
+            "customerId": 364,
+            "billingAddressId": 1272,
+            "shippingAddressId": 1274,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:20:37.503Z",
+            "shippingAddress": {
+                "id": 1274,
+                "addressLine1": "57025 Emely Locks",
+                "addressLine2": "Apt. 121",
+                "city": "Port Adeliaside",
+                "county": "Maine",
+                "postcode": "95880"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 180,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 836,
+            "customerId": 364,
+            "billingAddressId": 1270,
+            "shippingAddressId": 1271,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:20:36.959Z",
+            "shippingAddress": {
+                "id": 1271,
+                "addressLine1": "1794 Matt Parkways",
+                "addressLine2": "Suite 438",
+                "city": "South Stefanmouth",
+                "county": "West Virginia",
+                "postcode": "23109-4108"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 180,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 834,
+            "customerId": 364,
+            "billingAddressId": 1266,
+            "shippingAddressId": 1267,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:20:36.486Z",
+            "shippingAddress": {
+                "id": 1267,
+                "addressLine1": "370 Rocio Camp",
+                "addressLine2": "Apt. 480",
+                "city": "South Celestetown",
+                "county": "North Dakota",
+                "postcode": "42586-8997"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 13,
+                        "name": "Liquid neodymium suspension, 300ml",
+                        "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                        "price": "2.76",
+                        "stock": 180,
+                        "categoryName": "Consumables",
+                        "supplierName": "G & B Supplies",
+                        "thumbnail": "61.png"
+                    }
+                }
+            ]
+        }
+    ]
+}

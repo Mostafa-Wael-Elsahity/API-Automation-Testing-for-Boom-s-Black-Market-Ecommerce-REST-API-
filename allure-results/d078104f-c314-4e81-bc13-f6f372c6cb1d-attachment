@@ -1,0 +1,333 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 678
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"2a6-hJsUzHgrYLRnHCb+1lKac6Ah3Rk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::p5kvf-1765660327894-71a20cfd5047
+
+{
+    "newReview": {
+        "id": 1167,
+        "customerId": 324,
+        "productId": 9,
+        "orderId": 741,
+        "title": "Reiciendis explicabo laborum autem eos.",
+        "body": "Minima non velit unde omnis quod. Explicabo exercitationem voluptatem. Sed voluptas dolorem corrupti.",
+        "recommend": true,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:12:08.110Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 2,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 678
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"2a6-hJsUzHgrYLRnHCb+1lKac6Ah3Rk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::p5kvf-1765660327894-71a20cfd5047
+
+{
+    "newReview": {
+        "id": 1167,
+        "customerId": 324,
+        "productId": 9,
+        "orderId": 741,
+        "title": "Reiciendis explicabo laborum autem eos.",
+        "body": "Minima non velit unde omnis quod. Explicabo exercitationem voluptatem. Sed voluptas dolorem corrupti.",
+        "recommend": true,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:12:08.110Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 2,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 678
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"2a6-hJsUzHgrYLRnHCb+1lKac6Ah3Rk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::p5kvf-1765660327894-71a20cfd5047
+
+{
+    "newReview": {
+        "id": 1167,
+        "customerId": 324,
+        "productId": 9,
+        "orderId": 741,
+        "title": "Reiciendis explicabo laborum autem eos.",
+        "body": "Minima non velit unde omnis quod. Explicabo exercitationem voluptatem. Sed voluptas dolorem corrupti.",
+        "recommend": true,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:12:08.110Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 2,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"f8-1MWG8rvKRaCZtZBN7Q+4dVWPcvY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AV4o4eeeNpwur6Gq7Hxiy8egaQx_9QXey.Hb0IkF0J0GaGzm4%2F2qlI6jXnhdqIGVlxLcl2QFQXgio; Path=/; Expires=Mon, 12 Jan 2026 21:12:08 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z2g7j-1765660327782-27a4eb95b082
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"f8-1MWG8rvKRaCZtZBN7Q+4dVWPcvY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AV4o4eeeNpwur6Gq7Hxiy8egaQx_9QXey.Hb0IkF0J0GaGzm4%2F2qlI6jXnhdqIGVlxLcl2QFQXgio; Path=/; Expires=Mon, 12 Jan 2026 21:12:08 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z2g7j-1765660327782-27a4eb95b082
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"f8-1MWG8rvKRaCZtZBN7Q+4dVWPcvY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AV4o4eeeNpwur6Gq7Hxiy8egaQx_9QXey.Hb0IkF0J0GaGzm4%2F2qlI6jXnhdqIGVlxLcl2QFQXgio; Path=/; Expires=Mon, 12 Jan 2026 21:12:08 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z2g7j-1765660327782-27a4eb95b082
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 75
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"4b-eTmnBWlbbsLfKXziJ1lhzaU/0Eg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r6f8x-1765660328090-2a8269b855db
+
+{
+    "error": {
+        "status": 400,
+        "info": "Argument `addressLine1` must not be null."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 75
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"4b-eTmnBWlbbsLfKXziJ1lhzaU/0Eg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r6f8x-1765660328090-2a8269b855db
+
+{
+    "error": {
+        "status": 400,
+        "info": "Argument `addressLine1` must not be null."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 75
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"4b-eTmnBWlbbsLfKXziJ1lhzaU/0Eg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r6f8x-1765660328090-2a8269b855db
+
+{
+    "error": {
+        "status": 400,
+        "info": "Argument `addressLine1` must not be null."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A7XSUhxuD1t5BTgydGWgcZgYts47blHtN.YfmUAYqc0cwbwKJgiN40SMRVCCYxCMGgFzsOEdp9xB0; Path=/; Expires=Mon, 12 Jan 2026 21:12:08 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::cgmb7-1765660328225-29bdd47cb23b
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A7XSUhxuD1t5BTgydGWgcZgYts47blHtN.YfmUAYqc0cwbwKJgiN40SMRVCCYxCMGgFzsOEdp9xB0; Path=/; Expires=Mon, 12 Jan 2026 21:12:08 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::cgmb7-1765660328225-29bdd47cb23b
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:08 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A7XSUhxuD1t5BTgydGWgcZgYts47blHtN.YfmUAYqc0cwbwKJgiN40SMRVCCYxCMGgFzsOEdp9xB0; Path=/; Expires=Mon, 12 Jan 2026 21:12:08 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::cgmb7-1765660328225-29bdd47cb23b
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}

@@ -1,0 +1,56 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 287
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:56 GMT
+Etag: W/"11f-285wkv3Tt7RWTvANQA5SEU4068Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5dlnh-1765660495660-1e1047a99355
+
+{
+    "id": 328,
+    "name": "Eric Will",
+    "username": "gary.parker",
+    "password": "**********",
+    "email": "benton.raynor@yahoo.com",
+    "joinDate": "2025-12-13T21:14:50.295Z",
+    "phone": "115.974.9106 x3836",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 287
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:56 GMT
+Etag: W/"11f-285wkv3Tt7RWTvANQA5SEU4068Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5dlnh-1765660495660-1e1047a99355
+
+{
+    "id": 328,
+    "name": "Eric Will",
+    "username": "gary.parker",
+    "password": "**********",
+    "email": "benton.raynor@yahoo.com",
+    "joinDate": "2025-12-13T21:14:50.295Z",
+    "phone": "115.974.9106 x3836",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null
+}

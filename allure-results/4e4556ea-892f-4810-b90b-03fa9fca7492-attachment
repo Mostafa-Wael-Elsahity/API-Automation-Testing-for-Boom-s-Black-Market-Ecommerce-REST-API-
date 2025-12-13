@@ -1,0 +1,225 @@
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/700/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+[
+    
+]
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/700/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+[
+    
+]
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/700/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+[
+    
+]
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Jeneva Beier",
+    "email": "chadwick.zulauf@gmail.com",
+    "phone": "1-149-691-8667"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Jeneva Beier",
+    "email": "chadwick.zulauf@gmail.com",
+    "phone": "1-149-691-8667"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/signup
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password",
+    "name": "Jeneva Beier",
+    "email": "chadwick.zulauf@gmail.com",
+    "phone": "1-149-691-8667"
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/388/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=388
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AHG-Np6cnGj9M2UyG3c00xfrPB415TdMk.NQ7iqRkX3F5DoOHGMnGpin%2FzZ%2Fv%2Bc1Ai12U8%2FG2hFho;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2742 Malik Square",
+        "addressLine2": "Suite 248",
+        "city": "Port Santinachester",
+        "county": "Maryland",
+        "postcode": "87546"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "082 Doretta Way",
+        "addressLine2": "Apt. 346",
+        "city": "Vikkichester",
+        "county": "Texas",
+        "postcode": "29365-0425"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/388/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=388
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AHG-Np6cnGj9M2UyG3c00xfrPB415TdMk.NQ7iqRkX3F5DoOHGMnGpin%2FzZ%2Fv%2Bc1Ai12U8%2FG2hFho;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2742 Malik Square",
+        "addressLine2": "Suite 248",
+        "city": "Port Santinachester",
+        "county": "Maryland",
+        "postcode": "87546"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "082 Doretta Way",
+        "addressLine2": "Apt. 346",
+        "city": "Vikkichester",
+        "county": "Texas",
+        "postcode": "29365-0425"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/388/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=388
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AHG-Np6cnGj9M2UyG3c00xfrPB415TdMk.NQ7iqRkX3F5DoOHGMnGpin%2FzZ%2Fv%2Bc1Ai12U8%2FG2hFho;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:26 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2742 Malik Square",
+        "addressLine2": "Suite 248",
+        "city": "Port Santinachester",
+        "county": "Maryland",
+        "postcode": "87546"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "082 Doretta Way",
+        "addressLine2": "Apt. 346",
+        "city": "Vikkichester",
+        "county": "Texas",
+        "postcode": "29365-0425"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

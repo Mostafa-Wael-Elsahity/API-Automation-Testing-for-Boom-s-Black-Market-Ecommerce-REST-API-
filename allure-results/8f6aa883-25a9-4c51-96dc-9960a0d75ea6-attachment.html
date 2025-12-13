@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/351/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;11792 Winston Plaza&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 784&quot;,
+        &quot;city&quot;: &quot;Hegmannburgh&quot;,
+        &quot;county&quot;: &quot;Indiana&quot;,
+        &quot;postcode&quot;: &quot;35682-0529&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;752 Dave Crescent&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 281&quot;,
+        &quot;city&quot;: &quot;Lake Lara&quot;,
+        &quot;county&quot;: &quot;New Hampshire&quot;,
+        &quot;postcode&quot;: &quot;11237-9638&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AhvmeIz_1AQyOhl4WedPWZBYA07iDfO5Y.H%2FOZS%2Fg0yKVvFOfKRpWP2DoxuMZ6tE2EGdmtus8FfpY</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/351/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AhvmeIz_1AQyOhl4WedPWZBYA07iDfO5Y.H%2FOZS%2Fg0yKVvFOfKRpWP2DoxuMZ6tE2EGdmtus8FfpY&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;11792 Winston Plaza&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 784&quot;,
+        &quot;city&quot;: &quot;Hegmannburgh&quot;,
+        &quot;county&quot;: &quot;Indiana&quot;,
+        &quot;postcode&quot;: &quot;35682-0529&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;752 Dave Crescent&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 281&quot;,
+        &quot;city&quot;: &quot;Lake Lara&quot;,
+        &quot;county&quot;: &quot;New Hampshire&quot;,
+        &quot;postcode&quot;: &quot;11237-9638&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

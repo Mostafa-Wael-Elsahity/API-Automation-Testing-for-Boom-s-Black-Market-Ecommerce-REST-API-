@@ -1,0 +1,544 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 835
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:49 GMT
+Etag: W/"343-DhVk/SNPxsA0FAIxe+fkDBhSySo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tnf5x-1765660308163-639483842654
+
+{
+    "id": 733,
+    "customerId": 319,
+    "billingAddressId": 990,
+    "shippingAddressId": 991,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:11:48.741Z",
+    "billingAddress": {
+        "id": 990,
+        "addressLine1": "0931 Phyllis Ville",
+        "addressLine2": "Suite 470",
+        "city": "Nickside",
+        "county": "Hawaii",
+        "postcode": "37967"
+    },
+    "shippingAddress": {
+        "id": 991,
+        "addressLine1": "04148 Feest Trafficway",
+        "addressLine2": "Suite 632",
+        "city": "Monserratebury",
+        "county": "Kansas",
+        "postcode": "89543"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 9,
+                "name": "Large caliber cryo rounds",
+                "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "14.87",
+                "stock": 6,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40_02.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 835
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:49 GMT
+Etag: W/"343-DhVk/SNPxsA0FAIxe+fkDBhSySo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tnf5x-1765660308163-639483842654
+
+{
+    "id": 733,
+    "customerId": 319,
+    "billingAddressId": 990,
+    "shippingAddressId": 991,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:11:48.741Z",
+    "billingAddress": {
+        "id": 990,
+        "addressLine1": "0931 Phyllis Ville",
+        "addressLine2": "Suite 470",
+        "city": "Nickside",
+        "county": "Hawaii",
+        "postcode": "37967"
+    },
+    "shippingAddress": {
+        "id": 991,
+        "addressLine1": "04148 Feest Trafficway",
+        "addressLine2": "Suite 632",
+        "city": "Monserratebury",
+        "county": "Kansas",
+        "postcode": "89543"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 9,
+                "name": "Large caliber cryo rounds",
+                "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "14.87",
+                "stock": 6,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40_02.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 683
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:50 GMT
+Etag: W/"2ab-l0MO5a4j2F0+XxlakDLwraHYnlw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ppc7f-1765660309695-c1e25c618cdd
+
+{
+    "newReview": {
+        "id": 1165,
+        "customerId": 319,
+        "productId": 9,
+        "orderId": 733,
+        "title": "Ipsam aliquam hic aliquam saepe.",
+        "body": "Libero neque et dolor. Consequatur aliquam consequatur pariatur optio tempore. Sit nam libero architecto ea nisi.",
+        "recommend": true,
+        "rating": 2,
+        "createdAt": "2025-12-13T21:11:49.936Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 6,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 683
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:50 GMT
+Etag: W/"2ab-l0MO5a4j2F0+XxlakDLwraHYnlw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ppc7f-1765660309695-c1e25c618cdd
+
+{
+    "newReview": {
+        "id": 1165,
+        "customerId": 319,
+        "productId": 9,
+        "orderId": 733,
+        "title": "Ipsam aliquam hic aliquam saepe.",
+        "body": "Libero neque et dolor. Consequatur aliquam consequatur pariatur optio tempore. Sit nam libero architecto ea nisi.",
+        "recommend": true,
+        "rating": 2,
+        "createdAt": "2025-12-13T21:11:49.936Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 6,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 837
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:50 GMT
+Etag: W/"345-w6Kg9NEjrwtmgsEiDZ8woVzoE4w"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::49fpd-1765660309429-ae60434b3d18
+
+{
+    "id": 734,
+    "customerId": 319,
+    "billingAddressId": 992,
+    "shippingAddressId": 993,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:11:49.959Z",
+    "billingAddress": {
+        "id": 992,
+        "addressLine1": "7776 Larkin Run",
+        "addressLine2": "Apt. 396",
+        "city": "Auerhaven",
+        "county": "Rhode Island",
+        "postcode": "03852"
+    },
+    "shippingAddress": {
+        "id": 993,
+        "addressLine1": "53305 Stephen Camp",
+        "addressLine2": "Suite 766",
+        "city": "North Berylhaven",
+        "county": "Wyoming",
+        "postcode": "20342"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 9,
+                "name": "Large caliber cryo rounds",
+                "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "14.87",
+                "stock": 5,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40_02.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 837
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:50 GMT
+Etag: W/"345-w6Kg9NEjrwtmgsEiDZ8woVzoE4w"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::49fpd-1765660309429-ae60434b3d18
+
+{
+    "id": 734,
+    "customerId": 319,
+    "billingAddressId": 992,
+    "shippingAddressId": 993,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:11:49.959Z",
+    "billingAddress": {
+        "id": 992,
+        "addressLine1": "7776 Larkin Run",
+        "addressLine2": "Apt. 396",
+        "city": "Auerhaven",
+        "county": "Rhode Island",
+        "postcode": "03852"
+    },
+    "shippingAddress": {
+        "id": 993,
+        "addressLine1": "53305 Stephen Camp",
+        "addressLine2": "Suite 766",
+        "city": "North Berylhaven",
+        "county": "Wyoming",
+        "postcode": "20342"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 9,
+                "name": "Large caliber cryo rounds",
+                "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+                "price": "14.87",
+                "stock": 5,
+                "categoryName": "Consumables",
+                "supplierName": "Novina",
+                "thumbnail": "40_02.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 687
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:51 GMT
+Etag: W/"2af-5MJyPaKBw2FLxgGj3IpyNpas4y0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ppc7f-1765660310714-767b5c644ecb
+
+{
+    "deletedReview": {
+        "id": 1165,
+        "customerId": 319,
+        "productId": 9,
+        "orderId": 733,
+        "title": "Ipsam aliquam hic aliquam saepe.",
+        "body": "Libero neque et dolor. Consequatur aliquam consequatur pariatur optio tempore. Sit nam libero architecto ea nisi.",
+        "recommend": true,
+        "rating": 2,
+        "createdAt": "2025-12-13T21:11:49.936Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 5,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 687
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:51 GMT
+Etag: W/"2af-5MJyPaKBw2FLxgGj3IpyNpas4y0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ppc7f-1765660310714-767b5c644ecb
+
+{
+    "deletedReview": {
+        "id": 1165,
+        "customerId": 319,
+        "productId": 9,
+        "orderId": 733,
+        "title": "Ipsam aliquam hic aliquam saepe.",
+        "body": "Libero neque et dolor. Consequatur aliquam consequatur pariatur optio tempore. Sit nam libero architecto ea nisi.",
+        "recommend": true,
+        "rating": 2,
+        "createdAt": "2025-12-13T21:11:49.936Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 5,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 747
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:51 GMT
+Etag: W/"2eb-PjBnn0MYE0TVfGE2jgYLOV6iNeY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vhhjz-1765660310914-e39cf7b42245
+
+{
+    "newReview": {
+        "id": 1166,
+        "customerId": 319,
+        "productId": 9,
+        "orderId": 734,
+        "title": "Nisi ut dolores ullam in qui voluptatem culpa.",
+        "body": "Reiciendis ex dolor commodi non eius. Et expedita molestias quibusdam eum nulla esse. Deleniti voluptatum placeat hic quis ut. Qui id occaecati quae sunt suscipit.",
+        "recommend": null,
+        "rating": 2,
+        "createdAt": "2025-12-13T21:11:51.139Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 5,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 747
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:51 GMT
+Etag: W/"2eb-PjBnn0MYE0TVfGE2jgYLOV6iNeY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vhhjz-1765660310914-e39cf7b42245
+
+{
+    "newReview": {
+        "id": 1166,
+        "customerId": 319,
+        "productId": 9,
+        "orderId": 734,
+        "title": "Nisi ut dolores ullam in qui voluptatem culpa.",
+        "body": "Reiciendis ex dolor commodi non eius. Et expedita molestias quibusdam eum nulla esse. Deleniti voluptatum placeat hic quis ut. Qui id occaecati quae sunt suscipit.",
+        "recommend": null,
+        "rating": 2,
+        "createdAt": "2025-12-13T21:11:51.139Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 9,
+            "name": "Large caliber cryo rounds",
+            "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+            "price": "14.87",
+            "stock": 5,
+            "categoryName": "Consumables",
+            "supplierName": "Novina",
+            "thumbnail": "40_02.png"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 733
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:51 GMT
+Etag: W/"2dd-eEfBcZVSqnBHDenVkLgm6qrEsyw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::hrt2f-1765660311714-c1891dc25152
+
+{
+    "id": 1166,
+    "customerId": 319,
+    "productId": 9,
+    "orderId": 734,
+    "title": "Nisi ut dolores ullam in qui voluptatem culpa.",
+    "body": "Reiciendis ex dolor commodi non eius. Et expedita molestias quibusdam eum nulla esse. Deleniti voluptatum placeat hic quis ut. Qui id occaecati quae sunt suscipit.",
+    "recommend": null,
+    "rating": 2,
+    "createdAt": "2025-12-13T21:11:51.139Z",
+    "customer": {
+        "username": "alexnes",
+        "avatar": null
+    },
+    "product": {
+        "id": 9,
+        "name": "Large caliber cryo rounds",
+        "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+        "price": "14.87",
+        "stock": 5,
+        "categoryName": "Consumables",
+        "supplierName": "Novina",
+        "thumbnail": "40_02.png"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 733
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:51 GMT
+Etag: W/"2dd-eEfBcZVSqnBHDenVkLgm6qrEsyw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::hrt2f-1765660311714-c1891dc25152
+
+{
+    "id": 1166,
+    "customerId": 319,
+    "productId": 9,
+    "orderId": 734,
+    "title": "Nisi ut dolores ullam in qui voluptatem culpa.",
+    "body": "Reiciendis ex dolor commodi non eius. Et expedita molestias quibusdam eum nulla esse. Deleniti voluptatum placeat hic quis ut. Qui id occaecati quae sunt suscipit.",
+    "recommend": null,
+    "rating": 2,
+    "createdAt": "2025-12-13T21:11:51.139Z",
+    "customer": {
+        "username": "alexnes",
+        "avatar": null
+    },
+    "product": {
+        "id": 9,
+        "name": "Large caliber cryo rounds",
+        "description": "Single-fire mode. Useful for freezing affected targets for a short duration, these release an icy mist that slows down the subject without causing any damage.",
+        "price": "14.87",
+        "stock": 5,
+        "categoryName": "Consumables",
+        "supplierName": "Novina",
+        "thumbnail": "40_02.png"
+    }
+}

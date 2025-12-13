@@ -1,0 +1,72 @@
+<div>POST to https://taliphus.vercel.app/api/customers/312/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;6786 Grisel Port&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 562&quot;,
+        &quot;city&quot;: &quot;East Daryl&quot;,
+        &quot;county&quot;: &quot;Maryland&quot;,
+        &quot;postcode&quot;: &quot;33021&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;4250 Effertz Ville&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 353&quot;,
+        &quot;city&quot;: &quot;North Aleisha&quot;,
+        &quot;county&quot;: &quot;Texas&quot;,
+        &quot;postcode&quot;: &quot;67461-6822&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/312/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;6786 Grisel Port&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 562&quot;,
+        &quot;city&quot;: &quot;East Daryl&quot;,
+        &quot;county&quot;: &quot;Maryland&quot;,
+        &quot;postcode&quot;: &quot;33021&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;4250 Effertz Ville&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 353&quot;,
+        &quot;city&quot;: &quot;North Aleisha&quot;,
+        &quot;county&quot;: &quot;Texas&quot;,
+        &quot;postcode&quot;: &quot;67461-6822&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

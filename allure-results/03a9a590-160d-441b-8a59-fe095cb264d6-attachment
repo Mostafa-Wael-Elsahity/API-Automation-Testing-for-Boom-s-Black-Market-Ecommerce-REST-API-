@@ -1,0 +1,49 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/700/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=700
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/360/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=360
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AKJU3im5UHvXIhqGFboL6bdsJkhGuzcPu.iGaTFFEnI%2FA9MEzbi5sAZU8yBebg5zxp9gWt096X2j8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "75862 Abbott Fall",
+        "addressLine2": "Suite 202",
+        "city": "East Jada",
+        "county": "Missouri",
+        "postcode": "85994-5117"
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/customers/360/wishlist
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=360
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AyAfxF94nAW_8vgk06I6pvQoy5gGJN8nb.1Da5qgFW2NijCQVb6j1Gzc%2B9h6PI5aSlDZrou1BusaQ;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:20 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

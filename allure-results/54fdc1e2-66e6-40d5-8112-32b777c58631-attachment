@@ -1,0 +1,160 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 615
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:45 GMT
+Etag: W/"267-5njy+vHytytGbeo+ZwoWJvgQuD4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5s5c9-1765659464570-733b44cec2f7
+
+{
+    "newAddress": {
+        "id": 853,
+        "addressLine1": "57256 Ivory Row",
+        "addressLine2": "Suite 865",
+        "city": "West Kiana",
+        "county": "Alabama",
+        "postcode": "96030-0295"
+    },
+    "customer": {
+        "id": 304,
+        "name": "Carson Hettinger",
+        "username": "alexnes",
+        "password": "$2b$10$Fa0Re1IpQ5.yeTgtc8oNZO9nzhHxjh87evdyhFQ95kxy80Ugq8G7.",
+        "email": "louie.anderson@hotmail.com",
+        "joinDate": "2025-12-13T20:57:39.314Z",
+        "phone": null,
+        "billingAddressId": 853,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 853,
+            "addressLine1": "57256 Ivory Row",
+            "addressLine2": "Suite 865",
+            "city": "West Kiana",
+            "county": "Alabama",
+            "postcode": "96030-0295"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 615
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:45 GMT
+Etag: W/"267-5njy+vHytytGbeo+ZwoWJvgQuD4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5s5c9-1765659464570-733b44cec2f7
+
+{
+    "newAddress": {
+        "id": 853,
+        "addressLine1": "57256 Ivory Row",
+        "addressLine2": "Suite 865",
+        "city": "West Kiana",
+        "county": "Alabama",
+        "postcode": "96030-0295"
+    },
+    "customer": {
+        "id": 304,
+        "name": "Carson Hettinger",
+        "username": "alexnes",
+        "password": "$2b$10$Fa0Re1IpQ5.yeTgtc8oNZO9nzhHxjh87evdyhFQ95kxy80Ugq8G7.",
+        "email": "louie.anderson@hotmail.com",
+        "joinDate": "2025-12-13T20:57:39.314Z",
+        "phone": null,
+        "billingAddressId": 853,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 853,
+            "addressLine1": "57256 Ivory Row",
+            "addressLine2": "Suite 865",
+            "city": "West Kiana",
+            "county": "Alabama",
+            "postcode": "96030-0295"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 430
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:45 GMT
+Etag: W/"1ae-ih9G/rvcKjOfkturDuE3/DAptK0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8klj9-1765659464653-243d42d7072f
+
+{
+    "id": 304,
+    "name": "Bethany Jaskolski DDS",
+    "username": "arnulfo.price",
+    "password": "**********",
+    "email": "marylouise.abshire@yahoo.com",
+    "joinDate": "2025-12-13T20:57:39.314Z",
+    "phone": "1-060-388-1334",
+    "billingAddressId": 853,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": {
+        "id": 853,
+        "addressLine1": "57256 Ivory Row",
+        "addressLine2": "Suite 865",
+        "city": "West Kiana",
+        "county": "Alabama",
+        "postcode": "96030-0295"
+    },
+    "shippingAddress": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 430
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:57:45 GMT
+Etag: W/"1ae-ih9G/rvcKjOfkturDuE3/DAptK0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8klj9-1765659464653-243d42d7072f
+
+{
+    "id": 304,
+    "name": "Bethany Jaskolski DDS",
+    "username": "arnulfo.price",
+    "password": "**********",
+    "email": "marylouise.abshire@yahoo.com",
+    "joinDate": "2025-12-13T20:57:39.314Z",
+    "phone": "1-060-388-1334",
+    "billingAddressId": 853,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": {
+        "id": 853,
+        "addressLine1": "57256 Ivory Row",
+        "addressLine2": "Suite 865",
+        "city": "West Kiana",
+        "county": "Alabama",
+        "postcode": "96030-0295"
+    },
+    "shippingAddress": null
+}

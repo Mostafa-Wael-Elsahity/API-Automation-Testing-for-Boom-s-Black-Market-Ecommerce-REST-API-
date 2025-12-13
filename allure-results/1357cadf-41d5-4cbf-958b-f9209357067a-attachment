@@ -1,0 +1,104 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 772
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:32 GMT
+Etag: W/"304-tGkyOp/ohzGQMMVvProkyynuVMU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8nc9h-1765661312022-a3242b1ce433
+
+{
+    "newAddress": {
+        "id": 1538,
+        "addressLine1": "037 Corwin Rue",
+        "addressLine2": "Suite 732",
+        "city": "South Easter",
+        "county": "Indiana",
+        "postcode": "41784"
+    },
+    "customer": {
+        "id": 392,
+        "name": "Dorian Reichert",
+        "username": "merrill.mcglynn",
+        "password": "$2b$10$BRhHWEkPpzFPh4EYlzFTs.5QLkMMZShA6/9sE9khDGwFd2Ul8WJyW",
+        "email": "kourtney.graham@hotmail.com",
+        "joinDate": "2025-12-13T21:28:28.234Z",
+        "phone": "932-575-0825 x8581",
+        "billingAddressId": 1538,
+        "shippingAddressId": 1535,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1538,
+            "addressLine1": "037 Corwin Rue",
+            "addressLine2": "Suite 732",
+            "city": "South Easter",
+            "county": "Indiana",
+            "postcode": "41784"
+        },
+        "shippingAddress": {
+            "id": 1535,
+            "addressLine1": "4290 Carmelo Tunnel",
+            "addressLine2": "Suite 701",
+            "city": "North Jenevastad",
+            "county": "Maine",
+            "postcode": "16639-4255"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 772
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:32 GMT
+Etag: W/"304-tGkyOp/ohzGQMMVvProkyynuVMU"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8nc9h-1765661312022-a3242b1ce433
+
+{
+    "newAddress": {
+        "id": 1538,
+        "addressLine1": "037 Corwin Rue",
+        "addressLine2": "Suite 732",
+        "city": "South Easter",
+        "county": "Indiana",
+        "postcode": "41784"
+    },
+    "customer": {
+        "id": 392,
+        "name": "Dorian Reichert",
+        "username": "merrill.mcglynn",
+        "password": "$2b$10$BRhHWEkPpzFPh4EYlzFTs.5QLkMMZShA6/9sE9khDGwFd2Ul8WJyW",
+        "email": "kourtney.graham@hotmail.com",
+        "joinDate": "2025-12-13T21:28:28.234Z",
+        "phone": "932-575-0825 x8581",
+        "billingAddressId": 1538,
+        "shippingAddressId": 1535,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1538,
+            "addressLine1": "037 Corwin Rue",
+            "addressLine2": "Suite 732",
+            "city": "South Easter",
+            "county": "Indiana",
+            "postcode": "41784"
+        },
+        "shippingAddress": {
+            "id": 1535,
+            "addressLine1": "4290 Carmelo Tunnel",
+            "addressLine2": "Suite 701",
+            "city": "North Jenevastad",
+            "county": "Maine",
+            "postcode": "16639-4255"
+        }
+    }
+}

@@ -1,0 +1,24 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 144
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:28 GMT
+Etag: W/"90-Wad3B+YxGZCOYTly/OhGTRlEUow"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AaDIzs_PXPFkbwO-Y4tqCxHzOm8JrwKLj.za601Rc3BV%2BeZPhq9ZpJ2YOrZo1B62VaHO9IoXan7Sg; Path=/; Expires=Mon, 12 Jan 2026 21:20:28 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::rmbz9-1765660827379-5f55c03d37fa
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 363,
+        "name": "Jacque Purdy",
+        "username": "alexnes",
+        "email": "joaquin.pfeffer@gmail.com"
+    }
+}

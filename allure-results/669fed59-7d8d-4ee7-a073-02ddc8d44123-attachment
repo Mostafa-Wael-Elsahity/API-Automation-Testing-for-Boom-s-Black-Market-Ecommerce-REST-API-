@@ -1,0 +1,158 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 758
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:07 GMT
+Etag: W/"2f6-+wD0xrTRQCNY/FiW4rVh9DYfMhE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5vqg9-1765660506548-732440a633f0
+
+{
+    "id": 769,
+    "customerId": 332,
+    "billingAddressId": 1089,
+    "shippingAddressId": 1090,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:07.118Z",
+    "billingAddress": {
+        "id": 1089,
+        "addressLine1": "5619 Hung Island",
+        "addressLine2": "Suite 214",
+        "city": "Millerborough",
+        "county": "Indiana",
+        "postcode": "30601-0518"
+    },
+    "shippingAddress": {
+        "id": 1090,
+        "addressLine1": "705 Bednar Row",
+        "addressLine2": "Apt. 551",
+        "city": "South Alphonso",
+        "county": "West Virginia",
+        "postcode": "89374-9601"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 11,
+                "name": "Nailgun rounds",
+                "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                "price": "14.87",
+                "stock": 1,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "45.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 758
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:07 GMT
+Etag: W/"2f6-+wD0xrTRQCNY/FiW4rVh9DYfMhE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5vqg9-1765660506548-732440a633f0
+
+{
+    "id": 769,
+    "customerId": 332,
+    "billingAddressId": 1089,
+    "shippingAddressId": 1090,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:15:07.118Z",
+    "billingAddress": {
+        "id": 1089,
+        "addressLine1": "5619 Hung Island",
+        "addressLine2": "Suite 214",
+        "city": "Millerborough",
+        "county": "Indiana",
+        "postcode": "30601-0518"
+    },
+    "shippingAddress": {
+        "id": 1090,
+        "addressLine1": "705 Bednar Row",
+        "addressLine2": "Apt. 551",
+        "city": "South Alphonso",
+        "county": "West Virginia",
+        "postcode": "89374-9601"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 11,
+                "name": "Nailgun rounds",
+                "description": "Corrosion-resistant, heat-stable metal rivets for high-capacity nailguns.",
+                "price": "14.87",
+                "stock": 1,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "45.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 149
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:07 GMT
+Etag: W/"95-N2byynsHAv0EYFQbeCRRNxm8gBs"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::t6zvd-1765660507105-00211c3376d9
+
+{
+    "deletedAddress": {
+        "id": 1086,
+        "addressLine1": "8089 Eleonora Pine",
+        "addressLine2": "Apt. 261",
+        "city": "New Kesha",
+        "county": "Indiana",
+        "postcode": "95285"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 149
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:07 GMT
+Etag: W/"95-N2byynsHAv0EYFQbeCRRNxm8gBs"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::t6zvd-1765660507105-00211c3376d9
+
+{
+    "deletedAddress": {
+        "id": 1086,
+        "addressLine1": "8089 Eleonora Pine",
+        "addressLine2": "Apt. 261",
+        "city": "New Kesha",
+        "county": "Indiana",
+        "postcode": "95285"
+    }
+}

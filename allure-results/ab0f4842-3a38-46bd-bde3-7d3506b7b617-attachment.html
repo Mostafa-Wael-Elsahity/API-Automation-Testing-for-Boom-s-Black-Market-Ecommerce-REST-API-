@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/388/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;2742 Malik Square&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 248&quot;,
+        &quot;city&quot;: &quot;Port Santinachester&quot;,
+        &quot;county&quot;: &quot;Maryland&quot;,
+        &quot;postcode&quot;: &quot;87546&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;082 Doretta Way&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 346&quot;,
+        &quot;city&quot;: &quot;Vikkichester&quot;,
+        &quot;county&quot;: &quot;Texas&quot;,
+        &quot;postcode&quot;: &quot;29365-0425&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AHG-Np6cnGj9M2UyG3c00xfrPB415TdMk.NQ7iqRkX3F5DoOHGMnGpin%2FzZ%2Fv%2Bc1Ai12U8%2FG2hFho</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/388/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AHG-Np6cnGj9M2UyG3c00xfrPB415TdMk.NQ7iqRkX3F5DoOHGMnGpin%2FzZ%2Fv%2Bc1Ai12U8%2FG2hFho&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;2742 Malik Square&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 248&quot;,
+        &quot;city&quot;: &quot;Port Santinachester&quot;,
+        &quot;county&quot;: &quot;Maryland&quot;,
+        &quot;postcode&quot;: &quot;87546&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;082 Doretta Way&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 346&quot;,
+        &quot;city&quot;: &quot;Vikkichester&quot;,
+        &quot;county&quot;: &quot;Texas&quot;,
+        &quot;postcode&quot;: &quot;29365-0425&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

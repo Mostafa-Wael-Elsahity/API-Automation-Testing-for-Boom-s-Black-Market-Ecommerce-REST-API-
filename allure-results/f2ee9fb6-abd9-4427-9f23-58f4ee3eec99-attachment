@@ -1,0 +1,204 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:15 GMT
+Etag: W/"f8-1MWG8rvKRaCZtZBN7Q+4dVWPcvY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AIHoPBYUNVHq70OrDMFH8mpCw_tUuNKKw.qGYdIQZBzJfOX1eehHGPKOsfb96ipy2DEJbXOS%2FfqSw; Path=/; Expires=Mon, 12 Jan 2026 21:12:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k8pxz-1765660334812-e38a45d82b63
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:15 GMT
+Etag: W/"f8-1MWG8rvKRaCZtZBN7Q+4dVWPcvY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AIHoPBYUNVHq70OrDMFH8mpCw_tUuNKKw.qGYdIQZBzJfOX1eehHGPKOsfb96ipy2DEJbXOS%2FfqSw; Path=/; Expires=Mon, 12 Jan 2026 21:12:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k8pxz-1765660334812-e38a45d82b63
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:15 GMT
+Etag: W/"f8-1MWG8rvKRaCZtZBN7Q+4dVWPcvY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AIHoPBYUNVHq70OrDMFH8mpCw_tUuNKKw.qGYdIQZBzJfOX1eehHGPKOsfb96ipy2DEJbXOS%2FfqSw; Path=/; Expires=Mon, 12 Jan 2026 21:12:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k8pxz-1765660334812-e38a45d82b63
+
+{
+    "customer": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com",
+        "joinDate": "2025-12-13T21:12:04.155Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 681
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:15 GMT
+Etag: W/"2a9-Bro9KcOVWWnyhq7scW6PfqNuuV8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::tpnpq-1765660335060-35c5bc5d895b
+
+{
+    "id": 1169,
+    "customerId": 324,
+    "productId": 10,
+    "orderId": 752,
+    "title": "Adipisci et omnis quas.",
+    "body": "Molestiae blanditiis consequatur earum nobis. Ut autem modi. Ipsum dolores perspiciatis amet hic qui enim.",
+    "recommend": null,
+    "rating": 3,
+    "createdAt": "2025-12-13T21:12:14.481Z",
+    "customer": {
+        "username": "alexnes",
+        "avatar": null
+    },
+    "product": {
+        "id": 10,
+        "name": "SFT5 nanite injector",
+        "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+        "price": "14.87",
+        "stock": 4,
+        "categoryName": "Consumables",
+        "supplierName": "Mikkei Combine",
+        "thumbnail": "43.png"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 681
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:15 GMT
+Etag: W/"2a9-Bro9KcOVWWnyhq7scW6PfqNuuV8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::tpnpq-1765660335060-35c5bc5d895b
+
+{
+    "id": 1169,
+    "customerId": 324,
+    "productId": 10,
+    "orderId": 752,
+    "title": "Adipisci et omnis quas.",
+    "body": "Molestiae blanditiis consequatur earum nobis. Ut autem modi. Ipsum dolores perspiciatis amet hic qui enim.",
+    "recommend": null,
+    "rating": 3,
+    "createdAt": "2025-12-13T21:12:14.481Z",
+    "customer": {
+        "username": "alexnes",
+        "avatar": null
+    },
+    "product": {
+        "id": 10,
+        "name": "SFT5 nanite injector",
+        "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+        "price": "14.87",
+        "stock": 4,
+        "categoryName": "Consumables",
+        "supplierName": "Mikkei Combine",
+        "thumbnail": "43.png"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 681
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:15 GMT
+Etag: W/"2a9-Bro9KcOVWWnyhq7scW6PfqNuuV8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::tpnpq-1765660335060-35c5bc5d895b
+
+{
+    "id": 1169,
+    "customerId": 324,
+    "productId": 10,
+    "orderId": 752,
+    "title": "Adipisci et omnis quas.",
+    "body": "Molestiae blanditiis consequatur earum nobis. Ut autem modi. Ipsum dolores perspiciatis amet hic qui enim.",
+    "recommend": null,
+    "rating": 3,
+    "createdAt": "2025-12-13T21:12:14.481Z",
+    "customer": {
+        "username": "alexnes",
+        "avatar": null
+    },
+    "product": {
+        "id": 10,
+        "name": "SFT5 nanite injector",
+        "description": "Long-acting nanite infusions designed to heal tissue damage, boost nanite-powered implants and enhance general wellbeing. Compatible with 1st, 2nd and 3rd generation nanite technology.",
+        "price": "14.87",
+        "stock": 4,
+        "categoryName": "Consumables",
+        "supplierName": "Mikkei Combine",
+        "thumbnail": "43.png"
+    }
+}

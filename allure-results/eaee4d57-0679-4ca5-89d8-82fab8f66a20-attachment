@@ -1,0 +1,65 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AiReMH_By9aXRpeba3rtTJZtEeR8HJcOA.%2BKOfJ%2B97H1r2hL3EAMNBbL7%2BcF2gDyBr3cdlg8QQB68;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:18 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 351,
+    "productId": 13,
+    "orderId": 821,
+    "title": "Qui dignissimos ut omnis fuga.",
+    "body": "Et debitis tempore qui temporibus. Dolorum asperiores inventore vel. Magnam dolor facilis. Quia quasi nisi ut.",
+    "recommend": true,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/351/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=351
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AlQo-A0UcDFwfHyTxttylUNbvQBKPHP5n.yVO%2FaaChTdSor66NaSOwwVE1Hq3Jsrmol1YnIfJw7%2Fo;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:18 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "5204 Schimmel Ville",
+        "addressLine2": "Apt. 840",
+        "city": "West Simona",
+        "county": "Connecticut",
+        "postcode": "13852-5466"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "9637 Beer Road",
+        "addressLine2": "Apt. 168",
+        "city": "Lake Darleentown",
+        "county": "Arkansas",
+        "postcode": "07440-5699"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

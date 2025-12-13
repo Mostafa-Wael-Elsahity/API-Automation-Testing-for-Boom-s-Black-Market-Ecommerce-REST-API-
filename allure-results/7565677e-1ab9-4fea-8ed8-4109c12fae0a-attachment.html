@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/364/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;733 Daugherty Ramp&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 484&quot;,
+        &quot;city&quot;: &quot;East Steveburgh&quot;,
+        &quot;county&quot;: &quot;Ohio&quot;,
+        &quot;postcode&quot;: &quot;63135-2081&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5158 Lesch Meadows&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 856&quot;,
+        &quot;city&quot;: &quot;Shieldsbury&quot;,
+        &quot;county&quot;: &quot;Idaho&quot;,
+        &quot;postcode&quot;: &quot;22862-0682&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AxqghIVlRMM2dUep_SUyBonM9hikU__Za.6Ay4ei4KM5maWTcQDcxNsU%2BcJWm1SiTMXH5EiXMT%2FuY</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/364/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AxqghIVlRMM2dUep_SUyBonM9hikU__Za.6Ay4ei4KM5maWTcQDcxNsU%2BcJWm1SiTMXH5EiXMT%2FuY&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;733 Daugherty Ramp&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 484&quot;,
+        &quot;city&quot;: &quot;East Steveburgh&quot;,
+        &quot;county&quot;: &quot;Ohio&quot;,
+        &quot;postcode&quot;: &quot;63135-2081&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5158 Lesch Meadows&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 856&quot;,
+        &quot;city&quot;: &quot;Shieldsbury&quot;,
+        &quot;county&quot;: &quot;Idaho&quot;,
+        &quot;postcode&quot;: &quot;22862-0682&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

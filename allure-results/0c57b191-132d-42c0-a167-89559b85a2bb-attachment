@@ -1,0 +1,93 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 608
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:35 GMT
+Etag: W/"260-e7UCAmqOEYiXod51PCaDfUtDNu8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m82hw-1765660654925-663562ce0d7f
+
+{
+    "newAddress": {
+        "id": 1164,
+        "addressLine1": "23004 Kuphal Inlet",
+        "addressLine2": "Apt. 420",
+        "city": "Adamston",
+        "county": "Maine",
+        "postcode": "90549-3118"
+    },
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "password": "$2b$10$BFaKIPpOetr8tRSQZJq9YuVwAXKjJ0QXWkWRW0LBS6DpBbLb92ke2",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": 1164,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1164,
+            "addressLine1": "23004 Kuphal Inlet",
+            "addressLine2": "Apt. 420",
+            "city": "Adamston",
+            "county": "Maine",
+            "postcode": "90549-3118"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 11
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:35 GMT
+Etag: W/"b-JhGfHnhuObE/jm2a3naJgm/D404"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::mg6nj-1765660655446-fdf30c74d905
+
+{
+    "cart": [
+        
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:35 GMT
+Etag: W/"ef-ZWmNChgji5voAdHeqU79A/kRz2Y"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AeVAFI_fy114a0oj_SOGoWU2pnKB7XbQI.JA8CQL4mOdDUIq9rrU41cY2GWRImlOr8oswVbcLWlfI; Path=/; Expires=Mon, 12 Jan 2026 21:17:35 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::dt2wh-1765660655292-729d04c6fa77
+
+{
+    "customer": {
+        "id": 342,
+        "name": "Rudy Johnston",
+        "username": "alexnes",
+        "email": "chasity.rohan@yahoo.com",
+        "joinDate": "2025-12-13T21:15:24.936Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

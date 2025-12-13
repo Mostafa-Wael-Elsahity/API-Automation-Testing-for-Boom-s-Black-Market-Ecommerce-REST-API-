@@ -1,0 +1,58 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:09 GMT
+Etag: W/"ef-9qDPL7696xjEJahnUsLsUnlBn0E"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Asu7FptCp8AWGh8JWbuvwPRcFd8Gchf9o.jZ8o%2F3gRsvjsPIzj8l%2BkbCpfV329eqqTfZIcLmMsiDE; Path=/; Expires=Mon, 12 Jan 2026 21:20:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xvbwb-1765660809490-7ae9075f73cd
+
+{
+    "customer": {
+        "id": 355,
+        "name": "Nelida Kuhlman",
+        "username": "alexnes",
+        "email": "milo.goodwin@gmail.com",
+        "joinDate": "2025-12-13T21:19:09.081Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:09 GMT
+Etag: W/"ef-9qDPL7696xjEJahnUsLsUnlBn0E"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ANhFWZ4UbwRqiwJ1jkHvAmsNWlEIPnAEF.VPIMme3arhlxTwbrQFeHq0n%2BblmY2dcH40drGPoh%2FuI; Path=/; Expires=Mon, 12 Jan 2026 21:20:09 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::75tqq-1765660809493-7b750a734e98
+
+{
+    "customer": {
+        "id": 355,
+        "name": "Nelida Kuhlman",
+        "username": "alexnes",
+        "email": "milo.goodwin@gmail.com",
+        "joinDate": "2025-12-13T21:19:09.081Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

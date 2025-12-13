@@ -1,0 +1,183 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 671
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:28 GMT
+Etag: W/"29f-U0276J54a8RklObOK+J8atHwefM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xp7tj-1765660527922-19e6d30d5f54
+
+{
+    "newReview": {
+        "id": 1175,
+        "customerId": 342,
+        "productId": 12,
+        "orderId": 776,
+        "title": "Cupiditate voluptatem maxime.",
+        "body": "Omnis eos harum dolor. Ipsum veritatis sed culpa sunt unde. Perferendis dicta itaque sed nulla incidunt laborum similique.",
+        "recommend": true,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:15:28.184Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 12,
+            "name": "Replica type-3 VRG incendiary payload",
+            "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+            "price": "44.13",
+            "stock": 7,
+            "categoryName": "Replicas",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "57.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 671
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:28 GMT
+Etag: W/"29f-U0276J54a8RklObOK+J8atHwefM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xp7tj-1765660527922-19e6d30d5f54
+
+{
+    "newReview": {
+        "id": 1175,
+        "customerId": 342,
+        "productId": 12,
+        "orderId": 776,
+        "title": "Cupiditate voluptatem maxime.",
+        "body": "Omnis eos harum dolor. Ipsum veritatis sed culpa sunt unde. Perferendis dicta itaque sed nulla incidunt laborum similique.",
+        "recommend": true,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:15:28.184Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 12,
+            "name": "Replica type-3 VRG incendiary payload",
+            "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+            "price": "44.13",
+            "stock": 7,
+            "categoryName": "Replicas",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "57.png"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 671
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:28 GMT
+Etag: W/"29f-U0276J54a8RklObOK+J8atHwefM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::xp7tj-1765660527922-19e6d30d5f54
+
+{
+    "newReview": {
+        "id": 1175,
+        "customerId": 342,
+        "productId": 12,
+        "orderId": 776,
+        "title": "Cupiditate voluptatem maxime.",
+        "body": "Omnis eos harum dolor. Ipsum veritatis sed culpa sunt unde. Perferendis dicta itaque sed nulla incidunt laborum similique.",
+        "recommend": true,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:15:28.184Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 12,
+            "name": "Replica type-3 VRG incendiary payload",
+            "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+            "price": "44.13",
+            "stock": 7,
+            "categoryName": "Replicas",
+            "supplierName": "Mikkei Combine",
+            "thumbnail": "57.png"
+        }
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:28 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5hdzf-1765660528481-ed0b1aa740f6
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:28 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5hdzf-1765660528481-ed0b1aa740f6
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:28 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5hdzf-1765660528481-ed0b1aa740f6
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

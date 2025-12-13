@@ -1,0 +1,207 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 607
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:56 GMT
+Etag: W/"25f-A/sBVID5Aj359YSLiouUXozLsaM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7lpt2-1765660316182-c167720d7605
+
+{
+    "newAddress": {
+        "id": 994,
+        "addressLine1": "290 Jerrold Summit",
+        "addressLine2": "Suite 867",
+        "city": "Rogahnmouth",
+        "county": "Kansas",
+        "postcode": "59658"
+    },
+    "customer": {
+        "id": 319,
+        "name": "Leslie Schaden",
+        "username": "alexnes",
+        "password": "$2b$10$5QI.vy3hwVEtNWqBTfSeFOLYQ4UZcjG.zt1qAZmqFJuEw47kK8VDa",
+        "email": "kenyetta.fahey@yahoo.com",
+        "joinDate": "2025-12-13T21:11:43.197Z",
+        "phone": null,
+        "billingAddressId": 994,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 994,
+            "addressLine1": "290 Jerrold Summit",
+            "addressLine2": "Suite 867",
+            "city": "Rogahnmouth",
+            "county": "Kansas",
+            "postcode": "59658"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 607
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:56 GMT
+Etag: W/"25f-A/sBVID5Aj359YSLiouUXozLsaM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7lpt2-1765660316182-c167720d7605
+
+{
+    "newAddress": {
+        "id": 994,
+        "addressLine1": "290 Jerrold Summit",
+        "addressLine2": "Suite 867",
+        "city": "Rogahnmouth",
+        "county": "Kansas",
+        "postcode": "59658"
+    },
+    "customer": {
+        "id": 319,
+        "name": "Leslie Schaden",
+        "username": "alexnes",
+        "password": "$2b$10$5QI.vy3hwVEtNWqBTfSeFOLYQ4UZcjG.zt1qAZmqFJuEw47kK8VDa",
+        "email": "kenyetta.fahey@yahoo.com",
+        "joinDate": "2025-12-13T21:11:43.197Z",
+        "phone": null,
+        "billingAddressId": 994,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 994,
+            "addressLine1": "290 Jerrold Summit",
+            "addressLine2": "Suite 867",
+            "city": "Rogahnmouth",
+            "county": "Kansas",
+            "postcode": "59658"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 607
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:56 GMT
+Etag: W/"25f-A/sBVID5Aj359YSLiouUXozLsaM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7lpt2-1765660316182-c167720d7605
+
+{
+    "newAddress": {
+        "id": 994,
+        "addressLine1": "290 Jerrold Summit",
+        "addressLine2": "Suite 867",
+        "city": "Rogahnmouth",
+        "county": "Kansas",
+        "postcode": "59658"
+    },
+    "customer": {
+        "id": 319,
+        "name": "Leslie Schaden",
+        "username": "alexnes",
+        "password": "$2b$10$5QI.vy3hwVEtNWqBTfSeFOLYQ4UZcjG.zt1qAZmqFJuEw47kK8VDa",
+        "email": "kenyetta.fahey@yahoo.com",
+        "joinDate": "2025-12-13T21:11:43.197Z",
+        "phone": null,
+        "billingAddressId": 994,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 994,
+            "addressLine1": "290 Jerrold Summit",
+            "addressLine2": "Suite 867",
+            "city": "Rogahnmouth",
+            "county": "Kansas",
+            "postcode": "59658"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 79
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:56 GMT
+Etag: W/"4f-Z96opzkd/m7e3G3PgHH3VPWUze8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::k8pxz-1765660316184-37f2d33f157f
+
+{
+    "cart": {
+        "id": 319,
+        "name": "Leslie Schaden",
+        "username": "alexnes",
+        "cartItems": [
+            
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 79
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:56 GMT
+Etag: W/"4f-Z96opzkd/m7e3G3PgHH3VPWUze8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::k8pxz-1765660316184-37f2d33f157f
+
+{
+    "cart": {
+        "id": 319,
+        "name": "Leslie Schaden",
+        "username": "alexnes",
+        "cartItems": [
+            
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 79
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:11:56 GMT
+Etag: W/"4f-Z96opzkd/m7e3G3PgHH3VPWUze8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::k8pxz-1765660316184-37f2d33f157f
+
+{
+    "cart": {
+        "id": 319,
+        "name": "Leslie Schaden",
+        "username": "alexnes",
+        "cartItems": [
+            
+        ]
+    }
+}

@@ -1,0 +1,262 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:00 GMT
+Etag: W/"f1-joLTqk1xBHRRUu8O9SjjAPSbwqw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A11Ik2aQnmpgstQZlU22st2dQLJw0t_Vx.TrFvWYKDDMCIct14GmkSsoRS%2BDoIDevHBAhmreJriUU; Path=/; Expires=Mon, 12 Jan 2026 21:24:00 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hpqlx-1765661039700-5ac747bdf455
+
+{
+    "customer": {
+        "id": 370,
+        "name": "Carmela Schumm",
+        "username": "alexnes",
+        "email": "jonas.zemlak@hotmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:00 GMT
+Etag: W/"f1-joLTqk1xBHRRUu8O9SjjAPSbwqw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A11Ik2aQnmpgstQZlU22st2dQLJw0t_Vx.TrFvWYKDDMCIct14GmkSsoRS%2BDoIDevHBAhmreJriUU; Path=/; Expires=Mon, 12 Jan 2026 21:24:00 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hpqlx-1765661039700-5ac747bdf455
+
+{
+    "customer": {
+        "id": 370,
+        "name": "Carmela Schumm",
+        "username": "alexnes",
+        "email": "jonas.zemlak@hotmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 298
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:00 GMT
+Etag: W/"12a-dMnU9YmdTI/rO5LFg3GtXsw5jTY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r9qws-1765661039798-6735659a109f
+
+{
+    "id": 370,
+    "name": "Marilee Padberg",
+    "username": "angie.vandervort",
+    "password": "**********",
+    "email": "kasha.murphy@gmail.com",
+    "joinDate": "2025-12-13T21:23:45.337Z",
+    "phone": "751-589-3740 x21482",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 298
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:00 GMT
+Etag: W/"12a-dMnU9YmdTI/rO5LFg3GtXsw5jTY"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::r9qws-1765661039798-6735659a109f
+
+{
+    "id": 370,
+    "name": "Marilee Padberg",
+    "username": "angie.vandervort",
+    "password": "**********",
+    "email": "kasha.murphy@gmail.com",
+    "joinDate": "2025-12-13T21:23:45.337Z",
+    "phone": "751-589-3740 x21482",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:00 GMT
+Etag: W/"f1-joLTqk1xBHRRUu8O9SjjAPSbwqw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AS6023WCRHzS2B5zL3qIBF1UKvaX6o-DI.dzBt6o%2FibfyxU7nw4VvmetwsnAmuZDIpyNwNeokUBe0; Path=/; Expires=Mon, 12 Jan 2026 21:24:00 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::crzj8-1765661039805-2bc5d299dd61
+
+{
+    "customer": {
+        "id": 370,
+        "name": "Carmela Schumm",
+        "username": "alexnes",
+        "email": "jonas.zemlak@hotmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 665
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:00 GMT
+Etag: W/"299-Ti9nVA38mxnlXjm5cSrpbyJc0aM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::zzc9v-1765661039799-3c3f0e19cf62
+
+{
+    "newAddress": {
+        "id": 1330,
+        "addressLine1": "642 Hansen Shoals",
+        "addressLine2": "Suite 934",
+        "city": "New Karissafort",
+        "county": "Massachusetts",
+        "postcode": "67539-1524"
+    },
+    "customer": {
+        "id": 370,
+        "name": "Marilee Padberg",
+        "username": "angie.vandervort",
+        "password": "$2b$10$aMrn5/mvrslT8wy4WfyZXOy2lPH73xTcDZLgJfdPCdtibZudcvTSG",
+        "email": "kasha.murphy@gmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": "751-589-3740 x21482",
+        "billingAddressId": 1330,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1330,
+            "addressLine1": "642 Hansen Shoals",
+            "addressLine2": "Suite 934",
+            "city": "New Karissafort",
+            "county": "Massachusetts",
+            "postcode": "67539-1524"
+        },
+        "shippingAddress": null
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:00 GMT
+Etag: W/"f1-joLTqk1xBHRRUu8O9SjjAPSbwqw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AS6023WCRHzS2B5zL3qIBF1UKvaX6o-DI.dzBt6o%2FibfyxU7nw4VvmetwsnAmuZDIpyNwNeokUBe0; Path=/; Expires=Mon, 12 Jan 2026 21:24:00 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::crzj8-1765661039805-2bc5d299dd61
+
+{
+    "customer": {
+        "id": 370,
+        "name": "Carmela Schumm",
+        "username": "alexnes",
+        "email": "jonas.zemlak@hotmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 665
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:00 GMT
+Etag: W/"299-Ti9nVA38mxnlXjm5cSrpbyJc0aM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::zzc9v-1765661039799-3c3f0e19cf62
+
+{
+    "newAddress": {
+        "id": 1330,
+        "addressLine1": "642 Hansen Shoals",
+        "addressLine2": "Suite 934",
+        "city": "New Karissafort",
+        "county": "Massachusetts",
+        "postcode": "67539-1524"
+    },
+    "customer": {
+        "id": 370,
+        "name": "Marilee Padberg",
+        "username": "angie.vandervort",
+        "password": "$2b$10$aMrn5/mvrslT8wy4WfyZXOy2lPH73xTcDZLgJfdPCdtibZudcvTSG",
+        "email": "kasha.murphy@gmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": "751-589-3740 x21482",
+        "billingAddressId": 1330,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1330,
+            "addressLine1": "642 Hansen Shoals",
+            "addressLine2": "Suite 934",
+            "city": "New Karissafort",
+            "county": "Massachusetts",
+            "postcode": "67539-1524"
+        },
+        "shippingAddress": null
+    }
+}

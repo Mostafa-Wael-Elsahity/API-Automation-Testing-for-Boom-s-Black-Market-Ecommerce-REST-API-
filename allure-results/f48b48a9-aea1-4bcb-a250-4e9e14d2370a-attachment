@@ -1,0 +1,104 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/307/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=307
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AfTlZnQ7LTRmeUtps4p6gDYpVGx02ZQCo.VOYtKLhiUTM2aukXXvGWXyufqi76pSKx22dzaMmZgLM;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "39089 Coralie Common",
+        "addressLine2": "Apt. 652",
+        "city": "New Emelinahaven",
+        "county": "Iowa",
+        "postcode": "45894"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "3673 Cartwright Creek",
+        "addressLine2": "Suite 284",
+        "city": "Port Aide",
+        "county": "Alaska",
+        "postcode": "08977-5460"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/307/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=307
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AfTlZnQ7LTRmeUtps4p6gDYpVGx02ZQCo.VOYtKLhiUTM2aukXXvGWXyufqi76pSKx22dzaMmZgLM;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:57 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "39089 Coralie Common",
+        "addressLine2": "Apt. 652",
+        "city": "New Emelinahaven",
+        "county": "Iowa",
+        "postcode": "45894"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "3673 Cartwright Creek",
+        "addressLine2": "Suite 284",
+        "city": "Port Aide",
+        "county": "Alaska",
+        "postcode": "08977-5460"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 6,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

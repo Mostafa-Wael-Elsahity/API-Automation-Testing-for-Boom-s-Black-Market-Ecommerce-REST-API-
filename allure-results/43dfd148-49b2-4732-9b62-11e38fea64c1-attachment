@@ -1,0 +1,315 @@
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6bdsm-1765661337411-c10b69994f85
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6bdsm-1765661337411-c10b69994f85
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6bdsm-1765661337411-c10b69994f85
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AbHdtklZTQAfk6vTbZMVXTPxsYxhaUYpF.5T%2FqoLfA13k1P6dRpGxLn2Pro8xylY2rg3t0jY6hqCM; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tqgx9-1765661336914-b74ad12d7d26
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 378
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"17a-r59Zv4yZS58dWIFUMNpAGo92tC4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::fwqxb-1765661337410-ffbc658f56e9
+
+{
+    "id": 2,
+    "name": "Short-range thermal sensors",
+    "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "G & B Supplies",
+    "thumbnail": "28.png",
+    "averageRating": "3.5",
+    "totalRatings": 6,
+    "numOfTimesOrdered": 24
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AbHdtklZTQAfk6vTbZMVXTPxsYxhaUYpF.5T%2FqoLfA13k1P6dRpGxLn2Pro8xylY2rg3t0jY6hqCM; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tqgx9-1765661336914-b74ad12d7d26
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 378
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"17a-r59Zv4yZS58dWIFUMNpAGo92tC4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::fwqxb-1765661337410-ffbc658f56e9
+
+{
+    "id": 2,
+    "name": "Short-range thermal sensors",
+    "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "G & B Supplies",
+    "thumbnail": "28.png",
+    "averageRating": "3.5",
+    "totalRatings": 6,
+    "numOfTimesOrdered": 24
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AbHdtklZTQAfk6vTbZMVXTPxsYxhaUYpF.5T%2FqoLfA13k1P6dRpGxLn2Pro8xylY2rg3t0jY6hqCM; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tqgx9-1765661336914-b74ad12d7d26
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 378
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"17a-r59Zv4yZS58dWIFUMNpAGo92tC4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::fwqxb-1765661337410-ffbc658f56e9
+
+{
+    "id": 2,
+    "name": "Short-range thermal sensors",
+    "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "G & B Supplies",
+    "thumbnail": "28.png",
+    "averageRating": "3.5",
+    "totalRatings": 6,
+    "numOfTimesOrdered": 24
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AFuYVwwEYnIq1vAKw1NjhNExWGrxGac4N.vm9K5QyOfYCM06tsP%2FvbWedT18p4IpT4UaUKzlBZLn8; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d5vxc-1765661336914-5ff721c6e241
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AFuYVwwEYnIq1vAKw1NjhNExWGrxGac4N.vm9K5QyOfYCM06tsP%2FvbWedT18p4IpT4UaUKzlBZLn8; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d5vxc-1765661336914-5ff721c6e241
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AFuYVwwEYnIq1vAKw1NjhNExWGrxGac4N.vm9K5QyOfYCM06tsP%2FvbWedT18p4IpT4UaUKzlBZLn8; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d5vxc-1765661336914-5ff721c6e241
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

@@ -1,0 +1,759 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:31 GMT
+Etag: W/"128a-bDbw1C0liFH+7HtCMqVoEtyKZoQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::l2f2s-1765660531007-ddb374689fe3
+Transfer-Encoding: chunked
+
+{
+    "id": 342,
+    "name": "Rudy Johnston",
+    "username": "alexnes",
+    "orders": [
+        {
+            "id": 782,
+            "customerId": 342,
+            "billingAddressId": 1126,
+            "shippingAddressId": 1127,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:31.047Z",
+            "shippingAddress": {
+                "id": 1127,
+                "addressLine1": "627 Shena Square",
+                "addressLine2": "Apt. 664",
+                "city": "New Quentinhaven",
+                "county": "Illinois",
+                "postcode": "79955"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 781,
+            "customerId": 342,
+            "billingAddressId": 1123,
+            "shippingAddressId": 1125,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:30.776Z",
+            "shippingAddress": {
+                "id": 1125,
+                "addressLine1": "386 Shandra Springs",
+                "addressLine2": "Apt. 965",
+                "city": "Bernierland",
+                "county": "Florida",
+                "postcode": "42360"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 780,
+            "customerId": 342,
+            "billingAddressId": 1122,
+            "shippingAddressId": 1124,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:30.738Z",
+            "shippingAddress": {
+                "id": 1124,
+                "addressLine1": "304 Dare Isle",
+                "addressLine2": "Apt. 854",
+                "city": "Joyceland",
+                "county": "Indiana",
+                "postcode": "90986"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 779,
+            "customerId": 342,
+            "billingAddressId": 1119,
+            "shippingAddressId": 1120,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:29.053Z",
+            "shippingAddress": {
+                "id": 1120,
+                "addressLine1": "89432 Abshire Squares",
+                "addressLine2": "Apt. 701",
+                "city": "East Shirlymouth",
+                "county": "Oklahoma",
+                "postcode": "73001"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 778,
+            "customerId": 342,
+            "billingAddressId": 1117,
+            "shippingAddressId": 1118,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:27.655Z",
+            "shippingAddress": {
+                "id": 1118,
+                "addressLine1": "388 Brown Route",
+                "addressLine2": "Apt. 093",
+                "city": "Grantburgh",
+                "county": "Georgia",
+                "postcode": "35242-9325"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 777,
+            "customerId": 342,
+            "billingAddressId": 1115,
+            "shippingAddressId": 1116,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:27.325Z",
+            "shippingAddress": {
+                "id": 1116,
+                "addressLine1": "21106 Reilly Mill",
+                "addressLine2": "Apt. 797",
+                "city": "West Austin",
+                "county": "Nebraska",
+                "postcode": "95767"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 776,
+            "customerId": 342,
+            "billingAddressId": 1112,
+            "shippingAddressId": 1113,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:26.984Z",
+            "shippingAddress": {
+                "id": 1113,
+                "addressLine1": "163 Cleora Square",
+                "addressLine2": "Apt. 042",
+                "city": "South Mable",
+                "county": "North Dakota",
+                "postcode": "37928"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:31 GMT
+Etag: W/"128a-bDbw1C0liFH+7HtCMqVoEtyKZoQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::l2f2s-1765660531007-ddb374689fe3
+Transfer-Encoding: chunked
+
+{
+    "id": 342,
+    "name": "Rudy Johnston",
+    "username": "alexnes",
+    "orders": [
+        {
+            "id": 782,
+            "customerId": 342,
+            "billingAddressId": 1126,
+            "shippingAddressId": 1127,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:31.047Z",
+            "shippingAddress": {
+                "id": 1127,
+                "addressLine1": "627 Shena Square",
+                "addressLine2": "Apt. 664",
+                "city": "New Quentinhaven",
+                "county": "Illinois",
+                "postcode": "79955"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 781,
+            "customerId": 342,
+            "billingAddressId": 1123,
+            "shippingAddressId": 1125,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:30.776Z",
+            "shippingAddress": {
+                "id": 1125,
+                "addressLine1": "386 Shandra Springs",
+                "addressLine2": "Apt. 965",
+                "city": "Bernierland",
+                "county": "Florida",
+                "postcode": "42360"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 780,
+            "customerId": 342,
+            "billingAddressId": 1122,
+            "shippingAddressId": 1124,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:30.738Z",
+            "shippingAddress": {
+                "id": 1124,
+                "addressLine1": "304 Dare Isle",
+                "addressLine2": "Apt. 854",
+                "city": "Joyceland",
+                "county": "Indiana",
+                "postcode": "90986"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 779,
+            "customerId": 342,
+            "billingAddressId": 1119,
+            "shippingAddressId": 1120,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:29.053Z",
+            "shippingAddress": {
+                "id": 1120,
+                "addressLine1": "89432 Abshire Squares",
+                "addressLine2": "Apt. 701",
+                "city": "East Shirlymouth",
+                "county": "Oklahoma",
+                "postcode": "73001"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 778,
+            "customerId": 342,
+            "billingAddressId": 1117,
+            "shippingAddressId": 1118,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:27.655Z",
+            "shippingAddress": {
+                "id": 1118,
+                "addressLine1": "388 Brown Route",
+                "addressLine2": "Apt. 093",
+                "city": "Grantburgh",
+                "county": "Georgia",
+                "postcode": "35242-9325"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 777,
+            "customerId": 342,
+            "billingAddressId": 1115,
+            "shippingAddressId": 1116,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:27.325Z",
+            "shippingAddress": {
+                "id": 1116,
+                "addressLine1": "21106 Reilly Mill",
+                "addressLine2": "Apt. 797",
+                "city": "West Austin",
+                "county": "Nebraska",
+                "postcode": "95767"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 776,
+            "customerId": 342,
+            "billingAddressId": 1112,
+            "shippingAddressId": 1113,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:26.984Z",
+            "shippingAddress": {
+                "id": 1113,
+                "addressLine1": "163 Cleora Square",
+                "addressLine2": "Apt. 042",
+                "city": "South Mable",
+                "county": "North Dakota",
+                "postcode": "37928"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:31 GMT
+Etag: W/"128a-bDbw1C0liFH+7HtCMqVoEtyKZoQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::l2f2s-1765660531007-ddb374689fe3
+Transfer-Encoding: chunked
+
+{
+    "id": 342,
+    "name": "Rudy Johnston",
+    "username": "alexnes",
+    "orders": [
+        {
+            "id": 782,
+            "customerId": 342,
+            "billingAddressId": 1126,
+            "shippingAddressId": 1127,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:31.047Z",
+            "shippingAddress": {
+                "id": 1127,
+                "addressLine1": "627 Shena Square",
+                "addressLine2": "Apt. 664",
+                "city": "New Quentinhaven",
+                "county": "Illinois",
+                "postcode": "79955"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 781,
+            "customerId": 342,
+            "billingAddressId": 1123,
+            "shippingAddressId": 1125,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:30.776Z",
+            "shippingAddress": {
+                "id": 1125,
+                "addressLine1": "386 Shandra Springs",
+                "addressLine2": "Apt. 965",
+                "city": "Bernierland",
+                "county": "Florida",
+                "postcode": "42360"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 780,
+            "customerId": 342,
+            "billingAddressId": 1122,
+            "shippingAddressId": 1124,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:30.738Z",
+            "shippingAddress": {
+                "id": 1124,
+                "addressLine1": "304 Dare Isle",
+                "addressLine2": "Apt. 854",
+                "city": "Joyceland",
+                "county": "Indiana",
+                "postcode": "90986"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 779,
+            "customerId": 342,
+            "billingAddressId": 1119,
+            "shippingAddressId": 1120,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:29.053Z",
+            "shippingAddress": {
+                "id": 1120,
+                "addressLine1": "89432 Abshire Squares",
+                "addressLine2": "Apt. 701",
+                "city": "East Shirlymouth",
+                "county": "Oklahoma",
+                "postcode": "73001"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 778,
+            "customerId": 342,
+            "billingAddressId": 1117,
+            "shippingAddressId": 1118,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:27.655Z",
+            "shippingAddress": {
+                "id": 1118,
+                "addressLine1": "388 Brown Route",
+                "addressLine2": "Apt. 093",
+                "city": "Grantburgh",
+                "county": "Georgia",
+                "postcode": "35242-9325"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 777,
+            "customerId": 342,
+            "billingAddressId": 1115,
+            "shippingAddressId": 1116,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:27.325Z",
+            "shippingAddress": {
+                "id": 1116,
+                "addressLine1": "21106 Reilly Mill",
+                "addressLine2": "Apt. 797",
+                "city": "West Austin",
+                "county": "Nebraska",
+                "postcode": "95767"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        },
+        {
+            "id": 776,
+            "customerId": 342,
+            "billingAddressId": 1112,
+            "shippingAddressId": 1113,
+            "status": "completed",
+            "paymentMethod": "Card",
+            "total": "10",
+            "createdAt": "2025-12-13T21:15:26.984Z",
+            "shippingAddress": {
+                "id": 1113,
+                "addressLine1": "163 Cleora Square",
+                "addressLine2": "Apt. 042",
+                "city": "South Mable",
+                "county": "North Dakota",
+                "postcode": "37928"
+            },
+            "orderItems": [
+                {
+                    "quantity": 1,
+                    "product": {
+                        "id": 12,
+                        "name": "Replica type-3 VRG incendiary payload",
+                        "description": "This is a replica of the incendiary payload used by Corporia squadrons during the 27th century conflicts in the Verzan Zone.",
+                        "price": "44.13",
+                        "stock": 4,
+                        "categoryName": "Replicas",
+                        "supplierName": "Mikkei Combine",
+                        "thumbnail": "57.png"
+                    }
+                }
+            ]
+        }
+    ]
+}

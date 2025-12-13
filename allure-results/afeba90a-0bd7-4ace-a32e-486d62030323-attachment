@@ -1,0 +1,210 @@
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:53 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A6dBqb4WVrtpE1mCQtRaMlrDxXtmsSV0Y.IvHQvSuTC8oiBmjYoI5dB8x5fVHATcfO%2BdycN%2Br%2FwxA; Path=/; Expires=Mon, 12 Jan 2026 21:28:53 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k6qmn-1765661333141-844a39cd660a
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:53 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A6dBqb4WVrtpE1mCQtRaMlrDxXtmsSV0Y.IvHQvSuTC8oiBmjYoI5dB8x5fVHATcfO%2BdycN%2Br%2FwxA; Path=/; Expires=Mon, 12 Jan 2026 21:28:53 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k6qmn-1765661333141-844a39cd660a
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 401 Unauthorized
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 51
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:53 GMT
+Etag: W/"33-cm6Y96FPQDd7fVTdZLma4OtWwbU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A6dBqb4WVrtpE1mCQtRaMlrDxXtmsSV0Y.IvHQvSuTC8oiBmjYoI5dB8x5fVHATcfO%2BdycN%2Br%2FwxA; Path=/; Expires=Mon, 12 Jan 2026 21:28:53 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::k6qmn-1765661333141-844a39cd660a
+
+{
+    "error": {
+        "status": 401,
+        "info": "Invalid username."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 860
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:53 GMT
+Etag: W/"35c-Rz3chu2U5NhBQtfUn8h31baLF4g"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661333197-0979759eadc9
+
+{
+    "page": 1,
+    "count": 2,
+    "totalResults": 2,
+    "products": [
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 119,
+            "name": "Double-Bulleit Frontier Bourbon",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 3,
+            "numOfReviews": 1,
+            "averageRating": "0",
+            "description": "Original Kentucky bourbon whiskey with high-rye content, distinctive oaky aroma, spicy notes, subtle toffee flavour and an ultra smooth finish.",
+            "price": "32",
+            "stock": 572,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "bottle_01.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 860
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:53 GMT
+Etag: W/"35c-Rz3chu2U5NhBQtfUn8h31baLF4g"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661333197-0979759eadc9
+
+{
+    "page": 1,
+    "count": 2,
+    "totalResults": 2,
+    "products": [
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 119,
+            "name": "Double-Bulleit Frontier Bourbon",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 3,
+            "numOfReviews": 1,
+            "averageRating": "0",
+            "description": "Original Kentucky bourbon whiskey with high-rye content, distinctive oaky aroma, spicy notes, subtle toffee flavour and an ultra smooth finish.",
+            "price": "32",
+            "stock": 572,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "bottle_01.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 860
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:53 GMT
+Etag: W/"35c-Rz3chu2U5NhBQtfUn8h31baLF4g"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661333197-0979759eadc9
+
+{
+    "page": 1,
+    "count": 2,
+    "totalResults": 2,
+    "products": [
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 119,
+            "name": "Double-Bulleit Frontier Bourbon",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 3,
+            "numOfReviews": 1,
+            "averageRating": "0",
+            "description": "Original Kentucky bourbon whiskey with high-rye content, distinctive oaky aroma, spicy notes, subtle toffee flavour and an ultra smooth finish.",
+            "price": "32",
+            "stock": 572,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "bottle_01.png"
+        }
+    ]
+}

@@ -1,0 +1,330 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 860
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:58 GMT
+Etag: W/"35c-Rz3chu2U5NhBQtfUn8h31baLF4g"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::9c8d2-1765661037929-f9db2fd2fef2
+
+{
+    "page": 1,
+    "count": 2,
+    "totalResults": 2,
+    "products": [
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 119,
+            "name": "Double-Bulleit Frontier Bourbon",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 3,
+            "numOfReviews": 1,
+            "averageRating": "0",
+            "description": "Original Kentucky bourbon whiskey with high-rye content, distinctive oaky aroma, spicy notes, subtle toffee flavour and an ultra smooth finish.",
+            "price": "32",
+            "stock": 572,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "bottle_01.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 860
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:58 GMT
+Etag: W/"35c-Rz3chu2U5NhBQtfUn8h31baLF4g"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::9c8d2-1765661037929-f9db2fd2fef2
+
+{
+    "page": 1,
+    "count": 2,
+    "totalResults": 2,
+    "products": [
+        {
+            "id": 5,
+            "name": "ARC-3000 disruptor device",
+            "numOfTimesOrdered": 6,
+            "totalUnitsOrdered": 26,
+            "numOfReviews": 3,
+            "averageRating": "3",
+            "description": "Intended for short-range use, this device sends out a high-speed electircal pulse that fries any nearby circuitry and permanently disables all electornics.",
+            "price": "460.56",
+            "stock": 0,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "31.png"
+        },
+        {
+            "id": 119,
+            "name": "Double-Bulleit Frontier Bourbon",
+            "numOfTimesOrdered": 1,
+            "totalUnitsOrdered": 3,
+            "numOfReviews": 1,
+            "averageRating": "0",
+            "description": "Original Kentucky bourbon whiskey with high-rye content, distinctive oaky aroma, spicy notes, subtle toffee flavour and an ultra smooth finish.",
+            "price": "32",
+            "stock": 572,
+            "categoryName": "Consumables",
+            "supplierName": "Ferrous Corp",
+            "thumbnail": "bottle_01.png"
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:58 GMT
+Etag: W/"f1-joLTqk1xBHRRUu8O9SjjAPSbwqw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AG5izUUyMVtNRySMSWSfyxIk_SE3QhBHK.p3CwVsvKW%2FZOjET6pL6JgEcDKmIVlPGz%2Fag1K8Gy0o0; Path=/; Expires=Mon, 12 Jan 2026 21:23:58 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7snvq-1765661037613-9759741bd5d3
+
+{
+    "customer": {
+        "id": 370,
+        "name": "Carmela Schumm",
+        "username": "alexnes",
+        "email": "jonas.zemlak@hotmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:58 GMT
+Etag: W/"f1-joLTqk1xBHRRUu8O9SjjAPSbwqw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AG-dbFygDJB8eWJxA1BPSL0c_RyiEghG3.Qs%2FCVGjB8vuBIlP56h%2Bp4CCyySmGCjEsdkim%2BH0vaCo; Path=/; Expires=Mon, 12 Jan 2026 21:23:58 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::j8fh7-1765661037605-b9bb149242c5
+
+{
+    "customer": {
+        "id": 370,
+        "name": "Carmela Schumm",
+        "username": "alexnes",
+        "email": "jonas.zemlak@hotmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:58 GMT
+Etag: W/"f1-joLTqk1xBHRRUu8O9SjjAPSbwqw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AMntGuM8QDScbBYuWRCGYxhhzeD6Ze44j.DqcF82aQufGVGJNLFOCWPBUCghl%2Fn%2B%2BqUW32g4oucDw; Path=/; Expires=Mon, 12 Jan 2026 21:23:58 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765661037604-7ff922bb76b4
+
+{
+    "customer": {
+        "id": 370,
+        "name": "Carmela Schumm",
+        "username": "alexnes",
+        "email": "jonas.zemlak@hotmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:58 GMT
+Etag: W/"f1-joLTqk1xBHRRUu8O9SjjAPSbwqw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AMntGuM8QDScbBYuWRCGYxhhzeD6Ze44j.DqcF82aQufGVGJNLFOCWPBUCghl%2Fn%2B%2BqUW32g4oucDw; Path=/; Expires=Mon, 12 Jan 2026 21:23:58 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::m4vtz-1765661037604-7ff922bb76b4
+
+{
+    "customer": {
+        "id": 370,
+        "name": "Carmela Schumm",
+        "username": "alexnes",
+        "email": "jonas.zemlak@hotmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:58 GMT
+Etag: W/"f1-joLTqk1xBHRRUu8O9SjjAPSbwqw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AG-dbFygDJB8eWJxA1BPSL0c_RyiEghG3.Qs%2FCVGjB8vuBIlP56h%2Bp4CCyySmGCjEsdkim%2BH0vaCo; Path=/; Expires=Mon, 12 Jan 2026 21:23:58 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::j8fh7-1765661037605-b9bb149242c5
+
+{
+    "customer": {
+        "id": 370,
+        "name": "Carmela Schumm",
+        "username": "alexnes",
+        "email": "jonas.zemlak@hotmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:58 GMT
+Etag: W/"f1-joLTqk1xBHRRUu8O9SjjAPSbwqw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AG5izUUyMVtNRySMSWSfyxIk_SE3QhBHK.p3CwVsvKW%2FZOjET6pL6JgEcDKmIVlPGz%2Fag1K8Gy0o0; Path=/; Expires=Mon, 12 Jan 2026 21:23:58 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7snvq-1765661037613-9759741bd5d3
+
+{
+    "customer": {
+        "id": 370,
+        "name": "Carmela Schumm",
+        "username": "alexnes",
+        "email": "jonas.zemlak@hotmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:58 GMT
+Etag: W/"f1-joLTqk1xBHRRUu8O9SjjAPSbwqw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AHl0-WFNkB3su2Ji3Z0kSVxPJBJ8DfYTK.MrB8F1y2OkNxjo1qLwjdO4EHnQjeckmWH0cLHN0pZUE; Path=/; Expires=Mon, 12 Jan 2026 21:23:58 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d5vxc-1765661037657-68f66459b4f0
+
+{
+    "customer": {
+        "id": 370,
+        "name": "Carmela Schumm",
+        "username": "alexnes",
+        "email": "jonas.zemlak@hotmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 241
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:23:58 GMT
+Etag: W/"f1-joLTqk1xBHRRUu8O9SjjAPSbwqw"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AHl0-WFNkB3su2Ji3Z0kSVxPJBJ8DfYTK.MrB8F1y2OkNxjo1qLwjdO4EHnQjeckmWH0cLHN0pZUE; Path=/; Expires=Mon, 12 Jan 2026 21:23:58 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::d5vxc-1765661037657-68f66459b4f0
+
+{
+    "customer": {
+        "id": 370,
+        "name": "Carmela Schumm",
+        "username": "alexnes",
+        "email": "jonas.zemlak@hotmail.com",
+        "joinDate": "2025-12-13T21:23:45.337Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

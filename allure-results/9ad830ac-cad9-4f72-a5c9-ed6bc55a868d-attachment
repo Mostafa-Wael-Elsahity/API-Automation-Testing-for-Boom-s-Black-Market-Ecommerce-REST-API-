@@ -1,0 +1,87 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 282
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:25 GMT
+Etag: W/"11a-k8dHqZAQKzBRhEhjh/Lph2U7N6c"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::nbhhd-1765661065232-19f0627daa46
+
+{
+    "id": 374,
+    "name": "Damion Sauer",
+    "username": "alexnes",
+    "password": "**********",
+    "email": "judson.nolan@gmail.com",
+    "joinDate": "2025-12-13T21:24:08.961Z",
+    "phone": null,
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null,
+    "oAuth": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 282
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:25 GMT
+Etag: W/"11a-k8dHqZAQKzBRhEhjh/Lph2U7N6c"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::nbhhd-1765661065232-19f0627daa46
+
+{
+    "id": 374,
+    "name": "Damion Sauer",
+    "username": "alexnes",
+    "password": "**********",
+    "email": "judson.nolan@gmail.com",
+    "joinDate": "2025-12-13T21:24:08.961Z",
+    "phone": null,
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null,
+    "oAuth": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 282
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:25 GMT
+Etag: W/"11a-k8dHqZAQKzBRhEhjh/Lph2U7N6c"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::nbhhd-1765661065232-19f0627daa46
+
+{
+    "id": 374,
+    "name": "Damion Sauer",
+    "username": "alexnes",
+    "password": "**********",
+    "email": "judson.nolan@gmail.com",
+    "joinDate": "2025-12-13T21:24:08.961Z",
+    "phone": null,
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null,
+    "oAuth": null
+}

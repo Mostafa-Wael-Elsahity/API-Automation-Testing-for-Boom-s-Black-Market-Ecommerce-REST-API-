@@ -1,0 +1,72 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:03 GMT
+Etag: W/"9c-YPKG+zytDfC4pCVxBOfIV35bIMo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ptgm8-1765661342587-fc48cc4750e5
+
+{
+    "deletedAddress": {
+        "id": 1567,
+        "addressLine1": "809 Cummerata Highway",
+        "addressLine2": "Suite 896",
+        "city": "Bretside",
+        "county": "Oregon",
+        "postcode": "01957-5128"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:03 GMT
+Etag: W/"9c-YPKG+zytDfC4pCVxBOfIV35bIMo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ptgm8-1765661342587-fc48cc4750e5
+
+{
+    "deletedAddress": {
+        "id": 1567,
+        "addressLine1": "809 Cummerata Highway",
+        "addressLine2": "Suite 896",
+        "city": "Bretside",
+        "county": "Oregon",
+        "postcode": "01957-5128"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:03 GMT
+Etag: W/"9c-YPKG+zytDfC4pCVxBOfIV35bIMo"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ptgm8-1765661342587-fc48cc4750e5
+
+{
+    "deletedAddress": {
+        "id": 1567,
+        "addressLine1": "809 Cummerata Highway",
+        "addressLine2": "Suite 896",
+        "city": "Bretside",
+        "county": "Oregon",
+        "postcode": "01957-5128"
+    }
+}

@@ -1,0 +1,115 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:54 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AeNnFUiwnyOn5z7c3wfrQ5eoAbRpYEQ5V.ky8W3xxMeyM%2FStBzkwNaXFQLkut%2BnLuu4PQHvkp50Zo; Path=/; Expires=Mon, 12 Jan 2026 21:20:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::89rh7-1765660853756-df730c0de3ca
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:54 GMT
+Etag: W/"f2-dFoRCMCmOzp1iQEiedNir97iSQo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AxqghIVlRMM2dUep_SUyBonM9hikU__Za.6Ay4ei4KM5maWTcQDcxNsU%2BcJWm1SiTMXH5EiXMT%2FuY; Path=/; Expires=Mon, 12 Jan 2026 21:20:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tnf5x-1765660854230-a7c9019f2017
+
+{
+    "customer": {
+        "id": 364,
+        "name": "Dian Nikolaus",
+        "username": "alexnes",
+        "email": "lucinda.emmerich@gmail.com",
+        "joinDate": "2025-12-13T21:20:33.727Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 901
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:54 GMT
+Etag: W/"385-o8kr5MpNh/gYgky+ocB7UtJ2TD4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jl4j7-1765660854417-6187e42cfbb2
+
+{
+    "deletedOrder": {
+        "id": 855,
+        "customerId": 364,
+        "billingAddressId": 1314,
+        "shippingAddressId": 1315,
+        "status": "completed",
+        "paymentMethod": "Card",
+        "total": "10",
+        "createdAt": "2025-12-13T21:20:52.952Z",
+        "billingAddress": {
+            "id": 1314,
+            "addressLine1": "130 Karima Motorway",
+            "addressLine2": "Suite 488",
+            "city": "North Johniechester",
+            "county": "Utah",
+            "postcode": "16875"
+        },
+        "shippingAddress": {
+            "id": 1315,
+            "addressLine1": "42456 My Inlet",
+            "addressLine2": "Suite 601",
+            "city": "Wildermanhaven",
+            "county": "Virginia",
+            "postcode": "48923"
+        },
+        "orderItems": [
+            {
+                "quantity": 1,
+                "product": {
+                    "id": 13,
+                    "name": "Liquid neodymium suspension, 300ml",
+                    "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                    "price": "2.76",
+                    "stock": 168,
+                    "categoryName": "Consumables",
+                    "supplierName": "G & B Supplies",
+                    "thumbnail": "61.png"
+                }
+            }
+        ]
+    }
+}

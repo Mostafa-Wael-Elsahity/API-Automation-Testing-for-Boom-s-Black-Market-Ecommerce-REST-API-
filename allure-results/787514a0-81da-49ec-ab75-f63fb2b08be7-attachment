@@ -1,0 +1,285 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "invalid_username",
+    "password": ""
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "invalid_username",
+    "password": ""
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "invalid_username",
+    "password": ""
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/378/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AVN5aRY10gNe_8iInyVcGIDSWf82uVv7k.QgpXs05kucI8CIP1G8gk48h4m8C0Ubk9W74UyJhhNKg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "35094 Leland Glen",
+        "addressLine2": "Suite 860",
+        "city": "D'Amoretown",
+        "county": "Nevada",
+        "postcode": "64051-1862"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "54111 Shirly Garden",
+        "addressLine2": "Apt. 346",
+        "city": "East Tyler",
+        "county": "Iowa",
+        "postcode": "33355"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/378/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AVN5aRY10gNe_8iInyVcGIDSWf82uVv7k.QgpXs05kucI8CIP1G8gk48h4m8C0Ubk9W74UyJhhNKg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "35094 Leland Glen",
+        "addressLine2": "Suite 860",
+        "city": "D'Amoretown",
+        "county": "Nevada",
+        "postcode": "64051-1862"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "54111 Shirly Garden",
+        "addressLine2": "Apt. 346",
+        "city": "East Tyler",
+        "county": "Iowa",
+        "postcode": "33355"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/378/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AVN5aRY10gNe_8iInyVcGIDSWf82uVv7k.QgpXs05kucI8CIP1G8gk48h4m8C0Ubk9W74UyJhhNKg;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "35094 Leland Glen",
+        "addressLine2": "Suite 860",
+        "city": "D'Amoretown",
+        "county": "Nevada",
+        "postcode": "64051-1862"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "54111 Shirly Garden",
+        "addressLine2": "Apt. 346",
+        "city": "East Tyler",
+        "county": "Iowa",
+        "postcode": "33355"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/378/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "80995 Joaquin Mills",
+        "addressLine2": "Apt. 496",
+        "city": "South Melody",
+        "county": "Nebraska",
+        "postcode": "43640"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "087 Goodwin Isle",
+        "addressLine2": "Suite 606",
+        "city": "Port Ned",
+        "county": "Nevada",
+        "postcode": "22392"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/378/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "80995 Joaquin Mills",
+        "addressLine2": "Apt. 496",
+        "city": "South Melody",
+        "county": "Nebraska",
+        "postcode": "43640"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "087 Goodwin Isle",
+        "addressLine2": "Suite 606",
+        "city": "Port Ned",
+        "county": "Nevada",
+        "postcode": "22392"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/378/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=378
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "80995 Joaquin Mills",
+        "addressLine2": "Apt. 496",
+        "city": "South Melody",
+        "county": "Nebraska",
+        "postcode": "43640"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "087 Goodwin Isle",
+        "addressLine2": "Suite 606",
+        "city": "Port Ned",
+        "county": "Nevada",
+        "postcode": "22392"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

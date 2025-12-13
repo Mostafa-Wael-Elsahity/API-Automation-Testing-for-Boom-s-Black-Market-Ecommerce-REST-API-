@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/324/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;3366 Wolff Grove&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 290&quot;,
+        &quot;city&quot;: &quot;Renatoton&quot;,
+        &quot;county&quot;: &quot;Maryland&quot;,
+        &quot;postcode&quot;: &quot;23974&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;56504 Auer Squares&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 478&quot;,
+        &quot;city&quot;: &quot;Olsonville&quot;,
+        &quot;county&quot;: &quot;Illinois&quot;,
+        &quot;postcode&quot;: &quot;75078&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 11,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3Alb4owKoc5gbBet-Ce-5O6V7Y9m0Lokzw.EAPL2t2IYcIpXWEW0Q4tD9UFpoqa7ew7217po2ssBQc</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/324/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3Alb4owKoc5gbBet-Ce-5O6V7Y9m0Lokzw.EAPL2t2IYcIpXWEW0Q4tD9UFpoqa7ew7217po2ssBQc&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;3366 Wolff Grove&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 290&quot;,
+        &quot;city&quot;: &quot;Renatoton&quot;,
+        &quot;county&quot;: &quot;Maryland&quot;,
+        &quot;postcode&quot;: &quot;23974&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;56504 Auer Squares&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 478&quot;,
+        &quot;city&quot;: &quot;Olsonville&quot;,
+        &quot;county&quot;: &quot;Illinois&quot;,
+        &quot;postcode&quot;: &quot;75078&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 11,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

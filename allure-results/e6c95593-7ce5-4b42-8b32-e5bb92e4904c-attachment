@@ -1,0 +1,20 @@
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 70
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:51 GMT
+Etag: W/"46-n1CvvvM3MVENOsmiBLzfA8p82Ls"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::c4brw-1765660671197-f750d286aae5
+
+{
+    "error": {
+        "status": 404,
+        "info": "Product with id 1000 does not exist."
+    }
+}

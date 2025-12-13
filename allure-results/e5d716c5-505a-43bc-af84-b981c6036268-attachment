@@ -1,0 +1,247 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:20:18 GMT
+Etag: W/"1671-PoiYgXQH6Dhq1EPkzwBV6ndTo9Q"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::46x96-1765660818081-31f3d9c938ae
+Transfer-Encoding: chunked
+
+{
+    "page": 1,
+    "count": 9,
+    "totalResults": 9,
+    "reviews": [
+        {
+            "id": 1067,
+            "customerId": 236,
+            "productId": 1,
+            "orderId": 455,
+            "title": "recommended",
+            "body": "good",
+            "recommend": true,
+            "rating": 5,
+            "createdAt": "2025-12-07T23:26:53.193Z",
+            "customer": {
+                "username": "user-Jed_Altenwerth-270866",
+                "avatar": null
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 1065,
+            "customerId": 234,
+            "productId": 1,
+            "orderId": 441,
+            "title": "recommended",
+            "body": "good",
+            "recommend": true,
+            "rating": 5,
+            "createdAt": "2025-12-04T16:44:01.039Z",
+            "customer": {
+                "username": "user-Fae92-455413",
+                "avatar": null
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 541,
+            "customerId": 14,
+            "productId": 1,
+            "orderId": 155,
+            "title": "Great product! Highly recommended",
+            "body": "Works as expected. Good value for money. Five stars!",
+            "recommend": true,
+            "rating": 3,
+            "createdAt": "2022-09-03T08:27:54.477Z",
+            "customer": {
+                "username": "Xzavier89",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/383.jpg"
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 508,
+            "customerId": 29,
+            "productId": 1,
+            "orderId": 145,
+            "title": "Horizontal motivating forecast",
+            "body": "Corrupti dolore suscipit nesciunt cupiditate sed quos consequatur necessitatibus ad.",
+            "recommend": true,
+            "rating": 3,
+            "createdAt": "2021-10-21T13:42:39.747Z",
+            "customer": {
+                "username": "Priscilla.Graham70",
+                "avatar": "https://avatars.githubusercontent.com/u/67269852"
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 206,
+            "customerId": 22,
+            "productId": 1,
+            "orderId": 60,
+            "title": "Visionary bandwidth-monitored website",
+            "body": "Unde doloribus ipsa dicta alias aut nulla illum.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2021-07-14T14:27:03.211Z",
+            "customer": {
+                "username": "Cleve_Stokes",
+                "avatar": "https://avatars.githubusercontent.com/u/80030203"
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 389,
+            "customerId": 39,
+            "productId": 1,
+            "orderId": 109,
+            "title": "Programmable bottom-line projection",
+            "body": "Modi deleniti adipisci repellendus minima tenetur fuga itaque. Aliquam saepe laboriosam recusandae.",
+            "recommend": false,
+            "rating": 2,
+            "createdAt": "2021-05-10T03:26:44.025Z",
+            "customer": {
+                "username": "Josianne_Hamill89",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/623.jpg"
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 93,
+            "customerId": 18,
+            "productId": 1,
+            "orderId": 26,
+            "title": "Digitized explicit pricing structure",
+            "body": "Tempora sequi iste. Error quibusdam dolorem vel excepturi accusantium in nulla reiciendis.",
+            "recommend": true,
+            "rating": 4,
+            "createdAt": "2019-08-30T15:55:14.854Z",
+            "customer": {
+                "username": "Elton_Howell52",
+                "avatar": "https://avatars.githubusercontent.com/u/92191987"
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 805,
+            "customerId": 6,
+            "productId": 1,
+            "orderId": 236,
+            "title": "Organic web-enabled infrastructure",
+            "body": "Laboriosam accusamus excepturi culpa vel dolorem deserunt voluptate corporis iste. Ea nihil cupiditate praesentium commodi. Optio ipsum dolores amet.",
+            "recommend": true,
+            "rating": 2,
+            "createdAt": "2019-06-08T18:19:09.656Z",
+            "customer": {
+                "username": "Sheridan20",
+                "avatar": "https://avatars.githubusercontent.com/u/84313520"
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        },
+        {
+            "id": 56,
+            "customerId": 17,
+            "productId": 1,
+            "orderId": 16,
+            "title": "Synergistic scalable open architecture",
+            "body": "Dicta animi voluptatem earum sint suscipit id soluta.",
+            "recommend": false,
+            "rating": 1,
+            "createdAt": "2016-06-22T07:49:30.215Z",
+            "customer": {
+                "username": "Laurie44",
+                "avatar": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/664.jpg"
+            },
+            "product": {
+                "id": 1,
+                "name": "20 kilovolt powercell (pack of 2)",
+                "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                "price": "236",
+                "stock": 0,
+                "categoryName": "Components",
+                "supplierName": "Ferrous Corp",
+                "thumbnail": "20.png"
+            }
+        }
+    ]
+}

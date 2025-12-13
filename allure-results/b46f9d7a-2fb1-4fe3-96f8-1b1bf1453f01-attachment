@@ -1,0 +1,618 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 238
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:25 GMT
+Etag: W/"ee-GNXnhKEaRtmS7qD1BHRpNE9UDkA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A8YTB3QKzGeYYybpKUNew7CZfHRxVI9iS.4Bj6E2WJdDeFdjovcoL12T3jQIxpVtt300YJmOC%2Blr0; Path=/; Expires=Mon, 12 Jan 2026 20:58:25 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::49fpd-1765659505537-187c568f2ce0
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": 928,
+        "shippingAddressId": 926,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 238
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:25 GMT
+Etag: W/"ee-GNXnhKEaRtmS7qD1BHRpNE9UDkA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A8YTB3QKzGeYYybpKUNew7CZfHRxVI9iS.4Bj6E2WJdDeFdjovcoL12T3jQIxpVtt300YJmOC%2Blr0; Path=/; Expires=Mon, 12 Jan 2026 20:58:25 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::49fpd-1765659505537-187c568f2ce0
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": 928,
+        "shippingAddressId": 926,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 238
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:25 GMT
+Etag: W/"ee-GNXnhKEaRtmS7qD1BHRpNE9UDkA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A8YTB3QKzGeYYybpKUNew7CZfHRxVI9iS.4Bj6E2WJdDeFdjovcoL12T3jQIxpVtt300YJmOC%2Blr0; Path=/; Expires=Mon, 12 Jan 2026 20:58:25 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::49fpd-1765659505537-187c568f2ce0
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": 928,
+        "shippingAddressId": 926,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 238
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"ee-GNXnhKEaRtmS7qD1BHRpNE9UDkA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AumsDqqWBVsZ_2cjGpe-dWfA3VlWHEggF.tS1jfbHMBDoBm1RWHDe1RbVz2yw7dwSzxQSkeWA8WAI; Path=/; Expires=Mon, 12 Jan 2026 20:58:26 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765659505739-b8fdd08c4bc2
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": 928,
+        "shippingAddressId": 926,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::qfp7f-1765659506124-ff5a2b8e94ba
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 238
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"ee-GNXnhKEaRtmS7qD1BHRpNE9UDkA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AumsDqqWBVsZ_2cjGpe-dWfA3VlWHEggF.tS1jfbHMBDoBm1RWHDe1RbVz2yw7dwSzxQSkeWA8WAI; Path=/; Expires=Mon, 12 Jan 2026 20:58:26 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765659505739-b8fdd08c4bc2
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": 928,
+        "shippingAddressId": 926,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::qfp7f-1765659506124-ff5a2b8e94ba
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::qfp7f-1765659506124-ff5a2b8e94ba
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 238
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"ee-GNXnhKEaRtmS7qD1BHRpNE9UDkA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AumsDqqWBVsZ_2cjGpe-dWfA3VlWHEggF.tS1jfbHMBDoBm1RWHDe1RbVz2yw7dwSzxQSkeWA8WAI; Path=/; Expires=Mon, 12 Jan 2026 20:58:26 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765659505739-b8fdd08c4bc2
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": 928,
+        "shippingAddressId": 926,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::trqbj-1765659506037-58708d9a8dd6
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::trqbj-1765659506037-58708d9a8dd6
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::trqbj-1765659506037-58708d9a8dd6
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 165
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"a5-f5SrtfVCZRKdp15jkC4IRvtdY/o"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8d4gf-1765659505793-dbdea3bb6bb8
+
+{
+    "deletedAddress": {
+        "id": 928,
+        "addressLine1": "493 Okuneva Mountains",
+        "addressLine2": "Suite 072",
+        "city": "New Yvonneland",
+        "county": "New Jersey",
+        "postcode": "95506-2051"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 165
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"a5-f5SrtfVCZRKdp15jkC4IRvtdY/o"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8d4gf-1765659505793-dbdea3bb6bb8
+
+{
+    "deletedAddress": {
+        "id": 928,
+        "addressLine1": "493 Okuneva Mountains",
+        "addressLine2": "Suite 072",
+        "city": "New Yvonneland",
+        "county": "New Jersey",
+        "postcode": "95506-2051"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 165
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"a5-f5SrtfVCZRKdp15jkC4IRvtdY/o"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8d4gf-1765659505793-dbdea3bb6bb8
+
+{
+    "deletedAddress": {
+        "id": 928,
+        "addressLine1": "493 Okuneva Mountains",
+        "addressLine2": "Suite 072",
+        "city": "New Yvonneland",
+        "county": "New Jersey",
+        "postcode": "95506-2051"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 238
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"ee-GNXnhKEaRtmS7qD1BHRpNE9UDkA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AXWLvilL90UThvu_TI37imNS3lV5rclk1.YmSfrbKnmB0dfj%2Bw2viTEhj4Ln1UcFvMeJMLLbqX7uY; Path=/; Expires=Mon, 12 Jan 2026 20:58:26 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tpnpq-1765659505791-603d78b2e9f1
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": 928,
+        "shippingAddressId": 926,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 890
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"37a-1EmeFcc2j+asHmwiB2lRZIp87N0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765659505271-63ea3a4e4281
+
+{
+    "id": 714,
+    "customerId": 312,
+    "billingAddressId": 929,
+    "shippingAddressId": 930,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:25.867Z",
+    "billingAddress": {
+        "id": 929,
+        "addressLine1": "30220 Mertz Land",
+        "addressLine2": "Apt. 236",
+        "city": "West Lavern",
+        "county": "North Carolina",
+        "postcode": "34495-4963"
+    },
+    "shippingAddress": {
+        "id": 930,
+        "addressLine1": "1188 Bruna Plain",
+        "addressLine2": "Apt. 091",
+        "city": "Gleichnerside",
+        "county": "South Carolina",
+        "postcode": "80067"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": 4,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 238
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"ee-GNXnhKEaRtmS7qD1BHRpNE9UDkA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AXWLvilL90UThvu_TI37imNS3lV5rclk1.YmSfrbKnmB0dfj%2Bw2viTEhj4Ln1UcFvMeJMLLbqX7uY; Path=/; Expires=Mon, 12 Jan 2026 20:58:26 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tpnpq-1765659505791-603d78b2e9f1
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": 928,
+        "shippingAddressId": 926,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 238
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"ee-GNXnhKEaRtmS7qD1BHRpNE9UDkA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AXWLvilL90UThvu_TI37imNS3lV5rclk1.YmSfrbKnmB0dfj%2Bw2viTEhj4Ln1UcFvMeJMLLbqX7uY; Path=/; Expires=Mon, 12 Jan 2026 20:58:26 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::tpnpq-1765659505791-603d78b2e9f1
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": 928,
+        "shippingAddressId": 926,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 890
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"37a-1EmeFcc2j+asHmwiB2lRZIp87N0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765659505271-63ea3a4e4281
+
+{
+    "id": 714,
+    "customerId": 312,
+    "billingAddressId": 929,
+    "shippingAddressId": 930,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:25.867Z",
+    "billingAddress": {
+        "id": 929,
+        "addressLine1": "30220 Mertz Land",
+        "addressLine2": "Apt. 236",
+        "city": "West Lavern",
+        "county": "North Carolina",
+        "postcode": "34495-4963"
+    },
+    "shippingAddress": {
+        "id": 930,
+        "addressLine1": "1188 Bruna Plain",
+        "addressLine2": "Apt. 091",
+        "city": "Gleichnerside",
+        "county": "South Carolina",
+        "postcode": "80067"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": 4,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 890
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:26 GMT
+Etag: W/"37a-1EmeFcc2j+asHmwiB2lRZIp87N0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765659505271-63ea3a4e4281
+
+{
+    "id": 714,
+    "customerId": 312,
+    "billingAddressId": 929,
+    "shippingAddressId": 930,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T20:58:25.867Z",
+    "billingAddress": {
+        "id": 929,
+        "addressLine1": "30220 Mertz Land",
+        "addressLine2": "Apt. 236",
+        "city": "West Lavern",
+        "county": "North Carolina",
+        "postcode": "34495-4963"
+    },
+    "shippingAddress": {
+        "id": 930,
+        "addressLine1": "1188 Bruna Plain",
+        "addressLine2": "Apt. 091",
+        "city": "Gleichnerside",
+        "county": "South Carolina",
+        "postcode": "80067"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 6,
+                "name": "Enhanced EMR signal jammer",
+                "description": "Invented by Hyperion Holdings in 2866, this device broadcasts a low frequency buffer that interferes with all nearby electromagnetic signals and disables all communications within a 2-klick radius.",
+                "price": "18.23",
+                "stock": 4,
+                "categoryName": "Consumables",
+                "supplierName": "Volkov-Rusi",
+                "thumbnail": "36.png"
+            }
+        }
+    ]
+}

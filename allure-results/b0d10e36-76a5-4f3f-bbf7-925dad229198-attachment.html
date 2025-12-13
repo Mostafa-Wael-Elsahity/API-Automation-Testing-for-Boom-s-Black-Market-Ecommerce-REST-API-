@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/299/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;28048 Langosh Course&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 602&quot;,
+        &quot;city&quot;: &quot;East Royceland&quot;,
+        &quot;county&quot;: &quot;Maryland&quot;,
+        &quot;postcode&quot;: &quot;93595&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;49178 Pilar Field&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 523&quot;,
+        &quot;city&quot;: &quot;Lake Doristown&quot;,
+        &quot;county&quot;: &quot;New York&quot;,
+        &quot;postcode&quot;: &quot;50398-6641&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AAPyVGTT5jHOqru2IoOY9Fh5TW-RgQ30x.xS4aP6MkG6H%2FTYbZ3ZGnG6do%2BSJ%2BzfqfjJeq5wETgIo</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/299/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AAPyVGTT5jHOqru2IoOY9Fh5TW-RgQ30x.xS4aP6MkG6H%2FTYbZ3ZGnG6do%2BSJ%2BzfqfjJeq5wETgIo&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;28048 Langosh Course&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 602&quot;,
+        &quot;city&quot;: &quot;East Royceland&quot;,
+        &quot;county&quot;: &quot;Maryland&quot;,
+        &quot;postcode&quot;: &quot;93595&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;49178 Pilar Field&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 523&quot;,
+        &quot;city&quot;: &quot;Lake Doristown&quot;,
+        &quot;county&quot;: &quot;New York&quot;,
+        &quot;postcode&quot;: &quot;50398-6641&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

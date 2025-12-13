@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/407/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5386 Jakubowski Avenue&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 792&quot;,
+        &quot;city&quot;: &quot;East Jeffersonside&quot;,
+        &quot;county&quot;: &quot;Pennsylvania&quot;,
+        &quot;postcode&quot;: &quot;12515&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;570 Romaguera Park&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 699&quot;,
+        &quot;city&quot;: &quot;Eleonoraside&quot;,
+        &quot;county&quot;: &quot;Vermont&quot;,
+        &quot;postcode&quot;: &quot;21491&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A0WM3l7pTuTkI0VpT3A3L4sKKahJD1XrY.vYMspFdDW0uEp6HZ9MDRbk0hk6n%2BzcKvT7Wl8e9aIas</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/407/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A0WM3l7pTuTkI0VpT3A3L4sKKahJD1XrY.vYMspFdDW0uEp6HZ9MDRbk0hk6n%2BzcKvT7Wl8e9aIas&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;5386 Jakubowski Avenue&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 792&quot;,
+        &quot;city&quot;: &quot;East Jeffersonside&quot;,
+        &quot;county&quot;: &quot;Pennsylvania&quot;,
+        &quot;postcode&quot;: &quot;12515&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;570 Romaguera Park&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 699&quot;,
+        &quot;city&quot;: &quot;Eleonoraside&quot;,
+        &quot;county&quot;: &quot;Vermont&quot;,
+        &quot;postcode&quot;: &quot;21491&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

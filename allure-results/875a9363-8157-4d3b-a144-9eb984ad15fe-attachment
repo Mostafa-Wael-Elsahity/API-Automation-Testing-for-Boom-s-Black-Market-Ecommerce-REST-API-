@@ -1,0 +1,324 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 900
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:07 GMT
+Etag: W/"384-OEFX30nj1oyOUhxC8WfvnZajLpk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661226576-aab7c672f8e0
+
+{
+    "id": 934,
+    "customerId": 389,
+    "billingAddressId": 1513,
+    "shippingAddressId": 1515,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:27:07.127Z",
+    "billingAddress": {
+        "id": 1513,
+        "addressLine1": "7143 Marquardt Drive",
+        "addressLine2": "Apt. 050",
+        "city": "Port Grettaborough",
+        "county": "New Hampshire",
+        "postcode": "28873"
+    },
+    "shippingAddress": {
+        "id": 1515,
+        "addressLine1": "59292 Lindgren Throughway",
+        "addressLine2": "Apt. 487",
+        "city": "Cyrilview",
+        "county": "Indiana",
+        "postcode": "37437-9313"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 98,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 900
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:07 GMT
+Etag: W/"384-OEFX30nj1oyOUhxC8WfvnZajLpk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661226576-aab7c672f8e0
+
+{
+    "id": 934,
+    "customerId": 389,
+    "billingAddressId": 1513,
+    "shippingAddressId": 1515,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:27:07.127Z",
+    "billingAddress": {
+        "id": 1513,
+        "addressLine1": "7143 Marquardt Drive",
+        "addressLine2": "Apt. 050",
+        "city": "Port Grettaborough",
+        "county": "New Hampshire",
+        "postcode": "28873"
+    },
+    "shippingAddress": {
+        "id": 1515,
+        "addressLine1": "59292 Lindgren Throughway",
+        "addressLine2": "Apt. 487",
+        "city": "Cyrilview",
+        "county": "Indiana",
+        "postcode": "37437-9313"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 98,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 900
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:07 GMT
+Etag: W/"384-OEFX30nj1oyOUhxC8WfvnZajLpk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661226576-aab7c672f8e0
+
+{
+    "id": 934,
+    "customerId": 389,
+    "billingAddressId": 1513,
+    "shippingAddressId": 1515,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:27:07.127Z",
+    "billingAddress": {
+        "id": 1513,
+        "addressLine1": "7143 Marquardt Drive",
+        "addressLine2": "Apt. 050",
+        "city": "Port Grettaborough",
+        "county": "New Hampshire",
+        "postcode": "28873"
+    },
+    "shippingAddress": {
+        "id": 1515,
+        "addressLine1": "59292 Lindgren Throughway",
+        "addressLine2": "Apt. 487",
+        "city": "Cyrilview",
+        "county": "Indiana",
+        "postcode": "37437-9313"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 98,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:07 GMT
+Etag: W/"f0-n70x/m3YzfFtBTTws+pwZQx7yrU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AXU4LpB-fVE1sABctVQ6en3rKKRoEQsLI.ohl3nCOReMuNcxmwTbEhqBFlw%2BlQhYpMdLXhoUbxpf4; Path=/; Expires=Mon, 12 Jan 2026 21:27:07 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gnnmk-1765661227192-5de2b04473c2
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1514,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:07 GMT
+Etag: W/"f0-n70x/m3YzfFtBTTws+pwZQx7yrU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AXU4LpB-fVE1sABctVQ6en3rKKRoEQsLI.ohl3nCOReMuNcxmwTbEhqBFlw%2BlQhYpMdLXhoUbxpf4; Path=/; Expires=Mon, 12 Jan 2026 21:27:07 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gnnmk-1765661227192-5de2b04473c2
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1514,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:07 GMT
+Etag: W/"f0-n70x/m3YzfFtBTTws+pwZQx7yrU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AXU4LpB-fVE1sABctVQ6en3rKKRoEQsLI.ohl3nCOReMuNcxmwTbEhqBFlw%2BlQhYpMdLXhoUbxpf4; Path=/; Expires=Mon, 12 Jan 2026 21:27:07 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gnnmk-1765661227192-5de2b04473c2
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1514,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 157
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:07 GMT
+Etag: W/"9d-zpnlSb7Wj4veuPuX7vFYhN/3Q4U"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765661227578-0bddc6a99b2a
+
+{
+    "deletedAddress": {
+        "id": 1514,
+        "addressLine1": "405 Romaguera Mews",
+        "addressLine2": "Apt. 993",
+        "city": "North Stanford",
+        "county": "Idaho",
+        "postcode": "18985-8279"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 157
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:07 GMT
+Etag: W/"9d-zpnlSb7Wj4veuPuX7vFYhN/3Q4U"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765661227578-0bddc6a99b2a
+
+{
+    "deletedAddress": {
+        "id": 1514,
+        "addressLine1": "405 Romaguera Mews",
+        "addressLine2": "Apt. 993",
+        "city": "North Stanford",
+        "county": "Idaho",
+        "postcode": "18985-8279"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 157
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:07 GMT
+Etag: W/"9d-zpnlSb7Wj4veuPuX7vFYhN/3Q4U"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765661227578-0bddc6a99b2a
+
+{
+    "deletedAddress": {
+        "id": 1514,
+        "addressLine1": "405 Romaguera Mews",
+        "addressLine2": "Apt. 993",
+        "city": "North Stanford",
+        "county": "Idaho",
+        "postcode": "18985-8279"
+    }
+}

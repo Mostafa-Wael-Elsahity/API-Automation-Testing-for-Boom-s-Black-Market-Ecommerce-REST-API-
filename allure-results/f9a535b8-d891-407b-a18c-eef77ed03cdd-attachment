@@ -1,0 +1,151 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 854
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:16 GMT
+Etag: W/"356-cYmhR1qFQ7ei4sWrHA3X1IdbZVA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::bs2ms-1765661056062-97da409f203d
+
+{
+    "deletedReview": {
+        "id": 1186,
+        "customerId": 374,
+        "productId": 13,
+        "orderId": 866,
+        "title": "Minus delectus in autem amet id sit.",
+        "body": "Saepe facere rerum dignissimos et accusantium molestias ut. Et impedit id. Numquam voluptatum ut doloribus aliquam blanditiis cupiditate. Et voluptatibus repellat enim non et ut repellat. Qui ab non laudantium eum inventore sit porro.",
+        "recommend": true,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:24:15.453Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 158,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 854
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:16 GMT
+Etag: W/"356-cYmhR1qFQ7ei4sWrHA3X1IdbZVA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::bs2ms-1765661056062-97da409f203d
+
+{
+    "deletedReview": {
+        "id": 1186,
+        "customerId": 374,
+        "productId": 13,
+        "orderId": 866,
+        "title": "Minus delectus in autem amet id sit.",
+        "body": "Saepe facere rerum dignissimos et accusantium molestias ut. Et impedit id. Numquam voluptatum ut doloribus aliquam blanditiis cupiditate. Et voluptatibus repellat enim non et ut repellat. Qui ab non laudantium eum inventore sit porro.",
+        "recommend": true,
+        "rating": 4,
+        "createdAt": "2025-12-13T21:24:15.453Z",
+        "customer": {
+            "username": "alexnes",
+            "avatar": null
+        },
+        "product": {
+            "id": 13,
+            "name": "Liquid neodymium suspension, 300ml",
+            "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+            "price": "2.76",
+            "stock": 158,
+            "categoryName": "Consumables",
+            "supplierName": "G & B Supplies",
+            "thumbnail": "61.png"
+        }
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:17 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::nz52l-1765661057031-6eb26d84c03e
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:17 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::nz52l-1765661057031-6eb26d84c03e
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 237
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:24:17 GMT
+Etag: W/"ed-NQlNOiKo21fZJxexMT3yui29VvA"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AQa8KWkthN88rGatVwzR5Mv1QxctdH4pW.Z6Y7q7QeHhtnTheYlnCrdEu%2F7HeyfKk3q%2B6evLQ8J3I; Path=/; Expires=Mon, 12 Jan 2026 21:24:17 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lf7js-1765661056746-b862f30bb9c7
+
+{
+    "customer": {
+        "id": 374,
+        "name": "Damion Sauer",
+        "username": "alexnes",
+        "email": "judson.nolan@gmail.com",
+        "joinDate": "2025-12-13T21:24:08.961Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

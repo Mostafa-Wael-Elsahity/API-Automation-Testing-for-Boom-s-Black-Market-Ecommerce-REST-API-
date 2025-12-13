@@ -1,0 +1,29 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 248
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:06 GMT
+Etag: W/"f8-FffE95R4JR/GHuQQDwcoATHTHM4"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0V5FzXlxO2__Au9nWZ2FXGd2gHeqTZuq.4i4CCJx9A%2FggZWZuYhPc0ATGFM%2Fwzk0LgZE8k0RLwp4; Path=/; Expires=Mon, 12 Jan 2026 21:26:06 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pq455-1765661165587-4f6e3ee466d2
+
+{
+    "customer": {
+        "id": 381,
+        "name": "Candida Homenick",
+        "username": "alexnes",
+        "email": "kathaleen.gerlach@hotmail.com",
+        "joinDate": "2025-12-13T21:26:05.797Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

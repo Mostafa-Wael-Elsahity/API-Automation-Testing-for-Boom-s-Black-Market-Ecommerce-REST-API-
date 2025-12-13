@@ -1,0 +1,29 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:48 GMT
+Etag: W/"f4-ECtHcTesUwR2mSvc39NZ+w/NCYo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A6kCS6wlJF0-0QD9d_w6-cFGM47hihuf6.pSUk38%2FJLnCcHA3GdCs6e4aCPxUFzzX8kxHWWQKFwbQ; Path=/; Expires=Mon, 12 Jan 2026 21:17:48 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4hvrb-1765660668277-427ba8a961e9
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

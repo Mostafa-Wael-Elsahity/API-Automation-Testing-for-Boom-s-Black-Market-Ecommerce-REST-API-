@@ -1,0 +1,1 @@
+{"uuid":"a2542974-6230-4b05-9a0d-c5364ac09554","name":"Regression Test Suite","children":["81701338-9b3e-4cfb-98df-878b9c80a2c1"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1765661331052,"stop":1765661331052}],"afters":[],"start":1765661331052,"stop":1765661364820}

@@ -19,7 +19,6 @@ public class CategoriesClient {
                 .get(Routes.Categories.GET_ALL)
                 .then()
                 .spec(SpecBuilder.getResponseSpec())
-                .spec(SpecBuilder.getResponseSpec())
                 .extract()
                 .response();
     }

@@ -1,0 +1,96 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 148
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:38 GMT
+Etag: W/"94-ZSv4prTZjufS5OaPZ7VOUbfwmtY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AuvWz52SX1YTYSahYVg98_RXAFWPcNf97.xpIkVTjFzoFK8sxAn5mUpw9JN%2FQb8GFFpvQlY7k9DNs; Path=/; Expires=Mon, 12 Jan 2026 21:28:38 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::x2h7s-1765661317571-b68febdce22c
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 395,
+        "name": "Ms. Roseanna Emard",
+        "username": "alexnes",
+        "email": "sung.schaefer@gmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 148
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:38 GMT
+Etag: W/"94-ZSv4prTZjufS5OaPZ7VOUbfwmtY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AuvWz52SX1YTYSahYVg98_RXAFWPcNf97.xpIkVTjFzoFK8sxAn5mUpw9JN%2FQb8GFFpvQlY7k9DNs; Path=/; Expires=Mon, 12 Jan 2026 21:28:38 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::x2h7s-1765661317571-b68febdce22c
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 395,
+        "name": "Ms. Roseanna Emard",
+        "username": "alexnes",
+        "email": "sung.schaefer@gmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 148
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:38 GMT
+Etag: W/"94-ZSv4prTZjufS5OaPZ7VOUbfwmtY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ALYYbY6WJVns2U_l8f-50QEd40bAYmlW7.%2Bt8v3y%2F8DltBBMPV9bG0CZpVfbM7v5%2Fo7J4lrvLGg58; Path=/; Expires=Mon, 12 Jan 2026 21:28:38 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765661317570-7b7078d14e71
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 395,
+        "name": "Ms. Roseanna Emard",
+        "username": "alexnes",
+        "email": "sung.schaefer@gmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 148
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:38 GMT
+Etag: W/"94-ZSv4prTZjufS5OaPZ7VOUbfwmtY"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ALYYbY6WJVns2U_l8f-50QEd40bAYmlW7.%2Bt8v3y%2F8DltBBMPV9bG0CZpVfbM7v5%2Fo7J4lrvLGg58; Path=/; Expires=Mon, 12 Jan 2026 21:28:38 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765661317570-7b7078d14e71
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 395,
+        "name": "Ms. Roseanna Emard",
+        "username": "alexnes",
+        "email": "sung.schaefer@gmail.com"
+    }
+}

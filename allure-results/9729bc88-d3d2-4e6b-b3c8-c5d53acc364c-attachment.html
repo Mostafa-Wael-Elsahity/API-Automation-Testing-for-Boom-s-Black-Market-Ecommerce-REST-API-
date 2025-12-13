@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/312/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;90105 Bayer Mountain&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 700&quot;,
+        &quot;city&quot;: &quot;North Frank&quot;,
+        &quot;county&quot;: &quot;Arkansas&quot;,
+        &quot;postcode&quot;: &quot;57764-0217&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;7696 Carter Unions&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 957&quot;,
+        &quot;city&quot;: &quot;West Tanya&quot;,
+        &quot;county&quot;: &quot;Delaware&quot;,
+        &quot;postcode&quot;: &quot;17930&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3A5Og1j7aPOJ0FRHvQr2cxfEBgRiiPe8DQ.BtXkVkrb3ripBfj0SrQM%2BW60NGVmre3O6fv659jiaMM</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/312/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3A5Og1j7aPOJ0FRHvQr2cxfEBgRiiPe8DQ.BtXkVkrb3ripBfj0SrQM%2BW60NGVmre3O6fv659jiaMM&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;90105 Bayer Mountain&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 700&quot;,
+        &quot;city&quot;: &quot;North Frank&quot;,
+        &quot;county&quot;: &quot;Arkansas&quot;,
+        &quot;postcode&quot;: &quot;57764-0217&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;7696 Carter Unions&quot;,
+        &quot;addressLine2&quot;: &quot;Apt. 957&quot;,
+        &quot;city&quot;: &quot;West Tanya&quot;,
+        &quot;county&quot;: &quot;Delaware&quot;,
+        &quot;postcode&quot;: &quot;17930&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 6,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

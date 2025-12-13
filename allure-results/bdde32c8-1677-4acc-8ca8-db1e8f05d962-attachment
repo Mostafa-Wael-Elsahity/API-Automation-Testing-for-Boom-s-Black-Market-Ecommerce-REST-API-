@@ -1,0 +1,132 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 144
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:00 GMT
+Etag: W/"90-pAFatP0hCyhtTk9mdVShaLDZkJc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AUXuOndZ-a2fBgBIyZOnoKztlVYyUlduX.L4kQuLI7dtevoH63n5ANKzQkmADG03Neu3NC3jSR29E; Path=/; Expires=Mon, 12 Jan 2026 21:12:00 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765660320018-c18b949ebb66
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 321,
+        "name": "Bruce Nader",
+        "username": "alexnes",
+        "email": "martin.douglas@hotmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 144
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:00 GMT
+Etag: W/"90-pAFatP0hCyhtTk9mdVShaLDZkJc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AUXuOndZ-a2fBgBIyZOnoKztlVYyUlduX.L4kQuLI7dtevoH63n5ANKzQkmADG03Neu3NC3jSR29E; Path=/; Expires=Mon, 12 Jan 2026 21:12:00 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765660320018-c18b949ebb66
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 321,
+        "name": "Bruce Nader",
+        "username": "alexnes",
+        "email": "martin.douglas@hotmail.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 144
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:00 GMT
+Etag: W/"90-pAFatP0hCyhtTk9mdVShaLDZkJc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AUXuOndZ-a2fBgBIyZOnoKztlVYyUlduX.L4kQuLI7dtevoH63n5ANKzQkmADG03Neu3NC3jSR29E; Path=/; Expires=Mon, 12 Jan 2026 21:12:00 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765660320018-c18b949ebb66
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 321,
+        "name": "Bruce Nader",
+        "username": "alexnes",
+        "email": "martin.douglas@hotmail.com"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:00 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765660320521-d8b3e3141a01
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:00 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765660320521-d8b3e3141a01
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:12:00 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5g75t-1765660320521-d8b3e3141a01
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

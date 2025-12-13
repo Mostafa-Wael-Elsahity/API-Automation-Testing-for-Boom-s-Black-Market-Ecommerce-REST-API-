@@ -1,0 +1,435 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 893
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:03 GMT
+Etag: W/"37d-9VhmFgGUktEF2ACz3zNWH1RaZjA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::8wjz2-1765661342795-d52b86732ab9
+
+{
+    "id": 952,
+    "customerId": 402,
+    "billingAddressId": 1564,
+    "shippingAddressId": 1565,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:01.895Z",
+    "billingAddress": {
+        "id": 1564,
+        "addressLine1": "606 Ebert Streets",
+        "addressLine2": "Suite 437",
+        "city": "West Reynaldoview",
+        "county": "Delaware",
+        "postcode": "29571-3970"
+    },
+    "shippingAddress": {
+        "id": 1565,
+        "addressLine1": "701 Valencia Wall",
+        "addressLine2": "Suite 600",
+        "city": "North Hesterview",
+        "county": "Missouri",
+        "postcode": "19136"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 82,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 893
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:03 GMT
+Etag: W/"37d-9VhmFgGUktEF2ACz3zNWH1RaZjA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::8wjz2-1765661342795-d52b86732ab9
+
+{
+    "id": 952,
+    "customerId": 402,
+    "billingAddressId": 1564,
+    "shippingAddressId": 1565,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:01.895Z",
+    "billingAddress": {
+        "id": 1564,
+        "addressLine1": "606 Ebert Streets",
+        "addressLine2": "Suite 437",
+        "city": "West Reynaldoview",
+        "county": "Delaware",
+        "postcode": "29571-3970"
+    },
+    "shippingAddress": {
+        "id": 1565,
+        "addressLine1": "701 Valencia Wall",
+        "addressLine2": "Suite 600",
+        "city": "North Hesterview",
+        "county": "Missouri",
+        "postcode": "19136"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 82,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 893
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:03 GMT
+Etag: W/"37d-9VhmFgGUktEF2ACz3zNWH1RaZjA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::8wjz2-1765661342795-d52b86732ab9
+
+{
+    "id": 952,
+    "customerId": 402,
+    "billingAddressId": 1564,
+    "shippingAddressId": 1565,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:01.895Z",
+    "billingAddress": {
+        "id": 1564,
+        "addressLine1": "606 Ebert Streets",
+        "addressLine2": "Suite 437",
+        "city": "West Reynaldoview",
+        "county": "Delaware",
+        "postcode": "29571-3970"
+    },
+    "shippingAddress": {
+        "id": 1565,
+        "addressLine1": "701 Valencia Wall",
+        "addressLine2": "Suite 600",
+        "city": "North Hesterview",
+        "county": "Missouri",
+        "postcode": "19136"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 82,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 896
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:03 GMT
+Etag: W/"380-Zn0s59Z2GsIeyK2gWtRgAI3AkXM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gvnkr-1765661342239-9cff2834351e
+
+{
+    "id": 953,
+    "customerId": 402,
+    "billingAddressId": 1568,
+    "shippingAddressId": 1570,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:02.811Z",
+    "billingAddress": {
+        "id": 1568,
+        "addressLine1": "83113 Brekke Village",
+        "addressLine2": "Apt. 465",
+        "city": "Lake Claude",
+        "county": "California",
+        "postcode": "70986-7581"
+    },
+    "shippingAddress": {
+        "id": 1570,
+        "addressLine1": "140 Joye Stravenue",
+        "addressLine2": "Apt. 807",
+        "city": "Port Michele",
+        "county": "South Dakota",
+        "postcode": "91859-1470"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 82,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 896
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:03 GMT
+Etag: W/"380-Zn0s59Z2GsIeyK2gWtRgAI3AkXM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gvnkr-1765661342239-9cff2834351e
+
+{
+    "id": 953,
+    "customerId": 402,
+    "billingAddressId": 1568,
+    "shippingAddressId": 1570,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:02.811Z",
+    "billingAddress": {
+        "id": 1568,
+        "addressLine1": "83113 Brekke Village",
+        "addressLine2": "Apt. 465",
+        "city": "Lake Claude",
+        "county": "California",
+        "postcode": "70986-7581"
+    },
+    "shippingAddress": {
+        "id": 1570,
+        "addressLine1": "140 Joye Stravenue",
+        "addressLine2": "Apt. 807",
+        "city": "Port Michele",
+        "county": "South Dakota",
+        "postcode": "91859-1470"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 82,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 377
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:03 GMT
+Etag: W/"179-V16FAIrrs+ThyS5gqPb1XFpkseg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::qm9dq-1765661343230-9982188fd08f
+
+{
+    "wishlist": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 377
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:03 GMT
+Etag: W/"179-V16FAIrrs+ThyS5gqPb1XFpkseg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::qm9dq-1765661343230-9982188fd08f
+
+{
+    "wishlist": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 377
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:03 GMT
+Etag: W/"179-V16FAIrrs+ThyS5gqPb1XFpkseg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::qm9dq-1765661343230-9982188fd08f
+
+{
+    "wishlist": {
+        "id": 402,
+        "name": "Amos Ferry DDS",
+        "username": "alexnes",
+        "wishlistItems": [
+            {
+                "product": {
+                    "id": 1,
+                    "name": "20 kilovolt powercell (pack of 2)",
+                    "description": "High charge capacity powercell with fast recharge capability. Good for 2500 recharge cycles before failure.",
+                    "price": "236",
+                    "stock": 0,
+                    "categoryName": "Components",
+                    "supplierName": "Ferrous Corp",
+                    "thumbnail": "20.png"
+                }
+            }
+        ]
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 896
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:29:03 GMT
+Etag: W/"380-Zn0s59Z2GsIeyK2gWtRgAI3AkXM"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gvnkr-1765661342239-9cff2834351e
+
+{
+    "id": 953,
+    "customerId": 402,
+    "billingAddressId": 1568,
+    "shippingAddressId": 1570,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:29:02.811Z",
+    "billingAddress": {
+        "id": 1568,
+        "addressLine1": "83113 Brekke Village",
+        "addressLine2": "Apt. 465",
+        "city": "Lake Claude",
+        "county": "California",
+        "postcode": "70986-7581"
+    },
+    "shippingAddress": {
+        "id": 1570,
+        "addressLine1": "140 Joye Stravenue",
+        "addressLine2": "Apt. 807",
+        "city": "Port Michele",
+        "county": "South Dakota",
+        "postcode": "91859-1470"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 82,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}

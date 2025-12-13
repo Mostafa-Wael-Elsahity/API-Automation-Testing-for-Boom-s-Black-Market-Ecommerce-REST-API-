@@ -1,0 +1,108 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 429
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"1ad-S7F1FWcn4qTa06iDHD2/r1qUotA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::hrt2f-1765659485419-e06491e73735
+
+{
+    "id": 307,
+    "name": "Prudence Romaguera",
+    "username": "alexnes",
+    "password": "**********",
+    "email": "richard.herzog@yahoo.com",
+    "joinDate": "2025-12-13T20:57:51.951Z",
+    "phone": null,
+    "billingAddressId": 873,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": {
+        "id": 873,
+        "addressLine1": "3584 Dibbert Mountain",
+        "addressLine2": "Apt. 401",
+        "city": "Terryland",
+        "county": "North Carolina",
+        "postcode": "18154-4735"
+    },
+    "shippingAddress": null,
+    "oAuth": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 429
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"1ad-S7F1FWcn4qTa06iDHD2/r1qUotA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::hrt2f-1765659485419-e06491e73735
+
+{
+    "id": 307,
+    "name": "Prudence Romaguera",
+    "username": "alexnes",
+    "password": "**********",
+    "email": "richard.herzog@yahoo.com",
+    "joinDate": "2025-12-13T20:57:51.951Z",
+    "phone": null,
+    "billingAddressId": 873,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": {
+        "id": 873,
+        "addressLine1": "3584 Dibbert Mountain",
+        "addressLine2": "Apt. 401",
+        "city": "Terryland",
+        "county": "North Carolina",
+        "postcode": "18154-4735"
+    },
+    "shippingAddress": null,
+    "oAuth": null
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 429
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"1ad-S7F1FWcn4qTa06iDHD2/r1qUotA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::hrt2f-1765659485419-e06491e73735
+
+{
+    "id": 307,
+    "name": "Prudence Romaguera",
+    "username": "alexnes",
+    "password": "**********",
+    "email": "richard.herzog@yahoo.com",
+    "joinDate": "2025-12-13T20:57:51.951Z",
+    "phone": null,
+    "billingAddressId": 873,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": {
+        "id": 873,
+        "addressLine1": "3584 Dibbert Mountain",
+        "addressLine2": "Apt. 401",
+        "city": "Terryland",
+        "county": "North Carolina",
+        "postcode": "18154-4735"
+    },
+    "shippingAddress": null,
+    "oAuth": null
+}

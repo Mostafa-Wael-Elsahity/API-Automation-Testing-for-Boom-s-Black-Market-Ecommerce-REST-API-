@@ -1,0 +1,72 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:52 GMT
+Etag: W/"9c-NzJAe5RszZo+JnIvndT0IMtSgX8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lc2c5-1765661212424-2ad9038e28ff
+
+{
+    "deletedAddress": {
+        "id": 1465,
+        "addressLine1": "58815 Jones Gateway",
+        "addressLine2": "Apt. 401",
+        "city": "Lake Davidfort",
+        "county": "Virginia",
+        "postcode": "88526"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:52 GMT
+Etag: W/"9c-NzJAe5RszZo+JnIvndT0IMtSgX8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lc2c5-1765661212424-2ad9038e28ff
+
+{
+    "deletedAddress": {
+        "id": 1465,
+        "addressLine1": "58815 Jones Gateway",
+        "addressLine2": "Apt. 401",
+        "city": "Lake Davidfort",
+        "county": "Virginia",
+        "postcode": "88526"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 156
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:52 GMT
+Etag: W/"9c-NzJAe5RszZo+JnIvndT0IMtSgX8"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lc2c5-1765661212424-2ad9038e28ff
+
+{
+    "deletedAddress": {
+        "id": 1465,
+        "addressLine1": "58815 Jones Gateway",
+        "addressLine2": "Apt. 401",
+        "city": "Lake Davidfort",
+        "county": "Virginia",
+        "postcode": "88526"
+    }
+}

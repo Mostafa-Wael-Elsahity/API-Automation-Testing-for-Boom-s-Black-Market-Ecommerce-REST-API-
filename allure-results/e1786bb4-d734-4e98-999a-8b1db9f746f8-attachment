@@ -1,0 +1,369 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 637
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:04 GMT
+Etag: W/"27d-Fyokf8aWQAYFjbIrIt8l189431U"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::75tqq-1765661224127-3bcd3c2f3956
+
+{
+    "newAddress": {
+        "id": 1502,
+        "addressLine1": "280 Tajuana Viaduct",
+        "addressLine2": "Suite 464",
+        "city": "Lake Zanafort",
+        "county": "North Dakota",
+        "postcode": "26189-0549"
+    },
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "password": "$2b$10$SGEjaboSRJzCvJhPLx2k9u17dK4tMgnugyhTy0Z5gF.ZWqYUjBPXq",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1502,
+        "avatar": null,
+        "billingAddress": null,
+        "shippingAddress": {
+            "id": 1502,
+            "addressLine1": "280 Tajuana Viaduct",
+            "addressLine2": "Suite 464",
+            "city": "Lake Zanafort",
+            "county": "North Dakota",
+            "postcode": "26189-0549"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 637
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:04 GMT
+Etag: W/"27d-Fyokf8aWQAYFjbIrIt8l189431U"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::75tqq-1765661224127-3bcd3c2f3956
+
+{
+    "newAddress": {
+        "id": 1502,
+        "addressLine1": "280 Tajuana Viaduct",
+        "addressLine2": "Suite 464",
+        "city": "Lake Zanafort",
+        "county": "North Dakota",
+        "postcode": "26189-0549"
+    },
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "password": "$2b$10$SGEjaboSRJzCvJhPLx2k9u17dK4tMgnugyhTy0Z5gF.ZWqYUjBPXq",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1502,
+        "avatar": null,
+        "billingAddress": null,
+        "shippingAddress": {
+            "id": 1502,
+            "addressLine1": "280 Tajuana Viaduct",
+            "addressLine2": "Suite 464",
+            "city": "Lake Zanafort",
+            "county": "North Dakota",
+            "postcode": "26189-0549"
+        }
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 637
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:04 GMT
+Etag: W/"27d-Fyokf8aWQAYFjbIrIt8l189431U"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::75tqq-1765661224127-3bcd3c2f3956
+
+{
+    "newAddress": {
+        "id": 1502,
+        "addressLine1": "280 Tajuana Viaduct",
+        "addressLine2": "Suite 464",
+        "city": "Lake Zanafort",
+        "county": "North Dakota",
+        "postcode": "26189-0549"
+    },
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "password": "$2b$10$SGEjaboSRJzCvJhPLx2k9u17dK4tMgnugyhTy0Z5gF.ZWqYUjBPXq",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1502,
+        "avatar": null,
+        "billingAddress": null,
+        "shippingAddress": {
+            "id": 1502,
+            "addressLine1": "280 Tajuana Viaduct",
+            "addressLine2": "Suite 464",
+            "city": "Lake Zanafort",
+            "county": "North Dakota",
+            "postcode": "26189-0549"
+        }
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:04 GMT
+Etag: W/"f0-80Am66ZA5m1H2rz61LI0ETlhhvU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A-D3WFo4XKTcs2-iyFs9ajaEHFi-N4gpu.g%2Bio7nbd2yPBf67iekMwPJnyO8FQn1VIsBGPCPAeC08; Path=/; Expires=Mon, 12 Jan 2026 21:27:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::rqstn-1765661224475-9ce82b03e134
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": 1499,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:04 GMT
+Etag: W/"f0-80Am66ZA5m1H2rz61LI0ETlhhvU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A-D3WFo4XKTcs2-iyFs9ajaEHFi-N4gpu.g%2Bio7nbd2yPBf67iekMwPJnyO8FQn1VIsBGPCPAeC08; Path=/; Expires=Mon, 12 Jan 2026 21:27:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::rqstn-1765661224475-9ce82b03e134
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": 1499,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:04 GMT
+Etag: W/"f0-80Am66ZA5m1H2rz61LI0ETlhhvU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A-D3WFo4XKTcs2-iyFs9ajaEHFi-N4gpu.g%2Bio7nbd2yPBf67iekMwPJnyO8FQn1VIsBGPCPAeC08; Path=/; Expires=Mon, 12 Jan 2026 21:27:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::rqstn-1765661224475-9ce82b03e134
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": 1499,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:04 GMT
+Etag: W/"f0-80Am66ZA5m1H2rz61LI0ETlhhvU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A9xS8c5ed6w5aFe3zHrQt41EfQJR60j3i.eo7tXhJEL7c9gAjgvVvrO46g%2FWcINxRT5mwJ57lBRtY; Path=/; Expires=Mon, 12 Jan 2026 21:27:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pq455-1765661224477-5e78d5bfd067
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": 1499,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:04 GMT
+Etag: W/"f0-80Am66ZA5m1H2rz61LI0ETlhhvU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A9xS8c5ed6w5aFe3zHrQt41EfQJR60j3i.eo7tXhJEL7c9gAjgvVvrO46g%2FWcINxRT5mwJ57lBRtY; Path=/; Expires=Mon, 12 Jan 2026 21:27:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pq455-1765661224477-5e78d5bfd067
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": 1499,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:04 GMT
+Etag: W/"f0-80Am66ZA5m1H2rz61LI0ETlhhvU"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A9xS8c5ed6w5aFe3zHrQt41EfQJR60j3i.eo7tXhJEL7c9gAjgvVvrO46g%2FWcINxRT5mwJ57lBRtY; Path=/; Expires=Mon, 12 Jan 2026 21:27:04 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pq455-1765661224477-5e78d5bfd067
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": 1499,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:05 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9q7wh-1765661224965-8c69b862ca0f
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:05 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9q7wh-1765661224965-8c69b862ca0f
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 84
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:27:05 GMT
+Etag: W/"54-ulxcLI1gPDqUoh4XNp4KA+Bi58Y"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9q7wh-1765661224965-8c69b862ca0f
+
+{
+    "error": {
+        "status": 400,
+        "info": "Cannot post multiple reviews for the same product."
+    }
+}

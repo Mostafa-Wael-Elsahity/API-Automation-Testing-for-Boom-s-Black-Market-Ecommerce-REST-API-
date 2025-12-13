@@ -1,0 +1,91 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/370/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=370
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AsamLdHfvkrpD65vh0SkiJhB2a6bEdx-K.PfRWw9SyPZzWTJ4HqUjJuE5CCe%2FlJ4lL%2FwLMs%2B9h9Pk;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:23 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "159 Kris Locks",
+        "addressLine2": "Apt. 024",
+        "city": "Hayesmouth",
+        "county": "Hawaii",
+        "postcode": "04135"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "30082 Henry Roads",
+        "addressLine2": "Suite 473",
+        "city": "Randellton",
+        "county": "Indiana",
+        "postcode": "05490-6170"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/370/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=370
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AbVQYKpyRYY6HvS_a4rQCVctkQMv309lI.Oelwf%2BfM9qQJfS9vCyDqNk157L36EQsyy0lKNmDBesY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:23 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "503 Martin Trafficway",
+        "addressLine2": "Apt. 953",
+        "city": "South Lorena",
+        "county": "California",
+        "postcode": "14252"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "1988 Bernier Islands",
+        "addressLine2": "Suite 685",
+        "city": "Nubiafort",
+        "county": "West Virginia",
+        "postcode": "98461-8304"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

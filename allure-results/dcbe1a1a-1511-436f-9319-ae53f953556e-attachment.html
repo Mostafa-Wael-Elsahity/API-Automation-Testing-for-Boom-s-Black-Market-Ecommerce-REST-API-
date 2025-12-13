@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/398/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;1882 Hintz Villages&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 168&quot;,
+        &quot;city&quot;: &quot;Swaniawskiville&quot;,
+        &quot;county&quot;: &quot;South Dakota&quot;,
+        &quot;postcode&quot;: &quot;56227-5679&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;0122 Kenyatta Pike&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 417&quot;,
+        &quot;city&quot;: &quot;Port Shila&quot;,
+        &quot;county&quot;: &quot;Nevada&quot;,
+        &quot;postcode&quot;: &quot;35316-2506&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3Ao7HcDiDh7coTayTgIOLyNCwFKQbO_9Yu.tDHPRLiyKFF49F5WFj%2ByK6ULKzPHC1vAQX7QLqlN9Dw</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/398/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3Ao7HcDiDh7coTayTgIOLyNCwFKQbO_9Yu.tDHPRLiyKFF49F5WFj%2ByK6ULKzPHC1vAQX7QLqlN9Dw&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;1882 Hintz Villages&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 168&quot;,
+        &quot;city&quot;: &quot;Swaniawskiville&quot;,
+        &quot;county&quot;: &quot;South Dakota&quot;,
+        &quot;postcode&quot;: &quot;56227-5679&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;0122 Kenyatta Pike&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 417&quot;,
+        &quot;city&quot;: &quot;Port Shila&quot;,
+        &quot;county&quot;: &quot;Nevada&quot;,
+        &quot;postcode&quot;: &quot;35316-2506&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 13,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

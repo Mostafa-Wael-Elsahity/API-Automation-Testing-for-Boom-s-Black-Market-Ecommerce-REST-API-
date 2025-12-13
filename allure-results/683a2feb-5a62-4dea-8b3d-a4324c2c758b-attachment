@@ -1,0 +1,159 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:17 GMT
+Etag: W/"ef-pYUWLiKZrhNI9iTERdpEAlfwI98"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Afy-u_N9bo4jxpK9z0ZopqWm59SWA-rRQ.MRil0s7MgsyPtKwvmDDUfXLxERPDY9BFI38hrWBqPXw; Path=/; Expires=Mon, 12 Jan 2026 20:58:17 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q788z-1765659496623-119a49ff76f1
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": 891,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:17 GMT
+Etag: W/"ef-pYUWLiKZrhNI9iTERdpEAlfwI98"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Afy-u_N9bo4jxpK9z0ZopqWm59SWA-rRQ.MRil0s7MgsyPtKwvmDDUfXLxERPDY9BFI38hrWBqPXw; Path=/; Expires=Mon, 12 Jan 2026 20:58:17 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q788z-1765659496623-119a49ff76f1
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": 891,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:17 GMT
+Etag: W/"ef-pYUWLiKZrhNI9iTERdpEAlfwI98"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Afy-u_N9bo4jxpK9z0ZopqWm59SWA-rRQ.MRil0s7MgsyPtKwvmDDUfXLxERPDY9BFI38hrWBqPXw; Path=/; Expires=Mon, 12 Jan 2026 20:58:17 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q788z-1765659496623-119a49ff76f1
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": 891,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 161
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:17 GMT
+Etag: W/"a1-YJSDbekBkJ3u3cIlBkB6C2F44Xk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jphjz-1765659496708-2de7968d50bd
+
+{
+    "deletedAddress": {
+        "id": 891,
+        "addressLine1": "32446 Shanahan Mountain",
+        "addressLine2": "Apt. 467",
+        "city": "South Wilmertown",
+        "county": "Maryland",
+        "postcode": "44173"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 161
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:17 GMT
+Etag: W/"a1-YJSDbekBkJ3u3cIlBkB6C2F44Xk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jphjz-1765659496708-2de7968d50bd
+
+{
+    "deletedAddress": {
+        "id": 891,
+        "addressLine1": "32446 Shanahan Mountain",
+        "addressLine2": "Apt. 467",
+        "city": "South Wilmertown",
+        "county": "Maryland",
+        "postcode": "44173"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 161
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:17 GMT
+Etag: W/"a1-YJSDbekBkJ3u3cIlBkB6C2F44Xk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::jphjz-1765659496708-2de7968d50bd
+
+{
+    "deletedAddress": {
+        "id": 891,
+        "addressLine1": "32446 Shanahan Mountain",
+        "addressLine2": "Apt. 467",
+        "city": "South Wilmertown",
+        "county": "Maryland",
+        "postcode": "44173"
+    }
+}

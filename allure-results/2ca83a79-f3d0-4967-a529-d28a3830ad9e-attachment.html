@@ -1,0 +1,76 @@
+<div>POST to https://taliphus.vercel.app/api/customers/312/orders</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;454 Weissnat Hollow&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 045&quot;,
+        &quot;city&quot;: &quot;Latonyachester&quot;,
+        &quot;county&quot;: &quot;Illinois&quot;,
+        &quot;postcode&quot;: &quot;41881&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;3966 Kling Plains&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 111&quot;,
+        &quot;city&quot;: &quot;Adolphburgh&quot;,
+        &quot;county&quot;: &quot;Pennsylvania&quot;,
+        &quot;postcode&quot;: &quot;01824-1469&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 8,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: swagger ui</div>
+            <div>Accept: application/json, application/javascript, text/javascript, text/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+    <h4>Cookies</h4>
+    <div>
+            <div>connect.sid: s%3AAuwhRIxeABjOiieBhf7Av6Ovry72bVY3.mvC8e6Q%2BYoj9Lwa046YDLdFESnEaDhiL3dXoCOctmgU</div>
+    </div>
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://taliphus.vercel.app/api/customers/312/orders&#39; -H &#39;Authorization: swagger ui&#39; -H &#39;Accept: application/json, application/javascript, text/javascript, text/json&#39; -H &#39;Content-Type: application/json&#39; -b &#39;connect.sid=s%3AAuwhRIxeABjOiieBhf7Av6Ovry72bVY3.mvC8e6Q%2BYoj9Lwa046YDLdFESnEaDhiL3dXoCOctmgU&#39; -d &#39;{
+    &quot;shippingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;454 Weissnat Hollow&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 045&quot;,
+        &quot;city&quot;: &quot;Latonyachester&quot;,
+        &quot;county&quot;: &quot;Illinois&quot;,
+        &quot;postcode&quot;: &quot;41881&quot;
+    },
+    &quot;billingAddress&quot;: {
+        &quot;id&quot;: null,
+        &quot;addressLine1&quot;: &quot;3966 Kling Plains&quot;,
+        &quot;addressLine2&quot;: &quot;Suite 111&quot;,
+        &quot;city&quot;: &quot;Adolphburgh&quot;,
+        &quot;county&quot;: &quot;Pennsylvania&quot;,
+        &quot;postcode&quot;: &quot;01824-1469&quot;
+    },
+    &quot;status&quot;: &quot;completed&quot;,
+    &quot;paymentMethod&quot;: &quot;Card&quot;,
+    &quot;total&quot;: 10.0,
+    &quot;item&quot;: {
+        &quot;productId&quot;: 8,
+        &quot;price&quot;: 10.0,
+        &quot;quantity&quot;: 1
+    }
+}&#39;
+    </div>
+

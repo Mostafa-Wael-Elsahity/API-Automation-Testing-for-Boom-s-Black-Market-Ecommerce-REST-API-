@@ -1,0 +1,107 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:49 GMT
+Etag: W/"f4-ECtHcTesUwR2mSvc39NZ+w/NCYo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Aqir8FE-5mgSbtA016fr-2FNfRdMh7qwK.7JFvsWvYLYjuF3e3hS4Yq2ddYyq8C37D0uJvcPg1%2BF4; Path=/; Expires=Mon, 12 Jan 2026 21:17:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::q8ptc-1765660668942-bea133024b79
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:49 GMT
+Etag: W/"f4-ECtHcTesUwR2mSvc39NZ+w/NCYo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AYqwzQDANj5xmnn_HRSniKUnHxQ8niAEB.2Q8fD%2FX2YdASWZ4aIt3T7aFwJ5AXgQlAzPVJt0xrD98; Path=/; Expires=Mon, 12 Jan 2026 21:17:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::gwp86-1765660668940-13cf32a43662
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:49 GMT
+Etag: W/"f4-ECtHcTesUwR2mSvc39NZ+w/NCYo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3APA8LdBPpaF62PmErSU83sjC9FeKi0NSW.FqTsyqEAUApgAsi0iB1HUXcmZvvNSappqWsYBshySBM; Path=/; Expires=Mon, 12 Jan 2026 21:17:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pnk9r-1765660668963-dc0a89cf1fa4
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:49 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8nc9h-1765660669581-32d04d61f017
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

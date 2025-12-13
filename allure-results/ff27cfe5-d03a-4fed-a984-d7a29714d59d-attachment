@@ -1,0 +1,73 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 293
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:19:00 GMT
+Etag: W/"125-HmZ+CDYFRSyRZ7sYEynCAgqNPxA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::crl2q-1765660739635-3ad54b5fdd7d
+
+{
+    "id": 351,
+    "name": "Mrs. Alec Bailey",
+    "username": "buck.conroy",
+    "password": "**********",
+    "email": "fanny.bartoletti@hotmail.com",
+    "joinDate": "2025-12-13T21:17:48.477Z",
+    "phone": "735-986-2964",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "billingAddress": null,
+    "shippingAddress": null
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 650
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:19:00 GMT
+Etag: W/"28a-nAnIG8Tr1sVanE/d0/e6nZrOgIg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lg5kv-1765660739636-3e38b7fca27d
+
+{
+    "newAddress": {
+        "id": 1227,
+        "addressLine1": "660 Cassin Shoal",
+        "addressLine2": "Suite 460",
+        "city": "North Benjaminborough",
+        "county": "Maryland",
+        "postcode": "05125"
+    },
+    "customer": {
+        "id": 351,
+        "name": "Mrs. Alec Bailey",
+        "username": "buck.conroy",
+        "password": "$2b$10$NqkJkgLJ/sTOcwgvrcqQ8.00Y11RAmZFYVV7G3X3tz3lccBTjiXXm",
+        "email": "fanny.bartoletti@hotmail.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": "735-986-2964",
+        "billingAddressId": 1227,
+        "shippingAddressId": null,
+        "avatar": null,
+        "billingAddress": {
+            "id": 1227,
+            "addressLine1": "660 Cassin Shoal",
+            "addressLine2": "Suite 460",
+            "city": "North Benjaminborough",
+            "county": "Maryland",
+            "postcode": "05125"
+        },
+        "shippingAddress": null
+    }
+}

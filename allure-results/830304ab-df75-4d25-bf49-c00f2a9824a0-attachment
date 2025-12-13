@@ -1,0 +1,522 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Aj-7ul6vB_d9YJAoiOy3ccgGRwQV3Lqev.UKVkUIKZaHdzZqqOGVDCH6zrtuBJnNP8oqWIGUVH7PU; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pq455-1765660514706-12116f987f10
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Aj-7ul6vB_d9YJAoiOy3ccgGRwQV3Lqev.UKVkUIKZaHdzZqqOGVDCH6zrtuBJnNP8oqWIGUVH7PU; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pq455-1765660514706-12116f987f10
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Aj-7ul6vB_d9YJAoiOy3ccgGRwQV3Lqev.UKVkUIKZaHdzZqqOGVDCH6zrtuBJnNP8oqWIGUVH7PU; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pq455-1765660514706-12116f987f10
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AT6_9Uu0D-3cmuqg745Jz4TgQEFjWNjsO.YKcmw44aLl%2FVa8M9AwH8OK%2FuGjB58q%2Bxuu2HIiGt7Ew; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765660514706-5e685e258c8f
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AT6_9Uu0D-3cmuqg745Jz4TgQEFjWNjsO.YKcmw44aLl%2FVa8M9AwH8OK%2FuGjB58q%2Bxuu2HIiGt7Ew; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765660514706-5e685e258c8f
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AT6_9Uu0D-3cmuqg745Jz4TgQEFjWNjsO.YKcmw44aLl%2FVa8M9AwH8OK%2FuGjB58q%2Bxuu2HIiGt7Ew; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::4vmlg-1765660514706-5e685e258c8f
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AkWRi0oyN8Ldb-qQ-0LGuEmWYKgI5fh_7.XlxqvegVxR1Z7bFLnY1PAw%2Fx%2BngnGIJEYFM57f0IVII; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7fmr5-1765660514707-d23a0489ee84
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AkWRi0oyN8Ldb-qQ-0LGuEmWYKgI5fh_7.XlxqvegVxR1Z7bFLnY1PAw%2Fx%2BngnGIJEYFM57f0IVII; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7fmr5-1765660514707-d23a0489ee84
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AkWRi0oyN8Ldb-qQ-0LGuEmWYKgI5fh_7.XlxqvegVxR1Z7bFLnY1PAw%2Fx%2BngnGIJEYFM57f0IVII; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::7fmr5-1765660514707-d23a0489ee84
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AXaLSBFiMTJ0R7ONqeqtYmotwCwoIM8pE.a7ZOyMP5AwdX0zTeBeSE2eQcODj2%2F8XQY61Z42AK%2Bpk; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::89rh7-1765660514709-321b8b33f4dc
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AXaLSBFiMTJ0R7ONqeqtYmotwCwoIM8pE.a7ZOyMP5AwdX0zTeBeSE2eQcODj2%2F8XQY61Z42AK%2Bpk; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::89rh7-1765660514709-321b8b33f4dc
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AXaLSBFiMTJ0R7ONqeqtYmotwCwoIM8pE.a7ZOyMP5AwdX0zTeBeSE2eQcODj2%2F8XQY61Z42AK%2Bpk; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::89rh7-1765660514709-321b8b33f4dc
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AwN6cjD3RiIV5uOvAQIAeyxjfxSoqTvBO.58ii4Ign684iXECL68hpxecHl8urjFzdXYqnsFJfbyA; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::djl89-1765660514712-383276a96f4a
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AwN6cjD3RiIV5uOvAQIAeyxjfxSoqTvBO.58ii4Ign684iXECL68hpxecHl8urjFzdXYqnsFJfbyA; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::djl89-1765660514712-383276a96f4a
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AwN6cjD3RiIV5uOvAQIAeyxjfxSoqTvBO.58ii4Ign684iXECL68hpxecHl8urjFzdXYqnsFJfbyA; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::djl89-1765660514712-383276a96f4a
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AgmHjE0ZfH87HpJZNa-Zcw0xESjfPc6R_.EBQNSVTE1N%2FC1dAynLHzktbUjVDi4UD8GC%2BGrqeDmc0; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5trh2-1765660514712-1549475a97de
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AgmHjE0ZfH87HpJZNa-Zcw0xESjfPc6R_.EBQNSVTE1N%2FC1dAynLHzktbUjVDi4UD8GC%2BGrqeDmc0; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5trh2-1765660514712-1549475a97de
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 242
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:15:15 GMT
+Etag: W/"f2-0yxWjW/E3tUnMwV5tuu/S+a1Lps"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AgmHjE0ZfH87HpJZNa-Zcw0xESjfPc6R_.EBQNSVTE1N%2FC1dAynLHzktbUjVDi4UD8GC%2BGrqeDmc0; Path=/; Expires=Mon, 12 Jan 2026 21:15:15 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::5trh2-1765660514712-1549475a97de
+
+{
+    "customer": {
+        "id": 332,
+        "name": "Nicola Paucek PhD",
+        "username": "alexnes",
+        "email": "lynwood.batz@gmail.com",
+        "joinDate": "2025-12-13T21:15:04.319Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}

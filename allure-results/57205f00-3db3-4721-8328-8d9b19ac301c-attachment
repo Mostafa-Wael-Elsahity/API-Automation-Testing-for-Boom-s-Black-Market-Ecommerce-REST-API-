@@ -1,0 +1,195 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/312/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=312
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ali0tFYLyPjwRk2U_X9NynBdBmazKlrfO.9dsbXoQZbkBz%2FHcvMAKInEz8AwZHGHkTdgknVVZ8Q1I;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6833 Merry Mission",
+        "addressLine2": "Suite 564",
+        "city": "Kunzemouth",
+        "county": "South Carolina",
+        "postcode": "23359-4954"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "5569 Marlene Union",
+        "addressLine2": "Apt. 298",
+        "city": "East Karoletown",
+        "county": "North Dakota",
+        "postcode": "20249"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 8,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/312/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=312
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ali0tFYLyPjwRk2U_X9NynBdBmazKlrfO.9dsbXoQZbkBz%2FHcvMAKInEz8AwZHGHkTdgknVVZ8Q1I;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6833 Merry Mission",
+        "addressLine2": "Suite 564",
+        "city": "Kunzemouth",
+        "county": "South Carolina",
+        "postcode": "23359-4954"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "5569 Marlene Union",
+        "addressLine2": "Apt. 298",
+        "city": "East Karoletown",
+        "county": "North Dakota",
+        "postcode": "20249"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 8,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/312/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=312
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ali0tFYLyPjwRk2U_X9NynBdBmazKlrfO.9dsbXoQZbkBz%2FHcvMAKInEz8AwZHGHkTdgknVVZ8Q1I;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "6833 Merry Mission",
+        "addressLine2": "Suite 564",
+        "city": "Kunzemouth",
+        "county": "South Carolina",
+        "postcode": "23359-4954"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "5569 Marlene Union",
+        "addressLine2": "Apt. 298",
+        "city": "East Karoletown",
+        "county": "North Dakota",
+        "postcode": "20249"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 8,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ali0tFYLyPjwRk2U_X9NynBdBmazKlrfO.9dsbXoQZbkBz%2FHcvMAKInEz8AwZHGHkTdgknVVZ8Q1I;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 312,
+    "productId": 8,
+    "orderId": 724,
+    "title": "Beatae perferendis dolor veniam.",
+    "body": "Tempora iste labore voluptatem consequatur. Corporis maxime veniam non non ipsam dolorum. Ullam est illum in voluptatem est laudantium repellendus. Laborum provident qui.",
+    "recommend": false,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ali0tFYLyPjwRk2U_X9NynBdBmazKlrfO.9dsbXoQZbkBz%2FHcvMAKInEz8AwZHGHkTdgknVVZ8Q1I;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 312,
+    "productId": 8,
+    "orderId": 724,
+    "title": "Beatae perferendis dolor veniam.",
+    "body": "Tempora iste labore voluptatem consequatur. Corporis maxime veniam non non ipsam dolorum. Ullam est illum in voluptatem est laudantium repellendus. Laborum provident qui.",
+    "recommend": false,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Ali0tFYLyPjwRk2U_X9NynBdBmazKlrfO.9dsbXoQZbkBz%2FHcvMAKInEz8AwZHGHkTdgknVVZ8Q1I;Path=/;Secure;HttpOnly;Expires=1/12/26, 8:58 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 312,
+    "productId": 8,
+    "orderId": 724,
+    "title": "Beatae perferendis dolor veniam.",
+    "body": "Tempora iste labore voluptatem consequatur. Corporis maxime veniam non non ipsam dolorum. Ullam est illum in voluptatem est laudantium repellendus. Laborum provident qui.",
+    "recommend": false,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}

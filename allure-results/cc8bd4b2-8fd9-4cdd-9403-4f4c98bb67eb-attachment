@@ -1,0 +1,135 @@
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "username": "alexnes",
+    "password": "password"
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/351/cart
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=351
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3Alc0pwksIx42Yw7DWcJwOqoBmEQqDnRoh.2WPmY%2B7wAsy4RMI%2FgaNfDsihelzKRBNZZ1y2bTaGjYI;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:18 PM;SameSite=None
+Multiparts:		<none>
+Body:
+[
+    
+]
+Request method:	PUT
+Request URI:	https://taliphus.vercel.app/api/customers/351
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=351
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3ApVboOoEfvIIyH-lxnrgC-XUnBN2T8HD6.Jc7rSW6QxhNykEnYSNX%2BtIEQWtwx8Guv2lQQjAMwSx8;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:18 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": null,
+    "name": "Mrs. Alec Bailey",
+    "username": "buck.conroy",
+    "email": "fanny.bartoletti@hotmail.com",
+    "joinDate": null,
+    "phone": "735-986-2964",
+    "billingAddressId": null,
+    "shippingAddressId": null,
+    "avatar": null,
+    "password": "password",
+    "billingAddress": null,
+    "shippingAddress": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/351/addresses
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=351
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AtX8nopONDF45HLtacYmwTOAoJsplfSuc.3BuRJ8hyejTJnkXW33BLvXeDFxfDlVEPMUA4xD4u3Pw;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:18 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "660 Cassin Shoal",
+        "addressLine2": "Suite 460",
+        "city": "North Benjaminborough",
+        "county": "Maryland",
+        "postcode": "05125"
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/351/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=351
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AhvmeIz_1AQyOhl4WedPWZBYA07iDfO5Y.H%2FOZS%2Fg0yKVvFOfKRpWP2DoxuMZ6tE2EGdmtus8FfpY;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:18 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "11792 Winston Plaza",
+        "addressLine2": "Apt. 784",
+        "city": "Hegmannburgh",
+        "county": "Indiana",
+        "postcode": "35682-0529"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "752 Dave Crescent",
+        "addressLine2": "Apt. 281",
+        "city": "Lake Lara",
+        "county": "New Hampshire",
+        "postcode": "11237-9638"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}

@@ -1,0 +1,78 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:58 GMT
+Etag: W/"f4-svvMgQqhlQarcE4wco9XdCjYM3Q"
+Server: Vercel
+Set-Cookie: connect.sid=s%3ApNAs3a0V4NHtIuZ5SDKQmuU0VhiRdHvP.Wvv5Dzflk33pBPn8n878%2FB%2Bp6%2Bs53EC0kbyLbH0rk0w; Path=/; Expires=Mon, 12 Jan 2026 21:17:58 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6pmcm-1765660677542-b39be6aba8ca
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1190,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:58 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::b8hln-1765660678015-9e7311708fee
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:58 GMT
+Etag: W/"f4-svvMgQqhlQarcE4wco9XdCjYM3Q"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AHZa-2tgSCDSdYii2VenrGLjazCqjKJmZ.iKVk4QXeHWNuwlPUsQXjkiNBPYNwEz%2B1k0kI6EwYhxc; Path=/; Expires=Mon, 12 Jan 2026 21:17:58 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::h896v-1765660677847-dd10c0914452
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 1190,
+        "avatar": null,
+        "password": "**********"
+    }
+}

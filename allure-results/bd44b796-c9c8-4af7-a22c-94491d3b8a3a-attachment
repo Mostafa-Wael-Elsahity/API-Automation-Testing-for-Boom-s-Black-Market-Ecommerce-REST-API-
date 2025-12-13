@@ -1,0 +1,84 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:54 GMT
+Etag: W/"f4-ECtHcTesUwR2mSvc39NZ+w/NCYo"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A4u3bKg75i-6yPYAWf6kTmk7rKHiKFl8r.%2F6bMcNqQAbINDC5WGAAPiqRhIHaSJQl%2ForwWq2sGGeU; Path=/; Expires=Mon, 12 Jan 2026 21:17:54 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::ldl5x-1765660674404-5f5f2bc97b29
+
+{
+    "customer": {
+        "id": 351,
+        "name": "Roselia Reynolds",
+        "username": "alexnes",
+        "email": "carlotta.schumm@yahoo.com",
+        "joinDate": "2025-12-13T21:17:48.477Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 875
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:17:55 GMT
+Etag: W/"36b-lUlymt3tXnKWyg+vVgPHMVOwZGk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::lg5kv-1765660674058-d843e986b903
+
+{
+    "id": 803,
+    "customerId": 351,
+    "billingAddressId": 1181,
+    "shippingAddressId": 1182,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:17:54.542Z",
+    "billingAddress": {
+        "id": 1181,
+        "addressLine1": "36963 Wehner Drives",
+        "addressLine2": "Apt. 839",
+        "city": "Eugenastad",
+        "county": "Maine",
+        "postcode": "26926"
+    },
+    "shippingAddress": {
+        "id": 1182,
+        "addressLine1": "2186 Brown Oval",
+        "addressLine2": "Apt. 012",
+        "city": "South Hyemouth",
+        "county": "Oklahoma",
+        "postcode": "59424"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 217,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}

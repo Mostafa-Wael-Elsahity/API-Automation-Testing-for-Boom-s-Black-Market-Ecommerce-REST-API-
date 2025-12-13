@@ -1,0 +1,182 @@
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/products
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AQa8KWkthN88rGatVwzR5Mv1QxctdH4pW.Z6Y7q7QeHhtnTheYlnCrdEu%2F7HeyfKk3q%2B6evLQ8J3I;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2674 Hudson Forest",
+        "addressLine2": "Suite 075",
+        "city": "East Lonnie",
+        "county": "New Mexico",
+        "postcode": "97250"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "088 Morissette Ridges",
+        "addressLine2": "Suite 097",
+        "city": "South Merle",
+        "county": "Delaware",
+        "postcode": "15327-9222"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/customers/374/orders
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	customerId=374
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AQa8KWkthN88rGatVwzR5Mv1QxctdH4pW.Z6Y7q7QeHhtnTheYlnCrdEu%2F7HeyfKk3q%2B6evLQ8J3I;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "shippingAddress": {
+        "id": null,
+        "addressLine1": "2674 Hudson Forest",
+        "addressLine2": "Suite 075",
+        "city": "East Lonnie",
+        "county": "New Mexico",
+        "postcode": "97250"
+    },
+    "billingAddress": {
+        "id": null,
+        "addressLine1": "088 Morissette Ridges",
+        "addressLine2": "Suite 097",
+        "city": "South Merle",
+        "county": "Delaware",
+        "postcode": "15327-9222"
+    },
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": 10.0,
+    "item": {
+        "productId": 13,
+        "price": 10.0,
+        "quantity": 1
+    }
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AQa8KWkthN88rGatVwzR5Mv1QxctdH4pW.Z6Y7q7QeHhtnTheYlnCrdEu%2F7HeyfKk3q%2B6evLQ8J3I;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 374,
+    "productId": 13,
+    "orderId": 868,
+    "title": "Ipsa perferendis nulla et at.",
+    "body": "Similique ipsa aliquid accusantium alias. Non minus consectetur repudiandae eligendi vel. Non dicta quam aut velit praesentium. Nam recusandae facilis vel occaecati itaque non. Similique provident temporibus iste vel nihil.",
+    "recommend": false,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	POST
+Request URI:	https://taliphus.vercel.app/api/reviews
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AQa8KWkthN88rGatVwzR5Mv1QxctdH4pW.Z6Y7q7QeHhtnTheYlnCrdEu%2F7HeyfKk3q%2B6evLQ8J3I;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:
+{
+    "id": 0,
+    "customerId": 374,
+    "productId": 13,
+    "orderId": 868,
+    "title": "Ipsa perferendis nulla et at.",
+    "body": "Similique ipsa aliquid accusantium alias. Non minus consectetur repudiandae eligendi vel. Non dicta quam aut velit praesentium. Nam recusandae facilis vel occaecati itaque non. Similique provident temporibus iste vel nihil.",
+    "recommend": false,
+    "rating": 3,
+    "createdAt": null,
+    "customer": null,
+    "product": null
+}
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/reviews/1187
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	reviewId=1187
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AQa8KWkthN88rGatVwzR5Mv1QxctdH4pW.Z6Y7q7QeHhtnTheYlnCrdEu%2F7HeyfKk3q%2B6evLQ8J3I;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>
+Request method:	GET
+Request URI:	https://taliphus.vercel.app/api/reviews/1187
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	reviewId=1187
+Headers:		Authorization=swagger ui
+				Accept=application/json, application/javascript, text/javascript, text/json
+				Content-Type=application/json
+Cookies:		connect.sid=s%3AQa8KWkthN88rGatVwzR5Mv1QxctdH4pW.Z6Y7q7QeHhtnTheYlnCrdEu%2F7HeyfKk3q%2B6evLQ8J3I;Path=/;Secure;HttpOnly;Expires=1/12/26, 9:24 PM;SameSite=None
+Multiparts:		<none>
+Body:			<none>

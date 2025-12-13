@@ -1,0 +1,159 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 160
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:16 GMT
+Etag: W/"a0-Bmy2G3/VVTSHGghDYiQV3kkUmrk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::mwnkb-1765659495764-818cbb08b7e2
+
+{
+    "deletedAddress": {
+        "id": 888,
+        "addressLine1": "129 Vernon Ridge",
+        "addressLine2": "Apt. 384",
+        "city": "North Omarborough",
+        "county": "Arkansas",
+        "postcode": "97632-3940"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 160
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:16 GMT
+Etag: W/"a0-Bmy2G3/VVTSHGghDYiQV3kkUmrk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::mwnkb-1765659495764-818cbb08b7e2
+
+{
+    "deletedAddress": {
+        "id": 888,
+        "addressLine1": "129 Vernon Ridge",
+        "addressLine2": "Apt. 384",
+        "city": "North Omarborough",
+        "county": "Arkansas",
+        "postcode": "97632-3940"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 160
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:16 GMT
+Etag: W/"a0-Bmy2G3/VVTSHGghDYiQV3kkUmrk"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::mwnkb-1765659495764-818cbb08b7e2
+
+{
+    "deletedAddress": {
+        "id": 888,
+        "addressLine1": "129 Vernon Ridge",
+        "addressLine2": "Apt. 384",
+        "city": "North Omarborough",
+        "county": "Arkansas",
+        "postcode": "97632-3940"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:16 GMT
+Etag: W/"ef-cai8PrG+5g2PGkdX3yLG4L11o5s"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AB4G_4jT26WEKQ2VsHTJveXvTyjlMVJ_F.8BJVrtuAIIez12V0pwBK9DxiaewHlhu85NrDF%2FYqO8Y; Path=/; Expires=Mon, 12 Jan 2026 20:58:16 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9q7wh-1765659495707-8b2774a1ea44
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 888,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:16 GMT
+Etag: W/"ef-cai8PrG+5g2PGkdX3yLG4L11o5s"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AB4G_4jT26WEKQ2VsHTJveXvTyjlMVJ_F.8BJVrtuAIIez12V0pwBK9DxiaewHlhu85NrDF%2FYqO8Y; Path=/; Expires=Mon, 12 Jan 2026 20:58:16 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9q7wh-1765659495707-8b2774a1ea44
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 888,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:16 GMT
+Etag: W/"ef-cai8PrG+5g2PGkdX3yLG4L11o5s"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AB4G_4jT26WEKQ2VsHTJveXvTyjlMVJ_F.8BJVrtuAIIez12V0pwBK9DxiaewHlhu85NrDF%2FYqO8Y; Path=/; Expires=Mon, 12 Jan 2026 20:58:16 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::9q7wh-1765659495707-8b2774a1ea44
+
+{
+    "customer": {
+        "id": 312,
+        "name": "Maegan Ondricka",
+        "username": "alexnes",
+        "email": "mariko.wolff@gmail.com",
+        "joinDate": "2025-12-13T20:58:12.798Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": 888,
+        "avatar": null,
+        "password": "**********"
+    }
+}

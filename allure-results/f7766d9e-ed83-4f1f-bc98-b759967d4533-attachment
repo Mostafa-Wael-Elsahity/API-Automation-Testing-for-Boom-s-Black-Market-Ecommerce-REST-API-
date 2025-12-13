@@ -1,0 +1,159 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"f4-OjDh7zFXbWWDAFgfLccy643uQGE"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0O1eEcHdj3jCzMF1QQBtB3CUX2i9bDrv.RqiVPj9SdNp4H27bbwyDXXle%2F%2Fmo3Pn%2FiE0wf81Y2io; Path=/; Expires=Mon, 12 Jan 2026 20:58:05 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::49fpd-1765659485270-116517b7c24f
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": 873,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"f4-OjDh7zFXbWWDAFgfLccy643uQGE"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0O1eEcHdj3jCzMF1QQBtB3CUX2i9bDrv.RqiVPj9SdNp4H27bbwyDXXle%2F%2Fmo3Pn%2FiE0wf81Y2io; Path=/; Expires=Mon, 12 Jan 2026 20:58:05 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::49fpd-1765659485270-116517b7c24f
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": 873,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 244
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"f4-OjDh7zFXbWWDAFgfLccy643uQGE"
+Server: Vercel
+Set-Cookie: connect.sid=s%3A0O1eEcHdj3jCzMF1QQBtB3CUX2i9bDrv.RqiVPj9SdNp4H27bbwyDXXle%2F%2Fmo3Pn%2FiE0wf81Y2io; Path=/; Expires=Mon, 12 Jan 2026 20:58:05 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::49fpd-1765659485270-116517b7c24f
+
+{
+    "customer": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "email": "richard.herzog@yahoo.com",
+        "joinDate": "2025-12-13T20:57:51.951Z",
+        "phone": null,
+        "billingAddressId": 873,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 83
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"53-9+ysACn9PWoI7CkcPIExPIkqmag"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::qm9dq-1765659485364-832083390c14
+
+{
+    "cart": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "cartItems": [
+            
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 83
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"53-9+ysACn9PWoI7CkcPIExPIkqmag"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::qm9dq-1765659485364-832083390c14
+
+{
+    "cart": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "cartItems": [
+            
+        ]
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 83
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 20:58:05 GMT
+Etag: W/"53-9+ysACn9PWoI7CkcPIExPIkqmag"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::qm9dq-1765659485364-832083390c14
+
+{
+    "cart": {
+        "id": 307,
+        "name": "Prudence Romaguera",
+        "username": "alexnes",
+        "cartItems": [
+            
+        ]
+    }
+}

@@ -1,0 +1,342 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AErBIdZ2l8KbHrLoY5OGm6yM2jaolYhwe.RRx1EvnxnzjWO60EBsSsvFPWvWOFiZKagg6ZwlnWwcI; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z47kb-1765661337377-62a9c8aa18a8
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AErBIdZ2l8KbHrLoY5OGm6yM2jaolYhwe.RRx1EvnxnzjWO60EBsSsvFPWvWOFiZKagg6ZwlnWwcI; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z47kb-1765661337377-62a9c8aa18a8
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AErBIdZ2l8KbHrLoY5OGm6yM2jaolYhwe.RRx1EvnxnzjWO60EBsSsvFPWvWOFiZKagg6ZwlnWwcI; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z47kb-1765661337377-62a9c8aa18a8
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AwYow9HDJYR0iiv35lYSJtZy8dwiQcc9S.Evb75KF1uru8FJISzPzdpJZ7NDQXa0gweoFIWbAxLSM; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6kj46-1765661337396-5e13e6bbed86
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AwYow9HDJYR0iiv35lYSJtZy8dwiQcc9S.Evb75KF1uru8FJISzPzdpJZ7NDQXa0gweoFIWbAxLSM; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6kj46-1765661337396-5e13e6bbed86
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AwYow9HDJYR0iiv35lYSJtZy8dwiQcc9S.Evb75KF1uru8FJISzPzdpJZ7NDQXa0gweoFIWbAxLSM; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::6kj46-1765661337396-5e13e6bbed86
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AKMQmGMcdVTzqpWYoBP7B_IHFL79mryHB.8I3TNn4t%2F%2FkNPx1fz%2BybXaK5qPDNil34baDhnFsZ1t4; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vcxzc-1765661337522-ade58585b584
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AKMQmGMcdVTzqpWYoBP7B_IHFL79mryHB.8I3TNn4t%2F%2FkNPx1fz%2BybXaK5qPDNil34baDhnFsZ1t4; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vcxzc-1765661337522-ade58585b584
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 239
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:57 GMT
+Etag: W/"ef-T8Kz9l6fDY2QXMRn18w9KSBkcJM"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AKMQmGMcdVTzqpWYoBP7B_IHFL79mryHB.8I3TNn4t%2F%2FkNPx1fz%2BybXaK5qPDNil34baDhnFsZ1t4; Path=/; Expires=Mon, 12 Jan 2026 21:28:57 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::vcxzc-1765661337522-ade58585b584
+
+{
+    "customer": {
+        "id": 400,
+        "name": "Roscoe Jones",
+        "username": "alexnes",
+        "email": "stefan.reichel@yahoo.com",
+        "joinDate": "2025-12-13T21:28:56.500Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 367
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:58 GMT
+Etag: W/"16f-0KCmNrYrBu/JaJSF/xRBwuwM4T0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661338027-5e527077149f
+
+{
+    "id": 3,
+    "name": "CX-28 peripheral connector (mark IV)",
+    "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "G & B Supplies",
+    "thumbnail": "29.png",
+    "averageRating": "3.7",
+    "totalRatings": 6,
+    "numOfTimesOrdered": 6
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 367
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:58 GMT
+Etag: W/"16f-0KCmNrYrBu/JaJSF/xRBwuwM4T0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661338027-5e527077149f
+
+{
+    "id": 3,
+    "name": "CX-28 peripheral connector (mark IV)",
+    "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "G & B Supplies",
+    "thumbnail": "29.png",
+    "averageRating": "3.7",
+    "totalRatings": 6,
+    "numOfTimesOrdered": 6
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 367
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:28:58 GMT
+Etag: W/"16f-0KCmNrYrBu/JaJSF/xRBwuwM4T0"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::kn725-1765661338027-5e527077149f
+
+{
+    "id": 3,
+    "name": "CX-28 peripheral connector (mark IV)",
+    "description": "This composite connector works with peripheral motor components and allows a backup power source to be linked to the main circuit.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "G & B Supplies",
+    "thumbnail": "29.png",
+    "averageRating": "3.7",
+    "totalRatings": 6,
+    "numOfTimesOrdered": 6
+}

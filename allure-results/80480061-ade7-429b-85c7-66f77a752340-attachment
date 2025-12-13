@@ -1,0 +1,134 @@
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 904
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:19:12 GMT
+Etag: W/"388-TFR/9rs6E44ciSKvReztCfBTvGA"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::z47kb-1765660750987-f8c1054e703e
+
+{
+    "id": 825,
+    "customerId": 355,
+    "billingAddressId": 1239,
+    "shippingAddressId": 1241,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:19:11.529Z",
+    "billingAddress": {
+        "id": 1239,
+        "addressLine1": "61034 Wilderman Spring",
+        "addressLine2": "Suite 986",
+        "city": "Cloramouth",
+        "county": "Missouri",
+        "postcode": "70968-6471"
+    },
+    "shippingAddress": {
+        "id": 1241,
+        "addressLine1": "036 Schamberger Key",
+        "addressLine2": "Suite 928",
+        "city": "Lake Rebeccaland",
+        "county": "Massachusetts",
+        "postcode": "25561-3196"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 194,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 882
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:19:12 GMT
+Etag: W/"372-HLNSBRismTQvstcyH7QfVq5QGWw"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::8klj9-1765660751040-904bdf8bcc4a
+
+{
+    "id": 826,
+    "customerId": 355,
+    "billingAddressId": 1240,
+    "shippingAddressId": 1242,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:19:11.607Z",
+    "billingAddress": {
+        "id": 1240,
+        "addressLine1": "859 Thiel Greens",
+        "addressLine2": "Suite 834",
+        "city": "North Tawanashire",
+        "county": "Delaware",
+        "postcode": "91735"
+    },
+    "shippingAddress": {
+        "id": 1242,
+        "addressLine1": "44017 Murray Route",
+        "addressLine2": "Apt. 172",
+        "city": "Port Claud",
+        "county": "Delaware",
+        "postcode": "02233"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 194,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 155
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:19:12 GMT
+Etag: W/"9b-9sSP+k9f7bBNB+OdwO9/DwsvDLE"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pbxv8-1765660751665-b3c676ad2504
+
+{
+    "deletedAddress": {
+        "id": 1238,
+        "addressLine1": "609 Feeney Prairie",
+        "addressLine2": "Apt. 089",
+        "city": "Mosheburgh",
+        "county": "Vermont",
+        "postcode": "38256-2802"
+    }
+}

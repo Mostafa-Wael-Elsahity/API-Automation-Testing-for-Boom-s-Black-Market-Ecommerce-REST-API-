@@ -1,0 +1,51 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 152
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:49 GMT
+Etag: W/"98-/K5mIzIMykmWNErFov65BSHcM5s"
+Server: Vercel
+Set-Cookie: connect.sid=s%3Aq-KS_RmtlPhja2lZeHiQcgTfd0KCn0wE.2gUqJlz1fuIksAeZGdX03JHmNJ4oT1zi2NgovBfSJ8s; Path=/; Expires=Mon, 12 Jan 2026 21:14:49 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::btj6f-1765660488986-77d6f251f6e4
+
+{
+    "msg": "User alexnes has been deleted.",
+    "deletedUser": {
+        "id": 324,
+        "name": "Mrs. Dylan Homenick",
+        "username": "alexnes",
+        "email": "keisha.wilderman@yahoo.com"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 378
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:14:50 GMT
+Etag: W/"17a-r59Zv4yZS58dWIFUMNpAGo92tC4"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: cdg1::lhr1::h896v-1765660489871-3f32a9a798dc
+
+{
+    "id": 2,
+    "name": "Short-range thermal sensors",
+    "description": "8-pack of thermal sensors, each with a 10-m radius and 30 second duration. Useful for inconspicuously tracking heat signatures within a small radius.",
+    "price": "236",
+    "stock": 0,
+    "categoryName": "Components",
+    "supplierName": "G & B Supplies",
+    "thumbnail": "28.png",
+    "averageRating": "3.5",
+    "totalRatings": 6,
+    "numOfTimesOrdered": 24
+}

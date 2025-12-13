@@ -1,0 +1,312 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:55 GMT
+Etag: W/"f0-V7403txJ/Bi1/wxnM7lw/kZ61lc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AM0COTg1BIBNvYHAfq9FiCz8vObuQdTAm.aI3hU7mbxkWp%2FD5DIDQ%2FRhi0b2bnjxTO1ssu3S0cV5E; Path=/; Expires=Mon, 12 Jan 2026 21:26:55 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hhrhs-1765661215277-19fd32c4a38b
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:55 GMT
+Etag: W/"f0-V7403txJ/Bi1/wxnM7lw/kZ61lc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AM0COTg1BIBNvYHAfq9FiCz8vObuQdTAm.aI3hU7mbxkWp%2FD5DIDQ%2FRhi0b2bnjxTO1ssu3S0cV5E; Path=/; Expires=Mon, 12 Jan 2026 21:26:55 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hhrhs-1765661215277-19fd32c4a38b
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 240
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:55 GMT
+Etag: W/"f0-V7403txJ/Bi1/wxnM7lw/kZ61lc"
+Server: Vercel
+Set-Cookie: connect.sid=s%3AM0COTg1BIBNvYHAfq9FiCz8vObuQdTAm.aI3hU7mbxkWp%2FD5DIDQ%2FRhi0b2bnjxTO1ssu3S0cV5E; Path=/; Expires=Mon, 12 Jan 2026 21:26:55 GMT; HttpOnly; Secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::hhrhs-1765661215277-19fd32c4a38b
+
+{
+    "customer": {
+        "id": 389,
+        "name": "Jeneva Beier",
+        "username": "alexnes",
+        "email": "chadwick.zulauf@gmail.com",
+        "joinDate": "2025-12-13T21:26:49.281Z",
+        "phone": null,
+        "billingAddressId": null,
+        "shippingAddressId": null,
+        "avatar": null,
+        "password": "**********"
+    }
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 876
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:55 GMT
+Etag: W/"36c-FZVosQTGqDgP+XyZoZsUUSJdudg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qtrzw-1765661214738-f614bb8a6ed9
+
+{
+    "id": 916,
+    "customerId": 389,
+    "billingAddressId": 1472,
+    "shippingAddressId": 1473,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:26:55.289Z",
+    "billingAddress": {
+        "id": 1472,
+        "addressLine1": "61412 Hai Rapid",
+        "addressLine2": "Suite 621",
+        "city": "Port Millard",
+        "county": "Utah",
+        "postcode": "97595-6886"
+    },
+    "shippingAddress": {
+        "id": 1473,
+        "addressLine1": "8143 Weissnat Shoal",
+        "addressLine2": "Suite 467",
+        "city": "Ortiztown",
+        "county": "Nevada",
+        "postcode": "46163"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 116,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 876
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:55 GMT
+Etag: W/"36c-FZVosQTGqDgP+XyZoZsUUSJdudg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qtrzw-1765661214738-f614bb8a6ed9
+
+{
+    "id": 916,
+    "customerId": 389,
+    "billingAddressId": 1472,
+    "shippingAddressId": 1473,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:26:55.289Z",
+    "billingAddress": {
+        "id": 1472,
+        "addressLine1": "61412 Hai Rapid",
+        "addressLine2": "Suite 621",
+        "city": "Port Millard",
+        "county": "Utah",
+        "postcode": "97595-6886"
+    },
+    "shippingAddress": {
+        "id": 1473,
+        "addressLine1": "8143 Weissnat Shoal",
+        "addressLine2": "Suite 467",
+        "city": "Ortiztown",
+        "county": "Nevada",
+        "postcode": "46163"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 116,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 876
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:55 GMT
+Etag: W/"36c-FZVosQTGqDgP+XyZoZsUUSJdudg"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::qtrzw-1765661214738-f614bb8a6ed9
+
+{
+    "id": 916,
+    "customerId": 389,
+    "billingAddressId": 1472,
+    "shippingAddressId": 1473,
+    "status": "completed",
+    "paymentMethod": "Card",
+    "total": "10",
+    "createdAt": "2025-12-13T21:26:55.289Z",
+    "billingAddress": {
+        "id": 1472,
+        "addressLine1": "61412 Hai Rapid",
+        "addressLine2": "Suite 621",
+        "city": "Port Millard",
+        "county": "Utah",
+        "postcode": "97595-6886"
+    },
+    "shippingAddress": {
+        "id": 1473,
+        "addressLine1": "8143 Weissnat Shoal",
+        "addressLine2": "Suite 467",
+        "city": "Ortiztown",
+        "county": "Nevada",
+        "postcode": "46163"
+    },
+    "orderItems": [
+        {
+            "quantity": 1,
+            "product": {
+                "id": 13,
+                "name": "Liquid neodymium suspension, 300ml",
+                "description": "Effective in repairing mechanical damage to alloys and composites, including scratches, dents and superficial cracks. Also effective in restoring structural integrity to rusted parts.",
+                "price": "2.76",
+                "stock": 116,
+                "categoryName": "Consumables",
+                "supplierName": "G & B Supplies",
+                "thumbnail": "61.png"
+            }
+        }
+    ]
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:55 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v8fnq-1765661215909-0ab6bb0d0fcc
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:55 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v8fnq-1765661215909-0ab6bb0d0fcc
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 44
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:55 GMT
+Etag: W/"2c-kfI/dwOR2qo4YH6n5Udcw/FjXnI"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::v8fnq-1765661215909-0ab6bb0d0fcc
+
+{
+    "error": {
+        "status": 404,
+        "info": "Not found."
+    }
+}

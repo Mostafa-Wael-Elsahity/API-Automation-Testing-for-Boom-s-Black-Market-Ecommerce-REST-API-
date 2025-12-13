@@ -1,0 +1,72 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 163
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:52 GMT
+Etag: W/"a3-1yxL6FkI0GHDLK4vdThN9eDSyAQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pbqrh-1765661211633-058a35df0f11
+
+{
+    "deletedAddress": {
+        "id": 1462,
+        "addressLine1": "05325 Bechtelar Plaza",
+        "addressLine2": "Apt. 342",
+        "city": "North Christenstad",
+        "county": "Minnesota",
+        "postcode": "75135"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 163
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:52 GMT
+Etag: W/"a3-1yxL6FkI0GHDLK4vdThN9eDSyAQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pbqrh-1765661211633-058a35df0f11
+
+{
+    "deletedAddress": {
+        "id": 1462,
+        "addressLine1": "05325 Bechtelar Plaza",
+        "addressLine2": "Apt. 342",
+        "city": "North Christenstad",
+        "county": "Minnesota",
+        "postcode": "75135"
+    }
+}
+HTTP/1.1 200 OK
+Access-Control-Allow-Credentials: true
+Cache-Control: public, max-age=0, must-revalidate
+Content-Length: 163
+Content-Type: application/json; charset=utf-8
+Date: Sat, 13 Dec 2025 21:26:52 GMT
+Etag: W/"a3-1yxL6FkI0GHDLK4vdThN9eDSyAQ"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Vary: Origin
+X-Powered-By: Express
+X-Vercel-Cache: MISS
+X-Vercel-Id: cdg1::lhr1::pbqrh-1765661211633-058a35df0f11
+
+{
+    "deletedAddress": {
+        "id": 1462,
+        "addressLine1": "05325 Bechtelar Plaza",
+        "addressLine2": "Apt. 342",
+        "city": "North Christenstad",
+        "county": "Minnesota",
+        "postcode": "75135"
+    }
+}
